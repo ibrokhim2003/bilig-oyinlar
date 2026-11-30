@@ -128,16 +128,23 @@
   .h-joriy { height: 38px; text-align: center; font-size: 24px; font-weight: 800; letter-spacing: 3px; color: var(--gold2); }
   .h-tarjima { height: 22px; text-align: center; color: var(--muted); font-size: 14px; }
   .h-tarjima b { color: var(--green); }
-  .halqa-qobiq { position: relative; width: 250px; height: 250px; margin: 6px auto 0; touch-action: none; }
+  .halqa-qobiq { position: relative; width: var(--S, 250px); height: var(--S, 250px); margin: 6px auto 0; touch-action: none; }
+  #halqa { padding-bottom: 12px; overflow: hidden; }
+  #halqa .tepa { margin-bottom: 8px; }
   .halqa { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle, var(--navy2) 55%, var(--navy3) 100%);
     border: 3px solid rgba(226,178,70,.55); box-shadow: 0 0 24px rgba(226,178,70,.15); }
   .halqa svg { position: absolute; inset: 0; pointer-events: none; }
-  .h-harf { position: absolute; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; display: flex; align-items: center;
-    justify-content: center; font-size: 26px; font-weight: 800; color: var(--text); transition: background .1s, transform .1s; }
+  .h-harf { position: absolute; width: var(--hh, 58px); height: var(--hh, 58px); margin: calc(var(--hh, 58px) / -2) 0 0 calc(var(--hh, 58px) / -2); border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; font-size: calc(var(--hh, 58px) * .45); font-weight: 800; color: var(--text); transition: background .1s, transform .1s; }
   .h-harf.tanlandi { background: var(--gold); color: #1A1A12; transform: scale(1.08); }
   .h-asboblar { display: flex; justify-content: space-between; align-items: center; max-width: 320px; margin: 10px auto 0; }
   .h-asbob { background: var(--navy3); border: 0; color: var(--text); border-radius: 14px; padding: 10px 14px; font-size: 15px; font-weight: 700; cursor: pointer; }
   .h-bonus { color: var(--gold2); font-weight: 700; }
+
+  .sizniki { display: inline-block; margin-top: 8px; font-size: 13px; color: var(--gold2); background: rgba(226,178,70,.12);
+    padding: 4px 10px; border-radius: 10px; }
+  .sizniki-hub { margin: 0 0 14px; font-size: 13.5px; color: var(--gold2); background: rgba(226,178,70,.08);
+    border: 1px solid rgba(226,178,70,.25); border-radius: 12px; padding: 10px 12px; }
 
   /* --- Natija oynasi --- */
   .parda { position: fixed; inset: 0; background: rgba(5,9,22,.78); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 9; }
@@ -163,6 +170,7 @@
       <div class="seriya" id="seriya">🔥 0</div>
     </div>
   </div>
+  <div class="sizniki-hub" id="siznikiHub" style="display:none"></div>
   <div class="karta-royxat">
     <div class="oyin asosiy" data-oyin="kunlik">
       <div class="belgi">🧩</div>
@@ -193,7 +201,7 @@
 <section class="ekran" id="tez">
   <div class="tepa"><button class="orqaga">←</button><h2 data-t="tez"></h2><span class="hisob" id="tezBall">0</span></div>
   <div class="vaqt-chiziq"><div id="tezVaqt"></div></div>
-  <div class="savol-soz"><div class="emoji" id="tezEmoji"></div><div class="soz" id="tezSoz"></div></div>
+  <div class="savol-soz"><div class="emoji" id="tezEmoji"></div><div class="soz" id="tezSoz"></div><span class="sizniki" id="tezSizniki" style="display:none"></span></div>
   <div class="variantlar" id="tezVariant"></div>
   <div class="kombo" id="tezKombo"></div>
 </section>
@@ -221,7 +229,7 @@
   <div class="h-panjara" id="hPanjara"></div>
   <div class="h-joriy" id="hJoriy"></div>
   <div class="h-tarjima" id="hTarjima"></div>
-  <div class="halqa-qobiq" id="hQobiq"><div class="halqa"><svg id="hChiziq" width="250" height="250"></svg></div></div>
+  <div class="halqa-qobiq" id="hQobiq"><div class="halqa"><svg id="hChiziq" width="100%" height="100%"></svg></div></div>
   <div class="h-asboblar">
     <button class="h-asbob" id="hAralash">🔀</button>
     <span class="h-bonus" id="hBonus">⭐ 0</span>
@@ -242,6 +250,15 @@
 const tg = window.Telegram ? Telegram.WebApp : null;
 const P = new URLSearchParams(location.search);
 const TIL = P.get("t") || "en", UI = P.get("ui") || "uz", DARAJA = P.get("lv") || "A2", PREMIUM = P.get("p") === "1";
+// 📚 Bot yuborgan, foydalanuvchi qiynalayotgan so'zlar: h = base64url(JSON [[so'z, tarjima], ...])
+const MENING = (() => {
+  try {
+    const h = P.get("h"); if (!h) return [];
+    const b = atob(h.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((h.length + 3) % 4));
+    const matn = new TextDecoder().decode(Uint8Array.from(b, (c) => c.charCodeAt(0)));
+    return JSON.parse(matn).filter((x) => x[0] && x[1]).map(([w, t]) => ({ w, t, e: "", l: DARAJA, mine: true }));
+  } catch (e) { return []; }
+})();
 const BEPUL_LIMIT = { kunlik: 1, tez: 3, gap: 3, juft: 3, halqa: 3 };
 
 const MATN = {
@@ -255,6 +272,7 @@ const MATN = {
         togri: "To'g'ri!", xato: "To'g'ri javob", vaqt: "vaqt", urinish: "urinish", ajoyib: "Ajoyib!", tugadi: "O'yin tugadi", kombo: "ketma-ket",
         oyin_tugadi: "Barakalla!", gaplar: "gap", halqa: "Harf halqasi", halqa_i: "Harflarni ulab so'z yasang — krossvordni to'ldiring!",
         daraja: "daraja", keyingi: "Keyingi daraja", bonus_soz: "Bonus so'z", topilgan: "allaqachon topilgan",
+        sizniki: "📚 Sizning so'zingiz", sizniki_hub: "📚 Yodlashda qiynalayotgan {n} ta so'zingiz o'yinlarga qo'shildi",
         tillar: { en: "🇬🇧 Ingliz", ko: "🇰🇷 Koreys", ru: "🇷🇺 Rus", de: "🇩🇪 Nemis", tr: "🇹🇷 Turk", ar: "🇸🇦 Arab", zh: "🇨🇳 Xitoy", uz: "🇺🇿 O'zbek" } },
   en: { nom: "Bilig Games", kunlik: "Daily Word", kunlik_i: "Find today's hidden word in 6 tries — the same word for everyone!",
         tez: "Speed Translate", tez_i: "As many words as you can in 60 seconds", gap: "Build a Sentence", gap_i: "Put the words in the right order",
@@ -266,6 +284,7 @@ const MATN = {
         togri: "Correct!", xato: "Correct answer", vaqt: "time", urinish: "tries", ajoyib: "Great!", tugadi: "Game over", kombo: "in a row",
         oyin_tugadi: "Well done!", gaplar: "sentences", halqa: "Letter Ring", halqa_i: "Connect letters into words — fill the crossword!",
         daraja: "level", keyingi: "Next level", bonus_soz: "Bonus word", topilgan: "already found",
+        sizniki: "📚 Your word", sizniki_hub: "📚 {n} words you find hard are added to the games",
         tillar: { en: "🇬🇧 English", ko: "🇰🇷 Korean", ru: "🇷🇺 Russian", de: "🇩🇪 German", tr: "🇹🇷 Turkish", ar: "🇸🇦 Arabic", zh: "🇨🇳 Chinese", uz: "🇺🇿 Uzbek" } },
   ru: { nom: "Игры Bilig", kunlik: "Слово дня", kunlik_i: "Найдите скрытое слово дня за 6 попыток — одно слово для всех!",
         tez: "Быстрый перевод", tez_i: "Как можно больше слов за 60 секунд", gap: "Собери фразу", gap_i: "Соберите правильное предложение",
@@ -277,6 +296,7 @@ const MATN = {
         togri: "Верно!", xato: "Правильный ответ", vaqt: "время", urinish: "попыток", ajoyib: "Отлично!", tugadi: "Игра окончена", kombo: "подряд",
         oyin_tugadi: "Молодец!", gaplar: "фраз", halqa: "Кольцо букв", halqa_i: "Соединяйте буквы в слова — заполните кроссворд!",
         daraja: "уровень", keyingi: "Следующий уровень", bonus_soz: "Бонусное слово", topilgan: "уже найдено",
+        sizniki: "📚 Ваше слово", sizniki_hub: "📚 {n} трудных для вас слов добавлено в игры",
         tillar: { en: "🇬🇧 Английский", ko: "🇰🇷 Корейский", ru: "🇷🇺 Русский", de: "🇩🇪 Немецкий", tr: "🇹🇷 Турецкий", ar: "🇸🇦 Арабский", zh: "🇨🇳 Китайский", uz: "🇺🇿 Узбекский" } },
 };
 const M = MATN[UI] || MATN.en;
@@ -367,10 +387,16 @@ function ekran(id) {
   window.scrollTo(0, 0);
   if (tg) id === "bosh" ? tg.BackButton.hide() : tg.BackButton.show();
 }
-function sozlar() {                             // darajaga mos so'zlar (pastroq darajalar ham kiradi)
-  const tartib = ["A1", "A2", "B1", "B2", "C1"], max = Math.max(tartib.indexOf(DARAJA), 1);
-  return D.words.filter((w) => tartib.indexOf(w.l) <= max);
+const TARTIB = ["A1", "A2", "B1", "B2", "C1"];
+const BOSHLANGICH = DARAJA === "A1" || DARAJA === "A2";     // rasm-emoji yordami faqat boshlang'ichlarga
+function darajadagi(royxat, kam) {                 // aynan foydalanuvchi darajasidagilar; kam bo'lsa - qo'shni daraja qo'shiladi
+  const i = Math.max(0, TARTIB.indexOf(DARAJA === "C2" ? "C1" : DARAJA));
+  let n = royxat.filter((x) => x.l === TARTIB[i]);
+  if (n.length < kam) n = n.concat(royxat.filter((x) => x.l === TARTIB[i - 1] || x.l === TARTIB[i + 1]));
+  return n.length ? n : royxat;
 }
+function sozlar() { return darajadagi(D.words, 12); }
+function gaplar() { return darajadagi(D.sentences, 5); }
 
 /* ---------- kunlik limit (bepul foydalanuvchi) ---------- */
 function qolgani(oyin) {
@@ -499,7 +525,7 @@ function kunlikYakun() {
 let T = null;
 function tezBoshla() {
   sarfla("tez");
-  T = { ball: 0, kombo: 0, qoldi: 60, navbat: aralash(sozlar()), i: 0 };
+  T = { ball: 0, kombo: 0, qoldi: 60, navbat: aralash(sozlar()), i: 0, k: Math.floor(Math.random() * 20) * 2 };
   $("#tezBall").textContent = "0"; $("#tezKombo").textContent = "";
   $("#tezVaqt").style.transition = "none"; $("#tezVaqt").style.width = "100%";
   ekran("tez"); tezSavol();
@@ -512,9 +538,11 @@ function tezBoshla() {
 }
 function tezSavol() {
   if (T.i >= T.navbat.length) { T.navbat = aralash(sozlar()); T.i = 0; }
-  const s = T.navbat[T.i++];
+  T.k = (T.k || 0) + 1;
+  const s = MENING.length && T.k % 2 === 1 ? MENING[Math.floor(T.k / 2) % MENING.length] : T.navbat[T.i++];   // har ikkinchi savol - "sizning so'zingiz"
+  $("#tezSizniki").style.display = s.mine ? "inline-block" : "none"; $("#tezSizniki").textContent = M.sizniki;
   const variantlar = aralash([s, ...aralash(sozlar().filter((x) => x.t !== s.t)).slice(0, 3)]);
-  $("#tezEmoji").textContent = DARAJA === "A1" ? s.e : "🤔";     // A1 da rasm yordam beradi, yuqorida - o'zi topsin
+  $("#tezEmoji").textContent = DARAJA === "A1" && s.e ? s.e : "🤔";     // A1 da rasm yordam beradi, yuqorida - o'zi topsin
   $("#tezSoz").textContent = s.w;
   $("#tezVariant").innerHTML = variantlar.map((v) => `<button class="variant" data-t="${v.t === s.t ? 1 : 0}">${v.t}</button>`).join("");
   $("#tezVariant").onclick = (e) => {
@@ -544,7 +572,7 @@ function tezYakun() {
 let G = null;
 function gapBoshla() {
   sarfla("gap");
-  G = { navbat: aralash(D.sentences).slice(0, 5), i: 0, togri: 0 };
+  G = { navbat: aralash(gaplar()).slice(0, 5), i: 0, togri: 0 };
   ekran("gap"); gapSavol();
 }
 function gapSavol() {
@@ -588,8 +616,9 @@ function gapTekshir() {
 let J = null;
 function juftBoshla() {
   sarfla("juft");
-  const tanlov = aralash(sozlar()).slice(0, 6);
-  const kartalar = aralash(tanlov.flatMap((s, i) => [{ id: i, matn: s.w, e: s.e }, { id: i, matn: s.t, e: "" }]));
+  const meniki = aralash(MENING).slice(0, 3), boshqa = aralash(sozlar()).filter((x) => !meniki.some((m) => m.w === x.w));
+  const tanlov = meniki.concat(boshqa).slice(0, 6);
+  const kartalar = aralash(tanlov.flatMap((s, i) => [{ id: i, matn: s.w, e: BOSHLANGICH ? s.e : "" }, { id: i, matn: s.t, e: "" }]));
   J = { ochiq: [], topildi: 0, urinish: 0, boshi: Date.now() };
   $("#kartalar").innerHTML = kartalar.map((k, n) => `<div class="k-karta" data-id="${k.id}" data-n="${n}"><div class="k-ichi">` +
     `<div class="k-yuz k-old"><img src="logo.png" alt=""></div><div class="k-yuz k-orqa">${k.e ? `<span class="e">${k.e}</span>` : ""}${k.matn}</div></div></div>`).join("");
@@ -625,16 +654,15 @@ let H = null;
 function halqaBoshla() {
   if (!D.levels || !D.levels.length) return;
   sarfla("halqa");
-  const n = ol("halqa_daraja_" + TIL, 0) % D.levels.length, lv = D.levels[n];
+  // Birinchi marta: darajaga mos joydan boshlanadi (C1 o'yinchisi eng oson darajalardan boshlamaydi)
+  const boshi = Math.floor(D.levels.length * Math.max(0, TARTIB.indexOf(DARAJA)) / TARTIB.length);
+  const n = ol("halqa_daraja_" + TIL, boshi) % D.levels.length, lv = D.levels[n];
   H = { lv, n, topildi: new Set(), bonus: new Set(), yordamlar: new Set(), tanlov: [], harflar: aralash([...lv.letters]) };
   $("#halqaDaraja").textContent = `${n + 1}`;
   $("#hBonus").textContent = "⭐ " + ol("halqa_bonus", 0);
   $("#hYordamSoni").textContent = ol("halqa_yordam", 3);
   // krossvord panjarasi
-  const k = Math.min(40, Math.floor((Math.min(window.innerWidth, 480) - 40) / Math.max(lv.cols, 5)) - 4);
   const p = $("#hPanjara");
-  p.style.setProperty("--k", k + "px");
-  p.style.gridTemplateColumns = `repeat(${lv.cols}, ${k}px)`;
   H.kataklar = {};
   let html = "";
   for (let r = 0; r < lv.rows; r++) for (let c = 0; c < lv.cols; c++) html += `<div class="h-katak" data-rc="${r}-${c}"></div>`;
@@ -644,14 +672,44 @@ function halqaBoshla() {
     p.querySelector(`[data-rc="${r}-${c}"]`).classList.add("bor");
   }));
   $("#hJoriy").textContent = ""; $("#hTarjima").textContent = "";
-  halqaChiz();
   ekran("halqa");
+  halqaOlcham();
+}
+// Krossvord va halqani ekran balandligiga sig'diradi (sahifa hech qachon pastga surilmaydi)
+function ekranBalandligi() {
+  return Math.round((tg && tg.viewportStableHeight) || window.innerHeight || 640);
+}
+function halqaOlcham() {
+  if (!H) return;
+  const lv = H.lv, bal = ekranBalandligi(), en = Math.min(window.innerWidth, 480);
+  let S = Math.min(250, en - 60);
+  let k = Math.max(18, Math.min(40, Math.floor((en - 40) / Math.max(lv.cols, 5)) - 4));
+  const p = $("#hPanjara"), q = $("#hQobiq"), bolim = $("#halqa");
+  const qoy = () => {
+    p.style.setProperty("--k", k + "px");
+    p.style.gridTemplateColumns = `repeat(${lv.cols}, ${k}px)`;
+    q.style.setProperty("--S", S + "px");
+    q.style.setProperty("--hh", Math.max(40, Math.round(58 * S / 250)) + "px");
+    H.S = S; halqaChiz(); halqaChiziq();
+  };
+  qoy();
+  // Aniq o'lchab tekshiramiz: baribir sig'masa - kichraytiramiz
+  for (let i = 0; i < 60 && bolim.scrollHeight > bal + 1; i++) {
+    if (k > 26 && (k - 26) * lv.rows >= (S - 200) / 2) k -= 1;     // ikkalasini navbat bilan, mutanosib kichraytiramiz
+    else if (S > 200) S -= 6;
+    else if (k > 20) k -= 1;
+    else if (S > 160) S -= 6;
+    else if (k > 16) k -= 1;
+    else if (S > 140) S -= 6;
+    else break;
+    qoy();
+  }
 }
 function halqaChiz() {
-  const q = $("#hQobiq"), n = H.harflar.length, R = 88;
+  const q = $("#hQobiq"), n = H.harflar.length, S = H.S || 250, R = S * 0.352, m = S / 2;
   q.querySelectorAll(".h-harf").forEach((e) => e.remove());
   H.harflar.forEach((h, i) => {
-    const a = -Math.PI / 2 + (2 * Math.PI * i) / n, x = 125 + R * Math.cos(a), y = 125 + R * Math.sin(a);
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / n, x = m + R * Math.cos(a), y = m + R * Math.sin(a);
     const d = document.createElement("div");
     d.className = "h-harf"; d.textContent = h; d.dataset.i = i; d.style.left = x + "px"; d.style.top = y + "px";
     q.appendChild(d);
@@ -667,6 +725,8 @@ function halqaHarfOstida(x, y) {
   const e = document.elementFromPoint(x, y);
   return e && e.classList.contains("h-harf") ? +e.dataset.i : null;
 }
+function halqaFaolBolsa() { if (H && $("#halqa").classList.contains("faol")) halqaOlcham(); }
+window.addEventListener("resize", () => halqaFaolBolsa());
 function halqaBoshqaruv() {
   const q = $("#hQobiq");
   const joy = (ev) => { const r = q.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
@@ -740,6 +800,8 @@ function halqaYakun() {
 async function ishgaTushir() {
   if (tg) {
     tg.ready(); tg.expand();
+    try { tg.disableVerticalSwipes && tg.disableVerticalSwipes(); } catch (e) {}   // surganda ilova yopilib/kichrayib ketmasin
+    tg.onEvent("viewportChanged", (e) => { if (!e || e.isStateStable) halqaFaolBolsa(); });
     try { tg.setHeaderColor("#0E1630"); tg.setBackgroundColor("#0E1630"); } catch (e) {}
     tg.BackButton.onClick(() => { [T, J].forEach((o) => o && clearInterval(o.taymer)); limitlarniYangila(); ekran("bosh"); });
   }
@@ -766,6 +828,7 @@ async function ishgaTushir() {
     D = await (await fetch(`data/en-uz.json`)).json();
   }
   limitlarniYangila();
+  if (MENING.length) { $("#siznikiHub").textContent = M.sizniki_hub.replace("{n}", MENING.length); $("#siznikiHub").style.display = "block"; }
 }
 ishgaTushir();
 </script>
