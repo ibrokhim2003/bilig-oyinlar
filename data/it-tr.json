@@ -1,0 +1,4251 @@
+{
+ "lang": "it",
+ "ui": "tr",
+ "words": [
+  {
+   "w": "la madre",
+   "t": "anne",
+   "e": "👩",
+   "l": "A1",
+   "p": "la MA-dre"
+  },
+  {
+   "w": "il padre",
+   "t": "baba",
+   "e": "👨",
+   "l": "A1",
+   "p": "il PA-dre"
+  },
+  {
+   "w": "il fratello",
+   "t": "erkek kardeş",
+   "e": "👦",
+   "l": "A1",
+   "p": "il fra-TEL-lo"
+  },
+  {
+   "w": "la sorella",
+   "t": "kız kardeş",
+   "e": "👧",
+   "l": "A1",
+   "p": "la so-REL-la"
+  },
+  {
+   "w": "il nonno",
+   "t": "büyükbaba",
+   "e": "👴",
+   "l": "A1",
+   "p": "il NON-no"
+  },
+  {
+   "w": "la nonna",
+   "t": "büyükanne",
+   "e": "👵",
+   "l": "A1",
+   "p": "la NON-na"
+  },
+  {
+   "w": "il figlio",
+   "t": "oğul",
+   "e": "👦",
+   "l": "A1",
+   "p": "il FIL-yo"
+  },
+  {
+   "w": "la figlia",
+   "t": "kız evlat",
+   "e": "👧",
+   "l": "A1",
+   "p": "la FIL-ya"
+  },
+  {
+   "w": "il marito",
+   "t": "koca",
+   "e": "🤵",
+   "l": "A1",
+   "p": "il ma-RI-to"
+  },
+  {
+   "w": "la moglie",
+   "t": "karı",
+   "e": "👰",
+   "l": "A1",
+   "p": "la MOL-lye"
+  },
+  {
+   "w": "il bambino",
+   "t": "çocuk",
+   "e": "👶",
+   "l": "A1",
+   "p": "il bam-BI-no"
+  },
+  {
+   "w": "l'amico",
+   "t": "arkadaş",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "la-MI-ko"
+  },
+  {
+   "w": "la famiglia",
+   "t": "aile",
+   "e": "👪",
+   "l": "A1",
+   "p": "la fa-MIL-ya"
+  },
+  {
+   "w": "la testa",
+   "t": "baş",
+   "e": "🗣️",
+   "l": "A1",
+   "p": "la TES-ta"
+  },
+  {
+   "w": "gli occhi",
+   "t": "gözler",
+   "e": "👀",
+   "l": "A1",
+   "p": "lyi OK-ki"
+  },
+  {
+   "w": "la bocca",
+   "t": "ağız",
+   "e": "👄",
+   "l": "A1",
+   "p": "la BOK-ka"
+  },
+  {
+   "w": "il naso",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "il NA-zo"
+  },
+  {
+   "w": "la mano",
+   "t": "el",
+   "e": "✋",
+   "l": "A1",
+   "p": "la MA-no"
+  },
+  {
+   "w": "il piede",
+   "t": "ayak",
+   "e": "🦶",
+   "l": "A1",
+   "p": "il PYE-de"
+  },
+  {
+   "w": "il braccio",
+   "t": "kol",
+   "e": "💪",
+   "l": "A1",
+   "p": "il BRAT-cho"
+  },
+  {
+   "w": "la gamba",
+   "t": "bacak",
+   "e": "🦵",
+   "l": "A1",
+   "p": "la GAM-ba"
+  },
+  {
+   "w": "il cuore",
+   "t": "kalp",
+   "e": "❤️",
+   "l": "A1",
+   "p": "il KWO-re"
+  },
+  {
+   "w": "il dente",
+   "t": "diş",
+   "e": "🦷",
+   "l": "A1",
+   "p": "il DEN-te"
+  },
+  {
+   "w": "il dottore",
+   "t": "doktor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "il dot-TO-re"
+  },
+  {
+   "w": "la medicina",
+   "t": "ilaç",
+   "e": "💊",
+   "l": "A1",
+   "p": "la me-di-CHI-na"
+  },
+  {
+   "w": "il mal di testa",
+   "t": "baş ağrısı",
+   "e": "🤕",
+   "l": "A1",
+   "p": "il mal di TES-ta"
+  },
+  {
+   "w": "la febbre",
+   "t": "ateş",
+   "e": "🤒",
+   "l": "A1",
+   "p": "la FEB-bre"
+  },
+  {
+   "w": "malato",
+   "t": "hasta",
+   "e": "🤒",
+   "l": "A1",
+   "p": "ma-LA-to"
+  },
+  {
+   "w": "stanco",
+   "t": "yorgun",
+   "e": "😴",
+   "l": "A1",
+   "p": "STAN-ko"
+  },
+  {
+   "w": "felice",
+   "t": "mutlu",
+   "e": "😊",
+   "l": "A1",
+   "p": "fe-LI-che"
+  },
+  {
+   "w": "triste",
+   "t": "üzgün",
+   "e": "😢",
+   "l": "A1",
+   "p": "TRI-ste"
+  },
+  {
+   "w": "arrabbiato",
+   "t": "kızgın",
+   "e": "😠",
+   "l": "A1",
+   "p": "ar-rab-BYA-to"
+  },
+  {
+   "w": "la paura",
+   "t": "korku",
+   "e": "😨",
+   "l": "A1",
+   "p": "la PAU-ra"
+  },
+  {
+   "w": "l'amore",
+   "t": "aşk",
+   "e": "💕",
+   "l": "A1",
+   "p": "la-MO-re"
+  },
+  {
+   "w": "gentile",
+   "t": "nazik",
+   "e": "",
+   "l": "A1",
+   "p": "jen-TI-le"
+  },
+  {
+   "w": "simpatico",
+   "t": "sempatik",
+   "e": "",
+   "l": "A1",
+   "p": "sim-PA-ti-ko"
+  },
+  {
+   "w": "intelligente",
+   "t": "zeki",
+   "e": "🧠",
+   "l": "A1",
+   "p": "in-tel-li-JEN-te"
+  },
+  {
+   "w": "timido",
+   "t": "utangaç",
+   "e": "",
+   "l": "A1",
+   "p": "TI-mi-do"
+  },
+  {
+   "w": "il vicino",
+   "t": "komşu",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "il vi-CHI-no"
+  },
+  {
+   "w": "la casa",
+   "t": "ev",
+   "e": "🏠",
+   "l": "A1",
+   "p": "la KA-za"
+  },
+  {
+   "w": "la cucina",
+   "t": "mutfak",
+   "e": "🍳",
+   "l": "A1",
+   "p": "la ku-CHEE-na"
+  },
+  {
+   "w": "la camera",
+   "t": "yatak odası",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "la KA-me-ra"
+  },
+  {
+   "w": "la finestra",
+   "t": "pencere",
+   "e": "🪟",
+   "l": "A1",
+   "p": "la fi-NE-stra"
+  },
+  {
+   "w": "la porta",
+   "t": "kapı",
+   "e": "🚪",
+   "l": "A1",
+   "p": "la POR-ta"
+  },
+  {
+   "w": "il tavolo",
+   "t": "masa",
+   "e": "",
+   "l": "A1",
+   "p": "il TA-vo-lo"
+  },
+  {
+   "w": "il pane",
+   "t": "ekmek",
+   "e": "🍞",
+   "l": "A1",
+   "p": "il PA-ne"
+  },
+  {
+   "w": "il latte",
+   "t": "süt",
+   "e": "🥛",
+   "l": "A1",
+   "p": "il LAT-te"
+  },
+  {
+   "w": "l'acqua",
+   "t": "su",
+   "e": "💧",
+   "l": "A1",
+   "p": "LAK-kua"
+  },
+  {
+   "w": "la mela",
+   "t": "elma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "la ME-la"
+  },
+  {
+   "w": "il formaggio",
+   "t": "peynir",
+   "e": "🧀",
+   "l": "A1",
+   "p": "il for-MAD-djo"
+  },
+  {
+   "w": "il caffè",
+   "t": "kahve",
+   "e": "☕",
+   "l": "A1",
+   "p": "il kaf-FE"
+  },
+  {
+   "w": "la pasta",
+   "t": "makarna",
+   "e": "🍝",
+   "l": "A1",
+   "p": "la PA-sta"
+  },
+  {
+   "w": "la camicia",
+   "t": "gömlek",
+   "e": "👔",
+   "l": "A1",
+   "p": "la ka-MEE-cha"
+  },
+  {
+   "w": "le scarpe",
+   "t": "ayakkabı",
+   "e": "👟",
+   "l": "A1",
+   "p": "le SKAR-pe"
+  },
+  {
+   "w": "il cappello",
+   "t": "şapka",
+   "e": "🎩",
+   "l": "A1",
+   "p": "il kap-PEL-lo"
+  },
+  {
+   "w": "la giacca",
+   "t": "ceket",
+   "e": "🧥",
+   "l": "A1",
+   "p": "la DJAK-ka"
+  },
+  {
+   "w": "il negozio",
+   "t": "dükkan",
+   "e": "🏪",
+   "l": "A1",
+   "p": "il ne-GO-tsyo"
+  },
+  {
+   "w": "il prezzo",
+   "t": "fiyat",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "il PRET-tso"
+  },
+  {
+   "w": "il mercato",
+   "t": "pazar",
+   "e": "🛒",
+   "l": "A1",
+   "p": "il mer-KA-to"
+  },
+  {
+   "w": "la città",
+   "t": "şehir",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "la chit-TA"
+  },
+  {
+   "w": "la strada",
+   "t": "sokak",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "la STRA-da"
+  },
+  {
+   "w": "la scuola",
+   "t": "okul",
+   "e": "🏫",
+   "l": "A1",
+   "p": "la SKUO-la"
+  },
+  {
+   "w": "l'ospedale",
+   "t": "hastane",
+   "e": "🏥",
+   "l": "A1",
+   "p": "os-pe-DA-le"
+  },
+  {
+   "w": "l'autobus",
+   "t": "otobüs",
+   "e": "🚌",
+   "l": "A1",
+   "p": "AU-to-bus"
+  },
+  {
+   "w": "il treno",
+   "t": "tren",
+   "e": "🚆",
+   "l": "A1",
+   "p": "il TRE-no"
+  },
+  {
+   "w": "la macchina",
+   "t": "araba",
+   "e": "🚗",
+   "l": "A1",
+   "p": "la MAK-ki-na"
+  },
+  {
+   "w": "la bicicletta",
+   "t": "bisiklet",
+   "e": "🚲",
+   "l": "A1",
+   "p": "la bi-chi-KLET-ta"
+  },
+  {
+   "w": "l'aereo",
+   "t": "uçak",
+   "e": "✈️",
+   "l": "A1",
+   "p": "a-E-re-o"
+  },
+  {
+   "w": "la valigia",
+   "t": "bavul",
+   "e": "🧳",
+   "l": "A1",
+   "p": "la va-LEE-dja"
+  },
+  {
+   "w": "il biglietto",
+   "t": "bilet",
+   "e": "🎫",
+   "l": "A1",
+   "p": "il bil-YET-to"
+  },
+  {
+   "w": "l'albergo",
+   "t": "otel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "al-BER-go"
+  },
+  {
+   "w": "il mare",
+   "t": "deniz",
+   "e": "🌊",
+   "l": "A1",
+   "p": "il MA-re"
+  },
+  {
+   "w": "la montagna",
+   "t": "dağ",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "la mon-TAN-ya"
+  },
+  {
+   "w": "l'albero",
+   "t": "ağaç",
+   "e": "🌳",
+   "l": "A1",
+   "p": "AL-be-ro"
+  },
+  {
+   "w": "il fiore",
+   "t": "çiçek",
+   "e": "🌸",
+   "l": "A1",
+   "p": "il FYO-re"
+  },
+  {
+   "w": "il cane",
+   "t": "köpek",
+   "e": "🐕",
+   "l": "A1",
+   "p": "il KA-ne"
+  },
+  {
+   "w": "il gatto",
+   "t": "kedi",
+   "e": "🐈",
+   "l": "A1",
+   "p": "il GAT-to"
+  },
+  {
+   "w": "il sole",
+   "t": "güneş",
+   "e": "☀️",
+   "l": "A1",
+   "p": "il SO-le"
+  },
+  {
+   "w": "la pioggia",
+   "t": "yağmur",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "la PYOD-dja"
+  },
+  {
+   "w": "il lavoro",
+   "t": "iş",
+   "e": "",
+   "l": "A1",
+   "p": "il lavoro"
+  },
+  {
+   "w": "l'ufficio",
+   "t": "ofis",
+   "e": "🏢",
+   "l": "A1",
+   "p": "luffichо"
+  },
+  {
+   "w": "lo studente",
+   "t": "öğrenci",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "lo studente"
+  },
+  {
+   "w": "l'insegnante",
+   "t": "öğretmen",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "linsenyante"
+  },
+  {
+   "w": "il libro",
+   "t": "kitap",
+   "e": "📖",
+   "l": "A1",
+   "p": "il libro"
+  },
+  {
+   "w": "il computer",
+   "t": "bilgisayar",
+   "e": "💻",
+   "l": "A1",
+   "p": "il kompiuter"
+  },
+  {
+   "w": "il telefono",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "il telefono"
+  },
+  {
+   "w": "il tempo",
+   "t": "zaman",
+   "e": "",
+   "l": "A1",
+   "p": "il tempo"
+  },
+  {
+   "w": "l'ora",
+   "t": "saat",
+   "e": "🕐",
+   "l": "A1",
+   "p": "lora"
+  },
+  {
+   "w": "oggi",
+   "t": "bugün",
+   "e": "📅",
+   "l": "A1",
+   "p": "oddji"
+  },
+  {
+   "w": "domani",
+   "t": "yarın",
+   "e": "",
+   "l": "A1",
+   "p": "domani"
+  },
+  {
+   "w": "la settimana",
+   "t": "hafta",
+   "e": "",
+   "l": "A1",
+   "p": "la settimana"
+  },
+  {
+   "w": "il giorno",
+   "t": "gün",
+   "e": "",
+   "l": "A1",
+   "p": "il dzhorno"
+  },
+  {
+   "w": "i soldi",
+   "t": "para",
+   "e": "💰",
+   "l": "A1",
+   "p": "i soldi"
+  },
+  {
+   "w": "la banca",
+   "t": "banka",
+   "e": "🏦",
+   "l": "A1",
+   "p": "la banka"
+  },
+  {
+   "w": "la musica",
+   "t": "müzik",
+   "e": "🎵",
+   "l": "A1",
+   "p": "la muzika"
+  },
+  {
+   "w": "il film",
+   "t": "film",
+   "e": "🎬",
+   "l": "A1",
+   "p": "il film"
+  },
+  {
+   "w": "lo sport",
+   "t": "spor",
+   "e": "🏅",
+   "l": "A1",
+   "p": "lo sport"
+  },
+  {
+   "w": "il calcio",
+   "t": "futbol",
+   "e": "⚽",
+   "l": "A1",
+   "p": "il kaltcho"
+  },
+  {
+   "w": "lavorare",
+   "t": "çalÄ±ĆŸmak",
+   "e": "",
+   "l": "A1",
+   "p": "lavorare"
+  },
+  {
+   "w": "studiare",
+   "t": "ders çalÄ±ĆŸmak",
+   "e": "📚",
+   "l": "A1",
+   "p": "studiare"
+  },
+  {
+   "w": "parlare",
+   "t": "konuşmak",
+   "e": "🗣️",
+   "l": "A1",
+   "p": "parlare"
+  },
+  {
+   "w": "comprare",
+   "t": "satın almak",
+   "e": "🛍️",
+   "l": "A1",
+   "p": "komprare"
+  },
+  {
+   "w": "giocare",
+   "t": "oynamak",
+   "e": "🎮",
+   "l": "A1",
+   "p": "dzhokare"
+  },
+  {
+   "w": "leggere",
+   "t": "okumak",
+   "e": "📖",
+   "l": "A1",
+   "p": "leddzhere"
+  },
+  {
+   "w": "scrivere",
+   "t": "yazmak",
+   "e": "✍️",
+   "l": "A1",
+   "p": "skrivere"
+  },
+  {
+   "w": "nuovo",
+   "t": "yeni",
+   "e": "🆕",
+   "l": "A1",
+   "p": "nuovo"
+  },
+  {
+   "w": "facile",
+   "t": "kolay",
+   "e": "",
+   "l": "A1",
+   "p": "fachile"
+  },
+  {
+   "w": "difficile",
+   "t": "zor",
+   "e": "",
+   "l": "A1",
+   "p": "diffichile"
+  },
+  {
+   "w": "veloce",
+   "t": "hızlı",
+   "e": "⚡",
+   "l": "A1",
+   "p": "velotche"
+  },
+  {
+   "w": "importante",
+   "t": "önemli",
+   "e": "❗",
+   "l": "A1",
+   "p": "importante"
+  },
+  {
+   "w": "sempre",
+   "t": "her zaman",
+   "e": "",
+   "l": "A1",
+   "p": "sempre"
+  },
+  {
+   "w": "molto",
+   "t": "çok",
+   "e": "",
+   "l": "A1",
+   "p": "molto"
+  },
+  {
+   "w": "adesso",
+   "t": "ĆŸimdi",
+   "e": "",
+   "l": "A1",
+   "p": "adesso"
+  },
+  {
+   "w": "lo zio",
+   "t": "amca",
+   "e": "",
+   "l": "A2",
+   "p": "lo dzio"
+  },
+  {
+   "w": "la zia",
+   "t": "teyze",
+   "e": "",
+   "l": "A2",
+   "p": "la dzia"
+  },
+  {
+   "w": "il cugino",
+   "t": "kuzen",
+   "e": "",
+   "l": "A2",
+   "p": "il kudjino"
+  },
+  {
+   "w": "il nipote",
+   "t": "torun, yeğen",
+   "e": "",
+   "l": "A2",
+   "p": "il nipote"
+  },
+  {
+   "w": "il ragazzo",
+   "t": "genç, erkek arkadaş",
+   "e": "👦",
+   "l": "A2",
+   "p": "il ragatstso"
+  },
+  {
+   "w": "la ragazza",
+   "t": "genç kız, kız arkadaş",
+   "e": "👧",
+   "l": "A2",
+   "p": "la ragatstsa"
+  },
+  {
+   "w": "il corpo",
+   "t": "vücut",
+   "e": "🧍",
+   "l": "A2",
+   "p": "il korpo"
+  },
+  {
+   "w": "la faccia",
+   "t": "yüz",
+   "e": "",
+   "l": "A2",
+   "p": "la fatcha"
+  },
+  {
+   "w": "l'orecchio",
+   "t": "kulak",
+   "e": "👂",
+   "l": "A2",
+   "p": "lorekkyo"
+  },
+  {
+   "w": "la schiena",
+   "t": "sırt",
+   "e": "",
+   "l": "A2",
+   "p": "la skyena"
+  },
+  {
+   "w": "la pancia",
+   "t": "karın",
+   "e": "",
+   "l": "A2",
+   "p": "la pancha"
+  },
+  {
+   "w": "il dolore",
+   "t": "ağrı",
+   "e": "",
+   "l": "A2",
+   "p": "il dolore"
+  },
+  {
+   "w": "il medico",
+   "t": "doktor",
+   "e": "👨‍⚕️",
+   "l": "A2",
+   "p": "il mediko"
+  },
+  {
+   "w": "il raffreddore",
+   "t": "nezle",
+   "e": "🤧",
+   "l": "A2",
+   "p": "il raffreddore"
+  },
+  {
+   "w": "il divano",
+   "t": "kanepe",
+   "e": "🛋️",
+   "l": "A2",
+   "p": "il divano"
+  },
+  {
+   "w": "il frigorifero",
+   "t": "buzdolabı",
+   "e": "",
+   "l": "A2",
+   "p": "il frigorifero"
+  },
+  {
+   "w": "l'affitto",
+   "t": "kira",
+   "e": "",
+   "l": "A2",
+   "p": "laffitto"
+  },
+  {
+   "w": "la colazione",
+   "t": "kahvaltı",
+   "e": "🥐",
+   "l": "A2",
+   "p": "la kolatsione"
+  },
+  {
+   "w": "il pesce",
+   "t": "balık",
+   "e": "🐟",
+   "l": "A2",
+   "p": "il pesshe"
+  },
+  {
+   "w": "la bibita",
+   "t": "içecek",
+   "e": "🥤",
+   "l": "A2",
+   "p": "la bibita"
+  },
+  {
+   "w": "il conto",
+   "t": "hesap",
+   "e": "🧾",
+   "l": "A2",
+   "p": "il konto"
+  },
+  {
+   "w": "la gonna",
+   "t": "etek",
+   "e": "",
+   "l": "A2",
+   "p": "la gonna"
+  },
+  {
+   "w": "il saldo",
+   "t": "indirim",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "il saldo"
+  },
+  {
+   "w": "lo scontrino",
+   "t": "fiş",
+   "e": "🧾",
+   "l": "A2",
+   "p": "lo skontrino"
+  },
+  {
+   "w": "il camerino",
+   "t": "deneme kabini",
+   "e": "",
+   "l": "A2",
+   "p": "il kamerino"
+  },
+  {
+   "w": "il marciapiede",
+   "t": "kaldırım",
+   "e": "",
+   "l": "A2",
+   "p": "il marchapiede"
+  },
+  {
+   "w": "l'incrocio",
+   "t": "kavşak",
+   "e": "",
+   "l": "A2",
+   "p": "inkrocho"
+  },
+  {
+   "w": "il semaforo",
+   "t": "trafik ışığı",
+   "e": "🚦",
+   "l": "A2",
+   "p": "il semaforo"
+  },
+  {
+   "w": "il ponte",
+   "t": "köprü",
+   "e": "🌉",
+   "l": "A2",
+   "p": "il ponte"
+  },
+  {
+   "w": "la fermata",
+   "t": "durak",
+   "e": "🚏",
+   "l": "A2",
+   "p": "la fermata"
+  },
+  {
+   "w": "il binario",
+   "t": "peron",
+   "e": "🛤️",
+   "l": "A2",
+   "p": "il binario"
+  },
+  {
+   "w": "il ritardo",
+   "t": "gecikme",
+   "e": "",
+   "l": "A2",
+   "p": "il ritardo"
+  },
+  {
+   "w": "il passaporto",
+   "t": "pasaport",
+   "e": "🛂",
+   "l": "A2",
+   "p": "il passaporto"
+  },
+  {
+   "w": "la prenotazione",
+   "t": "rezervasyon",
+   "e": "📅",
+   "l": "A2",
+   "p": "la prenotatsione"
+  },
+  {
+   "w": "la spiaggia",
+   "t": "plaj",
+   "e": "🏖️",
+   "l": "A2",
+   "p": "la spiaddzha"
+  },
+  {
+   "w": "il lago",
+   "t": "göl",
+   "e": "",
+   "l": "A2",
+   "p": "il lago"
+  },
+  {
+   "w": "il fiume",
+   "t": "nehir",
+   "e": "",
+   "l": "A2",
+   "p": "il fiume"
+  },
+  {
+   "w": "il bosco",
+   "t": "orman",
+   "e": "🌲",
+   "l": "A2",
+   "p": "il bosko"
+  },
+  {
+   "w": "il coniglio",
+   "t": "tavşan",
+   "e": "🐇",
+   "l": "A2",
+   "p": "il konilyo"
+  },
+  {
+   "w": "la mucca",
+   "t": "inek",
+   "e": "🐄",
+   "l": "A2",
+   "p": "la mukka"
+  },
+  {
+   "w": "l'uccello",
+   "t": "kuş",
+   "e": "🐦",
+   "l": "A2",
+   "p": "uchello"
+  },
+  {
+   "w": "la nebbia",
+   "t": "sis",
+   "e": "🌫️",
+   "l": "A2",
+   "p": "la nebbia"
+  },
+  {
+   "w": "il temporale",
+   "t": "fırtına",
+   "e": "⛈️",
+   "l": "A2",
+   "p": "il temporale"
+  },
+  {
+   "w": "il colleghi",
+   "t": "meslektaşlar",
+   "e": "",
+   "l": "A2",
+   "p": "il kollegi"
+  },
+  {
+   "w": "lo stipendio",
+   "t": "maaş",
+   "e": "",
+   "l": "A2",
+   "p": "lo stipendio"
+  },
+  {
+   "w": "la riunione",
+   "t": "toplantÄ±",
+   "e": "",
+   "l": "A2",
+   "p": "la riunione"
+  },
+  {
+   "w": "l'esame",
+   "t": "sÄ±nav",
+   "e": "",
+   "l": "A2",
+   "p": "lezame"
+  },
+  {
+   "w": "la lezione",
+   "t": "ders",
+   "e": "",
+   "l": "A2",
+   "p": "la letsione"
+  },
+  {
+   "w": "la password",
+   "t": "şifre",
+   "e": "",
+   "l": "A2",
+   "p": "la password"
+  },
+  {
+   "w": "il sito web",
+   "t": "web sitesi",
+   "e": "🌐",
+   "l": "A2",
+   "p": "il sito web"
+  },
+  {
+   "w": "scaricare",
+   "t": "indirmek",
+   "e": "⏬",
+   "l": "A2",
+   "p": "skarikare"
+  },
+  {
+   "w": "l'orologio",
+   "t": "saat",
+   "e": "🕰️",
+   "l": "A2",
+   "p": "lorolodzho"
+  },
+  {
+   "w": "il mese",
+   "t": "ay",
+   "e": "",
+   "l": "A2",
+   "p": "il mese"
+  },
+  {
+   "w": "la carta di credito",
+   "t": "kredi kartÄ±",
+   "e": "💳",
+   "l": "A2",
+   "p": "la karta di kredito"
+  },
+  {
+   "w": "risparmiare",
+   "t": "tasarruf etmek",
+   "e": "",
+   "l": "A2",
+   "p": "rispar'miare"
+  },
+  {
+   "w": "costoso",
+   "t": "pahalÄ±",
+   "e": "",
+   "l": "A2",
+   "p": "kostozo"
+  },
+  {
+   "w": "il cittadino",
+   "t": "vatandaş",
+   "e": "",
+   "l": "A2",
+   "p": "il chittadino"
+  },
+  {
+   "w": "il giornale",
+   "t": "gazete",
+   "e": "📰",
+   "l": "A2",
+   "p": "il dzhornale"
+  },
+  {
+   "w": "il volontario",
+   "t": "gönüllü",
+   "e": "",
+   "l": "A2",
+   "p": "il volontario"
+  },
+  {
+   "w": "il hobby",
+   "t": "hobi",
+   "e": "",
+   "l": "A2",
+   "p": "il obbi"
+  },
+  {
+   "w": "la chitarra",
+   "t": "gitar",
+   "e": "🎸",
+   "l": "A2",
+   "p": "la kitarra"
+  },
+  {
+   "w": "la pittura",
+   "t": "resim",
+   "e": "🎨",
+   "l": "A2",
+   "p": "la pittura"
+  },
+  {
+   "w": "nuotare",
+   "t": "yüzmek",
+   "e": "🏊",
+   "l": "A2",
+   "p": "nuotare"
+  },
+  {
+   "w": "viaggiare",
+   "t": "seyahat etmek",
+   "e": "✈️",
+   "l": "A2",
+   "p": "viadzhare"
+  },
+  {
+   "w": "incontrare",
+   "t": "karşılaşmak",
+   "e": "🤝",
+   "l": "A2",
+   "p": "inkontrare"
+  },
+  {
+   "w": "cercare",
+   "t": "aramak",
+   "e": "🔍",
+   "l": "A2",
+   "p": "cherkare"
+  },
+  {
+   "w": "decidere",
+   "t": "karar vermek",
+   "e": "",
+   "l": "A2",
+   "p": "dechidere"
+  },
+  {
+   "w": "spesso",
+   "t": "sık sık",
+   "e": "",
+   "l": "A2",
+   "p": "spesso"
+  },
+  {
+   "w": "di solito",
+   "t": "genellikle",
+   "e": "",
+   "l": "A2",
+   "p": "di solito"
+  },
+  {
+   "w": "la fiducia",
+   "t": "güven",
+   "e": "",
+   "l": "B1",
+   "p": "la fidu-cha"
+  },
+  {
+   "w": "la parentela",
+   "t": "akrabalar",
+   "e": "",
+   "l": "B1",
+   "p": "la paren-tela"
+  },
+  {
+   "w": "il fratellastro",
+   "t": "üvey kardeş",
+   "e": "",
+   "l": "B1",
+   "p": "il fratel-lastro"
+  },
+  {
+   "w": "la vecchiaia",
+   "t": "yaşlılık",
+   "e": "",
+   "l": "B1",
+   "p": "la vekkia-ia"
+  },
+  {
+   "w": "l'infanzia",
+   "t": "çocukluk",
+   "e": "",
+   "l": "B1",
+   "p": "lin-fan-tsia"
+  },
+  {
+   "w": "l'adolescenza",
+   "t": "ergenlik",
+   "e": "",
+   "l": "B1",
+   "p": "la-do-le-shen-tsa"
+  },
+  {
+   "w": "il carattere",
+   "t": "karakter",
+   "e": "",
+   "l": "B1",
+   "p": "il ka-rat-te-re"
+  },
+  {
+   "w": "la pazienza",
+   "t": "sabır",
+   "e": "",
+   "l": "B1",
+   "p": "la pa-tsien-tsa"
+  },
+  {
+   "w": "l'orgoglio",
+   "t": "gurur",
+   "e": "",
+   "l": "B1",
+   "p": "lor-go-lio"
+  },
+  {
+   "w": "la vergogna",
+   "t": "utanç",
+   "e": "",
+   "l": "B1",
+   "p": "la ver-go-nya"
+  },
+  {
+   "w": "la gelosia",
+   "t": "kıskançlık",
+   "e": "",
+   "l": "B1",
+   "p": "la dzhe-lo-zia"
+  },
+  {
+   "w": "la delusione",
+   "t": "hayal kırıklığı",
+   "e": "",
+   "l": "B1",
+   "p": "la de-lu-zio-ne"
+  },
+  {
+   "w": "la preoccupazione",
+   "t": "endişe",
+   "e": "",
+   "l": "B1",
+   "p": "la pre-ok-ku-pa-tsio-ne"
+  },
+  {
+   "w": "la tristezza",
+   "t": "üzüntü",
+   "e": "",
+   "l": "B1",
+   "p": "la tris-tet-tsa"
+  },
+  {
+   "w": "la rabbia",
+   "t": "öfke",
+   "e": "",
+   "l": "B1",
+   "p": "la rab-bia"
+  },
+  {
+   "w": "la sorpresa",
+   "t": "sürpriz",
+   "e": "",
+   "l": "B1",
+   "p": "la sor-pre-za"
+  },
+  {
+   "w": "generoso",
+   "t": "cömert",
+   "e": "",
+   "l": "B1",
+   "p": "dzhe-ne-ro-zo"
+  },
+  {
+   "w": "testardo",
+   "t": "inatçı",
+   "e": "",
+   "l": "B1",
+   "p": "tes-tar-do"
+  },
+  {
+   "w": "affidabile",
+   "t": "güvenilir",
+   "e": "",
+   "l": "B1",
+   "p": "af-fi-da-bi-le"
+  },
+  {
+   "w": "sensibile",
+   "t": "hassas",
+   "e": "",
+   "l": "B1",
+   "p": "sen-si-bi-le"
+  },
+  {
+   "w": "il litigio",
+   "t": "tartışma",
+   "e": "",
+   "l": "B1",
+   "p": "il li-ti-dzho"
+  },
+  {
+   "w": "la riconciliazione",
+   "t": "barışma",
+   "e": "",
+   "l": "B1",
+   "p": "la ri-kon-chi-lia-tsio-ne"
+  },
+  {
+   "w": "la separazione",
+   "t": "ayrılık",
+   "e": "",
+   "l": "B1",
+   "p": "la se-pa-ra-tsio-ne"
+  },
+  {
+   "w": "il matrimonio",
+   "t": "evlilik",
+   "e": "",
+   "l": "B1",
+   "p": "il ma-tri-mo-nio"
+  },
+  {
+   "w": "il divorzio",
+   "t": "boşanma",
+   "e": "",
+   "l": "B1",
+   "p": "il di-vor-tsio"
+  },
+  {
+   "w": "il coetaneo",
+   "t": "yaşıt",
+   "e": "",
+   "l": "B1",
+   "p": "il ko-e-ta-ne-o"
+  },
+  {
+   "w": "il conoscente",
+   "t": "tanıdık",
+   "e": "",
+   "l": "B1",
+   "p": "il ko-no-shen-te"
+  },
+  {
+   "w": "la gola",
+   "t": "boğaz",
+   "e": "",
+   "l": "B1",
+   "p": "la go-la"
+  },
+  {
+   "w": "il polmone",
+   "t": "akciğer",
+   "e": "",
+   "l": "B1",
+   "p": "il pol-mo-ne"
+  },
+  {
+   "w": "il sangue",
+   "t": "kan",
+   "e": "",
+   "l": "B1",
+   "p": "il san-gue"
+  },
+  {
+   "w": "la ferita",
+   "t": "yara",
+   "e": "",
+   "l": "B1",
+   "p": "la fe-ri-ta"
+  },
+  {
+   "w": "la guarigione",
+   "t": "iyileşme",
+   "e": "",
+   "l": "B1",
+   "p": "la gua-ri-dzho-ne"
+  },
+  {
+   "w": "la cura",
+   "t": "tedavi",
+   "e": "",
+   "l": "B1",
+   "p": "la ku-ra"
+  },
+  {
+   "w": "lo stress",
+   "t": "stres",
+   "e": "",
+   "l": "B1",
+   "p": "lo stres"
+  },
+  {
+   "w": "il quartiere",
+   "t": "mahalle",
+   "e": "",
+   "l": "B1",
+   "p": "kwar-TYE-re"
+  },
+  {
+   "w": "il pavimento",
+   "t": "zemin",
+   "e": "",
+   "l": "B1",
+   "p": "pa-vee-MEN-to"
+  },
+  {
+   "w": "il soffitto",
+   "t": "tavan",
+   "e": "",
+   "l": "B1",
+   "p": "sof-FEET-to"
+  },
+  {
+   "w": "la lavatrice",
+   "t": "çamaşır makinesi",
+   "e": "",
+   "l": "B1",
+   "p": "la-va-TREE-che"
+  },
+  {
+   "w": "la ricetta",
+   "t": "tarif",
+   "e": "",
+   "l": "B1",
+   "p": "ree-CHET-ta"
+  },
+  {
+   "w": "gli ingredienti",
+   "t": "malzemeler",
+   "e": "",
+   "l": "B1",
+   "p": "lyee een-gre-DYEN-tee"
+  },
+  {
+   "w": "il sapore",
+   "t": "lezzet",
+   "e": "",
+   "l": "B1",
+   "p": "sa-PO-re"
+  },
+  {
+   "w": "la bevanda",
+   "t": "içecek",
+   "e": "",
+   "l": "B1",
+   "p": "be-VAN-da"
+  },
+  {
+   "w": "la mancia",
+   "t": "bahşiş",
+   "e": "",
+   "l": "B1",
+   "p": "MAN-cha"
+  },
+  {
+   "w": "il maglione",
+   "t": "kazak",
+   "e": "",
+   "l": "B1",
+   "p": "ma-LYO-ne"
+  },
+  {
+   "w": "la taglia",
+   "t": "beden",
+   "e": "",
+   "l": "B1",
+   "p": "TA-lya"
+  },
+  {
+   "w": "gli occhiali",
+   "t": "gözlük",
+   "e": "",
+   "l": "B1",
+   "p": "lyee ok-KYA-lee"
+  },
+  {
+   "w": "lo sconto",
+   "t": "indirim",
+   "e": "",
+   "l": "B1",
+   "p": "SKON-to"
+  },
+  {
+   "w": "il traffico",
+   "t": "trafik",
+   "e": "",
+   "l": "B1",
+   "p": "TRAF-fee-ko"
+  },
+  {
+   "w": "la dogana",
+   "t": "gümrük",
+   "e": "",
+   "l": "B1",
+   "p": "do-GA-na"
+  },
+  {
+   "w": "il paesaggio",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "pa-e-ZAJ-jo"
+  },
+  {
+   "w": "il ruscello",
+   "t": "dere",
+   "e": "",
+   "l": "B1",
+   "p": "roo-SHEL-lo"
+  },
+  {
+   "w": "la tartaruga",
+   "t": "kaplumbağa",
+   "e": "",
+   "l": "B1",
+   "p": "tar-ta-ROO-ga"
+  },
+  {
+   "w": "lo scoiattolo",
+   "t": "sincap",
+   "e": "",
+   "l": "B1",
+   "p": "sko-YAT-to-lo"
+  },
+  {
+   "w": "l'ombrello",
+   "t": "şemsiye",
+   "e": "",
+   "l": "B1",
+   "p": "om-BREL-lo"
+  },
+  {
+   "w": "il colloquio",
+   "t": "mülakat",
+   "e": "",
+   "l": "B1",
+   "p": "il kol-lo-kvio"
+  },
+  {
+   "w": "l'esperienza",
+   "t": "deneyim",
+   "e": "",
+   "l": "B1",
+   "p": "le-spe-rien-tsa"
+  },
+  {
+   "w": "la decisione",
+   "t": "karar",
+   "e": "",
+   "l": "B1",
+   "p": "la de-chi-zio-ne"
+  },
+  {
+   "w": "migliorare",
+   "t": "geliştirmek",
+   "e": "",
+   "l": "B1",
+   "p": "mil-lio-ra-re"
+  },
+  {
+   "w": "la scadenza",
+   "t": "son tarih",
+   "e": "",
+   "l": "B1",
+   "p": "la ska-den-tsa"
+  },
+  {
+   "w": "il risparmio",
+   "t": "tasarruf",
+   "e": "",
+   "l": "B1",
+   "p": "il ri-spar-mio"
+  },
+  {
+   "w": "il debito",
+   "t": "borç",
+   "e": "",
+   "l": "B1",
+   "p": "il de-bi-to"
+  },
+  {
+   "w": "la bolletta",
+   "t": "fatura",
+   "e": "",
+   "l": "B1",
+   "p": "la bol-let-ta"
+  },
+  {
+   "w": "la borsa di studio",
+   "t": "burs",
+   "e": "",
+   "l": "B1",
+   "p": "la bor-sa di stu-dio"
+  },
+  {
+   "w": "la laurea",
+   "t": "üniversite diploması",
+   "e": "",
+   "l": "B1",
+   "p": "la lau-re-a"
+  },
+  {
+   "w": "il corso",
+   "t": "kurs",
+   "e": "",
+   "l": "B1",
+   "p": "il kor-so"
+  },
+  {
+   "w": "l'applicazione",
+   "t": "uygulama",
+   "e": "",
+   "l": "B1",
+   "p": "lap-pli-ka-tsio-ne"
+  },
+  {
+   "w": "la connessione",
+   "t": "bağlantı",
+   "e": "",
+   "l": "B1",
+   "p": "la kon-nes-sio-ne"
+  },
+  {
+   "w": "il tempo libero",
+   "t": "boş zaman",
+   "e": "",
+   "l": "B1",
+   "p": "il tem-po li-be-ro"
+  },
+  {
+   "w": "ormai",
+   "t": "artık",
+   "e": "",
+   "l": "B1",
+   "p": "or-mai"
+  },
+  {
+   "w": "la società",
+   "t": "toplum",
+   "e": "",
+   "l": "B1",
+   "p": "la so-chie-ta"
+  },
+  {
+   "w": "il diritto",
+   "t": "hak",
+   "e": "",
+   "l": "B1",
+   "p": "il di-rit-to"
+  },
+  {
+   "w": "il volontariato",
+   "t": "gönüllülük",
+   "e": "",
+   "l": "B1",
+   "p": "il vo-lon-ta-ria-to"
+  },
+  {
+   "w": "la disoccupazione",
+   "t": "işsizlik",
+   "e": "",
+   "l": "B1",
+   "p": "la di-zok-ku-pa-tsio-ne"
+  },
+  {
+   "w": "la giardinaggio",
+   "t": "bahçecilik",
+   "e": "",
+   "l": "B1",
+   "p": "il jar-di-nad-jo"
+  },
+  {
+   "w": "la passeggiata",
+   "t": "yürüyüş",
+   "e": "",
+   "l": "B1",
+   "p": "la pas-sed-jia-ta"
+  },
+  {
+   "w": "suonare",
+   "t": "çalmak",
+   "e": "",
+   "l": "B1",
+   "p": "suo-na-re"
+  },
+  {
+   "w": "raggiungere",
+   "t": "ulaşmak",
+   "e": "",
+   "l": "B1",
+   "p": "rad-jun-je-re"
+  },
+  {
+   "w": "scegliere",
+   "t": "seçmek",
+   "e": "",
+   "l": "B1",
+   "p": "shel-lie-re"
+  },
+  {
+   "w": "dimenticare",
+   "t": "unutmak",
+   "e": "",
+   "l": "B1",
+   "p": "di-men-ti-ka-re"
+  },
+  {
+   "w": "stressante",
+   "t": "stresli",
+   "e": "",
+   "l": "B1",
+   "p": "stres-san-te"
+  },
+  {
+   "w": "soddisfatto",
+   "t": "memnun",
+   "e": "",
+   "l": "B1",
+   "p": "sod-dis-fat-to"
+  },
+  {
+   "w": "prezioso",
+   "t": "değerli",
+   "e": "",
+   "l": "B1",
+   "p": "pre-tsio-zo"
+  },
+  {
+   "w": "purtroppo",
+   "t": "maalesef",
+   "e": "",
+   "l": "B1",
+   "p": "pur-trop-po"
+  },
+  {
+   "w": "soprattutto",
+   "t": "özellikle",
+   "e": "",
+   "l": "B1",
+   "p": "sop-rat-tut-to"
+  },
+  {
+   "w": "nonostante",
+   "t": "rağmen",
+   "e": "",
+   "l": "B1",
+   "p": "no-no-stan-te"
+  },
+  {
+   "w": "l'antenato",
+   "t": "ata, cet",
+   "e": "",
+   "l": "B2",
+   "p": "antenato"
+  },
+  {
+   "w": "il parente",
+   "t": "akraba",
+   "e": "",
+   "l": "B2",
+   "p": "parente"
+  },
+  {
+   "w": "il vedovo",
+   "t": "dul erkek",
+   "e": "",
+   "l": "B2",
+   "p": "vedovo"
+  },
+  {
+   "w": "il gemello",
+   "t": "ikiz",
+   "e": "",
+   "l": "B2",
+   "p": "dzhemello"
+  },
+  {
+   "w": "il suocero",
+   "t": "kayınpeder",
+   "e": "",
+   "l": "B2",
+   "p": "suochero"
+  },
+  {
+   "w": "la cognata",
+   "t": "görümce, elti",
+   "e": "",
+   "l": "B2",
+   "p": "koniata"
+  },
+  {
+   "w": "il patrigno",
+   "t": "üvey baba",
+   "e": "",
+   "l": "B2",
+   "p": "patrinio"
+  },
+  {
+   "w": "la fronte",
+   "t": "alın",
+   "e": "",
+   "l": "B2",
+   "p": "fronte"
+  },
+  {
+   "w": "il sopracciglio",
+   "t": "kaş",
+   "e": "",
+   "l": "B2",
+   "p": "soprachillio"
+  },
+  {
+   "w": "la caviglia",
+   "t": "ayak bileği",
+   "e": "",
+   "l": "B2",
+   "p": "kavilia"
+  },
+  {
+   "w": "il fegato",
+   "t": "karaciğer",
+   "e": "",
+   "l": "B2",
+   "p": "fegato"
+  },
+  {
+   "w": "il malessere",
+   "t": "halsizlik, rahatsızlık",
+   "e": "",
+   "l": "B2",
+   "p": "malessere"
+  },
+  {
+   "w": "il sintomo",
+   "t": "belirti",
+   "e": "",
+   "l": "B2",
+   "p": "sintomo"
+  },
+  {
+   "w": "il ricovero",
+   "t": "hastaneye yatış",
+   "e": "",
+   "l": "B2",
+   "p": "rikovero"
+  },
+  {
+   "w": "affaticato",
+   "t": "yorgun",
+   "e": "",
+   "l": "B2",
+   "p": "affatikato"
+  },
+  {
+   "w": "il rimorso",
+   "t": "pişmanlık",
+   "e": "",
+   "l": "B2",
+   "p": "rimorso"
+  },
+  {
+   "w": "l'invidia",
+   "t": "kıskançlık",
+   "e": "",
+   "l": "B2",
+   "p": "invidia"
+  },
+  {
+   "w": "la nostalgia",
+   "t": "nostalji",
+   "e": "",
+   "l": "B2",
+   "p": "nostaljia"
+  },
+  {
+   "w": "sollevato",
+   "t": "rahatlamış",
+   "e": "",
+   "l": "B2",
+   "p": "sollevato"
+  },
+  {
+   "w": "imbarazzato",
+   "t": "utanmış, mahcup",
+   "e": "",
+   "l": "B2",
+   "p": "imbarattsato"
+  },
+  {
+   "w": "scontroso",
+   "t": "huysuz",
+   "e": "",
+   "l": "B2",
+   "p": "skontroso"
+  },
+  {
+   "w": "scrupoloso",
+   "t": "titiz",
+   "e": "",
+   "l": "B2",
+   "p": "skrupoloso"
+  },
+  {
+   "w": "la rottura",
+   "t": "ayrılık",
+   "e": "",
+   "l": "B2",
+   "p": "rottura"
+  },
+  {
+   "w": "il corteggiamento",
+   "t": "flört, kur yapma",
+   "e": "",
+   "l": "B2",
+   "p": "korteddzhamento"
+  },
+  {
+   "w": "il confidente",
+   "t": "sırdaş",
+   "e": "",
+   "l": "B2",
+   "p": "konfidente"
+  },
+  {
+   "w": "il condominio",
+   "t": "apartman",
+   "e": "",
+   "l": "B2",
+   "p": "kon-do-MEE-nyo"
+  },
+  {
+   "w": "la ristrutturazione",
+   "t": "yenileme",
+   "e": "",
+   "l": "B2",
+   "p": "ree-stroot-too-rat-SYO-ne"
+  },
+  {
+   "w": "il riscaldamento",
+   "t": "ısıtma",
+   "e": "",
+   "l": "B2",
+   "p": "ree-skal-da-MEN-to"
+  },
+  {
+   "w": "la lavastoviglie",
+   "t": "bulaşık makinesi",
+   "e": "",
+   "l": "B2",
+   "p": "la-va-sto-VEE-lye"
+  },
+  {
+   "w": "la ringhiera",
+   "t": "korkuluk",
+   "e": "",
+   "l": "B2",
+   "p": "reen-GYE-ra"
+  },
+  {
+   "w": "la mensola",
+   "t": "raf",
+   "e": "",
+   "l": "B2",
+   "p": "MEN-so-la"
+  },
+  {
+   "w": "il ripostiglio",
+   "t": "kiler, depo",
+   "e": "",
+   "l": "B2",
+   "p": "ree-po-STEE-lyo"
+  },
+  {
+   "w": "il sugo",
+   "t": "sos",
+   "e": "",
+   "l": "B2",
+   "p": "SOO-go"
+  },
+  {
+   "w": "l'impasto",
+   "t": "hamur",
+   "e": "",
+   "l": "B2",
+   "p": "eem-PA-sto"
+  },
+  {
+   "w": "l'etichetta",
+   "t": "etiket",
+   "e": "",
+   "l": "B2",
+   "p": "le-tee-KET-ta"
+  },
+  {
+   "w": "la sciarpa",
+   "t": "atkı, şal",
+   "e": "",
+   "l": "B2",
+   "p": "SHAR-pa"
+  },
+  {
+   "w": "la cintura",
+   "t": "kemer",
+   "e": "",
+   "l": "B2",
+   "p": "cheen-TOO-ra"
+  },
+  {
+   "w": "gli stivali",
+   "t": "çizme",
+   "e": "",
+   "l": "B2",
+   "p": "stee-VA-lee"
+  },
+  {
+   "w": "il rimborso",
+   "t": "geri ödeme",
+   "e": "",
+   "l": "B2",
+   "p": "reem-BOR-so"
+  },
+  {
+   "w": "il carrello",
+   "t": "alışveriş arabası",
+   "e": "",
+   "l": "B2",
+   "p": "kar-REL-lo"
+  },
+  {
+   "w": "la tangenziale",
+   "t": "çevre yolu",
+   "e": "",
+   "l": "B2",
+   "p": "tan-jen-TSYA-le"
+  },
+  {
+   "w": "il sentiero",
+   "t": "patika",
+   "e": "",
+   "l": "B2",
+   "p": "sen-TYE-ro"
+  },
+  {
+   "w": "la cascata",
+   "t": "şelale",
+   "e": "",
+   "l": "B2",
+   "p": "ka-SKA-ta"
+  },
+  {
+   "w": "il gregge",
+   "t": "sürü",
+   "e": "",
+   "l": "B2",
+   "p": "GRED-je"
+  },
+  {
+   "w": "il dipendente",
+   "t": "çalışan",
+   "e": "",
+   "l": "B2",
+   "p": "il di-pen-den-te"
+  },
+  {
+   "w": "il datore di lavoro",
+   "t": "işveren",
+   "e": "",
+   "l": "B2",
+   "p": "il da-to-re di la-vo-ro"
+  },
+  {
+   "w": "la ricerca",
+   "t": "araÅŸtırma",
+   "e": "",
+   "l": "B2",
+   "p": "la ri-cher-ka"
+  },
+  {
+   "w": "il aggiornamento",
+   "t": "güncelleme",
+   "e": "",
+   "l": "B2",
+   "p": "il ad-jor-na-men-to"
+  },
+  {
+   "w": "la rete",
+   "t": "aÄŸ",
+   "e": "",
+   "l": "B2",
+   "p": "la re-te"
+  },
+  {
+   "w": "il guasto",
+   "t": "arıza",
+   "e": "",
+   "l": "B2",
+   "p": "il gua-sto"
+  },
+  {
+   "w": "rimandare",
+   "t": "ertelemek",
+   "e": "",
+   "l": "B2",
+   "p": "ri-man-da-re"
+  },
+  {
+   "w": "l'orario",
+   "t": "program, saat çizelgesi",
+   "e": "",
+   "l": "B2",
+   "p": "lo-ra-rio"
+  },
+  {
+   "w": "il mutuo",
+   "t": "ipotek",
+   "e": "",
+   "l": "B2",
+   "p": "il mu-tu-o"
+  },
+  {
+   "w": "la tassa",
+   "t": "vergi",
+   "e": "",
+   "l": "B2",
+   "p": "la tas-sa"
+  },
+  {
+   "w": "l'ambiente",
+   "t": "çevre",
+   "e": "",
+   "l": "B2",
+   "p": "lam-bien-te"
+  },
+  {
+   "w": "la disuguaglianza",
+   "t": "eÅŸitsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "la di-su-gua-lyan-tsa"
+  },
+  {
+   "w": "la cittadinanza",
+   "t": "vatandaÅŸlık",
+   "e": "",
+   "l": "B2",
+   "p": "la chit-ta-di-nan-tsa"
+  },
+  {
+   "w": "l'uncinetto",
+   "t": "tığ işi",
+   "e": "",
+   "l": "B2",
+   "p": "lun-chi-net-to"
+  },
+  {
+   "w": "la collezione",
+   "t": "koleksiyon",
+   "e": "",
+   "l": "B2",
+   "p": "la kol-le-tsio-ne"
+  },
+  {
+   "w": "il passatempo",
+   "t": "hobi",
+   "e": "",
+   "l": "B2",
+   "p": "il pas-sa-tem-po"
+  },
+  {
+   "w": "trattare",
+   "t": "muamele etmek, ele almak",
+   "e": "",
+   "l": "B2",
+   "p": "trat-ta-re"
+  },
+  {
+   "w": "affrontare",
+   "t": "yüzleÅŸmek, baÅŸa çıkmak",
+   "e": "",
+   "l": "B2",
+   "p": "af-fron-ta-re"
+  },
+  {
+   "w": "sfruttare",
+   "t": "yararlanmak, sömürmek",
+   "e": "",
+   "l": "B2",
+   "p": "sfrut-ta-re"
+  },
+  {
+   "w": "restio",
+   "t": "isteksiz, çekingen",
+   "e": "",
+   "l": "B2",
+   "p": "re-stiv-o"
+  },
+  {
+   "w": "vantaggioso",
+   "t": "avantajlı",
+   "e": "",
+   "l": "B2",
+   "p": "van-tad-jo-zo"
+  },
+  {
+   "w": "gradualmente",
+   "t": "yavaÅŸ yavaÅŸ, kademeli olarak",
+   "e": "",
+   "l": "B2",
+   "p": "gra-dual-men-te"
+  },
+  {
+   "w": "la premura",
+   "t": "özen, ilgi",
+   "e": "",
+   "l": "C1",
+   "p": "la premura"
+  },
+  {
+   "w": "l'indole",
+   "t": "mizaç, yapı",
+   "e": "",
+   "l": "C1",
+   "p": "lindole"
+  },
+  {
+   "w": "la tenacia",
+   "t": "azim, kararlılık",
+   "e": "",
+   "l": "C1",
+   "p": "la tenacha"
+  },
+  {
+   "w": "la diffidenza",
+   "t": "güvensizlik",
+   "e": "",
+   "l": "C1",
+   "p": "la diffidentsa"
+  },
+  {
+   "w": "l'imbarazzo",
+   "t": "mahcubiyet",
+   "e": "",
+   "l": "C1",
+   "p": "limbarattso"
+  },
+  {
+   "w": "la rassegnazione",
+   "t": "boyun eğiş",
+   "e": "",
+   "l": "C1",
+   "p": "la rassenyatsione"
+  },
+  {
+   "w": "il rancore",
+   "t": "kin",
+   "e": "",
+   "l": "C1",
+   "p": "il rankore"
+  },
+  {
+   "w": "l'ostinazione",
+   "t": "inatçılık",
+   "e": "",
+   "l": "C1",
+   "p": "lostinatsione"
+  },
+  {
+   "w": "la suocera",
+   "t": "kayınvalide",
+   "e": "",
+   "l": "C1",
+   "p": "la suochera"
+  },
+  {
+   "w": "il cognato",
+   "t": "elti, enişte, kayınbirader",
+   "e": "",
+   "l": "C1",
+   "p": "il konyato"
+  },
+  {
+   "w": "gli antenati",
+   "t": "atalar",
+   "e": "",
+   "l": "C1",
+   "p": "lyi antenati"
+  },
+  {
+   "w": "la discendenza",
+   "t": "soy, nesil",
+   "e": "",
+   "l": "C1",
+   "p": "la dishendentsa"
+  },
+  {
+   "w": "la tutela",
+   "t": "vesayet, koruma",
+   "e": "",
+   "l": "C1",
+   "p": "la tutela"
+  },
+  {
+   "w": "il battesimo",
+   "t": "vaftiz",
+   "e": "",
+   "l": "C1",
+   "p": "il battezimo"
+  },
+  {
+   "w": "la convivenza",
+   "t": "birlikte yaşam",
+   "e": "",
+   "l": "C1",
+   "p": "la konvivendsa"
+  },
+  {
+   "w": "la complicità",
+   "t": "suç ortaklığı, yakınlık",
+   "e": "",
+   "l": "C1",
+   "p": "la komplichita"
+  },
+  {
+   "w": "la ruga",
+   "t": "kırışıklık",
+   "e": "",
+   "l": "C1",
+   "p": "la ruga"
+  },
+  {
+   "w": "il polso",
+   "t": "bilek, nabız",
+   "e": "",
+   "l": "C1",
+   "p": "il polso"
+  },
+  {
+   "w": "la mascella",
+   "t": "çene",
+   "e": "",
+   "l": "C1",
+   "p": "la mashella"
+  },
+  {
+   "w": "la cicatrice",
+   "t": "yara izi",
+   "e": "",
+   "l": "C1",
+   "p": "la chikatriche"
+  },
+  {
+   "w": "l'affaticamento",
+   "t": "yorgunluk",
+   "e": "",
+   "l": "C1",
+   "p": "laffatikamento"
+  },
+  {
+   "w": "la ricaduta",
+   "t": "nüks",
+   "e": "",
+   "l": "C1",
+   "p": "la rikaduta"
+  },
+  {
+   "w": "l'ambulatorio",
+   "t": "poliklinik",
+   "e": "",
+   "l": "C1",
+   "p": "lambulatorio"
+  },
+  {
+   "w": "il disagio",
+   "t": "rahatsızlık",
+   "e": "",
+   "l": "C1",
+   "p": "il dizadzho"
+  },
+  {
+   "w": "l'angoscia",
+   "t": "sıkıntı, ızdırap",
+   "e": "",
+   "l": "C1",
+   "p": "langoshcha"
+  },
+  {
+   "w": "l'euforia",
+   "t": "coşku",
+   "e": "",
+   "l": "C1",
+   "p": "leuforia"
+  },
+  {
+   "w": "l'altruismo",
+   "t": "özgecilik",
+   "e": "",
+   "l": "C1",
+   "p": "laltruizmo"
+  },
+  {
+   "w": "la schiettezza",
+   "t": "açık sözlülük",
+   "e": "",
+   "l": "C1",
+   "p": "la skyettettsa"
+  },
+  {
+   "w": "il battiscopa",
+   "t": "süpürgelik",
+   "e": "",
+   "l": "C1",
+   "p": "il bat-tis-ko-pa"
+  },
+  {
+   "w": "il sottotetto",
+   "t": "çatı katı",
+   "e": "",
+   "l": "C1",
+   "p": "il sot-to-tet-to"
+  },
+  {
+   "w": "l'intonaco",
+   "t": "sıva",
+   "e": "",
+   "l": "C1",
+   "p": "lin-to-na-ko"
+  },
+  {
+   "w": "la dispensa",
+   "t": "kiler",
+   "e": "",
+   "l": "C1",
+   "p": "la dis-pen-sa"
+  },
+  {
+   "w": "la pietanza",
+   "t": "yemek",
+   "e": "",
+   "l": "C1",
+   "p": "la pie-tan-tsa"
+  },
+  {
+   "w": "il condimento",
+   "t": "sos",
+   "e": "",
+   "l": "C1",
+   "p": "il kon-di-men-to"
+  },
+  {
+   "w": "l'aperitivo",
+   "t": "aperatif",
+   "e": "",
+   "l": "C1",
+   "p": "la-pe-ri-ti-vo"
+  },
+  {
+   "w": "lo spuntino",
+   "t": "atıştırmalık",
+   "e": "",
+   "l": "C1",
+   "p": "lo spun-ti-no"
+  },
+  {
+   "w": "il sommelier",
+   "t": "şarap uzmanı",
+   "e": "",
+   "l": "C1",
+   "p": "il som-me-lie"
+  },
+  {
+   "w": "la sartoria",
+   "t": "terzi dükkânı",
+   "e": "",
+   "l": "C1",
+   "p": "la sar-to-ri-a"
+  },
+  {
+   "w": "il cappotto",
+   "t": "palto",
+   "e": "",
+   "l": "C1",
+   "p": "il kap-pot-to"
+  },
+  {
+   "w": "il tessuto",
+   "t": "kumaş",
+   "e": "",
+   "l": "C1",
+   "p": "il tes-su-to"
+  },
+  {
+   "w": "i saldi",
+   "t": "sezon indirimi",
+   "e": "",
+   "l": "C1",
+   "p": "i sal-di"
+  },
+  {
+   "w": "l'ingorgo",
+   "t": "trafik sıkışıklığı",
+   "e": "",
+   "l": "C1",
+   "p": "lin-gor-go"
+  },
+  {
+   "w": "la coincidenza",
+   "t": "aktarma",
+   "e": "",
+   "l": "C1",
+   "p": "la ko-in-chi-den-tsa"
+  },
+  {
+   "w": "il bagaglio",
+   "t": "bagaj",
+   "e": "",
+   "l": "C1",
+   "p": "il ba-ga-lyo"
+  },
+  {
+   "w": "il traghetto",
+   "t": "feribot",
+   "e": "",
+   "l": "C1",
+   "p": "il tra-get-to"
+  },
+  {
+   "w": "il soggiorno",
+   "t": "konaklama",
+   "e": "",
+   "l": "C1",
+   "p": "il sod-jor-no"
+  },
+  {
+   "w": "la sorgente",
+   "t": "kaynak",
+   "e": "",
+   "l": "C1",
+   "p": "la sor-jen-te"
+  },
+  {
+   "w": "la scogliera",
+   "t": "uçurum",
+   "e": "",
+   "l": "C1",
+   "p": "la sko-lie-ra"
+  },
+  {
+   "w": "il sottobosco",
+   "t": "çalılık",
+   "e": "",
+   "l": "C1",
+   "p": "il sot-to-bos-ko"
+  },
+  {
+   "w": "il cinghiale",
+   "t": "yaban domuzu",
+   "e": "",
+   "l": "C1",
+   "p": "il chin-gia-le"
+  },
+  {
+   "w": "la volpe",
+   "t": "tilki",
+   "e": "",
+   "l": "C1",
+   "p": "la vol-pe"
+  },
+  {
+   "w": "la grandinata",
+   "t": "dolu",
+   "e": "",
+   "l": "C1",
+   "p": "la gran-di-na-ta"
+  },
+  {
+   "w": "l'incombenza",
+   "t": "görev, angarya",
+   "e": "",
+   "l": "C1",
+   "p": "inkombenTsa"
+  },
+  {
+   "w": "il licenziamento",
+   "t": "işten çıkarma",
+   "e": "",
+   "l": "C1",
+   "p": "lichentsiamento"
+  },
+  {
+   "w": "la mansione",
+   "t": "görev tanımı",
+   "e": "",
+   "l": "C1",
+   "p": "mansione"
+  },
+  {
+   "w": "il tirocinio",
+   "t": "staj",
+   "e": "",
+   "l": "C1",
+   "p": "tirochinio"
+  },
+  {
+   "w": "la tesi di laurea",
+   "t": "bitirme tezi",
+   "e": "",
+   "l": "C1",
+   "p": "tezi di lauréa"
+  },
+  {
+   "w": "approfondire",
+   "t": "derinleştirmek",
+   "e": "",
+   "l": "C1",
+   "p": "approfondire"
+  },
+  {
+   "w": "il dispositivo",
+   "t": "cihaz",
+   "e": "",
+   "l": "C1",
+   "p": "dispozitivo"
+  },
+  {
+   "w": "l'aggiornamento",
+   "t": "güncelleme",
+   "e": "",
+   "l": "C1",
+   "p": "addjornamento"
+  },
+  {
+   "w": "la piattaforma",
+   "t": "platform",
+   "e": "",
+   "l": "C1",
+   "p": "piattaforma"
+  },
+  {
+   "w": "la violazione dei dati",
+   "t": "veri ihlali",
+   "e": "",
+   "l": "C1",
+   "p": "violatsione dei dati"
+  },
+  {
+   "w": "il tempismo",
+   "t": "zamanlama",
+   "e": "",
+   "l": "C1",
+   "p": "tempismo"
+  },
+  {
+   "w": "il lasso di tempo",
+   "t": "zaman aralığı",
+   "e": "",
+   "l": "C1",
+   "p": "lasso di tempo"
+  },
+  {
+   "w": "rinviare",
+   "t": "ertelemek",
+   "e": "",
+   "l": "C1",
+   "p": "rinviare"
+  },
+  {
+   "w": "tempestivamente",
+   "t": "zamanında",
+   "e": "",
+   "l": "C1",
+   "p": "tempestivamente"
+  },
+  {
+   "w": "gli oneri",
+   "t": "yükümlülükler, masraflar",
+   "e": "",
+   "l": "C1",
+   "p": "oneri"
+  },
+  {
+   "w": "l'evasione fiscale",
+   "t": "vergi kaçakçılığı",
+   "e": "",
+   "l": "C1",
+   "p": "evazione fiskale"
+  },
+  {
+   "w": "il disavanzo",
+   "t": "açık, defisit",
+   "e": "",
+   "l": "C1",
+   "p": "dizavantso"
+  },
+  {
+   "w": "il divario",
+   "t": "uçurum, fark",
+   "e": "",
+   "l": "C1",
+   "p": "divario"
+  },
+  {
+   "w": "l'emarginazione",
+   "t": "marjinalleşme",
+   "e": "",
+   "l": "C1",
+   "p": "emarginatsione"
+  },
+  {
+   "w": "l'escursionismo",
+   "t": "doğa yürüyüşü",
+   "e": "",
+   "l": "C1",
+   "p": "eskursionismo"
+  },
+  {
+   "w": "il cruciverba",
+   "t": "bulmaca",
+   "e": "",
+   "l": "C1",
+   "p": "kruchiverba"
+  },
+  {
+   "w": "intraprendere",
+   "t": "girişmek",
+   "e": "",
+   "l": "C1",
+   "p": "intraprendere"
+  },
+  {
+   "w": "ostacolare",
+   "t": "engellemek",
+   "e": "",
+   "l": "C1",
+   "p": "ostakolare"
+  },
+  {
+   "w": "conseguire",
+   "t": "elde etmek",
+   "e": "",
+   "l": "C1",
+   "p": "konsegvire"
+  },
+  {
+   "w": "fronteggiare",
+   "t": "göğüslemek, karşı koymak",
+   "e": "",
+   "l": "C1",
+   "p": "frontedjare"
+  },
+  {
+   "w": "minare",
+   "t": "baltalamak",
+   "e": "",
+   "l": "C1",
+   "p": "minare"
+  },
+  {
+   "w": "meticoloso",
+   "t": "titiz",
+   "e": "",
+   "l": "C1",
+   "p": "metikoloso"
+  },
+  {
+   "w": "inedito",
+   "t": "eşi benzeri görülmemiş",
+   "e": "",
+   "l": "C1",
+   "p": "inedito"
+  },
+  {
+   "w": "imprescindibile",
+   "t": "vazgeçilmez",
+   "e": "",
+   "l": "C1",
+   "p": "impreshindibile"
+  },
+  {
+   "w": "lungimirante",
+   "t": "ileri görüşlü",
+   "e": "",
+   "l": "C1",
+   "p": "lundjimirante"
+  },
+  {
+   "w": "verosimilmente",
+   "t": "muhtemelen",
+   "e": "",
+   "l": "C1",
+   "p": "verosimilmente"
+  },
+  {
+   "w": "a malapena",
+   "t": "güçlükle, zar zor",
+   "e": "",
+   "l": "C1",
+   "p": "a malapena"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Mi alzo alle sette",
+   "t": "Saat yedide kalkarım",
+   "l": "A1"
+  },
+  {
+   "s": "Io bevo il caffè",
+   "t": "Ben kahve içerim",
+   "l": "A1"
+  },
+  {
+   "s": "La casa è grande",
+   "t": "Ev büyük",
+   "l": "A1"
+  },
+  {
+   "s": "Mia madre cucina la pasta",
+   "t": "Annem makarna pişirir",
+   "l": "A1"
+  },
+  {
+   "s": "Il gatto dorme sul divano",
+   "t": "Kedi kanepede uyur",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi fa molto caldo",
+   "t": "Bugün hava çok sıcak",
+   "l": "A1"
+  },
+  {
+   "s": "Compro il pane al mercato",
+   "t": "Pazarda ekmek alırım",
+   "l": "A1"
+  },
+  {
+   "s": "Noi mangiamo una mela",
+   "t": "Biz bir elma yeriz",
+   "l": "A1"
+  },
+  {
+   "s": "Il treno parte alle otto",
+   "t": "Tren saat sekizde kalkar",
+   "l": "A1"
+  },
+  {
+   "s": "Mio padre legge il giornale",
+   "t": "Babam gazete okur",
+   "l": "A1"
+  },
+  {
+   "s": "La mela è rossa",
+   "t": "Elma kırmızı",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi piove molto",
+   "t": "Bugün çok yağmur yağıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Vado al supermercato con Anna",
+   "t": "Anna ile markete giderim",
+   "l": "A1"
+  },
+  {
+   "s": "I bambini giocano in giardino",
+   "t": "Çocuklar bahçede oynar",
+   "l": "A1"
+  },
+  {
+   "s": "Lui ascolta la musica",
+   "t": "O müzik dinler",
+   "l": "A1"
+  },
+  {
+   "s": "Il latte è nel frigorifero",
+   "t": "Süt buzdolabında",
+   "l": "A1"
+  },
+  {
+   "s": "La mia stanza è piccola",
+   "t": "Odam küçük",
+   "l": "A1"
+  },
+  {
+   "s": "Il sabato guardo un film",
+   "t": "Cumartesi film izlerim",
+   "l": "A1"
+  },
+  {
+   "s": "Abbiamo una macchina nera",
+   "t": "Bizim siyah bir arabamız var",
+   "l": "A1"
+  },
+  {
+   "s": "Domani andiamo al mare",
+   "t": "Yarın denize gidiyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Io lavoro in un ufficio",
+   "t": "Ben bir ofiste çalışıyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Mio padre lavora in banca",
+   "t": "Babam bankada çalışıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Noi studiamo l'italiano a scuola",
+   "t": "Biz okulda İtalyanca öğreniyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Lei studia all'università",
+   "t": "O üniversitede okuyor",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi sto molto bene",
+   "t": "Bugün kendimi çok iyi hissediyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Ho mal di testa",
+   "t": "Başım ağrıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Il bambino ha la febbre",
+   "t": "Çocuğun ateşi var",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi sono molto felice",
+   "t": "Bugün çok mutluyum",
+   "l": "A1"
+  },
+  {
+   "s": "Mia madre è un po' stanca",
+   "t": "Annem biraz yorgun",
+   "l": "A1"
+  },
+  {
+   "s": "Io ho paura del cane",
+   "t": "Ben köpekten korkuyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Per me la pizza è buona",
+   "t": "Bence pizza lezzetli",
+   "l": "A1"
+  },
+  {
+   "s": "Secondo me il film è bello",
+   "t": "Bence film güzel",
+   "l": "A1"
+  },
+  {
+   "s": "Domani vado al lavoro presto",
+   "t": "Yarın işe erken gidiyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Sabato incontro i miei amici",
+   "t": "Cumartesi arkadaşlarımla buluşuyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Questa sera guardiamo un film",
+   "t": "Bu akşam bir film izliyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "La città è molto grande",
+   "t": "Şehir çok büyük",
+   "l": "A1"
+  },
+  {
+   "s": "Il medico lavora all'ospedale",
+   "t": "Doktor hastanede çalışıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Gli studenti ascoltano la maestra",
+   "t": "Öğrenciler öğretmeni dinliyor",
+   "l": "A1"
+  },
+  {
+   "s": "Mio fratello cerca un lavoro",
+   "t": "Kardeşim iş arıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Ieri sera ho cucinato la pasta",
+   "t": "Dün akşam makarna pişirdim",
+   "l": "A2"
+  },
+  {
+   "s": "Domani andiamo al mercato con Maria",
+   "t": "Yarın Maria ile pazara gidiyoruz",
+   "l": "A2"
+  },
+  {
+   "s": "Questa mattina ho comprato il pane",
+   "t": "Bu sabah ekmek aldım",
+   "l": "A2"
+  },
+  {
+   "s": "Domani farà molto caldo in città",
+   "t": "Yarın şehirde hava çok sıcak olacak",
+   "l": "A2"
+  },
+  {
+   "s": "Il treno per Roma parte alle otto",
+   "t": "Roma treni saat sekizde kalkıyor",
+   "l": "A2"
+  },
+  {
+   "s": "Sabato scorso abbiamo visitato il museo",
+   "t": "Geçen cumartesi müzeyi gezdik",
+   "l": "A2"
+  },
+  {
+   "s": "Mia sorella ha lavato i piatti",
+   "t": "Kız kardeşim bulaşıkları yıkadı",
+   "l": "A2"
+  },
+  {
+   "s": "Stasera vado al cinema con gli amici",
+   "t": "Bu akşam arkadaşlarla sinemaya gidiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Ieri ha piovuto tutto il giorno",
+   "t": "Dün bütün gün yağmur yağdı",
+   "l": "A2"
+  },
+  {
+   "s": "Nel weekend faremo una gita al mare",
+   "t": "Hafta sonu denize gezi yapacağız",
+   "l": "A2"
+  },
+  {
+   "s": "Mio padre ha preparato la colazione",
+   "t": "Babam kahvaltı hazırladı",
+   "l": "A2"
+  },
+  {
+   "s": "Ho perso le chiavi di casa",
+   "t": "Evin anahtarlarını kaybettim",
+   "l": "A2"
+  },
+  {
+   "s": "Domani prendo l'autobus per il lavoro",
+   "t": "Yarın işe otobüsle gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "Al supermercato ho comprato latte e uova",
+   "t": "Süpermarketten süt ve yumurta aldım",
+   "l": "A2"
+  },
+  {
+   "s": "Il fine settimana scorso ho guardato un film",
+   "t": "Geçen hafta sonu bir film izledim",
+   "l": "A2"
+  },
+  {
+   "s": "Questo pomeriggio pulisco la mia camera",
+   "t": "Bu öğleden sonra odamı temizliyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Domani mattina ci sarà il sole",
+   "t": "Yarın sabah hava güneşli olacak",
+   "l": "A2"
+  },
+  {
+   "s": "Siamo arrivati in albergo alle sette",
+   "t": "Otele saat yedide vardık",
+   "l": "A2"
+  },
+  {
+   "s": "Dopo cena giochiamo a carte insieme",
+   "t": "Akşam yemeğinden sonra birlikte kâğıt oynuyoruz",
+   "l": "A2"
+  },
+  {
+   "s": "Ieri ho lavorato fino a tardi",
+   "t": "Dün geç saate kadar çalıştım",
+   "l": "A2"
+  },
+  {
+   "s": "Domani devo andare dal medico",
+   "t": "Yarın doktora gitmem gerekiyor",
+   "l": "A2"
+  },
+  {
+   "s": "Questa settimana ho studiato molto",
+   "t": "Bu hafta çok ders çalıştım",
+   "l": "A2"
+  },
+  {
+   "s": "Oggi mi sento molto stanco",
+   "t": "Bugün kendimi çok yorgun hissediyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Penso che questo libro sia interessante",
+   "t": "Bence bu kitap ilginç",
+   "l": "A2"
+  },
+  {
+   "s": "Il prossimo anno voglio cambiare lavoro",
+   "t": "Gelecek yıl işimi değiştirmek istiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Sabato prossimo andremo al mare insieme",
+   "t": "Önümüzdeki cumartesi birlikte denize gideceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "Mia sorella lavora in un ospedale",
+   "t": "Kız kardeşim bir hastanede çalışıyor",
+   "l": "A2"
+  },
+  {
+   "s": "Ieri sera ho avuto mal di testa",
+   "t": "Dün akşam başım ağrıdı",
+   "l": "A2"
+  },
+  {
+   "s": "Non sono d'accordo con te",
+   "t": "Seninle aynı fikirde değilim",
+   "l": "A2"
+  },
+  {
+   "s": "Il nostro insegnante è molto gentile",
+   "t": "Öğretmenimiz çok nazik",
+   "l": "A2"
+  },
+  {
+   "s": "Questa sera vado in palestra con Marco",
+   "t": "Bu akşam Marco ile spor salonuna gidiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Ho finito il lavoro molto presto",
+   "t": "İşi çok erken bitirdim",
+   "l": "A2"
+  },
+  {
+   "s": "Domani avrò un esame di inglese",
+   "t": "Yarın İngilizce sınavım olacak",
+   "l": "A2"
+  },
+  {
+   "s": "Sono molto felice del mio nuovo lavoro",
+   "t": "Yeni işimden çok mutluyum",
+   "l": "A2"
+  },
+  {
+   "s": "Secondo me la città è troppo rumorosa",
+   "t": "Bence şehir çok gürültülü",
+   "l": "A2"
+  },
+  {
+   "s": "Il medico mi ha dato una medicina",
+   "t": "Doktor bana bir ilaç verdi",
+   "l": "A2"
+  },
+  {
+   "s": "Nel fine settimana voglio riposare un po'",
+   "t": "Hafta sonu biraz dinlenmek istiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Molte persone non hanno un lavoro",
+   "t": "Birçok insanın işi yok",
+   "l": "A2"
+  },
+  {
+   "s": "Penso che questa decisione sia stata molto difficile da prendere",
+   "t": "Bence bu kararı vermek çok zordu",
+   "l": "B1"
+  },
+  {
+   "s": "Ieri sera abbiamo cucinato una cena deliziosa per tutti gli amici",
+   "t": "Dün akşam bütün arkadaşlar için lezzetli bir akşam yemeği pişirdik",
+   "l": "B1"
+  },
+  {
+   "s": "Se domani fa bel tempo, andremo a fare una passeggiata",
+   "t": "Yarın hava güzel olursa yürüyüşe çıkacağız",
+   "l": "B1"
+  },
+  {
+   "s": "Ho comprato un nuovo divano perché quello vecchio era troppo scomodo",
+   "t": "Yeni bir kanepe aldım çünkü eskisi çok rahatsızdı",
+   "l": "B1"
+  },
+  {
+   "s": "Questo viaggio è stato un'esperienza che non dimenticherò mai",
+   "t": "Bu yolculuk asla unutmayacağım bir deneyimdi",
+   "l": "B1"
+  },
+  {
+   "s": "Vorrei migliorare il mio italiano per lavorare in Italia",
+   "t": "İtalya'da çalışmak için İtalyancamı geliştirmek istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Al supermercato c'è sempre molta gente il sabato mattina",
+   "t": "Cumartesi sabahları süpermarkette her zaman çok insan olur",
+   "l": "B1"
+  },
+  {
+   "s": "Mi piace passare il tempo libero a leggere libri interessanti",
+   "t": "Boş zamanımı ilginç kitaplar okuyarak geçirmeyi severim",
+   "l": "B1"
+  },
+  {
+   "s": "Purtroppo il treno per Roma è partito con mezz'ora di ritardo",
+   "t": "Maalesef Roma treni yarım saat gecikmeyle hareket etti",
+   "l": "B1"
+  },
+  {
+   "s": "Quando piove preferisco restare a casa e guardare un film",
+   "t": "Yağmur yağdığında evde kalıp film izlemeyi tercih ederim",
+   "l": "B1"
+  },
+  {
+   "s": "Mia sorella ha deciso di trasferirsi in una città più grande",
+   "t": "Kız kardeşim daha büyük bir şehre taşınmaya karar verdi",
+   "l": "B1"
+  },
+  {
+   "s": "Il ristorante dove siamo stati ieri era davvero ottimo",
+   "t": "Dün gittiğimiz restoran gerçekten harikaydı",
+   "l": "B1"
+  },
+  {
+   "s": "Dovresti dormire di più se vuoi sentirti meno stanco",
+   "t": "Daha az yorgun hissetmek istiyorsan daha çok uyumalısın",
+   "l": "B1"
+  },
+  {
+   "s": "Domenica scorsa abbiamo fatto un picnic nel parco vicino casa",
+   "t": "Geçen pazar evimizin yakınındaki parkta piknik yaptık",
+   "l": "B1"
+  },
+  {
+   "s": "Non sono sicuro di aver capito bene le tue istruzioni",
+   "t": "Talimatlarını doğru anladığımdan emin değilim",
+   "l": "B1"
+  },
+  {
+   "s": "Fa molto caldo oggi, quindi prendiamo un gelato in centro",
+   "t": "Bugün hava çok sıcak, o yüzden merkezde dondurma yiyelim",
+   "l": "B1"
+  },
+  {
+   "s": "Ho dovuto cambiare il biglietto perché il volo era stato cancellato",
+   "t": "Uçuş iptal edildiği için biletimi değiştirmek zorunda kaldım",
+   "l": "B1"
+  },
+  {
+   "s": "La cucina della nonna ha sempre un profumo davvero speciale",
+   "t": "Büyükannemin mutfağı her zaman gerçekten özel bir kokuya sahiptir",
+   "l": "B1"
+  },
+  {
+   "s": "Secondo me, vivere in campagna è meglio che vivere in città",
+   "t": "Bence kırsalda yaşamak şehirde yaşamaktan daha iyidir",
+   "l": "B1"
+  },
+  {
+   "s": "Penso che questa decisione sia molto importante per il nostro futuro",
+   "t": "Bence bu karar bizim geleceğimiz için çok önemli",
+   "l": "B1"
+  },
+  {
+   "s": "Ho finalmente trovato un lavoro che mi piace davvero",
+   "t": "Sonunda gerçekten hoşuma giden bir iş buldum",
+   "l": "B1"
+  },
+  {
+   "s": "Domani devo andare dal medico per fare un controllo",
+   "t": "Yarın kontrol için doktora gitmem gerekiyor",
+   "l": "B1"
+  },
+  {
+   "s": "Dopo questa esperienza ho capito molte cose su me stesso",
+   "t": "Bu deneyimden sonra kendim hakkında birçok şey anladım",
+   "l": "B1"
+  },
+  {
+   "s": "Vorrei migliorare il mio inglese prima di partire per l'estero",
+   "t": "Yurt dışına gitmeden önce İngilizcemi geliştirmek istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Oggi mi sento molto stanco perché ho dormito troppo poco",
+   "t": "Bugün kendimi çok yorgun hissediyorum çünkü çok az uyudum",
+   "l": "B1"
+  },
+  {
+   "s": "Secondo me il governo dovrebbe investire di più nella scuola",
+   "t": "Bana göre hükümet okullara daha fazla yatırım yapmalı",
+   "l": "B1"
+  },
+  {
+   "s": "Il mio capo mi ha chiesto di finire il progetto entro venerdì",
+   "t": "Patronum benden projeyi cumaya kadar bitirmemi istedi",
+   "l": "B1"
+  },
+  {
+   "s": "Quest'anno ho deciso di iscrivermi a un corso di cucina",
+   "t": "Bu yıl bir yemek kursuna yazılmaya karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "Non sono d'accordo con te, ma rispetto la tua opinione",
+   "t": "Seninle aynı fikirde değilim ama fikrine saygı duyuyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Molti giovani oggi hanno difficoltà a trovare un lavoro stabile",
+   "t": "Bugün birçok genç istikrarlı bir iş bulmakta zorlanıyor",
+   "l": "B1"
+  },
+  {
+   "s": "Quando ero piccolo, passavo le estati dai miei nonni",
+   "t": "Küçükken yazları büyükanne ve büyükbabamın yanında geçirirdim",
+   "l": "B1"
+  },
+  {
+   "s": "Dobbiamo proteggere l'ambiente per lasciare un mondo migliore ai nostri figli",
+   "t": "Çocuklarımıza daha iyi bir dünya bırakmak için çevreyi korumalıyız",
+   "l": "B1"
+  },
+  {
+   "s": "Sono molto contento di avere superato l'esame di ieri",
+   "t": "Dünkü sınavı geçtiğim için çok mutluyum",
+   "l": "B1"
+  },
+  {
+   "s": "Il prossimo mese vorrei cambiare lavoro e trasferirmi in un'altra città",
+   "t": "Gelecek ay iş değiştirip başka bir şehre taşınmak istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Per stare bene bisogna mangiare sano e fare attività fisica",
+   "t": "İyi olmak için sağlıklı beslenmek ve fiziksel aktivite yapmak gerekir",
+   "l": "B1"
+  },
+  {
+   "s": "Mi dispiace molto di non essere venuto alla tua festa",
+   "t": "Partine gelmediğim için çok üzgünüm",
+   "l": "B1"
+  },
+  {
+   "s": "I professori ci hanno consigliato di studiare un po' ogni giorno",
+   "t": "Öğretmenler bize her gün biraz çalışmamızı tavsiye etti",
+   "l": "B1"
+  },
+  {
+   "s": "La vita in città è più comoda, ma anche più stressante",
+   "t": "Şehir hayatı daha rahat ama aynı zamanda daha stresli",
+   "l": "B1"
+  },
+  {
+   "s": "Nonostante la pioggia incessante abbiamo deciso di fare comunque una passeggiata lungo il fiume",
+   "t": "Dinmek bilmeyen yağmura rağmen yine de nehir boyunca yürüyüşe çıkmaya karar verdik",
+   "l": "B2"
+  },
+  {
+   "s": "Il proprietario dell'appartamento si è mostrato riluttante a ridurre l'affitto nonostante i nostri argomenti",
+   "t": "Dairenin sahibi argümanlarımıza rağmen kirayı düşürmeye isteksiz davrandı",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo aver confrontato i prezzi di diversi negozi ho scelto l'offerta più vantaggiosa",
+   "t": "Birkaç mağazanın fiyatlarını karşılaştırdıktan sonra en avantajlı teklifi seçtim",
+   "l": "B2"
+  },
+  {
+   "s": "Se avessimo prenotato il volo con più anticipo avremmo speso molto meno denaro",
+   "t": "Uçuşu daha önceden ayırtmış olsaydık çok daha az para harcardık",
+   "l": "B2"
+  },
+  {
+   "s": "La cena che ha preparato mia nonna era così deliziosa che ne ho mangiato due porzioni",
+   "t": "Büyükannemin hazırladığı akşam yemeği o kadar lezzetliydi ki iki porsiyon yedim",
+   "l": "B2"
+  },
+  {
+   "s": "Quando il tempo migliorerà faremo un picnic nel parco insieme ai nostri vicini di casa",
+   "t": "Hava düzeldiğinde komşularımızla birlikte parkta piknik yapacağız",
+   "l": "B2"
+  },
+  {
+   "s": "Il treno è arrivato con quaranta minuti di ritardo a causa di un guasto tecnico",
+   "t": "Tren teknik bir arıza nedeniyle kırk dakika gecikmeyle geldi",
+   "l": "B2"
+  },
+  {
+   "s": "Mio fratello preferisce cucinare a casa piuttosto che mangiare fuori ogni sera",
+   "t": "Kardeşim her akşam dışarıda yemek yemektense evde yemek yapmayı tercih ediyor",
+   "l": "B2"
+  },
+  {
+   "s": "Ho dovuto negoziare a lungo con il tassista per ottenere un prezzo ragionevole",
+   "t": "Makul bir fiyat almak için taksi şoförüyle uzun süre pazarlık yapmak zorunda kaldım",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo una settimana di lavoro intenso il fine settimana mi dedico completamente al mio hobby preferito",
+   "t": "Yoğun bir iş haftasından sonra hafta sonu kendimi tamamen en sevdiğim hobiye veriyorum",
+   "l": "B2"
+  },
+  {
+   "s": "Le conseguenze della tempesta sono state gravi e molte strade sono rimaste bloccate per giorni",
+   "t": "Fırtınanın sonuçları ağır oldu ve birçok yol günlerce kapalı kaldı",
+   "l": "B2"
+  },
+  {
+   "s": "Prima di acquistare il divano nuovo abbiamo misurato attentamente lo spazio disponibile nel soggiorno",
+   "t": "Yeni koltuğu satın almadan önce oturma odasındaki boş alanı dikkatle ölçtük",
+   "l": "B2"
+  },
+  {
+   "s": "Quest'estate vorrei visitare un paese remoto dove la gente vive ancora secondo le tradizioni antiche",
+   "t": "Bu yaz insanların hâlâ eski geleneklere göre yaşadığı uzak bir ülkeyi ziyaret etmek istiyorum",
+   "l": "B2"
+  },
+  {
+   "s": "Il cameriere ci ha consigliato un vino locale che si abbina perfettamente al pesce",
+   "t": "Garson bize balıkla mükemmel uyum sağlayan yerel bir şarap önerdi",
+   "l": "B2"
+  },
+  {
+   "s": "Siccome fa un caldo insopportabile in città molte famiglie partono per il mare già a giugno",
+   "t": "Şehirde dayanılmaz bir sıcak olduğu için birçok aile daha haziranda denize gidiyor",
+   "l": "B2"
+  },
+  {
+   "s": "Mi sono reso conto troppo tardi di aver dimenticato il portafoglio sul tavolo della cucina",
+   "t": "Cüzdanımı mutfak masasında unuttuğumu çok geç fark ettim",
+   "l": "B2"
+  },
+  {
+   "s": "Per risparmiare energia abbiamo sostituito tutte le vecchie lampadine con modelli moderni a basso consumo",
+   "t": "Enerji tasarrufu yapmak için tüm eski ampulleri düşük tüketimli modern modellerle değiştirdik",
+   "l": "B2"
+  },
+  {
+   "s": "La mia vicina, che adora il giardinaggio, mi ha regalato delle piantine di basilico appena nate",
+   "t": "Bahçıvanlığa bayılan komşum bana yeni filizlenmiş fesleğen fideleri hediye etti",
+   "l": "B2"
+  },
+  {
+   "s": "Dato che il supermercato chiude presto la domenica faccio sempre la spesa il sabato pomeriggio",
+   "t": "Süpermarket pazar günleri erken kapandığı için alışverişi hep cumartesi öğleden sonra yapıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "Nonostante la stanchezza accumulata durante la settimana, ho deciso di partecipare comunque alla riunione",
+   "t": "Hafta boyunca biriken yorgunluğa rağmen yine de toplantıya katılmaya karar verdim",
+   "l": "B2"
+  },
+  {
+   "s": "Il direttore si è mostrato riluttante ad accettare le condizioni proposte dai sindacati",
+   "t": "Müdür, sendikaların önerdiği şartları kabul etmekte isteksiz davrandı",
+   "l": "B2"
+  },
+  {
+   "s": "Se avessi saputo le conseguenze, avrei pensato più attentamente prima di firmare il contratto",
+   "t": "Sonuçlarını bilseydim, sözleşmeyi imzalamadan önce daha dikkatli düşünürdüm",
+   "l": "B2"
+  },
+  {
+   "s": "Il medico mi ha consigliato di ridurre lo stress e di dormire di più",
+   "t": "Doktor bana stresi azaltmamı ve daha fazla uyumamı tavsiye etti",
+   "l": "B2"
+  },
+  {
+   "s": "Gli studenti hanno protestato contro l'aumento delle tasse universitarie annunciato dal governo",
+   "t": "Öğrenciler hükümetin açıkladığı üniversite harçlarındaki artışı protesto etti",
+   "l": "B2"
+  },
+  {
+   "s": "Mi sento sempre più frustrato quando i miei sforzi non vengono riconosciuti dai colleghi",
+   "t": "Çabalarım meslektaşlarım tarafından fark edilmediğinde kendimi giderek daha hayal kırıklığına uğramış hissediyorum",
+   "l": "B2"
+  },
+  {
+   "s": "Secondo me, il governo dovrebbe investire molto di più nell'istruzione e nella ricerca",
+   "t": "Bence hükümet eğitime ve araştırmaya çok daha fazla yatırım yapmalı",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo aver terminato il master, vorrei trasferirmi all'estero per fare esperienza lavorativa",
+   "t": "Yüksek lisansımı bitirdikten sonra iş deneyimi kazanmak için yurt dışına taşınmak istiyorum",
+   "l": "B2"
+  },
+  {
+   "s": "La disoccupazione giovanile rappresenta una delle sfide più gravi per la società contemporanea",
+   "t": "Gençler arasındaki işsizlik, çağdaş toplum için en ciddi sorunlardan birini oluşturuyor",
+   "l": "B2"
+  },
+  {
+   "s": "Dovremmo negoziare un accordo che soddisfi le esigenze di entrambe le parti coinvolte",
+   "t": "Her iki tarafın ihtiyaçlarını karşılayacak bir anlaşma müzakere etmeliyiz",
+   "l": "B2"
+  },
+  {
+   "s": "Ho dovuto rinunciare al corso di specializzazione perché non riuscivo a conciliarlo con il lavoro",
+   "t": "Uzmanlık kursundan vazgeçmek zorunda kaldım çünkü onu işimle bağdaştıramıyordum",
+   "l": "B2"
+  },
+  {
+   "s": "Per mantenersi in forma, è importante seguire un'alimentazione equilibrata e fare attività fisica regolarmente",
+   "t": "Formda kalmak için dengeli beslenmek ve düzenli olarak fiziksel aktivite yapmak önemlidir",
+   "l": "B2"
+  },
+  {
+   "s": "Il progetto è stato rimandato a causa delle difficoltà economiche che l'azienda sta attraversando",
+   "t": "Proje, şirketin yaşadığı ekonomik zorluklar nedeniyle ertelendi",
+   "l": "B2"
+  },
+  {
+   "s": "Sono convinto che la tecnologia cambierà profondamente il modo in cui lavoriamo e impariamo",
+   "t": "Teknolojinin çalışma ve öğrenme biçimimizi derinden değiştireceğine ikna olmuş durumdayım",
+   "l": "B2"
+  },
+  {
+   "s": "La professoressa ci ha invitato a riflettere criticamente sulle fonti utilizzate nella nostra ricerca",
+   "t": "Profesör bizi araştırmamızda kullanılan kaynaklar üzerinde eleştirel düşünmeye davet etti",
+   "l": "B2"
+  },
+  {
+   "s": "Ci siamo accorti troppo tardi che il preventivo non includeva le spese di spedizione",
+   "t": "Teklifin nakliye masraflarını içermediğini çok geç fark ettik",
+   "l": "B2"
+  },
+  {
+   "s": "L'inquinamento atmosferico nelle grandi città è diventato un problema che non possiamo più ignorare",
+   "t": "Büyük şehirlerdeki hava kirliliği artık göz ardı edemeyeceğimiz bir sorun haline geldi",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo mesi di incertezza, finalmente ho ottenuto il lavoro che desideravo da tanto tempo",
+   "t": "Aylarca süren belirsizlikten sonra nihayet uzun zamandır istediğim işi aldım",
+   "l": "B2"
+  },
+  {
+   "s": "Nonostante il maltempo persistente abbiamo deciso di partire comunque per la montagna",
+   "t": "Süren kötü havaya rağmen yine de dağlara gitmeye karar verdik",
+   "l": "C1"
+  },
+  {
+   "s": "Ho cucinato con meticolosa cura un risotto che ha stupito tutti gli ospiti",
+   "t": "Tüm misafirleri şaşırtan bir risottoyu büyük bir titizlikle pişirdim",
+   "l": "C1"
+  },
+  {
+   "s": "Il prezzo degli affitti ha raggiunto livelli senza precedenti nel centro della città",
+   "t": "Kira fiyatları şehir merkezinde eşi görülmemiş seviyelere ulaştı",
+   "l": "C1"
+  },
+  {
+   "s": "Questa discussione continua rischia di minare la serenità della nostra famiglia",
+   "t": "Bu süregelen tartışma ailemizin huzurunu sarsma riski taşıyor",
+   "l": "C1"
+  },
+  {
+   "s": "Ogni sabato mattina vado al mercato per comprare verdure fresche di stagione",
+   "t": "Her cumartesi sabahı mevsimlik taze sebze almak için pazara giderim",
+   "l": "C1"
+  },
+  {
+   "s": "Dopo un viaggio estenuante finalmente siamo arrivati in albergo a tarda notte",
+   "t": "Yorucu bir yolculuğun ardından nihayet gece geç saatte otele vardık",
+   "l": "C1"
+  },
+  {
+   "s": "Il nostro appartamento è piccolo ma sfruttiamo ogni centimetro con soluzioni davvero ingegnose",
+   "t": "Dairemiz küçük ama her santimetreyi gerçekten dâhiyane çözümlerle değerlendiriyoruz",
+   "l": "C1"
+  },
+  {
+   "s": "La commessa mi ha consigliato un cappotto elegante che purtroppo supera il mio budget",
+   "t": "Satış görevlisi bana şık bir palto önerdi ama maalesef bütçemi aşıyor",
+   "l": "C1"
+  },
+  {
+   "s": "Quando piove a dirotto preferisco restare a casa con un buon libro",
+   "t": "Sağanak yağış olduğunda iyi bir kitapla evde kalmayı tercih ederim",
+   "l": "C1"
+  },
+  {
+   "s": "Abbiamo prenotato in anticipo un tavolo in quel ristorante rinomato per il suo pesce",
+   "t": "Balığıyla ünlü o restoranda önceden bir masa ayırttık",
+   "l": "C1"
+  },
+  {
+   "s": "Per rilassarmi dopo una giornata stressante mi dedico al giardinaggio con grande passione",
+   "t": "Stresli bir günün ardından rahatlamak için büyük bir tutkuyla bahçıvanlıkla uğraşırım",
+   "l": "C1"
+  },
+  {
+   "s": "Il treno ha subito un ritardo considerevole a causa di un guasto improvviso",
+   "t": "Tren ani bir arıza yüzünden hatırı sayılır bir gecikme yaşadı",
+   "l": "C1"
+  },
+  {
+   "s": "Mia nonna conserva gelosamente la ricetta tramandata da generazioni nella nostra famiglia",
+   "t": "Büyükannem ailemizde nesilden nesile aktarılan tarifi kıskançlıkla saklar",
+   "l": "C1"
+  },
+  {
+   "s": "Sarebbe opportuno confrontare diverse offerte prima di acquistare un elettrodomestico così costoso",
+   "t": "Bu kadar pahalı bir ev aletini almadan önce farklı teklifleri karşılaştırmak yerinde olurdu",
+   "l": "C1"
+  },
+  {
+   "s": "L'afa estiva è diventata insopportabile e nessuno riesce più a dormire bene",
+   "t": "Yaz bunaltıcı sıcağı dayanılmaz hale geldi ve artık kimse iyi uyuyamıyor",
+   "l": "C1"
+  },
+  {
+   "s": "Durante il fine settimana abbiamo esplorato un borgo medievale quasi dimenticato dai turisti",
+   "t": "Hafta sonu turistlerin neredeyse unuttuğu bir ortaçağ köyünü keşfettik",
+   "l": "C1"
+  },
+  {
+   "s": "Ho dovuto riparare il rubinetto perché perdeva acqua da diversi giorni ormai",
+   "t": "Musluğu tamir etmek zorunda kaldım çünkü artık günlerdir su sızdırıyordu",
+   "l": "C1"
+  },
+  {
+   "s": "Gli amici ci hanno invitati a una cena informale che si è protratta fino all'alba",
+   "t": "Arkadaşlarımız bizi gün ağarana kadar süren gayriresmî bir akşam yemeğine davet etti",
+   "l": "C1"
+  },
+  {
+   "s": "Nonostante le difficoltà iniziali, il team ha portato a termine il progetto con risultati straordinari",
+   "t": "İlk zorluklara rağmen ekip projeyi olağanüstü sonuçlarla tamamladı",
+   "l": "C1"
+  },
+  {
+   "s": "Il nuovo regolamento rischia di compromettere la libertà di espressione all'interno delle università italiane",
+   "t": "Yeni yönetmelik İtalyan üniversitelerinde ifade özgürlüğünü zedeleme riski taşıyor",
+   "l": "C1"
+  },
+  {
+   "s": "Dopo mesi di stress, il medico mi ha consigliato di prendermi una lunga pausa",
+   "t": "Aylarca süren stresten sonra doktor bana uzun bir mola vermemi tavsiye etti",
+   "l": "C1"
+  },
+  {
+   "s": "Sono profondamente convinto che l'istruzione sia lo strumento più efficace contro le disuguaglianze sociali",
+   "t": "Eğitimin toplumsal eşitsizliklere karşı en etkili araç olduğuna derinden inanıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "Ho deciso di rimandare la decisione finché non avrò valutato attentamente tutte le alternative",
+   "t": "Tüm alternatifleri dikkatlice değerlendirene kadar kararı ertelemeye karar verdim",
+   "l": "C1"
+  },
+  {
+   "s": "La crescente precarietà del lavoro mina la fiducia dei giovani nel futuro",
+   "t": "İşin giderek artan güvencesizliği gençlerin geleceğe olan güvenini zedeliyor",
+   "l": "C1"
+  },
+  {
+   "s": "Nonostante la stanchezza, ha continuato a lavorare con un impegno davvero meticoloso",
+   "t": "Yorgunluğa rağmen gerçekten titiz bir özveriyle çalışmaya devam etti",
+   "l": "C1"
+  },
+  {
+   "s": "Molti esperti ritengono che il cambiamento climatico rappresenti una sfida senza precedenti per l'umanità",
+   "t": "Birçok uzman iklim değişikliğinin insanlık için eşi görülmemiş bir meydan okuma olduğuna inanıyor",
+   "l": "C1"
+  },
+  {
+   "s": "Quando ho ricevuto la notizia, ho provato un misto di sollievo e di inquietudine",
+   "t": "Haberi aldığımda rahatlama ve huzursuzluk karışımı bir duygu hissettim",
+   "l": "C1"
+  },
+  {
+   "s": "Il governo ha promesso di investire maggiormente nella ricerca scientifica nei prossimi cinque anni",
+   "t": "Hükümet önümüzdeki beş yıl içinde bilimsel araştırmalara daha fazla yatırım yapmayı vaat etti",
+   "l": "C1"
+  },
+  {
+   "s": "Il suo atteggiamento arrogante ha finito per compromettere definitivamente i rapporti con i colleghi",
+   "t": "Küstah tavrı sonunda iş arkadaşlarıyla ilişkilerini kesin olarak bozdu",
+   "l": "C1"
+  },
+  {
+   "s": "Per ottenere la borsa di studio bisogna dimostrare una motivazione solida e risultati eccellenti",
+   "t": "Bursu almak için sağlam bir motivasyon ve mükemmel sonuçlar göstermek gerekir",
+   "l": "C1"
+  },
+  {
+   "s": "Non posso fare a meno di chiedermi se abbiamo scelto davvero la strada giusta",
+   "t": "Gerçekten doğru yolu seçip seçmediğimizi kendime sormadan edemiyorum",
+   "l": "C1"
+  },
+  {
+   "s": "La riunione si è protratta fino a tarda sera senza che si raggiungesse alcun accordo",
+   "t": "Toplantı akşam geç saatlere kadar uzadı ve hiçbir anlaşmaya varılamadı",
+   "l": "C1"
+  },
+  {
+   "s": "Il medico ha sottolineato l'importanza di adottare uno stile di vita più equilibrato e sano",
+   "t": "Doktor daha dengeli ve sağlıklı bir yaşam tarzı benimsemenin önemini vurguladı",
+   "l": "C1"
+  },
+  {
+   "s": "Alcuni sostengono che la tecnologia isoli le persone, altri che le avvicini enormemente",
+   "t": "Bazıları teknolojinin insanları yalnızlaştırdığını, bazıları ise onları büyük ölçüde yakınlaştırdığını savunuyor",
+   "l": "C1"
+  },
+  {
+   "s": "Dopo anni di sacrifici, finalmente sono riuscito a realizzare il sogno di aprire un'attività",
+   "t": "Yıllarca süren fedakârlıklardan sonra sonunda kendi işimi açma hayalimi gerçekleştirmeyi başardım",
+   "l": "C1"
+  },
+  {
+   "s": "Le disparità economiche tra le regioni minacciano la coesione sociale dell'intero paese",
+   "t": "Bölgeler arasındaki ekonomik eşitsizlikler tüm ülkenin toplumsal bütünlüğünü tehdit ediyor",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "QWERTYUIOP|ASDFGHJKL|ZXCVBNM",
+ "daily": [
+  "CARTA",
+  "BOCCA",
+  "LETTO",
+  "MADRE",
+  "NONNA",
+  "TORTA",
+  "PIEDE",
+  "MAGRO",
+  "POSTO",
+  "FORNO",
+  "CUORE",
+  "BELLO",
+  "TESTA",
+  "GAMBA",
+  "DENTE",
+  "AMARE",
+  "AVERE",
+  "PRIMO",
+  "NONNO",
+  "LATTE",
+  "PESCE",
+  "DOLCE",
+  "CIELO",
+  "FIORE",
+  "CANTO",
+  "SEDIA",
+  "PIZZA",
+  "STATO",
+  "BALLO",
+  "PADRE",
+  "NUOVO",
+  "MANGO",
+  "PARTE",
+  "LUNGO",
+  "VOLTA",
+  "TEMPO",
+  "GIOCO",
+  "AMICO",
+  "CORTO",
+  "BIRRA",
+  "SOGNO",
+  "ROSSO",
+  "PAESE",
+  "CARNE",
+  "LIBRO",
+  "NOTTE",
+  "BRAVO",
+  "ACQUA",
+  "CALDO",
+  "PORTA",
+  "AMORE",
+  "MEDIO",
+  "VERDE",
+  "FORTE",
+  "AMARO",
+  "MONDO",
+  "TERRA",
+  "PASTA",
+  "BASSO",
+  "PIANO"
+ ],
+ "levels": [
+  {
+   "letters": "AMORE",
+   "rows": 6,
+   "cols": 5,
+   "bonus": [
+    "REMO"
+   ],
+   "words": [
+    {
+     "w": "AMORE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "aşk",
+     "p": "amore"
+    },
+    {
+     "w": "MARE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "deniz",
+     "p": "mare"
+    },
+    {
+     "w": "ORA",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "saat",
+     "p": "ora"
+    }
+   ]
+  },
+  {
+   "letters": "CASAL",
+   "rows": 4,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CASA",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "ev",
+     "p": "kaza"
+    },
+    {
+     "w": "SALA",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "salon",
+     "p": "sala"
+    },
+    {
+     "w": "ALA",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "kanat",
+     "p": "ala"
+    }
+   ]
+  },
+  {
+   "letters": "MARET",
+   "rows": 4,
+   "cols": 8,
+   "bonus": [
+    "ARTE",
+    "TEMA"
+   ],
+   "words": [
+    {
+     "w": "TRAME",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "olay örgüsü",
+     "p": "trame"
+    },
+    {
+     "w": "MARE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "deniz",
+     "p": "mare"
+    },
+    {
+     "w": "META",
+     "r": 0,
+     "c": 4,
+     "d": "h",
+     "t": "hedef",
+     "p": "meta"
+    }
+   ]
+  },
+  {
+   "letters": "TERRA",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "TERRA",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "toprak",
+     "p": "terra"
+    },
+    {
+     "w": "ARTE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "sanat",
+     "p": "arte"
+    },
+    {
+     "w": "ERA",
+     "r": 3,
+     "c": 4,
+     "d": "h",
+     "t": "çağ",
+     "p": "era"
+    }
+   ]
+  },
+  {
+   "letters": "CANTOR",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CANTO",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "şarkı",
+     "p": "kanto"
+    },
+    {
+     "w": "ARCO",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "yay",
+     "p": "arko"
+    },
+    {
+     "w": "ORCA",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "katil balina",
+     "p": "orka"
+    }
+   ]
+  },
+  {
+   "letters": "CASATO",
+   "rows": 8,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "TASCA",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "cep",
+     "p": "taska"
+    },
+    {
+     "w": "COSTA",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "sahil",
+     "p": "kosta"
+    },
+    {
+     "w": "CASA",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "ev",
+     "p": "kaza"
+    },
+    {
+     "w": "COSA",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "şey",
+     "p": "koza"
+    }
+   ]
+  },
+  {
+   "letters": "CAMERA",
+   "rows": 8,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CAMERA",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "oda",
+     "p": "kamera"
+    },
+    {
+     "w": "MARCA",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "marka",
+     "p": "marka"
+    },
+    {
+     "w": "ACRE",
+     "r": 4,
+     "c": 1,
+     "d": "v",
+     "t": "keskin",
+     "p": "akre"
+    },
+    {
+     "w": "RAME",
+     "r": 4,
+     "c": 4,
+     "d": "v",
+     "t": "bakır",
+     "p": "rame"
+    },
+    {
+     "w": "ARCA",
+     "r": 2,
+     "c": 4,
+     "d": "h",
+     "t": "gemi",
+     "p": "arka"
+    }
+   ]
+  },
+  {
+   "letters": "CANTORE",
+   "rows": 6,
+   "cols": 7,
+   "bonus": [
+    "NERO"
+   ],
+   "words": [
+    {
+     "w": "CANTORE",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "şarkıcı",
+     "p": "kantore"
+    },
+    {
+     "w": "CANTO",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "şarkı",
+     "p": "kanto"
+    },
+    {
+     "w": "CARNE",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "et",
+     "p": "karne"
+    }
+   ]
+  },
+  {
+   "letters": "CANTARE",
+   "rows": 7,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CANTARE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "şarkı söylemek",
+     "p": "kantare"
+    },
+    {
+     "w": "CENA",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "akşam yemeği",
+     "p": "chena"
+    },
+    {
+     "w": "RENA",
+     "r": 3,
+     "c": 5,
+     "d": "v",
+     "t": "kum",
+     "p": "rena"
+    }
+   ]
+  }
+ ]
+}

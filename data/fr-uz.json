@@ -1,0 +1,4910 @@
+{
+ "lang": "fr",
+ "ui": "uz",
+ "words": [
+  {
+   "w": "la famille",
+   "t": "oila",
+   "e": "👨‍👩‍👧",
+   "l": "A1",
+   "p": "la fa-mi-y"
+  },
+  {
+   "w": "la mère",
+   "t": "ona",
+   "e": "👩",
+   "l": "A1",
+   "p": "la mer"
+  },
+  {
+   "w": "le père",
+   "t": "ota",
+   "e": "👨",
+   "l": "A1",
+   "p": "le per"
+  },
+  {
+   "w": "le frère",
+   "t": "aka-uka",
+   "e": "👦",
+   "l": "A1",
+   "p": "le frer"
+  },
+  {
+   "w": "la sœur",
+   "t": "opa-singil",
+   "e": "👧",
+   "l": "A1",
+   "p": "la sör"
+  },
+  {
+   "w": "le fils",
+   "t": "o'g'il",
+   "e": "👦",
+   "l": "A1",
+   "p": "le fis"
+  },
+  {
+   "w": "la fille",
+   "t": "qiz",
+   "e": "👧",
+   "l": "A1",
+   "p": "la fiy"
+  },
+  {
+   "w": "le grand-père",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A1",
+   "p": "le gran-per"
+  },
+  {
+   "w": "la grand-mère",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A1",
+   "p": "la gran-mer"
+  },
+  {
+   "w": "l'oncle",
+   "t": "amaki",
+   "e": "👨",
+   "l": "A1",
+   "p": "lonkl"
+  },
+  {
+   "w": "la tante",
+   "t": "xola",
+   "e": "👩",
+   "l": "A1",
+   "p": "la tant"
+  },
+  {
+   "w": "le bébé",
+   "t": "chaqaloq",
+   "e": "👶",
+   "l": "A1",
+   "p": "le be-be"
+  },
+  {
+   "w": "l'enfant",
+   "t": "bola",
+   "e": "🧒",
+   "l": "A1",
+   "p": "lan-fan"
+  },
+  {
+   "w": "l'homme",
+   "t": "erkak",
+   "e": "👨",
+   "l": "A1",
+   "p": "lom"
+  },
+  {
+   "w": "la femme",
+   "t": "ayol",
+   "e": "👩",
+   "l": "A1",
+   "p": "la fam"
+  },
+  {
+   "w": "l'ami",
+   "t": "do'st",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "la-mi"
+  },
+  {
+   "w": "le voisin",
+   "t": "qo'shni",
+   "e": "🏠",
+   "l": "A1",
+   "p": "le vwa-zen"
+  },
+  {
+   "w": "la tête",
+   "t": "bosh",
+   "e": "",
+   "l": "A1",
+   "p": "la tet"
+  },
+  {
+   "w": "les yeux",
+   "t": "ko'zlar",
+   "e": "👀",
+   "l": "A1",
+   "p": "lez-yö"
+  },
+  {
+   "w": "le nez",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "le ne"
+  },
+  {
+   "w": "la bouche",
+   "t": "og'iz",
+   "e": "👄",
+   "l": "A1",
+   "p": "la bush"
+  },
+  {
+   "w": "l'oreille",
+   "t": "quloq",
+   "e": "👂",
+   "l": "A1",
+   "p": "lo-rey"
+  },
+  {
+   "w": "la main",
+   "t": "qo'l",
+   "e": "✋",
+   "l": "A1",
+   "p": "la men"
+  },
+  {
+   "w": "le pied",
+   "t": "oyoq",
+   "e": "🦶",
+   "l": "A1",
+   "p": "le pye"
+  },
+  {
+   "w": "le bras",
+   "t": "qo'l (yelka)",
+   "e": "💪",
+   "l": "A1",
+   "p": "le bra"
+  },
+  {
+   "w": "la jambe",
+   "t": "oyoq (son)",
+   "e": "🦵",
+   "l": "A1",
+   "p": "la janb"
+  },
+  {
+   "w": "le cœur",
+   "t": "yurak",
+   "e": "❤️",
+   "l": "A1",
+   "p": "le kör"
+  },
+  {
+   "w": "le ventre",
+   "t": "qorin",
+   "e": "",
+   "l": "A1",
+   "p": "le vantr"
+  },
+  {
+   "w": "le dos",
+   "t": "orqa",
+   "e": "",
+   "l": "A1",
+   "p": "le do"
+  },
+  {
+   "w": "malade",
+   "t": "kasal",
+   "e": "🤒",
+   "l": "A1",
+   "p": "ma-lad"
+  },
+  {
+   "w": "fatigué",
+   "t": "charchagan",
+   "e": "😴",
+   "l": "A1",
+   "p": "fa-ti-ge"
+  },
+  {
+   "w": "content",
+   "t": "xursand",
+   "e": "😊",
+   "l": "A1",
+   "p": "kon-tan"
+  },
+  {
+   "w": "triste",
+   "t": "xafa",
+   "e": "😢",
+   "l": "A1",
+   "p": "trist"
+  },
+  {
+   "w": "heureux",
+   "t": "baxtli",
+   "e": "😄",
+   "l": "A1",
+   "p": "ö-rö"
+  },
+  {
+   "w": "gentil",
+   "t": "mehribon",
+   "e": "🥰",
+   "l": "A1",
+   "p": "jan-ti"
+  },
+  {
+   "w": "avoir faim",
+   "t": "ochiqmoq",
+   "e": "🍽️",
+   "l": "A1",
+   "p": "a-vwar fen"
+  },
+  {
+   "w": "avoir soif",
+   "t": "chanqamoq",
+   "e": "🥤",
+   "l": "A1",
+   "p": "a-vwar swaf"
+  },
+  {
+   "w": "aimer",
+   "t": "yoqtirmoq, sevmoq",
+   "e": "💕",
+   "l": "A1",
+   "p": "e-me"
+  },
+  {
+   "w": "le mari",
+   "t": "er",
+   "e": "🤵",
+   "l": "A1",
+   "p": "le ma-ri"
+  },
+  {
+   "w": "la santé",
+   "t": "salomatlik",
+   "e": "🏥",
+   "l": "A1",
+   "p": "la san-te"
+  },
+  {
+   "w": "la maison",
+   "t": "uy",
+   "e": "🏠",
+   "l": "A1",
+   "p": "la mezon"
+  },
+  {
+   "w": "la cuisine",
+   "t": "oshxona",
+   "e": "🍳",
+   "l": "A1",
+   "p": "la kwizin"
+  },
+  {
+   "w": "la chambre",
+   "t": "yotoqxona",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "la shambr"
+  },
+  {
+   "w": "la table",
+   "t": "stol",
+   "e": "🪑",
+   "l": "A1",
+   "p": "la tabl"
+  },
+  {
+   "w": "le pain",
+   "t": "non",
+   "e": "🍞",
+   "l": "A1",
+   "p": "le pen"
+  },
+  {
+   "w": "le fromage",
+   "t": "pishloq",
+   "e": "🧀",
+   "l": "A1",
+   "p": "le fromazh"
+  },
+  {
+   "w": "la pomme",
+   "t": "olma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "la pom"
+  },
+  {
+   "w": "le lait",
+   "t": "sut",
+   "e": "🥛",
+   "l": "A1",
+   "p": "le le"
+  },
+  {
+   "w": "l'eau",
+   "t": "suv",
+   "e": "💧",
+   "l": "A1",
+   "p": "lo"
+  },
+  {
+   "w": "le café",
+   "t": "qahva",
+   "e": "☕",
+   "l": "A1",
+   "p": "le kafe"
+  },
+  {
+   "w": "le poisson",
+   "t": "baliq",
+   "e": "🐟",
+   "l": "A1",
+   "p": "le puason"
+  },
+  {
+   "w": "le pantalon",
+   "t": "shim",
+   "e": "👖",
+   "l": "A1",
+   "p": "le pantalon"
+  },
+  {
+   "w": "la robe",
+   "t": "ko'ylak",
+   "e": "👗",
+   "l": "A1",
+   "p": "la rob"
+  },
+  {
+   "w": "les chaussures",
+   "t": "poyabzal",
+   "e": "👟",
+   "l": "A1",
+   "p": "le shosür"
+  },
+  {
+   "w": "le chapeau",
+   "t": "shlyapa",
+   "e": "🎩",
+   "l": "A1",
+   "p": "le shapo"
+  },
+  {
+   "w": "le magasin",
+   "t": "do'kon",
+   "e": "🏬",
+   "l": "A1",
+   "p": "le magazen"
+  },
+  {
+   "w": "le prix",
+   "t": "narx",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "le pri"
+  },
+  {
+   "w": "l'argent",
+   "t": "pul",
+   "e": "💶",
+   "l": "A1",
+   "p": "larzhan"
+  },
+  {
+   "w": "la ville",
+   "t": "shahar",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "la vil"
+  },
+  {
+   "w": "la rue",
+   "t": "ko'cha",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "la rü"
+  },
+  {
+   "w": "l'école",
+   "t": "maktab",
+   "e": "🏫",
+   "l": "A1",
+   "p": "lekol"
+  },
+  {
+   "w": "la gare",
+   "t": "vokzal",
+   "e": "🚉",
+   "l": "A1",
+   "p": "la gar"
+  },
+  {
+   "w": "la voiture",
+   "t": "mashina",
+   "e": "🚗",
+   "l": "A1",
+   "p": "la vuatür"
+  },
+  {
+   "w": "le bus",
+   "t": "avtobus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "le büs"
+  },
+  {
+   "w": "le train",
+   "t": "poyezd",
+   "e": "🚆",
+   "l": "A1",
+   "p": "le tren"
+  },
+  {
+   "w": "l'avion",
+   "t": "samolyot",
+   "e": "✈️",
+   "l": "A1",
+   "p": "lavion"
+  },
+  {
+   "w": "le vélo",
+   "t": "velosiped",
+   "e": "🚲",
+   "l": "A1",
+   "p": "le velo"
+  },
+  {
+   "w": "le billet",
+   "t": "chipta",
+   "e": "🎫",
+   "l": "A1",
+   "p": "le biye"
+  },
+  {
+   "w": "la valise",
+   "t": "chamadon",
+   "e": "🧳",
+   "l": "A1",
+   "p": "la valiz"
+  },
+  {
+   "w": "l'hôtel",
+   "t": "mehmonxona",
+   "e": "🏨",
+   "l": "A1",
+   "p": "lotel"
+  },
+  {
+   "w": "l'arbre",
+   "t": "daraxt",
+   "e": "🌳",
+   "l": "A1",
+   "p": "larbr"
+  },
+  {
+   "w": "la fleur",
+   "t": "gul",
+   "e": "🌸",
+   "l": "A1",
+   "p": "la fler"
+  },
+  {
+   "w": "la montagne",
+   "t": "tog'",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "la montañ"
+  },
+  {
+   "w": "la mer",
+   "t": "dengiz",
+   "e": "🌊",
+   "l": "A1",
+   "p": "la mer"
+  },
+  {
+   "w": "le chien",
+   "t": "it",
+   "e": "🐕",
+   "l": "A1",
+   "p": "le shien"
+  },
+  {
+   "w": "le chat",
+   "t": "mushuk",
+   "e": "🐈",
+   "l": "A1",
+   "p": "le sha"
+  },
+  {
+   "w": "l'oiseau",
+   "t": "qush",
+   "e": "🐦",
+   "l": "A1",
+   "p": "luazo"
+  },
+  {
+   "w": "le soleil",
+   "t": "quyosh",
+   "e": "☀️",
+   "l": "A1",
+   "p": "le soley"
+  },
+  {
+   "w": "la pluie",
+   "t": "yomg'ir",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "la plüi"
+  },
+  {
+   "w": "la neige",
+   "t": "qor",
+   "e": "❄️",
+   "l": "A1",
+   "p": "la nezh"
+  },
+  {
+   "w": "le travail",
+   "t": "ish",
+   "e": "",
+   "l": "A1",
+   "p": "leh tra-vai"
+  },
+  {
+   "w": "le bureau",
+   "t": "ofis",
+   "e": "",
+   "l": "A1",
+   "p": "leh bu-ro"
+  },
+  {
+   "w": "le professeur",
+   "t": "o'qituvchi",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "leh pro-fe-seur"
+  },
+  {
+   "w": "l'étudiant",
+   "t": "talaba",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "lé-tu-diân"
+  },
+  {
+   "w": "le livre",
+   "t": "kitob",
+   "e": "📖",
+   "l": "A1",
+   "p": "leh livr"
+  },
+  {
+   "w": "le cahier",
+   "t": "daftar",
+   "e": "📓",
+   "l": "A1",
+   "p": "leh ka-ié"
+  },
+  {
+   "w": "le stylo",
+   "t": "ruchka",
+   "e": "🖊️",
+   "l": "A1",
+   "p": "leh sti-lo"
+  },
+  {
+   "w": "l'ordinateur",
+   "t": "kompyuter",
+   "e": "💻",
+   "l": "A1",
+   "p": "lor-di-na-teur"
+  },
+  {
+   "w": "le téléphone",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "leh té-lé-fon"
+  },
+  {
+   "w": "l'internet",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "lin-ter-net"
+  },
+  {
+   "w": "l'heure",
+   "t": "soat, vaqt",
+   "e": "🕐",
+   "l": "A1",
+   "p": "leur"
+  },
+  {
+   "w": "le jour",
+   "t": "kun",
+   "e": "☀️",
+   "l": "A1",
+   "p": "leh jour"
+  },
+  {
+   "w": "la semaine",
+   "t": "hafta",
+   "e": "",
+   "l": "A1",
+   "p": "la seh-mèn"
+  },
+  {
+   "w": "le mois",
+   "t": "oy",
+   "e": "",
+   "l": "A1",
+   "p": "leh mwa"
+  },
+  {
+   "w": "la banque",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A1",
+   "p": "la bânk"
+  },
+  {
+   "w": "le pays",
+   "t": "mamlakat",
+   "e": "🗺️",
+   "l": "A1",
+   "p": "leh pé-i"
+  },
+  {
+   "w": "la musique",
+   "t": "musiqa",
+   "e": "🎵",
+   "l": "A1",
+   "p": "la mu-zik"
+  },
+  {
+   "w": "le football",
+   "t": "futbol",
+   "e": "⚽",
+   "l": "A1",
+   "p": "leh fout-bol"
+  },
+  {
+   "w": "le film",
+   "t": "film",
+   "e": "🎬",
+   "l": "A1",
+   "p": "leh film"
+  },
+  {
+   "w": "travailler",
+   "t": "ishlamoq",
+   "e": "",
+   "l": "A1",
+   "p": "tra-va-ié"
+  },
+  {
+   "w": "étudier",
+   "t": "o'qimoq",
+   "e": "",
+   "l": "A1",
+   "p": "é-tu-dié"
+  },
+  {
+   "w": "parler",
+   "t": "gapirmoq",
+   "e": "🗣️",
+   "l": "A1",
+   "p": "par-lé"
+  },
+  {
+   "w": "acheter",
+   "t": "sotib olmoq",
+   "e": "🛒",
+   "l": "A1",
+   "p": "ash-té"
+  },
+  {
+   "w": "jouer",
+   "t": "o'ynamoq",
+   "e": "🎮",
+   "l": "A1",
+   "p": "jou-é"
+  },
+  {
+   "w": "écouter",
+   "t": "tinglamoq",
+   "e": "🎧",
+   "l": "A1",
+   "p": "é-kou-té"
+  },
+  {
+   "w": "regarder",
+   "t": "qaramoq",
+   "e": "👀",
+   "l": "A1",
+   "p": "reh-gar-dé"
+  },
+  {
+   "w": "lire",
+   "t": "o'qimoq",
+   "e": "",
+   "l": "A1",
+   "p": "lir"
+  },
+  {
+   "w": "écrire",
+   "t": "yozmoq",
+   "e": "✍️",
+   "l": "A1",
+   "p": "é-krir"
+  },
+  {
+   "w": "payer",
+   "t": "to'lamoq",
+   "e": "💳",
+   "l": "A1",
+   "p": "pé-ié"
+  },
+  {
+   "w": "cher",
+   "t": "qimmat",
+   "e": "",
+   "l": "A1",
+   "p": "chèr"
+  },
+  {
+   "w": "facile",
+   "t": "oson",
+   "e": "",
+   "l": "A1",
+   "p": "fa-sil"
+  },
+  {
+   "w": "difficile",
+   "t": "qiyin",
+   "e": "",
+   "l": "A1",
+   "p": "di-fi-sil"
+  },
+  {
+   "w": "nouveau",
+   "t": "yangi",
+   "e": "🆕",
+   "l": "A1",
+   "p": "nou-vo"
+  },
+  {
+   "w": "toujours",
+   "t": "doim",
+   "e": "",
+   "l": "A1",
+   "p": "tou-jour"
+  },
+  {
+   "w": "souvent",
+   "t": "tez-tez",
+   "e": "",
+   "l": "A1",
+   "p": "sou-vân"
+  },
+  {
+   "w": "le cousin",
+   "t": "amakivachcha",
+   "e": "",
+   "l": "A2",
+   "p": "le kuzen"
+  },
+  {
+   "w": "le neveu",
+   "t": "jiyan",
+   "e": "",
+   "l": "A2",
+   "p": "le nevö"
+  },
+  {
+   "w": "la nièce",
+   "t": "jiyan qiz",
+   "e": "",
+   "l": "A2",
+   "p": "la nyes"
+  },
+  {
+   "w": "le visage",
+   "t": "yuz",
+   "e": "",
+   "l": "A2",
+   "p": "le vizaj"
+  },
+  {
+   "w": "le cou",
+   "t": "bo'yin",
+   "e": "",
+   "l": "A2",
+   "p": "le ku"
+  },
+  {
+   "w": "le genou",
+   "t": "tizza",
+   "e": "",
+   "l": "A2",
+   "p": "le jenu"
+  },
+  {
+   "w": "le doigt",
+   "t": "barmoq",
+   "e": "☝️",
+   "l": "A2",
+   "p": "le dua"
+  },
+  {
+   "w": "la gorge",
+   "t": "tomoq",
+   "e": "",
+   "l": "A2",
+   "p": "la gorj"
+  },
+  {
+   "w": "le rhume",
+   "t": "shamollash",
+   "e": "🤧",
+   "l": "A2",
+   "p": "le rüm"
+  },
+  {
+   "w": "la fièvre",
+   "t": "isitma",
+   "e": "🤒",
+   "l": "A2",
+   "p": "la fyevr"
+  },
+  {
+   "w": "la toux",
+   "t": "yo'tal",
+   "e": "",
+   "l": "A2",
+   "p": "la tu"
+  },
+  {
+   "w": "le mal de tête",
+   "t": "bosh og'rig'i",
+   "e": "",
+   "l": "A2",
+   "p": "le mal de tet"
+  },
+  {
+   "w": "le médecin",
+   "t": "shifokor",
+   "e": "👨‍⚕️",
+   "l": "A2",
+   "p": "le medsen"
+  },
+  {
+   "w": "le médicament",
+   "t": "dori",
+   "e": "💊",
+   "l": "A2",
+   "p": "le medikamon"
+  },
+  {
+   "w": "être malade",
+   "t": "kasal bo'lmoq",
+   "e": "🤒",
+   "l": "A2",
+   "p": "etr malad"
+  },
+  {
+   "w": "guérir",
+   "t": "tuzalmoq",
+   "e": "",
+   "l": "A2",
+   "p": "gerir"
+  },
+  {
+   "w": "en colère",
+   "t": "jahli chiqqan",
+   "e": "😠",
+   "l": "A2",
+   "p": "on koler"
+  },
+  {
+   "w": "inquiet",
+   "t": "xavotirli",
+   "e": "😟",
+   "l": "A2",
+   "p": "enkyet"
+  },
+  {
+   "w": "avoir peur",
+   "t": "qo'rqmoq",
+   "e": "😨",
+   "l": "A2",
+   "p": "avuar pör"
+  },
+  {
+   "w": "surpris",
+   "t": "hayron",
+   "e": "😲",
+   "l": "A2",
+   "p": "sürpri"
+  },
+  {
+   "w": "timide",
+   "t": "uyatchan",
+   "e": "",
+   "l": "A2",
+   "p": "timid"
+  },
+  {
+   "w": "paresseux",
+   "t": "dangasa",
+   "e": "",
+   "l": "A2",
+   "p": "paresö"
+  },
+  {
+   "w": "courageux",
+   "t": "jasur",
+   "e": "",
+   "l": "A2",
+   "p": "kurajö"
+  },
+  {
+   "w": "drôle",
+   "t": "kulgili",
+   "e": "",
+   "l": "A2",
+   "p": "drol"
+  },
+  {
+   "w": "se disputer",
+   "t": "janjallashmoq",
+   "e": "",
+   "l": "A2",
+   "p": "se dispüte"
+  },
+  {
+   "w": "se marier",
+   "t": "turmush qurmoq",
+   "e": "💍",
+   "l": "A2",
+   "p": "se marye"
+  },
+  {
+   "w": "l'escalier",
+   "t": "zina",
+   "e": "🪜",
+   "l": "A2",
+   "p": "leskalye"
+  },
+  {
+   "w": "la viande",
+   "t": "go'sht",
+   "e": "🥩",
+   "l": "A2",
+   "p": "la viand"
+  },
+  {
+   "w": "la boisson",
+   "t": "ichimlik",
+   "e": "🥤",
+   "l": "A2",
+   "p": "la buason"
+  },
+  {
+   "w": "le petit-déjeuner",
+   "t": "nonushta",
+   "e": "🥐",
+   "l": "A2",
+   "p": "le peti dejene"
+  },
+  {
+   "w": "la pomme de terre",
+   "t": "kartoshka",
+   "e": "🥔",
+   "l": "A2",
+   "p": "la pom de ter"
+  },
+  {
+   "w": "la chemise",
+   "t": "ko'ylak",
+   "e": "👔",
+   "l": "A2",
+   "p": "la shemiz"
+  },
+  {
+   "w": "le manteau",
+   "t": "palto",
+   "e": "🧥",
+   "l": "A2",
+   "p": "le manto"
+  },
+  {
+   "w": "le marché",
+   "t": "bozor",
+   "e": "🛒",
+   "l": "A2",
+   "p": "le marshe"
+  },
+  {
+   "w": "le pont",
+   "t": "ko'prik",
+   "e": "🌉",
+   "l": "A2",
+   "p": "le pon"
+  },
+  {
+   "w": "la mairie",
+   "t": "hokimiyat",
+   "e": "🏛️",
+   "l": "A2",
+   "p": "la meri"
+  },
+  {
+   "w": "le métro",
+   "t": "metro",
+   "e": "🚇",
+   "l": "A2",
+   "p": "le metro"
+  },
+  {
+   "w": "le voyage",
+   "t": "sayohat",
+   "e": "🧳",
+   "l": "A2",
+   "p": "le vuayaj"
+  },
+  {
+   "w": "la plage",
+   "t": "plyaj",
+   "e": "🏖️",
+   "l": "A2",
+   "p": "la plaj"
+  },
+  {
+   "w": "la forêt",
+   "t": "o'rmon",
+   "e": "🌲",
+   "l": "A2",
+   "p": "la fore"
+  },
+  {
+   "w": "la rivière",
+   "t": "daryo",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "la rivyer"
+  },
+  {
+   "w": "la vache",
+   "t": "sigir",
+   "e": "🐄",
+   "l": "A2",
+   "p": "la vash"
+  },
+  {
+   "w": "le vent",
+   "t": "shamol",
+   "e": "💨",
+   "l": "A2",
+   "p": "le van"
+  },
+  {
+   "w": "le nuage",
+   "t": "bulut",
+   "e": "☁️",
+   "l": "A2",
+   "p": "le nüaj"
+  },
+  {
+   "w": "le collègue",
+   "t": "hamkasb",
+   "e": "🧑‍💼",
+   "l": "A2",
+   "p": "le kolèg"
+  },
+  {
+   "w": "le patron",
+   "t": "boshliq",
+   "e": "",
+   "l": "A2",
+   "p": "le patron"
+  },
+  {
+   "w": "le salaire",
+   "t": "maosh",
+   "e": "💶",
+   "l": "A2",
+   "p": "le salèr"
+  },
+  {
+   "w": "l'entreprise",
+   "t": "korxona",
+   "e": "🏭",
+   "l": "A2",
+   "p": "lantrepriz"
+  },
+  {
+   "w": "l'examen",
+   "t": "imtihon",
+   "e": "📝",
+   "l": "A2",
+   "p": "legzamen"
+  },
+  {
+   "w": "la leçon",
+   "t": "dars",
+   "e": "📖",
+   "l": "A2",
+   "p": "la leson"
+  },
+  {
+   "w": "apprendre",
+   "t": "o'rganmoq",
+   "e": "🎓",
+   "l": "A2",
+   "p": "aprandr"
+  },
+  {
+   "w": "le téléphone portable",
+   "t": "mobil telefon",
+   "e": "📱",
+   "l": "A2",
+   "p": "le téléfon portabl"
+  },
+  {
+   "w": "le courriel",
+   "t": "elektron pochta",
+   "e": "📧",
+   "l": "A2",
+   "p": "le kurryel"
+  },
+  {
+   "w": "le mot de passe",
+   "t": "parol",
+   "e": "🔑",
+   "l": "A2",
+   "p": "le mo de pas"
+  },
+  {
+   "w": "le rendez-vous",
+   "t": "uchrashuv",
+   "e": "📅",
+   "l": "A2",
+   "p": "le randevu"
+  },
+  {
+   "w": "bientôt",
+   "t": "tez orada",
+   "e": "",
+   "l": "A2",
+   "p": "biento"
+  },
+  {
+   "w": "en retard",
+   "t": "kech qolgan",
+   "e": "⏰",
+   "l": "A2",
+   "p": "an retar"
+  },
+  {
+   "w": "la carte bancaire",
+   "t": "bank kartasi",
+   "e": "💳",
+   "l": "A2",
+   "p": "la kart bankèr"
+  },
+  {
+   "w": "dépenser",
+   "t": "sarflamoq",
+   "e": "💸",
+   "l": "A2",
+   "p": "depansé"
+  },
+  {
+   "w": "économiser",
+   "t": "tejamoq",
+   "e": "🐖",
+   "l": "A2",
+   "p": "ékonomizé"
+  },
+  {
+   "w": "gratuit",
+   "t": "bepul",
+   "e": "🆓",
+   "l": "A2",
+   "p": "gratüi"
+  },
+  {
+   "w": "la société",
+   "t": "jamiyat",
+   "e": "",
+   "l": "A2",
+   "p": "la sosiété"
+  },
+  {
+   "w": "le passe-temps",
+   "t": "hobbi",
+   "e": "🎨",
+   "l": "A2",
+   "p": "le pas tan"
+  },
+  {
+   "w": "le jeu vidéo",
+   "t": "video o'yin",
+   "e": "🎮",
+   "l": "A2",
+   "p": "le jö videо"
+  },
+  {
+   "w": "se promener",
+   "t": "sayr qilmoq",
+   "e": "🚶",
+   "l": "A2",
+   "p": "se promené"
+  },
+  {
+   "w": "choisir",
+   "t": "tanlamoq",
+   "e": "",
+   "l": "A2",
+   "p": "chuazir"
+  },
+  {
+   "w": "oublier",
+   "t": "unutmoq",
+   "e": "",
+   "l": "A2",
+   "p": "ubliyé"
+  },
+  {
+   "w": "essayer",
+   "t": "urinib ko'rmoq",
+   "e": "",
+   "l": "A2",
+   "p": "esséyé"
+  },
+  {
+   "w": "important",
+   "t": "muhim",
+   "e": "❗",
+   "l": "A2",
+   "p": "emportan"
+  },
+  {
+   "w": "déjà",
+   "t": "allaqachon",
+   "e": "",
+   "l": "A2",
+   "p": "dejа"
+  },
+  {
+   "w": "ensemble",
+   "t": "birga",
+   "e": "🤝",
+   "l": "A2",
+   "p": "ansanbl"
+  },
+  {
+   "w": "la confiance",
+   "t": "ishonch",
+   "e": "",
+   "l": "B1",
+   "p": "la konfiyans"
+  },
+  {
+   "w": "la jalousie",
+   "t": "rashk",
+   "e": "",
+   "l": "B1",
+   "p": "la jalouzi"
+  },
+  {
+   "w": "la dispute",
+   "t": "janjal",
+   "e": "",
+   "l": "B1",
+   "p": "la dispyut"
+  },
+  {
+   "w": "le sentiment",
+   "t": "tuyg'u",
+   "e": "",
+   "l": "B1",
+   "p": "le santiman"
+  },
+  {
+   "w": "la tristesse",
+   "t": "qayg'u",
+   "e": "",
+   "l": "B1",
+   "p": "la tristes"
+  },
+  {
+   "w": "la colère",
+   "t": "g'azab",
+   "e": "",
+   "l": "B1",
+   "p": "la koler"
+  },
+  {
+   "w": "l'inquiétude",
+   "t": "xavotir",
+   "e": "",
+   "l": "B1",
+   "p": "lenkyetud"
+  },
+  {
+   "w": "la fierté",
+   "t": "g'urur",
+   "e": "",
+   "l": "B1",
+   "p": "la fyerte"
+  },
+  {
+   "w": "la honte",
+   "t": "uyat",
+   "e": "",
+   "l": "B1",
+   "p": "la ont"
+  },
+  {
+   "w": "la patience",
+   "t": "sabr",
+   "e": "",
+   "l": "B1",
+   "p": "la pasyans"
+  },
+  {
+   "w": "le courage",
+   "t": "jasorat",
+   "e": "",
+   "l": "B1",
+   "p": "le kuraj"
+  },
+  {
+   "w": "la timidité",
+   "t": "uyatchanlik",
+   "e": "",
+   "l": "B1",
+   "p": "la timidite"
+  },
+  {
+   "w": "la générosité",
+   "t": "saxiylik",
+   "e": "",
+   "l": "B1",
+   "p": "la jenerozite"
+  },
+  {
+   "w": "l'égoïsme",
+   "t": "xudbinlik",
+   "e": "",
+   "l": "B1",
+   "p": "legoism"
+  },
+  {
+   "w": "l'honnêteté",
+   "t": "halollik",
+   "e": "",
+   "l": "B1",
+   "p": "lonette"
+  },
+  {
+   "w": "le caractère",
+   "t": "xarakter",
+   "e": "",
+   "l": "B1",
+   "p": "le karakter"
+  },
+  {
+   "w": "la parenté",
+   "t": "qarindoshlik",
+   "e": "",
+   "l": "B1",
+   "p": "la parante"
+  },
+  {
+   "w": "les jumeaux",
+   "t": "egizaklar",
+   "e": "",
+   "l": "B1",
+   "p": "le jumo"
+  },
+  {
+   "w": "le beau-père",
+   "t": "o'gay ota",
+   "e": "",
+   "l": "B1",
+   "p": "le bo per"
+  },
+  {
+   "w": "la belle-mère",
+   "t": "o'gay ona",
+   "e": "",
+   "l": "B1",
+   "p": "la bel mer"
+  },
+  {
+   "w": "le copain",
+   "t": "do'st",
+   "e": "",
+   "l": "B1",
+   "p": "le kopen"
+  },
+  {
+   "w": "l'amitié",
+   "t": "do'stlik",
+   "e": "",
+   "l": "B1",
+   "p": "lamitye"
+  },
+  {
+   "w": "le mariage",
+   "t": "nikoh",
+   "e": "",
+   "l": "B1",
+   "p": "le mariaj"
+  },
+  {
+   "w": "le divorce",
+   "t": "ajrashish",
+   "e": "",
+   "l": "B1",
+   "p": "le divors"
+  },
+  {
+   "w": "la rupture",
+   "t": "munosabatni uzish",
+   "e": "",
+   "l": "B1",
+   "p": "la ruptur"
+  },
+  {
+   "w": "le poumon",
+   "t": "o'pka",
+   "e": "",
+   "l": "B1",
+   "p": "le pumon"
+  },
+  {
+   "w": "le cerveau",
+   "t": "miya",
+   "e": "",
+   "l": "B1",
+   "p": "le servo"
+  },
+  {
+   "w": "la blessure",
+   "t": "jarohat",
+   "e": "",
+   "l": "B1",
+   "p": "la blesyur"
+  },
+  {
+   "w": "l'ordonnance",
+   "t": "retsept",
+   "e": "",
+   "l": "B1",
+   "p": "lordonans"
+  },
+  {
+   "w": "la guérison",
+   "t": "tuzalish",
+   "e": "",
+   "l": "B1",
+   "p": "la gerizon"
+  },
+  {
+   "w": "le stress",
+   "t": "stress",
+   "e": "",
+   "l": "B1",
+   "p": "le stres"
+  },
+  {
+   "w": "la fatigue",
+   "t": "charchoq",
+   "e": "",
+   "l": "B1",
+   "p": "la fatig"
+  },
+  {
+   "w": "l'allergie",
+   "t": "allergiya",
+   "e": "",
+   "l": "B1",
+   "p": "lalerji"
+  },
+  {
+   "w": "la grossesse",
+   "t": "homiladorlik",
+   "e": "",
+   "l": "B1",
+   "p": "la grosses"
+  },
+  {
+   "w": "le logement",
+   "t": "turar joy",
+   "e": "",
+   "l": "B1",
+   "p": "lo-jmahn"
+  },
+  {
+   "w": "le loyer",
+   "t": "ijara haqi",
+   "e": "",
+   "l": "B1",
+   "p": "lo-ya-yé"
+  },
+  {
+   "w": "le déménagement",
+   "t": "ko'chib o'tish",
+   "e": "",
+   "l": "B1",
+   "p": "dé-mé-na-j-man"
+  },
+  {
+   "w": "le chauffage",
+   "t": "isitish tizimi",
+   "e": "",
+   "l": "B1",
+   "p": "sho-fazh"
+  },
+  {
+   "w": "la cuisson",
+   "t": "pishirish",
+   "e": "",
+   "l": "B1",
+   "p": "kwi-son"
+  },
+  {
+   "w": "la recette",
+   "t": "retsept",
+   "e": "",
+   "l": "B1",
+   "p": "re-set"
+  },
+  {
+   "w": "un ingrédient",
+   "t": "ingredient",
+   "e": "",
+   "l": "B1",
+   "p": "en-gré-dyan"
+  },
+  {
+   "w": "le goût",
+   "t": "ta'm",
+   "e": "",
+   "l": "B1",
+   "p": "gou"
+  },
+  {
+   "w": "le régime",
+   "t": "parhez",
+   "e": "",
+   "l": "B1",
+   "p": "ré-jim"
+  },
+  {
+   "w": "la vaisselle",
+   "t": "idish-tovoq",
+   "e": "",
+   "l": "B1",
+   "p": "ve-sel"
+  },
+  {
+   "w": "le vêtement",
+   "t": "kiyim",
+   "e": "",
+   "l": "B1",
+   "p": "vet-man"
+  },
+  {
+   "w": "la taille",
+   "t": "o'lcham",
+   "e": "",
+   "l": "B1",
+   "p": "tay"
+  },
+  {
+   "w": "la ceinture",
+   "t": "kamar",
+   "e": "",
+   "l": "B1",
+   "p": "sen-tür"
+  },
+  {
+   "w": "les soldes",
+   "t": "chegirmalar",
+   "e": "",
+   "l": "B1",
+   "p": "sold"
+  },
+  {
+   "w": "le rabais",
+   "t": "chegirma",
+   "e": "",
+   "l": "B1",
+   "p": "ra-bé"
+  },
+  {
+   "w": "le ticket de caisse",
+   "t": "kassa cheki",
+   "e": "",
+   "l": "B1",
+   "p": "ti-ké dë kes"
+  },
+  {
+   "w": "rembourser",
+   "t": "pulini qaytarmoq",
+   "e": "",
+   "l": "B1",
+   "p": "ran-bour-sé"
+  },
+  {
+   "w": "le quartier",
+   "t": "mahalla",
+   "e": "",
+   "l": "B1",
+   "p": "kar-tyé"
+  },
+  {
+   "w": "la banlieue",
+   "t": "shahar atrofi",
+   "e": "",
+   "l": "B1",
+   "p": "ban-lyeu"
+  },
+  {
+   "w": "le carrefour",
+   "t": "chorraha",
+   "e": "",
+   "l": "B1",
+   "p": "kar-four"
+  },
+  {
+   "w": "le trottoir",
+   "t": "yo'lak",
+   "e": "",
+   "l": "B1",
+   "p": "tro-twar"
+  },
+  {
+   "w": "la circulation",
+   "t": "yo'l harakati",
+   "e": "",
+   "l": "B1",
+   "p": "sir-kü-la-syon"
+  },
+  {
+   "w": "un embouteillage",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "B1",
+   "p": "an-nan-bou-te-yazh"
+  },
+  {
+   "w": "le trajet",
+   "t": "yo'l",
+   "e": "",
+   "l": "B1",
+   "p": "tra-zhé"
+  },
+  {
+   "w": "le retard",
+   "t": "kechikish",
+   "e": "",
+   "l": "B1",
+   "p": "re-tar"
+  },
+  {
+   "w": "la correspondance",
+   "t": "transfer",
+   "e": "",
+   "l": "B1",
+   "p": "ko-res-pon-dans"
+  },
+  {
+   "w": "la réservation",
+   "t": "bron qilish",
+   "e": "",
+   "l": "B1",
+   "p": "ré-zer-va-syon"
+  },
+  {
+   "w": "le séjour",
+   "t": "qolish",
+   "e": "",
+   "l": "B1",
+   "p": "sé-zhour"
+  },
+  {
+   "w": "la frontière",
+   "t": "chegara",
+   "e": "",
+   "l": "B1",
+   "p": "fron-tyer"
+  },
+  {
+   "w": "le paysage",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "pé-i-zazh"
+  },
+  {
+   "w": "un oiseau",
+   "t": "qush",
+   "e": "",
+   "l": "B1",
+   "p": "un nwa-zo"
+  },
+  {
+   "w": "un orage",
+   "t": "momaqaldiroq",
+   "e": "",
+   "l": "B1",
+   "p": "un no-razh"
+  },
+  {
+   "w": "l'entretien",
+   "t": "suhbat",
+   "e": "",
+   "l": "B1",
+   "p": "lantretyen"
+  },
+  {
+   "w": "le chômage",
+   "t": "ishsizlik",
+   "e": "",
+   "l": "B1",
+   "p": "le shomazh"
+  },
+  {
+   "w": "la réunion",
+   "t": "yig'ilish",
+   "e": "",
+   "l": "B1",
+   "p": "la reunyon"
+  },
+  {
+   "w": "le diplôme",
+   "t": "diplom",
+   "e": "",
+   "l": "B1",
+   "p": "le diplom"
+  },
+  {
+   "w": "la bourse",
+   "t": "stipendiya",
+   "e": "",
+   "l": "B1",
+   "p": "la burs"
+  },
+  {
+   "w": "le logiciel",
+   "t": "dasturiy ta'minot",
+   "e": "",
+   "l": "B1",
+   "p": "le lozhisyel"
+  },
+  {
+   "w": "télécharger",
+   "t": "yuklab olmoq",
+   "e": "",
+   "l": "B1",
+   "p": "telesharzhe"
+  },
+  {
+   "w": "le réseau",
+   "t": "tarmoq",
+   "e": "",
+   "l": "B1",
+   "p": "le rezo"
+  },
+  {
+   "w": "le délai",
+   "t": "muddat",
+   "e": "",
+   "l": "B1",
+   "p": "le dele"
+  },
+  {
+   "w": "l'emploi du temps",
+   "t": "jadval",
+   "e": "",
+   "l": "B1",
+   "p": "lanplua dyu tan"
+  },
+  {
+   "w": "gaspiller",
+   "t": "isrof qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "gaspiye"
+  },
+  {
+   "w": "la dépense",
+   "t": "xarajat",
+   "e": "",
+   "l": "B1",
+   "p": "la depans"
+  },
+  {
+   "w": "le prêt",
+   "t": "qarz, kredit",
+   "e": "",
+   "l": "B1",
+   "p": "le pre"
+  },
+  {
+   "w": "la dette",
+   "t": "qarz",
+   "e": "",
+   "l": "B1",
+   "p": "la det"
+  },
+  {
+   "w": "le bénévolat",
+   "t": "ko'ngillilik",
+   "e": "",
+   "l": "B1",
+   "p": "le benevola"
+  },
+  {
+   "w": "l'égalité",
+   "t": "tenglik",
+   "e": "",
+   "l": "B1",
+   "p": "legalite"
+  },
+  {
+   "w": "la randonnée",
+   "t": "piyoda sayohat",
+   "e": "",
+   "l": "B1",
+   "p": "la randone"
+  },
+  {
+   "w": "la collection",
+   "t": "kolleksiya",
+   "e": "",
+   "l": "B1",
+   "p": "la koleksyon"
+  },
+  {
+   "w": "améliorer",
+   "t": "yaxshilamoq",
+   "e": "",
+   "l": "B1",
+   "p": "ameliore"
+  },
+  {
+   "w": "se rendre compte",
+   "t": "anglab yetmoq",
+   "e": "",
+   "l": "B1",
+   "p": "se randr kont"
+  },
+  {
+   "w": "s'inquiéter",
+   "t": "xavotirlanmoq",
+   "e": "",
+   "l": "B1",
+   "p": "sankyete"
+  },
+  {
+   "w": "réussir",
+   "t": "muvaffaq bo'lmoq",
+   "e": "",
+   "l": "B1",
+   "p": "reusir"
+  },
+  {
+   "w": "empêcher",
+   "t": "to'sqinlik qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "anpeshe"
+  },
+  {
+   "w": "profiter de",
+   "t": "foydalanmoq",
+   "e": "",
+   "l": "B1",
+   "p": "profite de"
+  },
+  {
+   "w": "efficace",
+   "t": "samarali",
+   "e": "",
+   "l": "B1",
+   "p": "efikas"
+  },
+  {
+   "w": "fiable",
+   "t": "ishonchli",
+   "e": "",
+   "l": "B1",
+   "p": "fyabl"
+  },
+  {
+   "w": "nécessaire",
+   "t": "zarur",
+   "e": "",
+   "l": "B1",
+   "p": "nesesser"
+  },
+  {
+   "w": "davantage",
+   "t": "ko'proq",
+   "e": "",
+   "l": "B1",
+   "p": "davantazh"
+  },
+  {
+   "w": "désormais",
+   "t": "endi, bundan buyon",
+   "e": "",
+   "l": "B1",
+   "p": "dezormè"
+  },
+  {
+   "w": "pourtant",
+   "t": "biroq",
+   "e": "",
+   "l": "B1",
+   "p": "purtan"
+  },
+  {
+   "w": "l'ancêtre",
+   "t": "ajdod",
+   "e": "",
+   "l": "B2",
+   "p": "lan-sètr"
+  },
+  {
+   "w": "la fratrie",
+   "t": "aka-uka va opa-singillar",
+   "e": "",
+   "l": "B2",
+   "p": "la fra-tri"
+  },
+  {
+   "w": "le jumeau",
+   "t": "egizak",
+   "e": "",
+   "l": "B2",
+   "p": "lё жю-мо"
+  },
+  {
+   "w": "la belle-sœur",
+   "t": "kelin",
+   "e": "",
+   "l": "B2",
+   "p": "ла бэль-сёр"
+  },
+  {
+   "w": "le foie",
+   "t": "jigar",
+   "e": "",
+   "l": "B2",
+   "p": "lё фуа"
+  },
+  {
+   "w": "le rein",
+   "t": "buyrak",
+   "e": "",
+   "l": "B2",
+   "p": "lё рэн"
+  },
+  {
+   "w": "la cheville",
+   "t": "to'piq",
+   "e": "",
+   "l": "B2",
+   "p": "ла шё-вий"
+  },
+  {
+   "w": "le poignet",
+   "t": "bilak",
+   "e": "",
+   "l": "B2",
+   "p": "lё пуа-нье"
+  },
+  {
+   "w": "les courbatures",
+   "t": "mushak og'rig'i",
+   "e": "",
+   "l": "B2",
+   "p": "лэ кур-ба-тюр"
+  },
+  {
+   "w": "l'épuisement",
+   "t": "holdan toyish",
+   "e": "",
+   "l": "B2",
+   "p": "лэ-пюиз-ман"
+  },
+  {
+   "w": "soulagé",
+   "t": "yengil tortgan",
+   "e": "",
+   "l": "B2",
+   "p": "су-ла-жэ"
+  },
+  {
+   "w": "la déception",
+   "t": "umidsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "ла дэ-сепс-ьон"
+  },
+  {
+   "w": "le chagrin",
+   "t": "qayg'u",
+   "e": "",
+   "l": "B2",
+   "p": "lё ша-грэн"
+  },
+  {
+   "w": "l'angoisse",
+   "t": "bezovtalik",
+   "e": "",
+   "l": "B2",
+   "p": "лан-гуас"
+  },
+  {
+   "w": "fier",
+   "t": "g'ururli",
+   "e": "",
+   "l": "B2",
+   "p": "фьер"
+  },
+  {
+   "w": "têtu",
+   "t": "qaysar",
+   "e": "",
+   "l": "B2",
+   "p": "тэ-тю"
+  },
+  {
+   "w": "généreux",
+   "t": "saxiy",
+   "e": "",
+   "l": "B2",
+   "p": "жэ-нэ-рё"
+  },
+  {
+   "w": "honnête",
+   "t": "halol",
+   "e": "",
+   "l": "B2",
+   "p": "о-нэт"
+  },
+  {
+   "w": "sensible",
+   "t": "nozik qalbli",
+   "e": "",
+   "l": "B2",
+   "p": "сан-сибль"
+  },
+  {
+   "w": "la réconciliation",
+   "t": "yarashish",
+   "e": "",
+   "l": "B2",
+   "p": "ла рэ-кон-си-льясьон"
+  },
+  {
+   "w": "le soutien",
+   "t": "qo'llab-quvvatlash",
+   "e": "",
+   "l": "B2",
+   "p": "lё су-тьен"
+  },
+  {
+   "w": "le malentendu",
+   "t": "tushunmovchilik",
+   "e": "",
+   "l": "B2",
+   "p": "lё ма-лан-тан-дю"
+  },
+  {
+   "w": "le fiancé",
+   "t": "unashtirilgan yigit",
+   "e": "",
+   "l": "B2",
+   "p": "lё фьян-сэ"
+  },
+  {
+   "w": "le veuf",
+   "t": "beva erkak",
+   "e": "",
+   "l": "B2",
+   "p": "lё вёф"
+  },
+  {
+   "w": "l'adolescent",
+   "t": "o'smir",
+   "e": "",
+   "l": "B2",
+   "p": "ла-до-лэ-сан"
+  },
+  {
+   "w": "le locataire",
+   "t": "ijarachi",
+   "e": "",
+   "l": "B2",
+   "p": "le lokater"
+  },
+  {
+   "w": "le grenier",
+   "t": "cherdak",
+   "e": "",
+   "l": "B2",
+   "p": "le grenye"
+  },
+  {
+   "w": "la moquette",
+   "t": "gilam qoplama",
+   "e": "",
+   "l": "B2",
+   "p": "la moket"
+  },
+  {
+   "w": "l'électroménager",
+   "t": "maishiy texnika",
+   "e": "",
+   "l": "B2",
+   "p": "lelektromenaje"
+  },
+  {
+   "w": "la casserole",
+   "t": "kastryulka",
+   "e": "",
+   "l": "B2",
+   "p": "la kasrol"
+  },
+  {
+   "w": "le gaspillage",
+   "t": "isrofgarchilik",
+   "e": "",
+   "l": "B2",
+   "p": "le gaspiyaj"
+  },
+  {
+   "w": "le fromage affiné",
+   "t": "pishgan pishloq",
+   "e": "",
+   "l": "B2",
+   "p": "le fromaj afine"
+  },
+  {
+   "w": "la pâtisserie",
+   "t": "qandolatxona",
+   "e": "",
+   "l": "B2",
+   "p": "la patisri"
+  },
+  {
+   "w": "le pourboire",
+   "t": "choychaqa",
+   "e": "",
+   "l": "B2",
+   "p": "le purbuar"
+  },
+  {
+   "w": "l'addition",
+   "t": "hisob-kitob",
+   "e": "",
+   "l": "B2",
+   "p": "ladisyon"
+  },
+  {
+   "w": "le repas copieux",
+   "t": "to'yimli ovqat",
+   "e": "",
+   "l": "B2",
+   "p": "le repa kopyo"
+  },
+  {
+   "w": "la vinaigrette",
+   "t": "sirkali sous",
+   "e": "",
+   "l": "B2",
+   "p": "la vinegret"
+  },
+  {
+   "w": "l'écharpe",
+   "t": "sharf",
+   "e": "",
+   "l": "B2",
+   "p": "lesharp"
+  },
+  {
+   "w": "la couture",
+   "t": "tikuvchilik",
+   "e": "",
+   "l": "B2",
+   "p": "la kutyur"
+  },
+  {
+   "w": "la soldes",
+   "t": "chegirmalar",
+   "e": "",
+   "l": "B2",
+   "p": "la sold"
+  },
+  {
+   "w": "le remboursement",
+   "t": "pulni qaytarish",
+   "e": "",
+   "l": "B2",
+   "p": "le ranbursman"
+  },
+  {
+   "w": "le rayon",
+   "t": "bo'lim (do'konda)",
+   "e": "",
+   "l": "B2",
+   "p": "le reyon"
+  },
+  {
+   "w": "la vitrine",
+   "t": "vitrina",
+   "e": "",
+   "l": "B2",
+   "p": "la vitrin"
+  },
+  {
+   "w": "l'embouteillage",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "B2",
+   "p": "lanbuteyaj"
+  },
+  {
+   "w": "le péage",
+   "t": "pullik yo'l",
+   "e": "",
+   "l": "B2",
+   "p": "le peaj"
+  },
+  {
+   "w": "l'auberge de jeunesse",
+   "t": "yoshlar yotoqxonasi",
+   "e": "",
+   "l": "B2",
+   "p": "loberj de jenes"
+  },
+  {
+   "w": "le dépaysement",
+   "t": "yangi muhitga tushish hissi",
+   "e": "",
+   "l": "B2",
+   "p": "le depeizman"
+  },
+  {
+   "w": "la falaise",
+   "t": "qoyali jar",
+   "e": "",
+   "l": "B2",
+   "p": "la faleiz"
+  },
+  {
+   "w": "le ruisseau",
+   "t": "soy",
+   "e": "",
+   "l": "B2",
+   "p": "le ruiso"
+  },
+  {
+   "w": "le hérisson",
+   "t": "tipratikan",
+   "e": "",
+   "l": "B2",
+   "p": "le erison"
+  },
+  {
+   "w": "le troupeau",
+   "t": "suruv",
+   "e": "",
+   "l": "B2",
+   "p": "le trupo"
+  },
+  {
+   "w": "la canicule",
+   "t": "qattiq issiq",
+   "e": "",
+   "l": "B2",
+   "p": "la kanikyul"
+  },
+  {
+   "w": "le brouillard",
+   "t": "tuman",
+   "e": "",
+   "l": "B2",
+   "p": "le bruyar"
+  },
+  {
+   "w": "l'orage",
+   "t": "momaqaldiroq",
+   "e": "",
+   "l": "B2",
+   "p": "lorazh"
+  },
+  {
+   "w": "la verglas",
+   "t": "qora muz",
+   "e": "",
+   "l": "B2",
+   "p": "la verglya"
+  },
+  {
+   "w": "le licenciement",
+   "t": "ishdan bo'shatish",
+   "e": "",
+   "l": "B2",
+   "p": "le li-san-si-man"
+  },
+  {
+   "w": "embaucher",
+   "t": "ishga olmoq",
+   "e": "",
+   "l": "B2",
+   "p": "an-bo-shé"
+  },
+  {
+   "w": "la bourse d'études",
+   "t": "stipendiya",
+   "e": "",
+   "l": "B2",
+   "p": "la burs dé-tüd"
+  },
+  {
+   "w": "la recherche",
+   "t": "tadqiqot",
+   "e": "",
+   "l": "B2",
+   "p": "la re-shersh"
+  },
+  {
+   "w": "la mise à jour",
+   "t": "yangilanish",
+   "e": "",
+   "l": "B2",
+   "p": "la miz a jur"
+  },
+  {
+   "w": "la durée",
+   "t": "davomiylik",
+   "e": "",
+   "l": "B2",
+   "p": "la dü-ré"
+  },
+  {
+   "w": "retarder",
+   "t": "kechiktirmoq",
+   "e": "",
+   "l": "B2",
+   "p": "re-tar-dé"
+  },
+  {
+   "w": "à l'avance",
+   "t": "oldindan",
+   "e": "",
+   "l": "B2",
+   "p": "a la-vans"
+  },
+  {
+   "w": "les économies",
+   "t": "jamg'arma",
+   "e": "",
+   "l": "B2",
+   "p": "lez é-ko-no-mi"
+  },
+  {
+   "w": "emprunter",
+   "t": "qarz olmoq",
+   "e": "",
+   "l": "B2",
+   "p": "an-prun-té"
+  },
+  {
+   "w": "les impôts",
+   "t": "soliqlar",
+   "e": "",
+   "l": "B2",
+   "p": "lez am-pô"
+  },
+  {
+   "w": "le budget",
+   "t": "byudjet",
+   "e": "",
+   "l": "B2",
+   "p": "le bü-jè"
+  },
+  {
+   "w": "l'inégalité",
+   "t": "tengsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "li-né-ga-li-té"
+  },
+  {
+   "w": "la jardinage",
+   "t": "bog'dorchilik",
+   "e": "",
+   "l": "B2",
+   "p": "la jar-di-naj"
+  },
+  {
+   "w": "hésitant",
+   "t": "ikkilanuvchi",
+   "e": "",
+   "l": "B2",
+   "p": "é-zi-tan"
+  },
+  {
+   "w": "négocier",
+   "t": "muzokara qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "né-go-sié"
+  },
+  {
+   "w": "la conséquence",
+   "t": "oqibat",
+   "e": "",
+   "l": "B2",
+   "p": "la kon-sé-kans"
+  },
+  {
+   "w": "atteindre",
+   "t": "erishmoq",
+   "e": "",
+   "l": "B2",
+   "p": "a-tendr"
+  },
+  {
+   "w": "néanmoins",
+   "t": "shunga qaramay",
+   "e": "",
+   "l": "B2",
+   "p": "né-an-mwan"
+  },
+  {
+   "w": "soutenir",
+   "t": "qo'llab-quvvatlamoq",
+   "e": "",
+   "l": "B2",
+   "p": "sut-nir"
+  },
+  {
+   "w": "s'épanouir",
+   "t": "gullab-yashnamoq",
+   "e": "",
+   "l": "B2",
+   "p": "sé-pa-nu-ir"
+  },
+  {
+   "w": "peu à peu",
+   "t": "asta-sekin",
+   "e": "",
+   "l": "B2",
+   "p": "pö a pö"
+  },
+  {
+   "w": "l'aïeul",
+   "t": "bobokalon",
+   "e": "",
+   "l": "C1",
+   "p": "layoel"
+  },
+  {
+   "w": "la belle-famille",
+   "t": "qaynona-qaynota oilasi",
+   "e": "",
+   "l": "C1",
+   "p": "la bel famiy"
+  },
+  {
+   "w": "le veuvage",
+   "t": "beva holati",
+   "e": "",
+   "l": "C1",
+   "p": "le vövaj"
+  },
+  {
+   "w": "l'épaule",
+   "t": "yelka",
+   "e": "",
+   "l": "C1",
+   "p": "lepol"
+  },
+  {
+   "w": "la mâchoire",
+   "t": "jag'",
+   "e": "",
+   "l": "C1",
+   "p": "la mashvar"
+  },
+  {
+   "w": "le sourcil",
+   "t": "qosh",
+   "e": "",
+   "l": "C1",
+   "p": "le sursi"
+  },
+  {
+   "w": "la colonne vertébrale",
+   "t": "umurtqa pog'onasi",
+   "e": "",
+   "l": "C1",
+   "p": "la kolon vertebral"
+  },
+  {
+   "w": "la rechute",
+   "t": "kasallikning qaytalanishi",
+   "e": "",
+   "l": "C1",
+   "p": "la reshut"
+  },
+  {
+   "w": "s'évanouir",
+   "t": "hushdan ketmoq",
+   "e": "",
+   "l": "C1",
+   "p": "sevanuir"
+  },
+  {
+   "w": "la fatigue chronique",
+   "t": "surunkali charchoq",
+   "e": "",
+   "l": "C1",
+   "p": "la fatig kronik"
+  },
+  {
+   "w": "la convalescence",
+   "t": "sog'ayish davri",
+   "e": "",
+   "l": "C1",
+   "p": "la konvalesans"
+  },
+  {
+   "w": "l'allégresse",
+   "t": "shodlik",
+   "e": "",
+   "l": "C1",
+   "p": "lalegres"
+  },
+  {
+   "w": "la rancœur",
+   "t": "alamzadalik",
+   "e": "",
+   "l": "C1",
+   "p": "la rankor"
+  },
+  {
+   "w": "la nostalgie",
+   "t": "sog'inch",
+   "e": "",
+   "l": "C1",
+   "p": "la nostalji"
+  },
+  {
+   "w": "l'indignation",
+   "t": "g'azab-nafrat",
+   "e": "",
+   "l": "C1",
+   "p": "lendinyasion"
+  },
+  {
+   "w": "bienveillant",
+   "t": "mehribon",
+   "e": "",
+   "l": "C1",
+   "p": "byenveyan"
+  },
+  {
+   "w": "rancunier",
+   "t": "kinachi",
+   "e": "",
+   "l": "C1",
+   "p": "rankunye"
+  },
+  {
+   "w": "pusillanime",
+   "t": "qo'rqoq",
+   "e": "",
+   "l": "C1",
+   "p": "puzilanim"
+  },
+  {
+   "w": "hautain",
+   "t": "takabbur",
+   "e": "",
+   "l": "C1",
+   "p": "otan"
+  },
+  {
+   "w": "affable",
+   "t": "xushmuomala",
+   "e": "",
+   "l": "C1",
+   "p": "afabl"
+  },
+  {
+   "w": "la bienséance",
+   "t": "odob-axloq",
+   "e": "",
+   "l": "C1",
+   "p": "byensean(s)"
+  },
+  {
+   "w": "la complicité",
+   "t": "hamfikrlik",
+   "e": "",
+   "l": "C1",
+   "p": "la komplisite"
+  },
+  {
+   "w": "se réconcilier",
+   "t": "yarashmoq",
+   "e": "",
+   "l": "C1",
+   "p": "se rekonsilye"
+  },
+  {
+   "w": "l'entourage",
+   "t": "yaqinlar davrasi",
+   "e": "",
+   "l": "C1",
+   "p": "lanturaj"
+  },
+  {
+   "w": "le confident",
+   "t": "sirdosh",
+   "e": "",
+   "l": "C1",
+   "p": "le konfidan"
+  },
+  {
+   "w": "la mésentente",
+   "t": "kelishmovchilik",
+   "e": "",
+   "l": "C1",
+   "p": "la mezantant"
+  },
+  {
+   "w": "se brouiller",
+   "t": "urishib qolmoq",
+   "e": "",
+   "l": "C1",
+   "p": "se bruye"
+  },
+  {
+   "w": "l'attachement",
+   "t": "bog'liqlik",
+   "e": "",
+   "l": "C1",
+   "p": "latashman"
+  },
+  {
+   "w": "la tutelle",
+   "t": "vasiylik",
+   "e": "",
+   "l": "C1",
+   "p": "la tutel"
+  },
+  {
+   "w": "le tempérament",
+   "t": "temperament",
+   "e": "",
+   "l": "C1",
+   "p": "le tamperaman"
+  },
+  {
+   "w": "le colocataire",
+   "t": "xonadosh",
+   "e": "",
+   "l": "C1",
+   "p": "le kolokater"
+  },
+  {
+   "w": "la buanderie",
+   "t": "kir yuvish xonasi",
+   "e": "",
+   "l": "C1",
+   "p": "la byanderi"
+  },
+  {
+   "w": "la gourmandise",
+   "t": "shirinlikka ishtiyoq",
+   "e": "",
+   "l": "C1",
+   "p": "la gurmandiz"
+  },
+  {
+   "w": "le ragoût",
+   "t": "ragu",
+   "e": "",
+   "l": "C1",
+   "p": "le ragu"
+  },
+  {
+   "w": "l'assaisonnement",
+   "t": "ziravor",
+   "e": "",
+   "l": "C1",
+   "p": "lasezonman"
+  },
+  {
+   "w": "le sommelier",
+   "t": "vino bo'yicha mutaxassis",
+   "e": "",
+   "l": "C1",
+   "p": "le somelye"
+  },
+  {
+   "w": "mijoter",
+   "t": "sekin pishirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "mizhote"
+  },
+  {
+   "w": "la boulangerie",
+   "t": "nonvoyxona",
+   "e": "",
+   "l": "C1",
+   "p": "la bulanzhri"
+  },
+  {
+   "w": "le foulard",
+   "t": "ro'molcha",
+   "e": "",
+   "l": "C1",
+   "p": "le fular"
+  },
+  {
+   "w": "la doublure",
+   "t": "astar",
+   "e": "",
+   "l": "C1",
+   "p": "la dublyur"
+  },
+  {
+   "w": "la boutonnière",
+   "t": "ilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "la butonyer"
+  },
+  {
+   "w": "ajusté",
+   "t": "tana mos",
+   "e": "",
+   "l": "C1",
+   "p": "azhyste"
+  },
+  {
+   "w": "la maroquinerie",
+   "t": "charm buyumlar",
+   "e": "",
+   "l": "C1",
+   "p": "la marokinri"
+  },
+  {
+   "w": "marchander",
+   "t": "savdolashmoq",
+   "e": "",
+   "l": "C1",
+   "p": "marshande"
+  },
+  {
+   "w": "la devanture",
+   "t": "vitrina",
+   "e": "",
+   "l": "C1",
+   "p": "la devantyur"
+  },
+  {
+   "w": "la contrefaçon",
+   "t": "qalbaki mahsulot",
+   "e": "",
+   "l": "C1",
+   "p": "la kontrefason"
+  },
+  {
+   "w": "la ruelle",
+   "t": "tor ko'cha",
+   "e": "",
+   "l": "C1",
+   "p": "la ryuel"
+  },
+  {
+   "w": "l'hôtel de ville",
+   "t": "shahar hokimiyati",
+   "e": "",
+   "l": "C1",
+   "p": "lotel de vil"
+  },
+  {
+   "w": "le covoiturage",
+   "t": "birga mashinada borish",
+   "e": "",
+   "l": "C1",
+   "p": "le kovuatyurazh"
+  },
+  {
+   "w": "l'escale",
+   "t": "oraliq to'xtash",
+   "e": "",
+   "l": "C1",
+   "p": "leskal"
+  },
+  {
+   "w": "le dépliant",
+   "t": "bukllet",
+   "e": "",
+   "l": "C1",
+   "p": "le deplian"
+  },
+  {
+   "w": "l'itinéraire",
+   "t": "yo'nalish",
+   "e": "",
+   "l": "C1",
+   "p": "litinerer"
+  },
+  {
+   "w": "la biche",
+   "t": "ona kiyik",
+   "e": "",
+   "l": "C1",
+   "p": "la bish"
+  },
+  {
+   "w": "le sanglier",
+   "t": "yovvoyi cho'chqa",
+   "e": "",
+   "l": "C1",
+   "p": "le sanglye"
+  },
+  {
+   "w": "la bruine",
+   "t": "mayda yomg'ir",
+   "e": "",
+   "l": "C1",
+   "p": "la bryuin"
+  },
+  {
+   "w": "l'épanouissement",
+   "t": "gullab-yashnash, o'zini namoyon qilish",
+   "e": "",
+   "l": "C1",
+   "p": "lepanuismã"
+  },
+  {
+   "w": "la reconversion",
+   "t": "qayta kasbga o'tish",
+   "e": "",
+   "l": "C1",
+   "p": "la rəkõvɛrsjõ"
+  },
+  {
+   "w": "la rémunération",
+   "t": "ish haqi, mukofot",
+   "e": "",
+   "l": "C1",
+   "p": "la remünerasjõ"
+  },
+  {
+   "w": "l'échéance",
+   "t": "muddat, to'lov muddati",
+   "e": "",
+   "l": "C1",
+   "p": "leshéãs"
+  },
+  {
+   "w": "le surmenage",
+   "t": "haddan ortiq charchash",
+   "e": "",
+   "l": "C1",
+   "p": "lə sürmənaʒ"
+  },
+  {
+   "w": "la mémoire de maîtrise",
+   "t": "magistrlik dissertatsiyasi",
+   "e": "",
+   "l": "C1",
+   "p": "la memwar də metriz"
+  },
+  {
+   "w": "l'algorithme",
+   "t": "algoritm",
+   "e": "",
+   "l": "C1",
+   "p": "lalgoritm"
+  },
+  {
+   "w": "le piratage",
+   "t": "xakerlik, buzib kirish",
+   "e": "",
+   "l": "C1",
+   "p": "lə piratаʒ"
+  },
+  {
+   "w": "la cybersécurité",
+   "t": "kiberxavfsizlik",
+   "e": "",
+   "l": "C1",
+   "p": "la sibɛrsekürite"
+  },
+  {
+   "w": "le téléchargement",
+   "t": "yuklab olish",
+   "e": "",
+   "l": "C1",
+   "p": "lə teleʃarʒəmã"
+  },
+  {
+   "w": "l'obsolescence",
+   "t": "eskirish",
+   "e": "",
+   "l": "C1",
+   "p": "lopsolesãs"
+  },
+  {
+   "w": "la ponctualité",
+   "t": "vaqtida kelish",
+   "e": "",
+   "l": "C1",
+   "p": "la põktüalite"
+  },
+  {
+   "w": "l'endettement",
+   "t": "qarzdorlik",
+   "e": "",
+   "l": "C1",
+   "p": "lãdɛtmã"
+  },
+  {
+   "w": "le placement",
+   "t": "sarmoya joylashtirish",
+   "e": "",
+   "l": "C1",
+   "p": "lə plasmã"
+  },
+  {
+   "w": "l'imposition",
+   "t": "soliq solish",
+   "e": "",
+   "l": "C1",
+   "p": "lɛ̃pozisjõ"
+  },
+  {
+   "w": "le pouvoir d'achat",
+   "t": "xarid qobiliyati",
+   "e": "",
+   "l": "C1",
+   "p": "lə puvwar daʃa"
+  },
+  {
+   "w": "la précarité",
+   "t": "nobarqarorlik",
+   "e": "",
+   "l": "C1",
+   "p": "la prekarite"
+  },
+  {
+   "w": "la cohésion sociale",
+   "t": "ijtimoiy hamjihatlik",
+   "e": "",
+   "l": "C1",
+   "p": "la koezjõ sosjal"
+  },
+  {
+   "w": "l'engagement",
+   "t": "mas'uliyat, faol ishtirok",
+   "e": "",
+   "l": "C1",
+   "p": "lãgaʒmã"
+  },
+  {
+   "w": "la fracture numérique",
+   "t": "raqamli tengsizlik",
+   "e": "",
+   "l": "C1",
+   "p": "la fraktür nümerik"
+  },
+  {
+   "w": "le jardinage",
+   "t": "bog'dorchilik",
+   "e": "",
+   "l": "C1",
+   "p": "lə ʒardinаʒ"
+  },
+  {
+   "w": "le bricolage",
+   "t": "qo'l ishlari, ta'mirlash",
+   "e": "",
+   "l": "C1",
+   "p": "lə brikolаʒ"
+  },
+  {
+   "w": "la poterie",
+   "t": "kulolchilik",
+   "e": "",
+   "l": "C1",
+   "p": "la potri"
+  },
+  {
+   "w": "s'efforcer de",
+   "t": "harakat qilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "sɛforse də"
+  },
+  {
+   "w": "saper",
+   "t": "ostin-ustun qilmoq, zaiflashtirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "sape"
+  },
+  {
+   "w": "entreprendre",
+   "t": "kirishmoq, boshlamoq",
+   "e": "",
+   "l": "C1",
+   "p": "ãtrəprãdr"
+  },
+  {
+   "w": "atténuer",
+   "t": "yumshatmoq",
+   "e": "",
+   "l": "C1",
+   "p": "atenüe"
+  },
+  {
+   "w": "pallier",
+   "t": "bartaraf etmoq, to'ldirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "palje"
+  },
+  {
+   "w": "consentir",
+   "t": "rozilik bermoq",
+   "e": "",
+   "l": "C1",
+   "p": "kõsãtir"
+  },
+  {
+   "w": "minutieux",
+   "t": "sinchkov, puxta",
+   "e": "",
+   "l": "C1",
+   "p": "minüsjø"
+  },
+  {
+   "w": "sans précédent",
+   "t": "misli ko'rilmagan",
+   "e": "",
+   "l": "C1",
+   "p": "sã presedã"
+  },
+  {
+   "w": "chronophage",
+   "t": "vaqt yeyuvchi",
+   "e": "",
+   "l": "C1",
+   "p": "kronofaʒ"
+  },
+  {
+   "w": "éphémère",
+   "t": "o'tkinchi, qisqa umrli",
+   "e": "",
+   "l": "C1",
+   "p": "efemɛr"
+  },
+  {
+   "w": "à contre-courant",
+   "t": "oqimga qarshi",
+   "e": "",
+   "l": "C1",
+   "p": "a kõtr kurã"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Je mange une pomme",
+   "t": "Men olma yeyman",
+   "l": "A1"
+  },
+  {
+   "s": "Ma mère cuisine le dîner",
+   "t": "Onam kechki ovqat tayyorlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Nous habitons dans une petite maison",
+   "t": "Biz kichkina uyda yashaymiz",
+   "l": "A1"
+  },
+  {
+   "s": "Il boit du lait",
+   "t": "U sut ichadi",
+   "l": "A1"
+  },
+  {
+   "s": "Le chat dort sur le canapé",
+   "t": "Mushuk divanda uxlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "J'achète du pain au marché",
+   "t": "Men bozorda non sotib olaman",
+   "l": "A1"
+  },
+  {
+   "s": "Il fait beau aujourd'hui",
+   "t": "Bugun havo yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "Elle prend le train",
+   "t": "U poyezdga chiqadi",
+   "l": "A1"
+  },
+  {
+   "s": "Mon frère joue au football",
+   "t": "Akam futbol o'ynaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Nous regardons la télévision le soir",
+   "t": "Biz kechqurun televizor ko'ramiz",
+   "l": "A1"
+  },
+  {
+   "s": "La pomme est rouge",
+   "t": "Olma qizil",
+   "l": "A1"
+  },
+  {
+   "s": "Je lis un livre",
+   "t": "Men kitob o'qiyman",
+   "l": "A1"
+  },
+  {
+   "s": "Il pleut beaucoup en automne",
+   "t": "Kuzda ko'p yomg'ir yog'adi",
+   "l": "A1"
+  },
+  {
+   "s": "Mon père lit le journal",
+   "t": "Dadam gazeta o'qiydi",
+   "l": "A1"
+  },
+  {
+   "s": "Nous allons à la plage",
+   "t": "Biz plyajga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "La cuisine est très propre",
+   "t": "Oshxona juda toza",
+   "l": "A1"
+  },
+  {
+   "s": "Tu aimes le fromage",
+   "t": "Sen pishloqni yaxshi ko'rasan",
+   "l": "A1"
+  },
+  {
+   "s": "Elle porte une robe bleue",
+   "t": "U ko'k ko'ylak kiygan",
+   "l": "A1"
+  },
+  {
+   "s": "Les enfants jouent dans le jardin",
+   "t": "Bolalar bog'da o'ynaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Je prends un café le matin",
+   "t": "Men ertalab qahva ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "Je travaille dans un bureau",
+   "t": "Men idorada ishlayman",
+   "l": "A1"
+  },
+  {
+   "s": "Mon père travaille à l'hôpital",
+   "t": "Mening otam kasalxonada ishlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Nous étudions le français à l'école",
+   "t": "Biz maktabda fransuz tilini o'rganamiz",
+   "l": "A1"
+  },
+  {
+   "s": "Elle aime son travail",
+   "t": "U o'z ishini yaxshi ko'radi",
+   "l": "A1"
+  },
+  {
+   "s": "J'ai mal à la tête",
+   "t": "Mening boshim og'riyapti",
+   "l": "A1"
+  },
+  {
+   "s": "Le médecin est très gentil",
+   "t": "Shifokor juda mehribon",
+   "l": "A1"
+  },
+  {
+   "s": "Mon frère est malade aujourd'hui",
+   "t": "Mening akam bugun kasal",
+   "l": "A1"
+  },
+  {
+   "s": "Je suis très content aujourd'hui",
+   "t": "Men bugun juda xursandman",
+   "l": "A1"
+  },
+  {
+   "s": "Elle est triste ce soir",
+   "t": "U bugun kechqurun xafa",
+   "l": "A1"
+  },
+  {
+   "s": "Nous avons faim et soif",
+   "t": "Biz ham och, ham chanqaganmiz",
+   "l": "A1"
+  },
+  {
+   "s": "Je pense que c'est bien",
+   "t": "Menimcha, bu yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "Ce film est très beau",
+   "t": "Bu film juda chiroyli",
+   "l": "A1"
+  },
+  {
+   "s": "Je n'aime pas le café",
+   "t": "Men qahvani yoqtirmayman",
+   "l": "A1"
+  },
+  {
+   "s": "Demain je vais au travail",
+   "t": "Ertaga men ishga boraman",
+   "l": "A1"
+  },
+  {
+   "s": "Ce soir nous allons au cinéma",
+   "t": "Bugun kechqurun biz kinoga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "Samedi je visite ma famille",
+   "t": "Shanba kuni men oilamnikiga boraman",
+   "l": "A1"
+  },
+  {
+   "s": "Elle prend le bus ce matin",
+   "t": "U bugun ertalab avtobusga chiqadi",
+   "l": "A1"
+  },
+  {
+   "s": "La ville est très grande",
+   "t": "Shahar juda katta",
+   "l": "A1"
+  },
+  {
+   "s": "Les gens sont gentils ici",
+   "t": "Bu yerda odamlar mehribon",
+   "l": "A1"
+  },
+  {
+   "s": "Mes amis habitent dans un village",
+   "t": "Mening do'stlarim qishloqda yashaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Hier soir, nous avons mangé une pizza",
+   "t": "Kecha kechqurun biz pitsa yedik",
+   "l": "A2"
+  },
+  {
+   "s": "Demain, je vais visiter le musée",
+   "t": "Ertaga men muzeyni ko'rib chiqaman",
+   "l": "A2"
+  },
+  {
+   "s": "Elle a acheté du pain ce matin",
+   "t": "U bugun ertalab non sotib oldi",
+   "l": "A2"
+  },
+  {
+   "s": "Il fait très froid aujourd'hui",
+   "t": "Bugun juda sovuq",
+   "l": "A2"
+  },
+  {
+   "s": "Nous allons partir en vacances demain",
+   "t": "Biz ertaga ta'tilga jo'naymiz",
+   "l": "A2"
+  },
+  {
+   "s": "J'ai perdu mes clés hier",
+   "t": "Men kecha kalitlarimni yo'qotdim",
+   "l": "A2"
+  },
+  {
+   "s": "Ma sœur a préparé le dîner",
+   "t": "Singlim kechki ovqatni tayyorladi",
+   "l": "A2"
+  },
+  {
+   "s": "Ils vont prendre le train ce soir",
+   "t": "Ular bugun kechqurun poyezdga chiqishadi",
+   "l": "A2"
+  },
+  {
+   "s": "Samedi dernier, j'ai regardé un film",
+   "t": "O'tgan shanba kuni men film ko'rdim",
+   "l": "A2"
+  },
+  {
+   "s": "Il pleut beaucoup depuis ce matin",
+   "t": "Bugun ertalabdan beri qattiq yomg'ir yog'yapti",
+   "l": "A2"
+  },
+  {
+   "s": "Tu as fini tes devoirs hier",
+   "t": "Sen kecha uy vazifangni tugatding",
+   "l": "A2"
+  },
+  {
+   "s": "Nous allons faire les courses demain",
+   "t": "Biz ertaga bozorlik qilamiz",
+   "l": "A2"
+  },
+  {
+   "s": "Elle est allée au marché samedi",
+   "t": "U shanba kuni bozorga bordi",
+   "l": "A2"
+  },
+  {
+   "s": "Mon père a lu le journal",
+   "t": "Dadam gazeta o'qidi",
+   "l": "A2"
+  },
+  {
+   "s": "Je vais cuisiner une soupe ce soir",
+   "t": "Men bugun kechqurun sho'rva pishiraman",
+   "l": "A2"
+  },
+  {
+   "s": "Les enfants ont joué dans le jardin",
+   "t": "Bolalar bog'da o'ynashdi",
+   "l": "A2"
+  },
+  {
+   "s": "Nous avons pris un taxi hier",
+   "t": "Biz kecha taksi oldik",
+   "l": "A2"
+  },
+  {
+   "s": "Demain, il va faire beau",
+   "t": "Ertaga havo yaxshi bo'ladi",
+   "l": "A2"
+  },
+  {
+   "s": "J'ai rangé ma chambre ce matin",
+   "t": "Men bugun ertalab xonamni tartibga keltirdim",
+   "l": "A2"
+  },
+  {
+   "s": "Mes amis vont venir dîner samedi",
+   "t": "Do'stlarim shanba kuni kechki ovqatga kelishadi",
+   "l": "A2"
+  },
+  {
+   "s": "Hier j'ai travaillé jusqu'à six heures",
+   "t": "Kecha men soat oltigacha ishladim",
+   "l": "A2"
+  },
+  {
+   "s": "Demain je vais passer un examen",
+   "t": "Ertaga men imtihon topshiraman",
+   "l": "A2"
+  },
+  {
+   "s": "Ma sœur est allée chez le médecin",
+   "t": "Opam shifokorga bordi",
+   "l": "A2"
+  },
+  {
+   "s": "Je suis très fatigué aujourd'hui",
+   "t": "Men bugun juda charchaganman",
+   "l": "A2"
+  },
+  {
+   "s": "Nous allons étudier à la bibliothèque",
+   "t": "Biz kutubxonada o'qiymiz",
+   "l": "A2"
+  },
+  {
+   "s": "Mon patron a téléphoné ce matin",
+   "t": "Xo'jayinim bugun ertalab qo'ng'iroq qildi",
+   "l": "A2"
+  },
+  {
+   "s": "Je pense que cette idée est bonne",
+   "t": "Menimcha, bu g'oya yaxshi",
+   "l": "A2"
+  },
+  {
+   "s": "Elle a perdu son travail l'année dernière",
+   "t": "U o'tgan yili ishini yo'qotdi",
+   "l": "A2"
+  },
+  {
+   "s": "Ce week-end nous allons visiter nos parents",
+   "t": "Bu dam olishda biz ota-onamizni ziyorat qilamiz",
+   "l": "A2"
+  },
+  {
+   "s": "J'ai mal à la tête depuis hier",
+   "t": "Kechadan beri boshim og'riyapti",
+   "l": "A2"
+  },
+  {
+   "s": "Les étudiants ont préparé leur présentation ensemble",
+   "t": "Talabalar taqdimotini birga tayyorlashdi",
+   "l": "A2"
+  },
+  {
+   "s": "Je suis content de mon nouveau travail",
+   "t": "Men yangi ishimdan mamnunman",
+   "l": "A2"
+  },
+  {
+   "s": "Il va chercher un appartement en ville",
+   "t": "U shaharda kvartira qidiradi",
+   "l": "A2"
+  },
+  {
+   "s": "Nous avons discuté du problème avec nos collègues",
+   "t": "Biz muammoni hamkasblarimiz bilan muhokama qildik",
+   "l": "A2"
+  },
+  {
+   "s": "Je ne suis pas d'accord avec toi",
+   "t": "Men sen bilan rozi emasman",
+   "l": "A2"
+  },
+  {
+   "s": "Elle a peur de l'examen demain",
+   "t": "U ertangi imtihondan qo'rqadi",
+   "l": "A2"
+  },
+  {
+   "s": "Le gouvernement a annoncé une nouvelle loi",
+   "t": "Hukumat yangi qonunni e'lon qildi",
+   "l": "A2"
+  },
+  {
+   "s": "Je vais prendre rendez-vous chez le dentiste",
+   "t": "Men tish shifokoriga uchrashuvga yozilaman",
+   "l": "A2"
+  },
+  {
+   "s": "Beaucoup de jeunes cherchent du travail maintenant",
+   "t": "Hozir ko'plab yoshlar ish qidirmoqda",
+   "l": "A2"
+  },
+  {
+   "s": "Je pense que cette décision va vraiment améliorer ma vie",
+   "t": "Menimcha, bu qaror hayotimni haqiqatan ham yaxshilaydi",
+   "l": "B1"
+  },
+  {
+   "s": "Hier soir nous avons préparé un dîner pour nos amis",
+   "t": "Kecha kechqurun biz do'stlarimiz uchun kechki ovqat tayyorladik",
+   "l": "B1"
+  },
+  {
+   "s": "Elle est très contente de son nouvel appartement en ville",
+   "t": "U shahardagi yangi kvartirasidan juda xursand",
+   "l": "B1"
+  },
+  {
+   "s": "Je voudrais acheter un cadeau pour l'anniversaire de ma sœur",
+   "t": "Men singlimning tug'ilgan kuni uchun sovg'a sotib olmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "Le week-end dernier il a plu pendant deux jours",
+   "t": "O'tgan dam olish kunlari ikki kun yomg'ir yog'di",
+   "l": "B1"
+  },
+  {
+   "s": "Nous avons passé des vacances formidables au bord de la mer",
+   "t": "Biz dengiz bo'yida ajoyib ta'til o'tkazdik",
+   "l": "B1"
+  },
+  {
+   "s": "Mon frère préfère rester à la maison plutôt que sortir",
+   "t": "Akam tashqariga chiqqandan ko'ra uyda qolishni afzal ko'radi",
+   "l": "B1"
+  },
+  {
+   "s": "Il faut absolument que je range ma chambre aujourd'hui",
+   "t": "Men bugun xonamni albatta yig'ishtirishim kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Ce restaurant est un peu cher mais la cuisine est excellente",
+   "t": "Bu restoran biroz qimmat, lekin taomlari a'lo",
+   "l": "B1"
+  },
+  {
+   "s": "Quand j'ai du temps libre je lis un bon roman",
+   "t": "Bo'sh vaqtim bo'lsa, men yaxshi roman o'qiyman",
+   "l": "B1"
+  },
+  {
+   "s": "Nous devons réserver nos billets de train avant la fin du mois",
+   "t": "Biz poyezd chiptalarini oy tugashidan oldin band qilishimiz kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Ma mère fait les courses au marché tous les samedis",
+   "t": "Onam har shanba bozordan xarid qiladi",
+   "l": "B1"
+  },
+  {
+   "s": "Je trouve que les transports en commun sont très pratiques",
+   "t": "Menimcha, jamoat transporti juda qulay",
+   "l": "B1"
+  },
+  {
+   "s": "Il fait si froid aujourd'hui que je reste sous la couverture",
+   "t": "Bugun shunchalik sovuqki, men ko'rpa ostida qolaman",
+   "l": "B1"
+  },
+  {
+   "s": "Mes voisins sont très sympathiques et toujours prêts à aider",
+   "t": "Qo'shnilarim juda yoqimli va doim yordam berishga tayyor",
+   "l": "B1"
+  },
+  {
+   "s": "J'ai raté mon bus ce matin et je suis arrivé en retard",
+   "t": "Bugun ertalab avtobusga ulgurmadim va kech qoldim",
+   "l": "B1"
+  },
+  {
+   "s": "Pour être en bonne santé il faut manger des légumes frais",
+   "t": "Sog' bo'lish uchun yangi sabzavotlar yeyish kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Cette année nous espérons partir en voyage dans les montagnes",
+   "t": "Bu yil biz tog'larga sayohatga chiqishga umid qilamiz",
+   "l": "B1"
+  },
+  {
+   "s": "Mon ami m'a conseillé de visiter ce petit village charmant",
+   "t": "Do'stim menga bu go'zal kichik qishloqqa borishni maslahat berdi",
+   "l": "B1"
+  },
+  {
+   "s": "Après le travail j'aime me promener dans le parc près de chez moi",
+   "t": "Ishdan keyin men uyim yaqinidagi parkda sayr qilishni yaxshi ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "Je pense que cette décision va améliorer notre situation",
+   "t": "Menimcha, bu qaror bizning vaziyatimizni yaxshilaydi",
+   "l": "B1"
+  },
+  {
+   "s": "Elle a beaucoup d'expérience dans ce domaine depuis dix ans",
+   "t": "U o'n yildan beri bu sohada katta tajribaga ega",
+   "l": "B1"
+  },
+  {
+   "s": "Nous devons prendre une décision avant la fin du mois",
+   "t": "Biz oy tugashidan oldin qaror qabul qilishimiz kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Il est important de dormir suffisamment pour rester en bonne santé",
+   "t": "Sog'lom bo'lib qolish uchun yetarli uxlash muhim",
+   "l": "B1"
+  },
+  {
+   "s": "Je suis très content de commencer mon nouveau travail lundi",
+   "t": "Men yangi ishimni dushanba kuni boshlayotganimdan juda xursandman",
+   "l": "B1"
+  },
+  {
+   "s": "Les étudiants doivent travailler régulièrement pour réussir leurs examens",
+   "t": "Talabalar imtihonlardan o'tish uchun muntazam o'qishlari kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Je ne suis pas d'accord avec ton opinion sur ce sujet",
+   "t": "Men bu mavzudagi fikringga qo'shilmayman",
+   "l": "B1"
+  },
+  {
+   "s": "Elle espère trouver un emploi intéressant après ses études",
+   "t": "U o'qishni tugatgach qiziqarli ish topishga umid qiladi",
+   "l": "B1"
+  },
+  {
+   "s": "Ce week-end, nous avons prévu de visiter nos grands-parents",
+   "t": "Bu dam olish kunlari biz buvi-buvalarimizni ko'rib kelishni rejalashtirganmiz",
+   "l": "B1"
+  },
+  {
+   "s": "Le médecin m'a conseillé de faire plus de sport",
+   "t": "Shifokor menga ko'proq sport bilan shug'ullanishni maslahat berdi",
+   "l": "B1"
+  },
+  {
+   "s": "Nous sommes inquiets à cause du chômage dans notre région",
+   "t": "Biz mintaqamizdagi ishsizlik tufayli xavotirdamiz",
+   "l": "B1"
+  },
+  {
+   "s": "Il a changé de travail parce qu'il voulait plus de liberté",
+   "t": "U ko'proq erkinlik xohlagani uchun ishini almashtirdi",
+   "l": "B1"
+  },
+  {
+   "s": "Je me sens souvent fatigué après une longue journée de travail",
+   "t": "Uzoq ish kunidan keyin o'zimni tez-tez charchagan his qilaman",
+   "l": "B1"
+  },
+  {
+   "s": "Les jeunes doivent participer davantage à la vie de la société",
+   "t": "Yoshlar jamiyat hayotida ko'proq ishtirok etishlari kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Mon patron m'a proposé une formation pour améliorer mes compétences",
+   "t": "Boshlig'im ko'nikmalarimni oshirish uchun menga o'quv kursini taklif qildi",
+   "l": "B1"
+  },
+  {
+   "s": "Je suis convaincu que la lecture aide à mieux comprendre",
+   "t": "Men kitob o'qish yaxshiroq tushunishga yordam berishiga amin man",
+   "l": "B1"
+  },
+  {
+   "s": "Elle était déçue parce que son projet n'avait pas réussi",
+   "t": "U loyihasi muvaffaqiyatsiz chiqqani uchun xafa edi",
+   "l": "B1"
+  },
+  {
+   "s": "Nous voulons acheter une maison plus proche de notre travail",
+   "t": "Biz ish joyimizga yaqinroq uy sotib olmoqchimiz",
+   "l": "B1"
+  },
+  {
+   "s": "Il faut respecter les autres même si on pense différemment",
+   "t": "Boshqacha fikrlasak ham, boshqalarni hurmat qilish kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Après mon stage, je voudrais travailler à l'étranger quelques années",
+   "t": "Amaliyotdan keyin men bir necha yil chet elda ishlashni xohlayman",
+   "l": "B1"
+  },
+  {
+   "s": "Malgré la pluie, nous avons décidé de faire une longue promenade en forêt",
+   "t": "Yomg'irga qaramay, biz o'rmonda uzoq sayr qilishga qaror qildik",
+   "l": "B2"
+  },
+  {
+   "s": "Il hésite à acheter cet appartement parce que le prix lui semble trop élevé",
+   "t": "U bu kvartirani sotib olishga ikkilanyapti, chunki narxi unga juda baland tuyulmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Nous avons réussi à négocier un meilleur tarif pour notre séjour à la montagne",
+   "t": "Biz tog'dagi dam olishimiz uchun yaxshiroq narx kelishib olishga muvaffaq bo'ldik",
+   "l": "B2"
+  },
+  {
+   "s": "Ma voisine m'a prêté un livre de cuisine que je voulais lire depuis longtemps",
+   "t": "Qo'shnam menga uzoq vaqtdan beri o'qimoqchi bo'lgan pazandalik kitobini qarzga berdi",
+   "l": "B2"
+  },
+  {
+   "s": "Si le temps le permet, nous organiserons un grand barbecue dans le jardin dimanche",
+   "t": "Agar ob-havo imkon bersa, yakshanba kuni bog'da katta barbekyu uyushtiramiz",
+   "l": "B2"
+  },
+  {
+   "s": "Les clients se plaignent du retard du train depuis plus d'une heure déjà",
+   "t": "Mijozlar poyezdning kechikishidan allaqachon bir soatdan ortiq vaqtdan beri shikoyat qilmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Il vaut mieux préparer la valise la veille pour éviter tout stress inutile",
+   "t": "Keraksiz stressdan qochish uchun chamadonni bir kun oldin tayyorlagan yaxshi",
+   "l": "B2"
+  },
+  {
+   "s": "Elle a renoncé à son abonnement à la salle de sport à cause du manque de temps",
+   "t": "U vaqt yetishmasligi sababli sport zaliga obunasidan voz kechdi",
+   "l": "B2"
+  },
+  {
+   "s": "Nous cherchons un restaurant tranquille où l'on peut discuter sans crier",
+   "t": "Biz qichqirmasdan suhbatlashish mumkin bo'lgan tinch restoran qidiryapmiz",
+   "l": "B2"
+  },
+  {
+   "s": "Le vendeur m'a assuré que cet appareil serait livré avant la fin de la semaine",
+   "t": "Sotuvchi menga bu qurilma hafta oxirigacha yetkazib berilishiga kafolat berdi",
+   "l": "B2"
+  },
+  {
+   "s": "Quand il fait trop chaud en été, nous préférons rester à l'intérieur avec les volets fermés",
+   "t": "Yozda juda issiq bo'lganda, biz derazalarning taxtalarini yopib, uy ichida qolishni afzal ko'ramiz",
+   "l": "B2"
+  },
+  {
+   "s": "Mon frère s'est enfin décidé à rénover la cuisine après plusieurs années d'hésitation",
+   "t": "Akam bir necha yillik ikkilanishdan so'ng nihoyat oshxonani ta'mirlashga qaror qildi",
+   "l": "B2"
+  },
+  {
+   "s": "Je regrette de ne pas avoir réservé l'hôtel plus tôt car tout est complet maintenant",
+   "t": "Mehmonxonani oldinroq band qilmaganimdan afsusdaman, chunki hozir hammasi band",
+   "l": "B2"
+  },
+  {
+   "s": "Les prix des légumes ont considérablement augmenté à cause des mauvaises conditions météorologiques",
+   "t": "Noqulay ob-havo sharoitlari tufayli sabzavotlar narxi sezilarli darajada oshdi",
+   "l": "B2"
+  },
+  {
+   "s": "Pendant mon temps libre, j'aime lire des romans policiers en écoutant de la musique",
+   "t": "Bo'sh vaqtimda musiqa tinglab, detektiv romanlar o'qishni yaxshi ko'raman",
+   "l": "B2"
+  },
+  {
+   "s": "Il a fallu plus de deux heures pour trouver une place de parking près du marché",
+   "t": "Bozor yaqinidan mashina qo'yish joyini topish uchun ikki soatdan ko'proq vaqt kerak bo'ldi",
+   "l": "B2"
+  },
+  {
+   "s": "Même si les conséquences sont graves, il refuse de reconnaître son erreur devant tout le monde",
+   "t": "Oqibatlari og'ir bo'lsa ham, u hamma oldida o'z xatosini tan olishdan bosh tortmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Nous nous sommes promis de visiter ensemble les petits villages de la côte l'année prochaine",
+   "t": "Biz kelgusi yili qirg'oqdagi kichik qishloqlarni birgalikda borib ko'rishga va'dalashdik",
+   "l": "B2"
+  },
+  {
+   "s": "Le magasin propose une réduction exceptionnelle pour tous les clients qui paient en espèces",
+   "t": "Do'kon naqd pul bilan to'laydigan barcha mijozlarga ajoyib chegirma taklif qilmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Je suis réticent à accepter cette proposition sans avoir lu le contrat",
+   "t": "Men shartnomani o'qimasdan bu taklifni qabul qilishdan ikkilanyapman",
+   "l": "B2"
+  },
+  {
+   "s": "Les syndicats ont réussi à négocier une augmentation de salaire pour tous les employés",
+   "t": "Kasaba uyushmalari barcha xodimlar uchun ish haqini oshirish bo'yicha muzokara olib borishga muvaffaq bo'ldi",
+   "l": "B2"
+  },
+  {
+   "s": "Il faut absolument que tu consultes un médecin avant que la situation empire",
+   "t": "Vaziyat yomonlashmasidan oldin sen albatta shifokorga murojaat qilishing kerak",
+   "l": "B2"
+  },
+  {
+   "s": "Cette étudiante a obtenu une bourse grâce à ses excellents résultats scolaires",
+   "t": "Bu talaba a'lo o'quv natijalari tufayli stipendiya oldi",
+   "l": "B2"
+  },
+  {
+   "s": "Je ne partage pas ton avis sur les conséquences de cette réforme",
+   "t": "Men bu islohotning oqibatlari haqidagi fikringga qo'shilmayman",
+   "l": "B2"
+  },
+  {
+   "s": "Nous envisageons de déménager à la campagne dès que les enfants auront terminé leurs études",
+   "t": "Bolalar o'qishni tugatishi bilanoq qishloqqa ko'chib o'tishni rejalashtirmoqdamiz",
+   "l": "B2"
+  },
+  {
+   "s": "La pression constante au travail a fini par provoquer chez lui un épuisement complet",
+   "t": "Ishdagi doimiy bosim oxir-oqibat uning butunlay holdan toyishiga sabab bo'ldi",
+   "l": "B2"
+  },
+  {
+   "s": "Elle était déçue que ses collègues ne l'aient pas soutenue pendant la réunion",
+   "t": "U hamkasblari yig'ilish paytida uni qo'llab-quvvatlamagani uchun ko'ngli qolgan edi",
+   "l": "B2"
+  },
+  {
+   "s": "Les jeunes d'aujourd'hui sont beaucoup plus conscients des enjeux environnementaux que leurs parents",
+   "t": "Hozirgi yoshlar ekologik muammolardan ota-onalariga qaraganda ancha yaxshi xabardor",
+   "l": "B2"
+  },
+  {
+   "s": "Le gouvernement a promis de réduire le chômage avant la fin de l'année prochaine",
+   "t": "Hukumat kelgusi yil oxirigacha ishsizlikni qisqartirishga va'da berdi",
+   "l": "B2"
+  },
+  {
+   "s": "Malgré ses doutes, il a décidé de poursuivre ses études à l'étranger",
+   "t": "Shubhalariga qaramay, u o'qishni chet elda davom ettirishga qaror qildi",
+   "l": "B2"
+  },
+  {
+   "s": "Il est essentiel de dormir suffisamment pour maintenir une bonne santé mentale",
+   "t": "Ruhiy salomatlikni saqlash uchun yetarlicha uxlash juda muhim",
+   "l": "B2"
+  },
+  {
+   "s": "Mon directeur m'a proposé une promotion que j'ai acceptée avec beaucoup d'enthousiasme",
+   "t": "Direktorim menga lavozimda ko'tarilishni taklif qildi va men uni katta ishtiyoq bilan qabul qildim",
+   "l": "B2"
+  },
+  {
+   "s": "Beaucoup de gens craignent que l'intelligence artificielle ne supprime leur emploi",
+   "t": "Ko'p odamlar sun'iy intellekt ularning ish joyini yo'qotib qo'yishidan qo'rqadi",
+   "l": "B2"
+  },
+  {
+   "s": "Nous avons dû reporter notre voyage à cause d'un imprévu de dernière minute",
+   "t": "Oxirgi daqiqadagi kutilmagan holat tufayli sayohatimizni keyinga qoldirishga majbur bo'ldik",
+   "l": "B2"
+  },
+  {
+   "s": "Le médecin m'a conseillé de réduire le stress et de faire davantage d'exercice",
+   "t": "Shifokor menga stressni kamaytirish va ko'proq jismoniy mashq qilishni maslahat berdi",
+   "l": "B2"
+  },
+  {
+   "s": "Les inégalités sociales continuent de s'aggraver malgré les efforts des associations locales",
+   "t": "Mahalliy uyushmalarning sa'y-harakatlariga qaramay, ijtimoiy tengsizlik chuqurlashishda davom etmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Je regrette de ne pas avoir choisi une formation plus adaptée à mes aspirations",
+   "t": "Intilishlarimga ko'proq mos keladigan ta'limni tanlamaganimdan afsuslanaman",
+   "l": "B2"
+  },
+  {
+   "s": "Elle a été ravie d'apprendre que son projet avait enfin reçu l'approbation du conseil",
+   "t": "U loyihasi nihoyat kengash ma'qulini olganini bilib, juda xursand bo'ldi",
+   "l": "B2"
+  },
+  {
+   "s": "Malgré la pluie incessante, nous avons décidé de poursuivre notre randonnée jusqu'au sommet",
+   "t": "To'xtovsiz yomg'irga qaramay, biz sayohatimizni cho'qqigacha davom ettirishga qaror qildik",
+   "l": "C1"
+  },
+  {
+   "s": "Elle prépare méticuleusement chaque repas du dimanche pour toute sa famille réunie",
+   "t": "U yakshanba kunidagi har bir taomni butun yig'ilgan oilasi uchun sinchkovlik bilan tayyorlaydi",
+   "l": "C1"
+  },
+  {
+   "s": "Les prix ont augmenté de façon spectaculaire depuis que ce supermarché a ouvert ses portes",
+   "t": "Bu supermarket ochilganidan beri narxlar keskin oshdi",
+   "l": "C1"
+  },
+  {
+   "s": "Il faudrait absolument rénover la cuisine avant que l'humidité n'abîme davantage les murs",
+   "t": "Namlik devorlarni yanada buzib yubormasdan oldin oshxonani albatta ta'mirlash kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Nous avons réservé un petit hôtel charmant au cœur du vieux quartier historique",
+   "t": "Biz tarixiy eski mahallaning qoq markazidagi kichik, maftunkor mehmonxonani band qildik",
+   "l": "C1"
+  },
+  {
+   "s": "Le week-end dernier, nous avons passé des heures à flâner dans les ruelles pittoresques",
+   "t": "O'tgan dam olish kunlari biz go'zal tor ko'chalarda soatlab sayr qilib yurdik",
+   "l": "C1"
+  },
+  {
+   "s": "Ses habitudes alimentaires ont radicalement changé depuis qu'elle a consulté ce nutritionniste réputé",
+   "t": "U mashhur ovqatlanish mutaxassisiga murojaat qilganidan beri uning ovqatlanish odatlari tubdan o'zgardi",
+   "l": "C1"
+  },
+  {
+   "s": "La météo prévoit un orage violent en fin d'après-midi sur toute la région",
+   "t": "Ob-havo prognoziga ko'ra, tushdan keyin kechga yaqin butun hududda kuchli momaqaldiroq bo'ladi",
+   "l": "C1"
+  },
+  {
+   "s": "Elle s'est lancée dans la peinture par pur plaisir, sans aucune ambition professionnelle",
+   "t": "U rassomlik bilan hech qanday kasbiy maqsadsiz, faqat zavq uchun shug'ullana boshladi",
+   "l": "C1"
+  },
+  {
+   "s": "Nous devons impérativement échanger ce manteau, car il ne correspond pas à ma taille",
+   "t": "Biz bu paltoni albatta almashtirishimiz kerak, chunki u mening o'lchamimga mos kelmaydi",
+   "l": "C1"
+  },
+  {
+   "s": "Le train a accumulé un retard considérable à cause d'une panne de signalisation imprévue",
+   "t": "Poyezd kutilmagan signalizatsiya nosozligi sababli sezilarli darajada kechikdi",
+   "l": "C1"
+  },
+  {
+   "s": "Mes voisins organisent chaque été un grand repas convivial dans la cour de l'immeuble",
+   "t": "Qo'shnilarim har yozda bino hovlisida katta, samimiy ziyofat uyushtirishadi",
+   "l": "C1"
+  },
+  {
+   "s": "Il est devenu quasiment impossible de trouver un appartement abordable en plein centre-ville",
+   "t": "Shahar markazida arzon kvartira topish deyarli imkonsiz bo'lib qoldi",
+   "l": "C1"
+  },
+  {
+   "s": "Après une longue journée de travail, rien ne vaut un bain chaud et un bon livre",
+   "t": "Uzoq ish kunidan keyin issiq vanna va yaxshi kitobdan afzal narsa yo'q",
+   "l": "C1"
+  },
+  {
+   "s": "Les touristes se pressent chaque année pour admirer le coucher de soleil depuis la falaise",
+   "t": "Sayyohlar har yili qoyadan quyosh botishini tomosha qilish uchun oqib kelishadi",
+   "l": "C1"
+  },
+  {
+   "s": "Elle a eu un véritable coup de foudre pour cette vieille maison au toit de tuiles",
+   "t": "U tomi cherepitsali bu eski uyga chin ko'ngildan oshiq bo'lib qoldi",
+   "l": "C1"
+  },
+  {
+   "s": "Ce restaurant est réputé pour ses plats traditionnels préparés avec des produits strictement locaux",
+   "t": "Bu restoran faqat mahalliy mahsulotlardan tayyorlanadigan an'anaviy taomlari bilan mashhur",
+   "l": "C1"
+  },
+  {
+   "s": "Nous avons dû écourter nos vacances en raison d'une tempête de neige inattendue",
+   "t": "Kutilmagan qor bo'roni tufayli ta'tilimizni qisqartirishga majbur bo'ldik",
+   "l": "C1"
+  },
+  {
+   "s": "Malgré les difficultés rencontrées, elle a mené ce projet à terme avec une rigueur remarquable",
+   "t": "Duch kelgan qiyinchiliklarga qaramay, u bu loyihani ajoyib qat'iyat bilan oxiriga yetkazdi",
+   "l": "C1"
+  },
+  {
+   "s": "Il est indispensable que les entreprises repensent leur manière de valoriser le bien-être de leurs employés",
+   "t": "Kompaniyalar xodimlarining farovonligini qadrlash usulini qayta ko'rib chiqishi zarur",
+   "l": "C1"
+  },
+  {
+   "s": "Les nouvelles mesures gouvernementales risquent de fragiliser davantage les populations déjà confrontées à une précarité alarmante",
+   "t": "Hukumatning yangi choralari allaqachon xavotirli noturg'unlikka duch kelgan aholini yanada zaiflashtirishi mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "Je suis convaincu que cette réforme éducative ne résoudra pas les inégalités qui minent notre système scolaire",
+   "t": "Men bu ta'lim islohoti maktab tizimimizni yemirayotgan tengsizliklarni hal qilmasligiga amin bo'lib turibman",
+   "l": "C1"
+  },
+  {
+   "s": "Après des mois d'efforts acharnés, il a enfin obtenu le diplôme qu'il convoitait depuis longtemps",
+   "t": "Oylab davom etgan qat'iyatli mehnatdan so'ng, u nihoyat uzoq vaqtdan beri orzu qilgan diplomini oldi",
+   "l": "C1"
+  },
+  {
+   "s": "Le médecin m'a vivement conseillé de réduire mon stress pour préserver ma santé à long terme",
+   "t": "Shifokor uzoq muddatli sog'ligimni saqlash uchun stressni kamaytirishni qat'iy maslahat berdi",
+   "l": "C1"
+  },
+  {
+   "s": "Cette décision sans précédent a bouleversé l'opinion publique et suscité de vifs débats dans tout le pays",
+   "t": "Bu misli ko'rilmagan qaror jamoatchilik fikrini larzaga keltirdi va butun mamlakatda qizg'in bahslarni keltirib chiqardi",
+   "l": "C1"
+  },
+  {
+   "s": "Elle a éprouvé un profond soulagement en apprenant que son stage serait finalement prolongé de six mois",
+   "t": "U stajirovkasi nihoyat olti oyga uzaytirilishini bilib, chuqur yengillik his qildi",
+   "l": "C1"
+  },
+  {
+   "s": "Nous envisageons sérieusement de déménager à l'étranger afin de saisir de meilleures opportunités professionnelles",
+   "t": "Biz yaxshiroq kasbiy imkoniyatlardan foydalanish uchun chet elga ko'chib o'tishni jiddiy o'ylayapmiz",
+   "l": "C1"
+  },
+  {
+   "s": "La montée des réseaux sociaux a profondément modifié la manière dont les citoyens s'informent et débattent",
+   "t": "Ijtimoiy tarmoqlarning kuchayishi fuqarolarning xabardor bo'lish va munozara qilish usulini tubdan o'zgartirdi",
+   "l": "C1"
+  },
+  {
+   "s": "Il faut absolument que nous anticipions les conséquences de cette crise avant qu'elle ne s'aggrave",
+   "t": "Biz bu inqiroz og'irlashmasdan oldin uning oqibatlarini oldindan ko'ra bilishimiz shart",
+   "l": "C1"
+  },
+  {
+   "s": "Mon directeur apprécie énormément ma capacité à travailler sous pression sans jamais compromettre la qualité",
+   "t": "Rahbarim bosim ostida sifatga zarar yetkazmasdan ishlash qobiliyatimni juda qadrlaydi",
+   "l": "C1"
+  },
+  {
+   "s": "Les chercheurs ont mis en évidence un lien étroit entre le sommeil insuffisant et les troubles anxieux",
+   "t": "Tadqiqotchilar yetarli uxlamaslik va xavotir buzilishlari o'rtasida yaqin bog'liqlik borligini aniqlashdi",
+   "l": "C1"
+  },
+  {
+   "s": "Je regrette sincèrement de ne pas avoir saisi cette occasion unique quand elle s'est présentée",
+   "t": "Bu noyob imkoniyat paydo bo'lganda undan foydalanmaganimdan samimiy afsuslanaman",
+   "l": "C1"
+  },
+  {
+   "s": "Les syndicats exigent que le gouvernement garantisse enfin des conditions de travail dignes et équitables",
+   "t": "Kasaba uyushmalari hukumat nihoyat munosib va adolatli mehnat sharoitlarini kafolatlashini talab qilmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Face à cette concurrence féroce, notre entreprise doit absolument innover pour conserver sa place sur le marché",
+   "t": "Bu shiddatli raqobat oldida kompaniyamiz bozordagi o'rnini saqlab qolish uchun albatta yangilik kiritishi kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Elle s'est sentie profondément blessée par les critiques injustes qu'on lui avait adressées sans aucun ménagement",
+   "t": "U o'ziga hech ayamasdan aytilgan adolatsiz tanqidlardan chuqur ranjidi",
+   "l": "C1"
+  },
+  {
+   "s": "Si j'avais su que le projet serait aussi chronophage, j'aurais certainement refusé cette responsabilité",
+   "t": "Agar loyiha bunchalik ko'p vaqt olishini bilganimda, bu mas'uliyatni albatta rad etgan bo'lardim",
+   "l": "C1"
+  },
+  {
+   "s": "La mondialisation a creusé le fossé entre les régions prospères et celles qui peinent à se développer",
+   "t": "Globallashuv gullab-yashnagan hududlar bilan rivojlanishga qiynalayotgan hududlar o'rtasidagi tafovutni chuqurlashtirdi",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "AZERTYUIOP|QSDFGHJKLM|WXCVBN",
+ "daily": [
+  "POIRE",
+  "PIANO",
+  "CHIEN",
+  "ARBRE",
+  "SALLE",
+  "SOUPE",
+  "COURT",
+  "REPAS",
+  "BIERE",
+  "GRAND",
+  "DOIGT",
+  "TERRE",
+  "LAPIN",
+  "POMME",
+  "JOUET",
+  "SALON",
+  "FEMME",
+  "OCEAN",
+  "FILLE",
+  "AVOIR",
+  "TARTE",
+  "PLACE",
+  "SUCRE",
+  "JOUER",
+  "CHANT",
+  "STYLO",
+  "TRAIN",
+  "HEURE",
+  "SPORT",
+  "FRUIT",
+  "VILLE",
+  "JAUNE",
+  "AVION",
+  "PLUIE",
+  "MATIN",
+  "SOEUR",
+  "FROID",
+  "STEAK",
+  "CHAUD",
+  "VENTE",
+  "PRIER",
+  "AUTRE",
+  "VIEUX",
+  "BLANC",
+  "CHOSE",
+  "RADIO",
+  "JEUNE",
+  "FLEUR",
+  "PETIT",
+  "AIMER",
+  "NEIGE",
+  "ALLER",
+  "MONDE",
+  "JAMBE",
+  "COURS",
+  "AMOUR",
+  "VACHE",
+  "VOTRE",
+  "PLAGE",
+  "METRO",
+  "ECOLE",
+  "ROUGE",
+  "ROUTE",
+  "HOMME",
+  "NUAGE",
+  "MATCH",
+  "COEUR",
+  "VENIR",
+  "TABLE",
+  "CHAMP",
+  "LIVRE",
+  "BOIRE",
+  "DANSE",
+  "TEMPS",
+  "POULE",
+  "FAIRE",
+  "NOTRE",
+  "ACHAT",
+  "BALLE",
+  "PORTE",
+  "FRERE",
+  "BOTTE"
+ ],
+ "levels": [
+  {
+   "letters": "LIVRE",
+   "rows": 5,
+   "cols": 5,
+   "bonus": [
+    "LIER"
+   ],
+   "words": [
+    {
+     "w": "LIVRE",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "kitob",
+     "p": "livr"
+    },
+    {
+     "w": "LIRE",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "o'qimoq",
+     "p": "lir"
+    },
+    {
+     "w": "VIE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "hayot",
+     "p": "vi"
+    }
+   ]
+  },
+  {
+   "letters": "PORTE",
+   "rows": 4,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "PORTE",
+     "r": 3,
+     "c": 3,
+     "d": "h",
+     "t": "eshik",
+     "p": "port"
+    },
+    {
+     "w": "TROP",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "juda ko'p",
+     "p": "tro"
+    },
+    {
+     "w": "PORT",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "port",
+     "p": "por"
+    }
+   ]
+  },
+  {
+   "letters": "ARBRE",
+   "rows": 6,
+   "cols": 5,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ARBRE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "daraxt",
+     "p": "arbr"
+    },
+    {
+     "w": "BARRE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "to'sin",
+     "p": "bar"
+    },
+    {
+     "w": "RARE",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "kam uchraydigan",
+     "p": "rar"
+    }
+   ]
+  },
+  {
+   "letters": "PLAGE",
+   "rows": 4,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "PLAGE",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "plyaj",
+     "p": "plaj"
+    },
+    {
+     "w": "PAGE",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "sahifa",
+     "p": "paj"
+    },
+    {
+     "w": "GEL",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "muz bosishi",
+     "p": "jel"
+    }
+   ]
+  },
+  {
+   "letters": "ROUGE",
+   "rows": 5,
+   "cols": 5,
+   "bonus": [
+    "ORGUE"
+   ],
+   "words": [
+    {
+     "w": "ROUGE",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "qizil",
+     "p": "ruj"
+    },
+    {
+     "w": "ROUE",
+     "r": 1,
+     "c": 0,
+     "d": "v",
+     "t": "g'ildirak",
+     "p": "ru"
+    },
+    {
+     "w": "EURO",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "yevro",
+     "p": "yoro"
+    }
+   ]
+  },
+  {
+   "letters": "FLEUR",
+   "rows": 5,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "FLEUR",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "gul",
+     "p": "flyor"
+    },
+    {
+     "w": "LEUR",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "ularning",
+     "p": "lyor"
+    },
+    {
+     "w": "FEU",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "olov",
+     "p": "fyo"
+    },
+    {
+     "w": "RUE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "ko'cha",
+     "p": "ryu"
+    }
+   ]
+  },
+  {
+   "letters": "SOLEIL",
+   "rows": 3,
+   "cols": 6,
+   "bonus": [
+    "LOI"
+   ],
+   "words": [
+    {
+     "w": "SOLEIL",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "quyosh",
+     "p": "soley"
+    },
+    {
+     "w": "SEL",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "tuz",
+     "p": "sel"
+    },
+    {
+     "w": "SOL",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "tuproq",
+     "p": "sol"
+    }
+   ]
+  },
+  {
+   "letters": "PLANTE",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "PLANTE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "o'simlik",
+     "p": "plant"
+    },
+    {
+     "w": "PLAN",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "reja",
+     "p": "plan"
+    },
+    {
+     "w": "PLAT",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "taom",
+     "p": "pla"
+    }
+   ]
+  },
+  {
+   "letters": "MAISON",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [
+    "NOM",
+    "SAIN"
+   ],
+   "words": [
+    {
+     "w": "MAISON",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "uy",
+     "p": "mezon"
+    },
+    {
+     "w": "MAIS",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "lekin",
+     "p": "me"
+    },
+    {
+     "w": "MOIS",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "oy",
+     "p": "mua"
+    },
+    {
+     "w": "SON",
+     "r": 3,
+     "c": 4,
+     "d": "h",
+     "t": "tovush",
+     "p": "son"
+    }
+   ]
+  },
+  {
+   "letters": "ARBRES",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [
+    "BARRE"
+   ],
+   "words": [
+    {
+     "w": "ARBRE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "daraxt",
+     "p": "arbr"
+    },
+    {
+     "w": "BRAS",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "qo'l",
+     "p": "bra"
+    },
+    {
+     "w": "RARE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "kam uchraydigan",
+     "p": "rar"
+    },
+    {
+     "w": "BAR",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "bar",
+     "p": "bar"
+    }
+   ]
+  },
+  {
+   "letters": "PORTES",
+   "rows": 8,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "PORTE",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "eshik",
+     "p": "port"
+    },
+    {
+     "w": "SORTE",
+     "r": 1,
+     "c": 3,
+     "d": "v",
+     "t": "tur",
+     "p": "sort"
+    },
+    {
+     "w": "POSTE",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "lavozim",
+     "p": "post"
+    },
+    {
+     "w": "STORE",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "parda",
+     "p": "stor"
+    },
+    {
+     "w": "TROP",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "juda ko'p",
+     "p": "tro"
+    }
+   ]
+  },
+  {
+   "letters": "FROMAGE",
+   "rows": 5,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "FROMAGE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "pishloq",
+     "p": "fromaj"
+    },
+    {
+     "w": "FORME",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "shakl",
+     "p": "form"
+    },
+    {
+     "w": "AGE",
+     "r": 2,
+     "c": 5,
+     "d": "v",
+     "t": "yosh",
+     "p": "azh"
+    }
+   ]
+  },
+  {
+   "letters": "TRAVAIL",
+   "rows": 8,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "TRAVAIL",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "ish",
+     "p": "travay"
+    },
+    {
+     "w": "VITAL",
+     "r": 3,
+     "c": 3,
+     "d": "v",
+     "t": "hayotiy",
+     "p": "vital"
+    },
+    {
+     "w": "RAIL",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "relsa",
+     "p": "rayl"
+    }
+   ]
+  },
+  {
+   "letters": "BONJOUR",
+   "rows": 5,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "BONJOUR",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "salom",
+     "p": "bonjur"
+    },
+    {
+     "w": "JOUR",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "kun",
+     "p": "jur"
+    },
+    {
+     "w": "BON",
+     "r": 2,
+     "c": 4,
+     "d": "v",
+     "t": "yaxshi",
+     "p": "bon"
+    }
+   ]
+  },
+  {
+   "letters": "GRANDES",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "DANSER",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "raqsga tushmoq",
+     "p": "dansé"
+    },
+    {
+     "w": "GRAND",
+     "r": 1,
+     "c": 5,
+     "d": "v",
+     "t": "katta",
+     "p": "gran"
+    },
+    {
+     "w": "DANS",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "ichida",
+     "p": "dan"
+    }
+   ]
+  },
+  {
+   "letters": "CHANTER",
+   "rows": 8,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CHANTER",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "qo'shiq aytmoq",
+     "p": "shante"
+    },
+    {
+     "w": "TRANCHE",
+     "r": 1,
+     "c": 6,
+     "d": "v",
+     "t": "bo'lak",
+     "p": "trans"
+    },
+    {
+     "w": "CHANT",
+     "r": 4,
+     "c": 3,
+     "d": "h",
+     "t": "qo'shiq",
+     "p": "shan"
+    },
+    {
+     "w": "CHAT",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "mushuk",
+     "p": "sha"
+    }
+   ]
+  },
+  {
+   "letters": "POMMIER",
+   "rows": 9,
+   "cols": 8,
+   "bonus": [
+    "MOI"
+   ],
+   "words": [
+    {
+     "w": "POMMIER",
+     "r": 7,
+     "c": 0,
+     "d": "h",
+     "t": "olma daraxti",
+     "p": "pomye"
+    },
+    {
+     "w": "POMME",
+     "r": 4,
+     "c": 3,
+     "d": "v",
+     "t": "olma",
+     "p": "pom"
+    },
+    {
+     "w": "POIRE",
+     "r": 4,
+     "c": 3,
+     "d": "h",
+     "t": "nok",
+     "p": "puar"
+    },
+    {
+     "w": "PRIME",
+     "r": 0,
+     "c": 7,
+     "d": "v",
+     "t": "mukofot",
+     "p": "prim"
+    }
+   ]
+  },
+  {
+   "letters": "VOITURE",
+   "rows": 6,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "VOITURE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "mashina",
+     "p": "vuatyur"
+    },
+    {
+     "w": "ROUTE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "yo'l",
+     "p": "rut"
+    },
+    {
+     "w": "TOUR",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "minora",
+     "p": "tur"
+    },
+    {
+     "w": "VOIE",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "yo'l",
+     "p": "vua"
+    },
+    {
+     "w": "VOIR",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "ko'rmoq",
+     "p": "vuar"
+    }
+   ]
+  },
+  {
+   "letters": "FAMILLE",
+   "rows": 7,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "FAMILLE",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "oila",
+     "p": "famiy"
+    },
+    {
+     "w": "FILLE",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "qiz",
+     "p": "fiy"
+    },
+    {
+     "w": "MALLE",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "sandiq",
+     "p": "mal"
+    },
+    {
+     "w": "FILM",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "film",
+     "p": "film"
+    },
+    {
+     "w": "MAL",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "yomonlik",
+     "p": "mal"
+    }
+   ]
+  }
+ ]
+}

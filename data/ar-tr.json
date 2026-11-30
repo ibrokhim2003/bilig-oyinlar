@@ -2587,7 +2587,7 @@
   },
   {
    "w": "مشروبات",
-   "t": "iƧecekler",
+   "t": "içecekler",
    "e": "",
    "l": "C1",
    "p": "mashrubat"
@@ -2601,7 +2601,7 @@
   },
   {
    "w": "نسيج",
-   "t": "kumaƟ",
+   "t": "kumaş",
    "e": "",
    "l": "C1",
    "p": "nasij"
@@ -2615,14 +2615,14 @@
   },
   {
    "w": "وشاح",
-   "t": "ƟaI",
+   "t": "eşarp",
    "e": "",
    "l": "C1",
    "p": "wishah"
   },
   {
    "w": "مجوهرات",
-   "t": "mĂŒcevherat",
+   "t": "mücevherat",
    "e": "",
    "l": "C1",
    "p": "mujawharat"
@@ -2636,7 +2636,7 @@
   },
   {
    "w": "مواصلات",
-   "t": "ulaƟım",
+   "t": "ulaşım",
    "e": "",
    "l": "C1",
    "p": "muwasalat"
@@ -2657,7 +2657,7 @@
   },
   {
    "w": "ترحال",
-   "t": "gƶçebe yolculuk",
+   "t": "seyahat",
    "e": "",
    "l": "C1",
    "p": "tarhal"
@@ -2692,14 +2692,14 @@
   },
   {
    "w": "منقرضة",
-   "t": "nesli tĂŒkenmiƟ",
+   "t": "nesli tükenmiş",
    "e": "",
    "l": "C1",
    "p": "munqarida"
   },
   {
    "w": "هجرة الطيور",
-   "t": "kuƟ gƶƧĂŒ",
+   "t": "kuş göçü",
    "e": "",
    "l": "C1",
    "p": "hijrat at-tuyur"

@@ -1,0 +1,3967 @@
+{
+ "lang": "ja",
+ "ui": "uz",
+ "words": [
+  {
+   "w": "家族",
+   "t": "oila",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "kazoku"
+  },
+  {
+   "w": "お父さん",
+   "t": "dada",
+   "e": "👨",
+   "l": "A1",
+   "p": "otōsan"
+  },
+  {
+   "w": "お母さん",
+   "t": "oyi",
+   "e": "👩",
+   "l": "A1",
+   "p": "okāsan"
+  },
+  {
+   "w": "兄",
+   "t": "aka",
+   "e": "👦",
+   "l": "A1",
+   "p": "ani"
+  },
+  {
+   "w": "姉",
+   "t": "opa",
+   "e": "👧",
+   "l": "A1",
+   "p": "ane"
+  },
+  {
+   "w": "弟",
+   "t": "uka",
+   "e": "👦",
+   "l": "A1",
+   "p": "otōto"
+  },
+  {
+   "w": "妹",
+   "t": "singil",
+   "e": "👧",
+   "l": "A1",
+   "p": "imōto"
+  },
+  {
+   "w": "おじいさん",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A1",
+   "p": "ojīsan"
+  },
+  {
+   "w": "おばあさん",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A1",
+   "p": "obāsan"
+  },
+  {
+   "w": "子ども",
+   "t": "bola",
+   "e": "🧒",
+   "l": "A1",
+   "p": "kodomo"
+  },
+  {
+   "w": "赤ちゃん",
+   "t": "chaqaloq",
+   "e": "👶",
+   "l": "A1",
+   "p": "akachan"
+  },
+  {
+   "w": "友だち",
+   "t": "do'st",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "tomodachi"
+  },
+  {
+   "w": "先生",
+   "t": "o'qituvchi",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "sensei"
+  },
+  {
+   "w": "男の人",
+   "t": "erkak",
+   "e": "👨",
+   "l": "A1",
+   "p": "otoko no hito"
+  },
+  {
+   "w": "女の人",
+   "t": "ayol",
+   "e": "👩",
+   "l": "A1",
+   "p": "onna no hito"
+  },
+  {
+   "w": "体",
+   "t": "tana",
+   "e": "🧍",
+   "l": "A1",
+   "p": "karada"
+  },
+  {
+   "w": "頭",
+   "t": "bosh",
+   "e": "",
+   "l": "A1",
+   "p": "atama"
+  },
+  {
+   "w": "顔",
+   "t": "yuz",
+   "e": "🙂",
+   "l": "A1",
+   "p": "kao"
+  },
+  {
+   "w": "目",
+   "t": "ko'z",
+   "e": "👁️",
+   "l": "A1",
+   "p": "me"
+  },
+  {
+   "w": "耳",
+   "t": "quloq",
+   "e": "👂",
+   "l": "A1",
+   "p": "mimi"
+  },
+  {
+   "w": "鼻",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "hana"
+  },
+  {
+   "w": "口",
+   "t": "og'iz",
+   "e": "👄",
+   "l": "A1",
+   "p": "kuchi"
+  },
+  {
+   "w": "手",
+   "t": "qo'l",
+   "e": "✋",
+   "l": "A1",
+   "p": "te"
+  },
+  {
+   "w": "足",
+   "t": "oyoq",
+   "e": "🦶",
+   "l": "A1",
+   "p": "ashi"
+  },
+  {
+   "w": "歯",
+   "t": "tish",
+   "e": "🦷",
+   "l": "A1",
+   "p": "ha"
+  },
+  {
+   "w": "元気",
+   "t": "sog'-salomat",
+   "e": "💪",
+   "l": "A1",
+   "p": "genki"
+  },
+  {
+   "w": "病気",
+   "t": "kasallik",
+   "e": "🤒",
+   "l": "A1",
+   "p": "byōki"
+  },
+  {
+   "w": "薬",
+   "t": "dori",
+   "e": "💊",
+   "l": "A1",
+   "p": "kusuri"
+  },
+  {
+   "w": "医者",
+   "t": "shifokor",
+   "e": "🧑‍⚕️",
+   "l": "A1",
+   "p": "isha"
+  },
+  {
+   "w": "病院",
+   "t": "kasalxona",
+   "e": "🏥",
+   "l": "A1",
+   "p": "byōin"
+  },
+  {
+   "w": "痛い",
+   "t": "og'riq",
+   "e": "😣",
+   "l": "A1",
+   "p": "itai"
+  },
+  {
+   "w": "うれしい",
+   "t": "xursand",
+   "e": "😊",
+   "l": "A1",
+   "p": "ureshii"
+  },
+  {
+   "w": "悲しい",
+   "t": "xafa",
+   "e": "😢",
+   "l": "A1",
+   "p": "kanashii"
+  },
+  {
+   "w": "楽しい",
+   "t": "qiziqarli",
+   "e": "🎉",
+   "l": "A1",
+   "p": "tanoshii"
+  },
+  {
+   "w": "怖い",
+   "t": "qo'rqinchli",
+   "e": "😨",
+   "l": "A1",
+   "p": "kowai"
+  },
+  {
+   "w": "優しい",
+   "t": "mehribon",
+   "e": "🥰",
+   "l": "A1",
+   "p": "yasashii"
+  },
+  {
+   "w": "好き",
+   "t": "yoqtirish",
+   "e": "❤️",
+   "l": "A1",
+   "p": "suki"
+  },
+  {
+   "w": "元気ですか",
+   "t": "yaxshimisiz?",
+   "e": "🙋",
+   "l": "A1",
+   "p": "genki desu ka"
+  },
+  {
+   "w": "恋人",
+   "t": "sevgili",
+   "e": "💑",
+   "l": "A1",
+   "p": "koibito"
+  },
+  {
+   "w": "家",
+   "t": "uy",
+   "e": "🏠",
+   "l": "A1",
+   "p": "ie"
+  },
+  {
+   "w": "部屋",
+   "t": "xona",
+   "e": "🚪",
+   "l": "A1",
+   "p": "heya"
+  },
+  {
+   "w": "窓",
+   "t": "deraza",
+   "e": "🪟",
+   "l": "A1",
+   "p": "mado"
+  },
+  {
+   "w": "机",
+   "t": "parta",
+   "e": "",
+   "l": "A1",
+   "p": "tsukue"
+  },
+  {
+   "w": "椅子",
+   "t": "stul",
+   "e": "🪑",
+   "l": "A1",
+   "p": "isu"
+  },
+  {
+   "w": "ご飯",
+   "t": "guruch ovqat",
+   "e": "🍚",
+   "l": "A1",
+   "p": "gohan"
+  },
+  {
+   "w": "パン",
+   "t": "non",
+   "e": "🍞",
+   "l": "A1",
+   "p": "pan"
+  },
+  {
+   "w": "卵",
+   "t": "tuxum",
+   "e": "🥚",
+   "l": "A1",
+   "p": "tamago"
+  },
+  {
+   "w": "魚",
+   "t": "baliq",
+   "e": "🐟",
+   "l": "A1",
+   "p": "sakana"
+  },
+  {
+   "w": "肉",
+   "t": "go'sht",
+   "e": "🥩",
+   "l": "A1",
+   "p": "niku"
+  },
+  {
+   "w": "野菜",
+   "t": "sabzavot",
+   "e": "🥬",
+   "l": "A1",
+   "p": "yasai"
+  },
+  {
+   "w": "果物",
+   "t": "meva",
+   "e": "🍎",
+   "l": "A1",
+   "p": "kudamono"
+  },
+  {
+   "w": "水",
+   "t": "suv",
+   "e": "💧",
+   "l": "A1",
+   "p": "mizu"
+  },
+  {
+   "w": "お茶",
+   "t": "choy",
+   "e": "🍵",
+   "l": "A1",
+   "p": "ocha"
+  },
+  {
+   "w": "牛乳",
+   "t": "sut",
+   "e": "🥛",
+   "l": "A1",
+   "p": "gyūnyū"
+  },
+  {
+   "w": "服",
+   "t": "kiyim",
+   "e": "👕",
+   "l": "A1",
+   "p": "fuku"
+  },
+  {
+   "w": "靴",
+   "t": "poyabzal",
+   "e": "👟",
+   "l": "A1",
+   "p": "kutsu"
+  },
+  {
+   "w": "帽子",
+   "t": "bosh kiyim",
+   "e": "🧢",
+   "l": "A1",
+   "p": "bōshi"
+  },
+  {
+   "w": "かばん",
+   "t": "sumka",
+   "e": "👜",
+   "l": "A1",
+   "p": "kaban"
+  },
+  {
+   "w": "店",
+   "t": "do'kon",
+   "e": "🏪",
+   "l": "A1",
+   "p": "mise"
+  },
+  {
+   "w": "お金",
+   "t": "pul",
+   "e": "💴",
+   "l": "A1",
+   "p": "okane"
+  },
+  {
+   "w": "安い",
+   "t": "arzon",
+   "e": "",
+   "l": "A1",
+   "p": "yasui"
+  },
+  {
+   "w": "高い",
+   "t": "qimmat, baland",
+   "e": "",
+   "l": "A1",
+   "p": "takai"
+  },
+  {
+   "w": "町",
+   "t": "shahar, mahalla",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "machi"
+  },
+  {
+   "w": "駅",
+   "t": "vokzal, bekat",
+   "e": "🚉",
+   "l": "A1",
+   "p": "eki"
+  },
+  {
+   "w": "学校",
+   "t": "maktab",
+   "e": "🏫",
+   "l": "A1",
+   "p": "gakkō"
+  },
+  {
+   "w": "電車",
+   "t": "elektrichka",
+   "e": "🚃",
+   "l": "A1",
+   "p": "densha"
+  },
+  {
+   "w": "バス",
+   "t": "avtobus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "basu"
+  },
+  {
+   "w": "車",
+   "t": "mashina",
+   "e": "🚗",
+   "l": "A1",
+   "p": "kuruma"
+  },
+  {
+   "w": "自転車",
+   "t": "velosiped",
+   "e": "🚲",
+   "l": "A1",
+   "p": "jitensha"
+  },
+  {
+   "w": "飛行機",
+   "t": "samolyot",
+   "e": "✈️",
+   "l": "A1",
+   "p": "hikōki"
+  },
+  {
+   "w": "切符",
+   "t": "chipta",
+   "e": "🎫",
+   "l": "A1",
+   "p": "kippu"
+  },
+  {
+   "w": "旅行",
+   "t": "sayohat",
+   "e": "🧳",
+   "l": "A1",
+   "p": "ryokō"
+  },
+  {
+   "w": "山",
+   "t": "tog'",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "yama"
+  },
+  {
+   "w": "海",
+   "t": "dengiz",
+   "e": "🌊",
+   "l": "A1",
+   "p": "umi"
+  },
+  {
+   "w": "花",
+   "t": "gul",
+   "e": "🌸",
+   "l": "A1",
+   "p": "hana"
+  },
+  {
+   "w": "犬",
+   "t": "it",
+   "e": "🐶",
+   "l": "A1",
+   "p": "inu"
+  },
+  {
+   "w": "猫",
+   "t": "mushuk",
+   "e": "🐱",
+   "l": "A1",
+   "p": "neko"
+  },
+  {
+   "w": "鳥",
+   "t": "qush",
+   "e": "🐦",
+   "l": "A1",
+   "p": "tori"
+  },
+  {
+   "w": "雨",
+   "t": "yomg'ir",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "ame"
+  },
+  {
+   "w": "仕事",
+   "t": "ish",
+   "e": "💼",
+   "l": "A1",
+   "p": "shigoto"
+  },
+  {
+   "w": "会社",
+   "t": "kompaniya",
+   "e": "🏢",
+   "l": "A1",
+   "p": "kaisha"
+  },
+  {
+   "w": "会社員",
+   "t": "kompaniya xodimi",
+   "e": "🧑‍💼",
+   "l": "A1",
+   "p": "kaishain"
+  },
+  {
+   "w": "学生",
+   "t": "talaba",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "gakusei"
+  },
+  {
+   "w": "勉強",
+   "t": "o'qish",
+   "e": "📚",
+   "l": "A1",
+   "p": "benkyou"
+  },
+  {
+   "w": "宿題",
+   "t": "uy vazifasi",
+   "e": "📝",
+   "l": "A1",
+   "p": "shukudai"
+  },
+  {
+   "w": "テスト",
+   "t": "test",
+   "e": "📄",
+   "l": "A1",
+   "p": "tesuto"
+  },
+  {
+   "w": "パソコン",
+   "t": "kompyuter",
+   "e": "💻",
+   "l": "A1",
+   "p": "pasokon"
+  },
+  {
+   "w": "携帯電話",
+   "t": "mobil telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "keitai denwa"
+  },
+  {
+   "w": "インターネット",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "intaanetto"
+  },
+  {
+   "w": "メール",
+   "t": "elektron pochta",
+   "e": "📧",
+   "l": "A1",
+   "p": "meeru"
+  },
+  {
+   "w": "時間",
+   "t": "vaqt",
+   "e": "⏰",
+   "l": "A1",
+   "p": "jikan"
+  },
+  {
+   "w": "今日",
+   "t": "bugun",
+   "e": "📅",
+   "l": "A1",
+   "p": "kyou"
+  },
+  {
+   "w": "明日",
+   "t": "ertaga",
+   "e": "",
+   "l": "A1",
+   "p": "ashita"
+  },
+  {
+   "w": "毎日",
+   "t": "har kuni",
+   "e": "",
+   "l": "A1",
+   "p": "mainichi"
+  },
+  {
+   "w": "今",
+   "t": "hozir",
+   "e": "",
+   "l": "A1",
+   "p": "ima"
+  },
+  {
+   "w": "買う",
+   "t": "sotib olmoq",
+   "e": "🛒",
+   "l": "A1",
+   "p": "kau"
+  },
+  {
+   "w": "友達",
+   "t": "do'st",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "tomodachi"
+  },
+  {
+   "w": "人",
+   "t": "odam",
+   "e": "🧍",
+   "l": "A1",
+   "p": "hito"
+  },
+  {
+   "w": "趣味",
+   "t": "hobbi",
+   "e": "🎨",
+   "l": "A1",
+   "p": "shumi"
+  },
+  {
+   "w": "音楽",
+   "t": "musiqa",
+   "e": "🎵",
+   "l": "A1",
+   "p": "ongaku"
+  },
+  {
+   "w": "映画",
+   "t": "kino",
+   "e": "🎬",
+   "l": "A1",
+   "p": "eiga"
+  },
+  {
+   "w": "スポーツ",
+   "t": "sport",
+   "e": "⚽",
+   "l": "A1",
+   "p": "supootsu"
+  },
+  {
+   "w": "本",
+   "t": "kitob",
+   "e": "📖",
+   "l": "A1",
+   "p": "hon"
+  },
+  {
+   "w": "働く",
+   "t": "ishlamoq",
+   "e": "",
+   "l": "A1",
+   "p": "hataraku"
+  },
+  {
+   "w": "読む",
+   "t": "o'qimoq",
+   "e": "",
+   "l": "A1",
+   "p": "yomu"
+  },
+  {
+   "w": "書く",
+   "t": "yozmoq",
+   "e": "✍️",
+   "l": "A1",
+   "p": "kaku"
+  },
+  {
+   "w": "使う",
+   "t": "ishlatmoq",
+   "e": "",
+   "l": "A1",
+   "p": "tsukau"
+  },
+  {
+   "w": "新しい",
+   "t": "yangi",
+   "e": "🆕",
+   "l": "A1",
+   "p": "atarashii"
+  },
+  {
+   "w": "忙しい",
+   "t": "band",
+   "e": "",
+   "l": "A1",
+   "p": "isogashii"
+  },
+  {
+   "w": "難しい",
+   "t": "qiyin",
+   "e": "",
+   "l": "A1",
+   "p": "muzukashii"
+  },
+  {
+   "w": "とても",
+   "t": "juda",
+   "e": "",
+   "l": "A1",
+   "p": "totemo"
+  },
+  {
+   "w": "両親",
+   "t": "ota-ona",
+   "e": "👫",
+   "l": "A2",
+   "p": "ryoushin"
+  },
+  {
+   "w": "兄弟",
+   "t": "aka-uka",
+   "e": "",
+   "l": "A2",
+   "p": "kyoudai"
+  },
+  {
+   "w": "祖父",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A2",
+   "p": "sofu"
+  },
+  {
+   "w": "祖母",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A2",
+   "p": "sobo"
+  },
+  {
+   "w": "親戚",
+   "t": "qarindosh",
+   "e": "",
+   "l": "A2",
+   "p": "shinseki"
+  },
+  {
+   "w": "夫",
+   "t": "er",
+   "e": "",
+   "l": "A2",
+   "p": "otto"
+  },
+  {
+   "w": "妻",
+   "t": "xotin",
+   "e": "",
+   "l": "A2",
+   "p": "tsuma"
+  },
+  {
+   "w": "近所の人",
+   "t": "qo'shni",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "kinjo no hito"
+  },
+  {
+   "w": "お腹",
+   "t": "qorin",
+   "e": "",
+   "l": "A2",
+   "p": "onaka"
+  },
+  {
+   "w": "背中",
+   "t": "orqa",
+   "e": "",
+   "l": "A2",
+   "p": "senaka"
+  },
+  {
+   "w": "風邪",
+   "t": "shamollash",
+   "e": "🤧",
+   "l": "A2",
+   "p": "kaze"
+  },
+  {
+   "w": "熱",
+   "t": "isitma",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "netsu"
+  },
+  {
+   "w": "疲れる",
+   "t": "charchamoq",
+   "e": "😩",
+   "l": "A2",
+   "p": "tsukareru"
+  },
+  {
+   "w": "嬉しい",
+   "t": "xursand",
+   "e": "😊",
+   "l": "A2",
+   "p": "ureshii"
+  },
+  {
+   "w": "心配する",
+   "t": "xavotir olmoq",
+   "e": "😟",
+   "l": "A2",
+   "p": "shinpai suru"
+  },
+  {
+   "w": "親切",
+   "t": "xushmuomala",
+   "e": "",
+   "l": "A2",
+   "p": "shinsetsu"
+  },
+  {
+   "w": "真面目",
+   "t": "jiddiy",
+   "e": "",
+   "l": "A2",
+   "p": "majime"
+  },
+  {
+   "w": "恥ずかしい",
+   "t": "uyatchan",
+   "e": "😳",
+   "l": "A2",
+   "p": "hazukashii"
+  },
+  {
+   "w": "仲がいい",
+   "t": "inoq",
+   "e": "🤝",
+   "l": "A2",
+   "p": "naka ga ii"
+  },
+  {
+   "w": "台所",
+   "t": "oshxona",
+   "e": "🍳",
+   "l": "A2",
+   "p": "daidokoro"
+  },
+  {
+   "w": "階段",
+   "t": "zina",
+   "e": "",
+   "l": "A2",
+   "p": "kaidan"
+  },
+  {
+   "w": "冷蔵庫",
+   "t": "muzlatgich",
+   "e": "🧊",
+   "l": "A2",
+   "p": "reizōko"
+  },
+  {
+   "w": "飲み物",
+   "t": "ichimlik",
+   "e": "🥤",
+   "l": "A2",
+   "p": "nomimono"
+  },
+  {
+   "w": "朝ご飯",
+   "t": "nonushta",
+   "e": "🍞",
+   "l": "A2",
+   "p": "asagohan"
+  },
+  {
+   "w": "レストラン",
+   "t": "restoran",
+   "e": "🍽️",
+   "l": "A2",
+   "p": "resutoran"
+  },
+  {
+   "w": "シャツ",
+   "t": "ko'ylak",
+   "e": "👕",
+   "l": "A2",
+   "p": "shatsu"
+  },
+  {
+   "w": "ズボン",
+   "t": "shim",
+   "e": "👖",
+   "l": "A2",
+   "p": "zubon"
+  },
+  {
+   "w": "買い物",
+   "t": "xarid",
+   "e": "🛍️",
+   "l": "A2",
+   "p": "kaimono"
+  },
+  {
+   "w": "銀行",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A2",
+   "p": "ginkō"
+  },
+  {
+   "w": "図書館",
+   "t": "kutubxona",
+   "e": "📚",
+   "l": "A2",
+   "p": "toshokan"
+  },
+  {
+   "w": "公園",
+   "t": "bog'",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "kōen"
+  },
+  {
+   "w": "道",
+   "t": "yo'l",
+   "e": "🛣️",
+   "l": "A2",
+   "p": "michi"
+  },
+  {
+   "w": "空港",
+   "t": "aeroport",
+   "e": "🛫",
+   "l": "A2",
+   "p": "kūkō"
+  },
+  {
+   "w": "曇り",
+   "t": "bulutli",
+   "e": "☁️",
+   "l": "A2",
+   "p": "kumori"
+  },
+  {
+   "w": "会議",
+   "t": "yig'ilish",
+   "e": "",
+   "l": "A2",
+   "p": "kaigi"
+  },
+  {
+   "w": "試験",
+   "t": "imtihon",
+   "e": "📝",
+   "l": "A2",
+   "p": "shiken"
+  },
+  {
+   "w": "授業",
+   "t": "dars",
+   "e": "👩‍🏫",
+   "l": "A2",
+   "p": "jugyou"
+  },
+  {
+   "w": "大学",
+   "t": "universitet",
+   "e": "🎓",
+   "l": "A2",
+   "p": "daigaku"
+  },
+  {
+   "w": "予定",
+   "t": "reja",
+   "e": "📅",
+   "l": "A2",
+   "p": "yotei"
+  },
+  {
+   "w": "今週",
+   "t": "shu hafta",
+   "e": "🗓️",
+   "l": "A2",
+   "p": "konshuu"
+  },
+  {
+   "w": "来月",
+   "t": "keyingi oy",
+   "e": "📆",
+   "l": "A2",
+   "p": "raigetsu"
+  },
+  {
+   "w": "給料",
+   "t": "maosh",
+   "e": "💵",
+   "l": "A2",
+   "p": "kyuuryou"
+  },
+  {
+   "w": "値段",
+   "t": "narx",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "nedan"
+  },
+  {
+   "w": "払う",
+   "t": "to'lamoq",
+   "e": "💳",
+   "l": "A2",
+   "p": "harau"
+  },
+  {
+   "w": "社会",
+   "t": "jamiyat",
+   "e": "",
+   "l": "A2",
+   "p": "shakai"
+  },
+  {
+   "w": "ニュース",
+   "t": "yangiliklar",
+   "e": "📰",
+   "l": "A2",
+   "p": "nyuusu"
+  },
+  {
+   "w": "写真",
+   "t": "surat",
+   "e": "📷",
+   "l": "A2",
+   "p": "shashin"
+  },
+  {
+   "w": "習う",
+   "t": "o'rganmoq",
+   "e": "",
+   "l": "A2",
+   "p": "narau"
+  },
+  {
+   "w": "便利",
+   "t": "qulay",
+   "e": "",
+   "l": "A2",
+   "p": "benri"
+  },
+  {
+   "w": "簡単",
+   "t": "oson",
+   "e": "",
+   "l": "A2",
+   "p": "kantan"
+  },
+  {
+   "w": "大切",
+   "t": "muhim",
+   "e": "",
+   "l": "A2",
+   "p": "taisetsu"
+  },
+  {
+   "w": "いつも",
+   "t": "doim",
+   "e": "",
+   "l": "A2",
+   "p": "itsumo"
+  },
+  {
+   "w": "たまに",
+   "t": "ba'zan",
+   "e": "",
+   "l": "A2",
+   "p": "tamani"
+  },
+  {
+   "w": "もうすぐ",
+   "t": "tez orada",
+   "e": "",
+   "l": "A2",
+   "p": "mousugu"
+  },
+  {
+   "w": "世代",
+   "t": "avlod",
+   "e": "",
+   "l": "B1",
+   "p": "sedai"
+  },
+  {
+   "w": "性格",
+   "t": "xarakter",
+   "e": "",
+   "l": "B1",
+   "p": "seikaku"
+  },
+  {
+   "w": "厳しい",
+   "t": "qattiqqo'l",
+   "e": "",
+   "l": "B1",
+   "p": "kibishii"
+  },
+  {
+   "w": "頑固",
+   "t": "o'jar",
+   "e": "",
+   "l": "B1",
+   "p": "ganko"
+  },
+  {
+   "w": "正直",
+   "t": "halol",
+   "e": "",
+   "l": "B1",
+   "p": "shoujiki"
+  },
+  {
+   "w": "不安",
+   "t": "xavotir",
+   "e": "",
+   "l": "B1",
+   "p": "fuan"
+  },
+  {
+   "w": "緊張",
+   "t": "hayajon",
+   "e": "",
+   "l": "B1",
+   "p": "kinchou"
+  },
+  {
+   "w": "安心",
+   "t": "xotirjamlik",
+   "e": "",
+   "l": "B1",
+   "p": "anshin"
+  },
+  {
+   "w": "感動",
+   "t": "hayajonlanish",
+   "e": "",
+   "l": "B1",
+   "p": "kandou"
+  },
+  {
+   "w": "後悔",
+   "t": "pushaymon",
+   "e": "",
+   "l": "B1",
+   "p": "koukai"
+  },
+  {
+   "w": "我慢",
+   "t": "sabr",
+   "e": "",
+   "l": "B1",
+   "p": "gaman"
+  },
+  {
+   "w": "嫉妬",
+   "t": "rashk",
+   "e": "",
+   "l": "B1",
+   "p": "shitto"
+  },
+  {
+   "w": "信頼",
+   "t": "ishonch",
+   "e": "",
+   "l": "B1",
+   "p": "shinrai"
+  },
+  {
+   "w": "尊敬",
+   "t": "hurmat",
+   "e": "",
+   "l": "B1",
+   "p": "sonkei"
+  },
+  {
+   "w": "喧嘩",
+   "t": "janjal",
+   "e": "",
+   "l": "B1",
+   "p": "kenka"
+  },
+  {
+   "w": "仲直り",
+   "t": "yarashish",
+   "e": "",
+   "l": "B1",
+   "p": "nakanaori"
+  },
+  {
+   "w": "知り合い",
+   "t": "tanish",
+   "e": "",
+   "l": "B1",
+   "p": "shiriai"
+  },
+  {
+   "w": "結婚",
+   "t": "nikoh",
+   "e": "",
+   "l": "B1",
+   "p": "kekkon"
+  },
+  {
+   "w": "離婚",
+   "t": "ajralish",
+   "e": "",
+   "l": "B1",
+   "p": "rikon"
+  },
+  {
+   "w": "妊娠",
+   "t": "homiladorlik",
+   "e": "",
+   "l": "B1",
+   "p": "ninshin"
+  },
+  {
+   "w": "子育て",
+   "t": "bola tarbiyasi",
+   "e": "",
+   "l": "B1",
+   "p": "kosodate"
+  },
+  {
+   "w": "思春期",
+   "t": "o'smirlik davri",
+   "e": "",
+   "l": "B1",
+   "p": "shishunki"
+  },
+  {
+   "w": "高齢者",
+   "t": "keksa odam",
+   "e": "",
+   "l": "B1",
+   "p": "koureisha"
+  },
+  {
+   "w": "体調",
+   "t": "sog'liq holati",
+   "e": "",
+   "l": "B1",
+   "p": "taichou"
+  },
+  {
+   "w": "症状",
+   "t": "alomat",
+   "e": "",
+   "l": "B1",
+   "p": "shoujou"
+  },
+  {
+   "w": "怪我",
+   "t": "jarohat",
+   "e": "",
+   "l": "B1",
+   "p": "kega"
+  },
+  {
+   "w": "診察",
+   "t": "ko'rik",
+   "e": "",
+   "l": "B1",
+   "p": "shinsatsu"
+  },
+  {
+   "w": "入院",
+   "t": "kasalxonaga yotish",
+   "e": "",
+   "l": "B1",
+   "p": "nyuuin"
+  },
+  {
+   "w": "予防",
+   "t": "profilaktika",
+   "e": "",
+   "l": "B1",
+   "p": "yobou"
+  },
+  {
+   "w": "睡眠",
+   "t": "uyqu",
+   "e": "",
+   "l": "B1",
+   "p": "suimin"
+  },
+  {
+   "w": "疲れ",
+   "t": "charchoq",
+   "e": "",
+   "l": "B1",
+   "p": "tsukare"
+  },
+  {
+   "w": "ストレス",
+   "t": "stress",
+   "e": "",
+   "l": "B1",
+   "p": "sutoresu"
+  },
+  {
+   "w": "筋肉",
+   "t": "mushak",
+   "e": "",
+   "l": "B1",
+   "p": "kinniku"
+  },
+  {
+   "w": "姿勢",
+   "t": "qomat",
+   "e": "",
+   "l": "B1",
+   "p": "shisei"
+  },
+  {
+   "w": "引っ越し",
+   "t": "ko'chib o'tish",
+   "e": "",
+   "l": "B1",
+   "p": "hikkoshi"
+  },
+  {
+   "w": "家賃",
+   "t": "uy ijara haqi",
+   "e": "",
+   "l": "B1",
+   "p": "yachin"
+  },
+  {
+   "w": "掃除",
+   "t": "tozalash",
+   "e": "",
+   "l": "B1",
+   "p": "souji"
+  },
+  {
+   "w": "家具",
+   "t": "mebel",
+   "e": "",
+   "l": "B1",
+   "p": "kagu"
+  },
+  {
+   "w": "近所",
+   "t": "qo'shni hudud",
+   "e": "",
+   "l": "B1",
+   "p": "kinjo"
+  },
+  {
+   "w": "材料",
+   "t": "ingredient",
+   "e": "",
+   "l": "B1",
+   "p": "zairyou"
+  },
+  {
+   "w": "味付け",
+   "t": "taomga ziravor solish",
+   "e": "",
+   "l": "B1",
+   "p": "ajitsuke"
+  },
+  {
+   "w": "食欲",
+   "t": "ishtaha",
+   "e": "",
+   "l": "B1",
+   "p": "shokuyoku"
+  },
+  {
+   "w": "栄養",
+   "t": "oziq moddalar",
+   "e": "",
+   "l": "B1",
+   "p": "eiyou"
+  },
+  {
+   "w": "予約",
+   "t": "bron qilish",
+   "e": "",
+   "l": "B1",
+   "p": "yoyaku"
+  },
+  {
+   "w": "流行",
+   "t": "moda",
+   "e": "",
+   "l": "B1",
+   "p": "ryuukou"
+  },
+  {
+   "w": "似合う",
+   "t": "yarashmoq",
+   "e": "",
+   "l": "B1",
+   "p": "niau"
+  },
+  {
+   "w": "サイズ",
+   "t": "o'lcham",
+   "e": "",
+   "l": "B1",
+   "p": "saizu"
+  },
+  {
+   "w": "試着",
+   "t": "kiyib ko'rish",
+   "e": "",
+   "l": "B1",
+   "p": "shichaku"
+  },
+  {
+   "w": "割引",
+   "t": "chegirma",
+   "e": "",
+   "l": "B1",
+   "p": "waribiki"
+  },
+  {
+   "w": "返品",
+   "t": "tovarni qaytarish",
+   "e": "",
+   "l": "B1",
+   "p": "henpin"
+  },
+  {
+   "w": "無駄遣い",
+   "t": "isrofgarchilik",
+   "e": "",
+   "l": "B1",
+   "p": "mudazukai"
+  },
+  {
+   "w": "商店街",
+   "t": "savdo ko'chasi",
+   "e": "",
+   "l": "B1",
+   "p": "shoutengai"
+  },
+  {
+   "w": "交差点",
+   "t": "chorraha",
+   "e": "",
+   "l": "B1",
+   "p": "kousaten"
+  },
+  {
+   "w": "渋滞",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "B1",
+   "p": "juutai"
+  },
+  {
+   "w": "騒音",
+   "t": "shovqin",
+   "e": "",
+   "l": "B1",
+   "p": "souon"
+  },
+  {
+   "w": "乗り換え",
+   "t": "transport almashtirish",
+   "e": "",
+   "l": "B1",
+   "p": "norikae"
+  },
+  {
+   "w": "終電",
+   "t": "oxirgi poyezd",
+   "e": "",
+   "l": "B1",
+   "p": "shuuden"
+  },
+  {
+   "w": "遅延",
+   "t": "kechikish",
+   "e": "",
+   "l": "B1",
+   "p": "chien"
+  },
+  {
+   "w": "定期券",
+   "t": "oylik chipta",
+   "e": "",
+   "l": "B1",
+   "p": "teikiken"
+  },
+  {
+   "w": "航空券",
+   "t": "aviachipta",
+   "e": "",
+   "l": "B1",
+   "p": "koukuuken"
+  },
+  {
+   "w": "観光",
+   "t": "sayohat, turizm",
+   "e": "",
+   "l": "B1",
+   "p": "kankou"
+  },
+  {
+   "w": "荷造り",
+   "t": "yuk joylash",
+   "e": "",
+   "l": "B1",
+   "p": "nizukuri"
+  },
+  {
+   "w": "思い出",
+   "t": "xotira",
+   "e": "",
+   "l": "B1",
+   "p": "omoide"
+  },
+  {
+   "w": "自然",
+   "t": "tabiat",
+   "e": "",
+   "l": "B1",
+   "p": "shizen"
+  },
+  {
+   "w": "景色",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "keshiki"
+  },
+  {
+   "w": "紅葉",
+   "t": "kuzgi barglar",
+   "e": "",
+   "l": "B1",
+   "p": "kouyou"
+  },
+  {
+   "w": "環境",
+   "t": "atrof-muhit",
+   "e": "",
+   "l": "B1",
+   "p": "kankyou"
+  },
+  {
+   "w": "野生動物",
+   "t": "yovvoyi hayvonlar",
+   "e": "",
+   "l": "B1",
+   "p": "yasei doubutsu"
+  },
+  {
+   "w": "飼う",
+   "t": "boqmoq (uy hayvoni)",
+   "e": "",
+   "l": "B1",
+   "p": "kau"
+  },
+  {
+   "w": "天気予報",
+   "t": "ob-havo prognozi",
+   "e": "",
+   "l": "B1",
+   "p": "tenki yohou"
+  },
+  {
+   "w": "台風",
+   "t": "tayfun",
+   "e": "",
+   "l": "B1",
+   "p": "taifuu"
+  },
+  {
+   "w": "蒸し暑い",
+   "t": "dim va issiq",
+   "e": "",
+   "l": "B1",
+   "p": "mushiatsui"
+  },
+  {
+   "w": "経験",
+   "t": "tajriba",
+   "e": "",
+   "l": "B1",
+   "p": "keiken"
+  },
+  {
+   "w": "決定",
+   "t": "qaror",
+   "e": "",
+   "l": "B1",
+   "p": "kettei"
+  },
+  {
+   "w": "改善する",
+   "t": "yaxshilamoq",
+   "e": "",
+   "l": "B1",
+   "p": "kaizen suru"
+  },
+  {
+   "w": "締め切り",
+   "t": "muddat",
+   "e": "",
+   "l": "B1",
+   "p": "shimekiri"
+  },
+  {
+   "w": "履歴書",
+   "t": "rezyume",
+   "e": "",
+   "l": "B1",
+   "p": "rirekisho"
+  },
+  {
+   "w": "面接",
+   "t": "suhbat",
+   "e": "",
+   "l": "B1",
+   "p": "mensetsu"
+  },
+  {
+   "w": "昇進",
+   "t": "lavozimda ko'tarilish",
+   "e": "",
+   "l": "B1",
+   "p": "shōshin"
+  },
+  {
+   "w": "残業",
+   "t": "qo'shimcha ish",
+   "e": "",
+   "l": "B1",
+   "p": "zangyō"
+  },
+  {
+   "w": "成績",
+   "t": "baho",
+   "e": "",
+   "l": "B1",
+   "p": "seiseki"
+  },
+  {
+   "w": "締結する",
+   "t": "tuzmoq",
+   "e": "",
+   "l": "B1",
+   "p": "teiketsu suru"
+  },
+  {
+   "w": "奨学金",
+   "t": "stipendiya",
+   "e": "",
+   "l": "B1",
+   "p": "shōgakukin"
+  },
+  {
+   "w": "技術",
+   "t": "texnologiya",
+   "e": "",
+   "l": "B1",
+   "p": "gijutsu"
+  },
+  {
+   "w": "充電する",
+   "t": "zaryadlamoq",
+   "e": "",
+   "l": "B1",
+   "p": "jūden suru"
+  },
+  {
+   "w": "画面",
+   "t": "ekran",
+   "e": "",
+   "l": "B1",
+   "p": "gamen"
+  },
+  {
+   "w": "保存する",
+   "t": "saqlamoq",
+   "e": "",
+   "l": "B1",
+   "p": "hozon suru"
+  },
+  {
+   "w": "故障",
+   "t": "nosozlik",
+   "e": "",
+   "l": "B1",
+   "p": "koshō"
+  },
+  {
+   "w": "締め切る",
+   "t": "yopmoq",
+   "e": "",
+   "l": "B1",
+   "p": "shimekiru"
+  },
+  {
+   "w": "間に合う",
+   "t": "ulgurmoq",
+   "e": "",
+   "l": "B1",
+   "p": "ma ni au"
+  },
+  {
+   "w": "遅刻する",
+   "t": "kechikmoq",
+   "e": "",
+   "l": "B1",
+   "p": "chikoku suru"
+  },
+  {
+   "w": "節約する",
+   "t": "tejamoq",
+   "e": "",
+   "l": "B1",
+   "p": "setsuyaku suru"
+  },
+  {
+   "w": "貯金",
+   "t": "jamg'arma",
+   "e": "",
+   "l": "B1",
+   "p": "chokin"
+  },
+  {
+   "w": "税金",
+   "t": "soliq",
+   "e": "",
+   "l": "B1",
+   "p": "zeikin"
+  },
+  {
+   "w": "支払う",
+   "t": "to'lamoq",
+   "e": "",
+   "l": "B1",
+   "p": "shiharau"
+  },
+  {
+   "w": "ボランティア",
+   "t": "ko'ngilli",
+   "e": "",
+   "l": "B1",
+   "p": "borantia"
+  },
+  {
+   "w": "釣り",
+   "t": "baliq ovi",
+   "e": "",
+   "l": "B1",
+   "p": "tsuri"
+  },
+  {
+   "w": "続ける",
+   "t": "davom ettirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "tsuzukeru"
+  },
+  {
+   "w": "諦める",
+   "t": "voz kechmoq",
+   "e": "",
+   "l": "B1",
+   "p": "akirameru"
+  },
+  {
+   "w": "大切な",
+   "t": "muhim",
+   "e": "",
+   "l": "B1",
+   "p": "taisetsu na"
+  },
+  {
+   "w": "正直な",
+   "t": "halol",
+   "e": "",
+   "l": "B1",
+   "p": "shōjiki na"
+  },
+  {
+   "w": "めったに",
+   "t": "kamdan-kam",
+   "e": "",
+   "l": "B1",
+   "p": "mettani"
+  },
+  {
+   "w": "遠慮",
+   "t": "tortinish, o'zini tiyish",
+   "e": "",
+   "l": "B2",
+   "p": "enryo"
+  },
+  {
+   "w": "誠実",
+   "t": "samimiy, halol",
+   "e": "",
+   "l": "B2",
+   "p": "seijitsu"
+  },
+  {
+   "w": "介護",
+   "t": "qariyalarni parvarish qilish",
+   "e": "",
+   "l": "B2",
+   "p": "kaigo"
+  },
+  {
+   "w": "免疫",
+   "t": "immunitet",
+   "e": "",
+   "l": "B2",
+   "p": "men'eki"
+  },
+  {
+   "w": "治療",
+   "t": "davolash",
+   "e": "",
+   "l": "B2",
+   "p": "chiryō"
+  },
+  {
+   "w": "疲労",
+   "t": "charchoq",
+   "e": "",
+   "l": "B2",
+   "p": "hirō"
+  },
+  {
+   "w": "関節",
+   "t": "bo'g'im",
+   "e": "",
+   "l": "B2",
+   "p": "kansetsu"
+  },
+  {
+   "w": "内臓",
+   "t": "ichki a'zolar",
+   "e": "",
+   "l": "B2",
+   "p": "naizō"
+  },
+  {
+   "w": "憧れ",
+   "t": "orzu, havas",
+   "e": "",
+   "l": "B2",
+   "p": "akogare"
+  },
+  {
+   "w": "感謝",
+   "t": "minnatdorchilik",
+   "e": "",
+   "l": "B2",
+   "p": "kansha"
+  },
+  {
+   "w": "孤独",
+   "t": "yolg'izlik",
+   "e": "",
+   "l": "B2",
+   "p": "kodoku"
+  },
+  {
+   "w": "落ち込む",
+   "t": "ruhi tushmoq",
+   "e": "",
+   "l": "B2",
+   "p": "ochikomu"
+  },
+  {
+   "w": "図々しい",
+   "t": "surbetlik, betgachopar",
+   "e": "",
+   "l": "B2",
+   "p": "zuzushii"
+  },
+  {
+   "w": "几帳面",
+   "t": "puxta, tartibli",
+   "e": "",
+   "l": "B2",
+   "p": "kichōmen"
+  },
+  {
+   "w": "謙虚",
+   "t": "kamtar",
+   "e": "",
+   "l": "B2",
+   "p": "kenkyo"
+  },
+  {
+   "w": "短気",
+   "t": "jahldor",
+   "e": "",
+   "l": "B2",
+   "p": "tanki"
+  },
+  {
+   "w": "思いやり",
+   "t": "mehribonlik, g'amxo'rlik",
+   "e": "",
+   "l": "B2",
+   "p": "omoiyari"
+  },
+  {
+   "w": "口論",
+   "t": "tortishuv, janjal",
+   "e": "",
+   "l": "B2",
+   "p": "kōron"
+  },
+  {
+   "w": "裏切る",
+   "t": "xiyonat qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "uragiru"
+  },
+  {
+   "w": "支える",
+   "t": "qo'llab-quvvatlamoq",
+   "e": "",
+   "l": "B2",
+   "p": "sasaeru"
+  },
+  {
+   "w": "頼る",
+   "t": "suyanmoq, tayanmoq",
+   "e": "",
+   "l": "B2",
+   "p": "tayoru"
+  },
+  {
+   "w": "世話",
+   "t": "qarash, parvarish",
+   "e": "",
+   "l": "B2",
+   "p": "sewa"
+  },
+  {
+   "w": "反抗",
+   "t": "qarshilik, isyon",
+   "e": "",
+   "l": "B2",
+   "p": "hankō"
+  },
+  {
+   "w": "同情",
+   "t": "hamdardlik",
+   "e": "",
+   "l": "B2",
+   "p": "dōjō"
+  },
+  {
+   "w": "忍耐",
+   "t": "sabr-toqat",
+   "e": "",
+   "l": "B2",
+   "p": "nintai"
+  },
+  {
+   "w": "健康診断",
+   "t": "tibbiy ko'rik",
+   "e": "",
+   "l": "B2",
+   "p": "kenkō shindan"
+  },
+  {
+   "w": "引っ越す",
+   "t": "ko'chib o'tmoq",
+   "e": "",
+   "l": "B2",
+   "p": "hikkosu"
+  },
+  {
+   "w": "収納",
+   "t": "saqlash joyi",
+   "e": "",
+   "l": "B2",
+   "p": "shūnō"
+  },
+  {
+   "w": "換気",
+   "t": "shamollatish",
+   "e": "",
+   "l": "B2",
+   "p": "kanki"
+  },
+  {
+   "w": "調味料",
+   "t": "ziravor",
+   "e": "",
+   "l": "B2",
+   "p": "chōmiryō"
+  },
+  {
+   "w": "賞味期限",
+   "t": "yaroqlilik muddati",
+   "e": "",
+   "l": "B2",
+   "p": "shōmi kigen"
+  },
+  {
+   "w": "空腹",
+   "t": "och qorin",
+   "e": "",
+   "l": "B2",
+   "p": "kūfuku"
+  },
+  {
+   "w": "炒める",
+   "t": "qovurmoq",
+   "e": "",
+   "l": "B2",
+   "p": "itameru"
+  },
+  {
+   "w": "煮込む",
+   "t": "uzoq qaynatmoq",
+   "e": "",
+   "l": "B2",
+   "p": "nikomu"
+  },
+  {
+   "w": "乾杯",
+   "t": "salomatlik uchun ichish",
+   "e": "",
+   "l": "B2",
+   "p": "kanpai"
+  },
+  {
+   "w": "上着",
+   "t": "ustki kiyim",
+   "e": "",
+   "l": "B2",
+   "p": "uwagi"
+  },
+  {
+   "w": "値引き",
+   "t": "chegirma",
+   "e": "",
+   "l": "B2",
+   "p": "nebiki"
+  },
+  {
+   "w": "領収書",
+   "t": "kvitansiya",
+   "e": "",
+   "l": "B2",
+   "p": "ryōshūsho"
+  },
+  {
+   "w": "予算",
+   "t": "byudjet",
+   "e": "",
+   "l": "B2",
+   "p": "yosan"
+  },
+  {
+   "w": "繁華街",
+   "t": "gavjum shahar markazi",
+   "e": "",
+   "l": "B2",
+   "p": "hankagai"
+  },
+  {
+   "w": "歩道橋",
+   "t": "piyodalar ko'prigi",
+   "e": "",
+   "l": "B2",
+   "p": "hodōkyō"
+  },
+  {
+   "w": "改札",
+   "t": "bilet nazorati turniketi",
+   "e": "",
+   "l": "B2",
+   "p": "kaisatsu"
+  },
+  {
+   "w": "乗り換える",
+   "t": "ko'chib o'tirmoq",
+   "e": "",
+   "l": "B2",
+   "p": "norikaeru"
+  },
+  {
+   "w": "荷物",
+   "t": "yuk",
+   "e": "",
+   "l": "B2",
+   "p": "nimotsu"
+  },
+  {
+   "w": "出発",
+   "t": "jo'nab ketish",
+   "e": "",
+   "l": "B2",
+   "p": "shuppatsu"
+  },
+  {
+   "w": "観光地",
+   "t": "turistik joy",
+   "e": "",
+   "l": "B2",
+   "p": "kankōchi"
+  },
+  {
+   "w": "宿泊",
+   "t": "turar joyda qolish",
+   "e": "",
+   "l": "B2",
+   "p": "shukuhaku"
+  },
+  {
+   "w": "森林",
+   "t": "o'rmon",
+   "e": "",
+   "l": "B2",
+   "p": "shinrin"
+  },
+  {
+   "w": "渓谷",
+   "t": "daryo vodiysi",
+   "e": "",
+   "l": "B2",
+   "p": "keikoku"
+  },
+  {
+   "w": "絶滅",
+   "t": "qirilib ketish",
+   "e": "",
+   "l": "B2",
+   "p": "zetsumetsu"
+  },
+  {
+   "w": "交渉する",
+   "t": "muzokara qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "koushou suru"
+  },
+  {
+   "w": "結果",
+   "t": "natija",
+   "e": "",
+   "l": "B2",
+   "p": "kekka"
+  },
+  {
+   "w": "研究",
+   "t": "tadqiqot",
+   "e": "",
+   "l": "B2",
+   "p": "kenkyuu"
+  },
+  {
+   "w": "論文",
+   "t": "ilmiy maqola",
+   "e": "",
+   "l": "B2",
+   "p": "ronbun"
+  },
+  {
+   "w": "開発する",
+   "t": "ishlab chiqmoq",
+   "e": "",
+   "l": "B2",
+   "p": "kaihatsu suru"
+  },
+  {
+   "w": "個人情報",
+   "t": "shaxsiy ma'lumotlar",
+   "e": "",
+   "l": "B2",
+   "p": "kojin jouhou"
+  },
+  {
+   "w": "効率",
+   "t": "samaradorlik",
+   "e": "",
+   "l": "B2",
+   "p": "kouritsu"
+  },
+  {
+   "w": "延期する",
+   "t": "kechiktirmoq",
+   "e": "",
+   "l": "B2",
+   "p": "enki suru"
+  },
+  {
+   "w": "貯金する",
+   "t": "jamg'armoq",
+   "e": "",
+   "l": "B2",
+   "p": "chokin suru"
+  },
+  {
+   "w": "借金",
+   "t": "qarz",
+   "e": "",
+   "l": "B2",
+   "p": "shakkin"
+  },
+  {
+   "w": "景気",
+   "t": "iqtisodiy ahvol",
+   "e": "",
+   "l": "B2",
+   "p": "keiki"
+  },
+  {
+   "w": "環境問題",
+   "t": "ekologik muammo",
+   "e": "",
+   "l": "B2",
+   "p": "kankyou mondai"
+  },
+  {
+   "w": "少子化",
+   "t": "tug'ilishning kamayishi",
+   "e": "",
+   "l": "B2",
+   "p": "shoushika"
+  },
+  {
+   "w": "登山",
+   "t": "tog'ga chiqish",
+   "e": "",
+   "l": "B2",
+   "p": "tozan"
+  },
+  {
+   "w": "ためらう",
+   "t": "ikkilanmoq",
+   "e": "",
+   "l": "B2",
+   "p": "tamerau"
+  },
+  {
+   "w": "主張する",
+   "t": "da'vo qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "shuchou suru"
+  },
+  {
+   "w": "消極的",
+   "t": "passiv",
+   "e": "",
+   "l": "B2",
+   "p": "shoukyokuteki"
+  },
+  {
+   "w": "積極的",
+   "t": "faol",
+   "e": "",
+   "l": "B2",
+   "p": "sekkyokuteki"
+  },
+  {
+   "w": "深刻",
+   "t": "jiddiy",
+   "e": "",
+   "l": "B2",
+   "p": "shinkoku"
+  },
+  {
+   "w": "確実に",
+   "t": "albatta",
+   "e": "",
+   "l": "B2",
+   "p": "kakujitsu ni"
+  },
+  {
+   "w": "次第に",
+   "t": "asta-sekin",
+   "e": "",
+   "l": "B2",
+   "p": "shidai ni"
+  },
+  {
+   "w": "思い切って",
+   "t": "jasorat bilan",
+   "e": "",
+   "l": "B2",
+   "p": "omoikitte"
+  },
+  {
+   "w": "責任",
+   "t": "mas'uliyat",
+   "e": "",
+   "l": "B2",
+   "p": "sekinin"
+  },
+  {
+   "w": "疎遠",
+   "t": "uzoqlashgan munosabat",
+   "e": "",
+   "l": "C1",
+   "p": "soen"
+  },
+  {
+   "w": "親孝行",
+   "t": "ota-onaga hurmat va g'amxo'rlik",
+   "e": "",
+   "l": "C1",
+   "p": "oyakōkō"
+  },
+  {
+   "w": "劣等感",
+   "t": "kamsitilganlik kompleksi",
+   "e": "",
+   "l": "C1",
+   "p": "rettōkan"
+  },
+  {
+   "w": "焦燥",
+   "t": "sabrsizlik",
+   "e": "",
+   "l": "C1",
+   "p": "shōsō"
+  },
+  {
+   "w": "安堵",
+   "t": "yengil tortish",
+   "e": "",
+   "l": "C1",
+   "p": "ando"
+  },
+  {
+   "w": "憂鬱",
+   "t": "g'amginlik",
+   "e": "",
+   "l": "C1",
+   "p": "yūutsu"
+  },
+  {
+   "w": "衰弱",
+   "t": "holsizlanish",
+   "e": "",
+   "l": "C1",
+   "p": "suijaku"
+  },
+  {
+   "w": "持病",
+   "t": "surunkali kasallik",
+   "e": "",
+   "l": "C1",
+   "p": "jibyō"
+  },
+  {
+   "w": "回復",
+   "t": "tuzalish",
+   "e": "",
+   "l": "C1",
+   "p": "kaifuku"
+  },
+  {
+   "w": "疲労困憊",
+   "t": "charchoqdan holdan toyish",
+   "e": "",
+   "l": "C1",
+   "p": "hirō konpai"
+  },
+  {
+   "w": "骨身にこたえる",
+   "t": "suyak-suyagigacha o'tmoq",
+   "e": "",
+   "l": "C1",
+   "p": "honemi ni kotaeru"
+  },
+  {
+   "w": "眉をひそめる",
+   "t": "qosh chimirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "mayu o hisomeru"
+  },
+  {
+   "w": "肩を落とす",
+   "t": "ruhi tushmoq",
+   "e": "",
+   "l": "C1",
+   "p": "kata o otosu"
+  },
+  {
+   "w": "腹を割る",
+   "t": "ochiq gaplashmoq",
+   "e": "",
+   "l": "C1",
+   "p": "hara o waru"
+  },
+  {
+   "w": "気が置けない",
+   "t": "samimiy, tortinmaydigan",
+   "e": "",
+   "l": "C1",
+   "p": "ki ga okenai"
+  },
+  {
+   "w": "絆",
+   "t": "mustahkam rishta",
+   "e": "",
+   "l": "C1",
+   "p": "kizuna"
+  },
+  {
+   "w": "仲違い",
+   "t": "janjallashib qolish",
+   "e": "",
+   "l": "C1",
+   "p": "nakatagai"
+  },
+  {
+   "w": "和解",
+   "t": "yarashuv",
+   "e": "",
+   "l": "C1",
+   "p": "wakai"
+  },
+  {
+   "w": "親戚付き合い",
+   "t": "qarindoshlar bilan munosabat",
+   "e": "",
+   "l": "C1",
+   "p": "shinseki zukiai"
+  },
+  {
+   "w": "世代間",
+   "t": "avlodlararo",
+   "e": "",
+   "l": "C1",
+   "p": "sedaikan"
+  },
+  {
+   "w": "家系",
+   "t": "nasl-nasab",
+   "e": "",
+   "l": "C1",
+   "p": "kakei"
+  },
+  {
+   "w": "扶養",
+   "t": "boqish, ta'minlash",
+   "e": "",
+   "l": "C1",
+   "p": "fuyō"
+  },
+  {
+   "w": "気丈",
+   "t": "matonatli",
+   "e": "",
+   "l": "C1",
+   "p": "kijō"
+  },
+  {
+   "w": "打ち解ける",
+   "t": "chiqishib ketmoq",
+   "e": "",
+   "l": "C1",
+   "p": "uchitokeru"
+  },
+  {
+   "w": "陰口",
+   "t": "g'iybat",
+   "e": "",
+   "l": "C1",
+   "p": "kageguchi"
+  },
+  {
+   "w": "動悸",
+   "t": "yurak tepishi",
+   "e": "",
+   "l": "C1",
+   "p": "dōki"
+  },
+  {
+   "w": "苛立ち",
+   "t": "jahldorlik",
+   "e": "",
+   "l": "C1",
+   "p": "iradachi"
+  },
+  {
+   "w": "支え合う",
+   "t": "bir-biriga suyanmoq",
+   "e": "",
+   "l": "C1",
+   "p": "sasaeau"
+  },
+  {
+   "w": "素振り",
+   "t": "xatti-harakat, ishora",
+   "e": "",
+   "l": "C1",
+   "p": "soburi"
+  },
+  {
+   "w": "畳",
+   "t": "tatami (yapon poli to'shamasi)",
+   "e": "",
+   "l": "C1",
+   "p": "tatami"
+  },
+  {
+   "w": "押し入れ",
+   "t": "devor ichidagi shkaf",
+   "e": "",
+   "l": "C1",
+   "p": "oshiire"
+  },
+  {
+   "w": "改装",
+   "t": "ta'mirlash, qayta jihozlash",
+   "e": "",
+   "l": "C1",
+   "p": "kaisō"
+  },
+  {
+   "w": "風通し",
+   "t": "shamollatish, havo aylanishi",
+   "e": "",
+   "l": "C1",
+   "p": "kazetōshi"
+  },
+  {
+   "w": "旬",
+   "t": "mavsumi (eng mazali payt)",
+   "e": "",
+   "l": "C1",
+   "p": "shun"
+  },
+  {
+   "w": "出汁",
+   "t": "dashi (yapon bulyoni)",
+   "e": "",
+   "l": "C1",
+   "p": "dashi"
+  },
+  {
+   "w": "風味",
+   "t": "ta'm, xushbo'ylik",
+   "e": "",
+   "l": "C1",
+   "p": "fūmi"
+  },
+  {
+   "w": "晩酌",
+   "t": "kechki ichimlik",
+   "e": "",
+   "l": "C1",
+   "p": "banshaku"
+  },
+  {
+   "w": "仕立てる",
+   "t": "tikmoq (buyurtma bilan)",
+   "e": "",
+   "l": "C1",
+   "p": "shitateru"
+  },
+  {
+   "w": "着こなし",
+   "t": "kiyinish uslubi",
+   "e": "",
+   "l": "C1",
+   "p": "kikonashi"
+  },
+  {
+   "w": "丈",
+   "t": "uzunlik (kiyimda)",
+   "e": "",
+   "l": "C1",
+   "p": "take"
+  },
+  {
+   "w": "寸法",
+   "t": "o'lcham",
+   "e": "",
+   "l": "C1",
+   "p": "sunpō"
+  },
+  {
+   "w": "着物",
+   "t": "kimono",
+   "e": "",
+   "l": "C1",
+   "p": "kimono"
+  },
+  {
+   "w": "値切る",
+   "t": "narxini tushirmoq (savdolashmoq)",
+   "e": "",
+   "l": "C1",
+   "p": "negiru"
+  },
+  {
+   "w": "品揃え",
+   "t": "tovar assortimenti",
+   "e": "",
+   "l": "C1",
+   "p": "shinzoroe"
+  },
+  {
+   "w": "路地",
+   "t": "tor ko'cha",
+   "e": "",
+   "l": "C1",
+   "p": "roji"
+  },
+  {
+   "w": "再開発",
+   "t": "qayta qurish (rayon)",
+   "e": "",
+   "l": "C1",
+   "p": "saikaihatsu"
+  },
+  {
+   "w": "遠回り",
+   "t": "aylanma yo'l",
+   "e": "",
+   "l": "C1",
+   "p": "toomawari"
+  },
+  {
+   "w": "道中",
+   "t": "yo'lda",
+   "e": "",
+   "l": "C1",
+   "p": "dōchū"
+  },
+  {
+   "w": "名所",
+   "t": "mashhur joy",
+   "e": "",
+   "l": "C1",
+   "p": "meisho"
+  },
+  {
+   "w": "手配",
+   "t": "tashkil qilish, buyurtma",
+   "e": "",
+   "l": "C1",
+   "p": "tehai"
+  },
+  {
+   "w": "木漏れ日",
+   "t": "daraxt barglari orasidan tushgan quyosh nuri",
+   "e": "",
+   "l": "C1",
+   "p": "komorebi"
+  },
+  {
+   "w": "せせらぎ",
+   "t": "soy shildirashi",
+   "e": "",
+   "l": "C1",
+   "p": "seseragi"
+  },
+  {
+   "w": "生態系",
+   "t": "ekotizim",
+   "e": "",
+   "l": "C1",
+   "p": "seitaikei"
+  },
+  {
+   "w": "渡り鳥",
+   "t": "ko'chib yuruvchi qush",
+   "e": "",
+   "l": "C1",
+   "p": "wataridori"
+  },
+  {
+   "w": "冬眠",
+   "t": "qishki uyqu",
+   "e": "",
+   "l": "C1",
+   "p": "tōmin"
+  },
+  {
+   "w": "野良猫",
+   "t": "daydi mushuk",
+   "e": "",
+   "l": "C1",
+   "p": "noraneko"
+  },
+  {
+   "w": "土砂降り",
+   "t": "jala, qattiq yomg'ir",
+   "e": "",
+   "l": "C1",
+   "p": "doshaburi"
+  },
+  {
+   "w": "綿密",
+   "t": "puxta, sinchkov",
+   "e": "",
+   "l": "C1",
+   "p": "menmitsu"
+  },
+  {
+   "w": "前例のない",
+   "t": "misli ko'rilmagan",
+   "e": "",
+   "l": "C1",
+   "p": "zenrei no nai"
+  },
+  {
+   "w": "損なう",
+   "t": "zarar yetkazmoq, buzmoq",
+   "e": "",
+   "l": "C1",
+   "p": "sokonau"
+  },
+  {
+   "w": "取引先",
+   "t": "biznes hamkor",
+   "e": "",
+   "l": "C1",
+   "p": "torihikisaki"
+  },
+  {
+   "w": "探究",
+   "t": "chuqur tadqiq",
+   "e": "",
+   "l": "C1",
+   "p": "tankyū"
+  },
+  {
+   "w": "習得",
+   "t": "o'zlashtirish",
+   "e": "",
+   "l": "C1",
+   "p": "shūtoku"
+  },
+  {
+   "w": "人工知能",
+   "t": "sun'iy intellekt",
+   "e": "",
+   "l": "C1",
+   "p": "jinkō chinō"
+  },
+  {
+   "w": "暗号化",
+   "t": "shifrlash",
+   "e": "",
+   "l": "C1",
+   "p": "angōka"
+  },
+  {
+   "w": "互換性",
+   "t": "moslik",
+   "e": "",
+   "l": "C1",
+   "p": "gokansei"
+  },
+  {
+   "w": "更新",
+   "t": "yangilash",
+   "e": "",
+   "l": "C1",
+   "p": "kōshin"
+  },
+  {
+   "w": "普及",
+   "t": "keng tarqalish",
+   "e": "",
+   "l": "C1",
+   "p": "fukyū"
+  },
+  {
+   "w": "瞬く間に",
+   "t": "ko'z ochib yumguncha",
+   "e": "",
+   "l": "C1",
+   "p": "matataku ma ni"
+  },
+  {
+   "w": "徐々に",
+   "t": "asta-sekin",
+   "e": "",
+   "l": "C1",
+   "p": "jojo ni"
+  },
+  {
+   "w": "頻繁に",
+   "t": "tez-tez",
+   "e": "",
+   "l": "C1",
+   "p": "hinpan ni"
+  },
+  {
+   "w": "長期的",
+   "t": "uzoq muddatli",
+   "e": "",
+   "l": "C1",
+   "p": "chōkiteki"
+  },
+  {
+   "w": "赤字",
+   "t": "taqchillik",
+   "e": "",
+   "l": "C1",
+   "p": "akaji"
+  },
+  {
+   "w": "投資",
+   "t": "investitsiya",
+   "e": "",
+   "l": "C1",
+   "p": "tōshi"
+  },
+  {
+   "w": "節約",
+   "t": "tejash",
+   "e": "",
+   "l": "C1",
+   "p": "setsuyaku"
+  },
+  {
+   "w": "貢献",
+   "t": "hissa qo'shish",
+   "e": "",
+   "l": "C1",
+   "p": "kōken"
+  },
+  {
+   "w": "格差",
+   "t": "tengsizlik",
+   "e": "",
+   "l": "C1",
+   "p": "kakusa"
+  },
+  {
+   "w": "少子高齢化",
+   "t": "tug'ilishning pasayishi va qarish",
+   "e": "",
+   "l": "C1",
+   "p": "shōshi kōreika"
+  },
+  {
+   "w": "偏見",
+   "t": "noxolislik, tarafkashlik",
+   "e": "",
+   "l": "C1",
+   "p": "henken"
+  },
+  {
+   "w": "共存",
+   "t": "birga yashash",
+   "e": "",
+   "l": "C1",
+   "p": "kyōzon"
+  },
+  {
+   "w": "没頭する",
+   "t": "berilib ketmoq",
+   "e": "",
+   "l": "C1",
+   "p": "bottō suru"
+  },
+  {
+   "w": "陶芸",
+   "t": "kulolchilik",
+   "e": "",
+   "l": "C1",
+   "p": "tōgei"
+  },
+  {
+   "w": "克服する",
+   "t": "yengib o'tmoq",
+   "e": "",
+   "l": "C1",
+   "p": "kokufuku suru"
+  },
+  {
+   "w": "促進する",
+   "t": "rag'batlantirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "sokushin suru"
+  },
+  {
+   "w": "妥協する",
+   "t": "murosa qilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "dakyō suru"
+  },
+  {
+   "w": "曖昧",
+   "t": "noaniq",
+   "e": "",
+   "l": "C1",
+   "p": "aimai"
+  },
+  {
+   "w": "顕著",
+   "t": "sezilarli",
+   "e": "",
+   "l": "C1",
+   "p": "kencho"
+  },
+  {
+   "w": "画期的",
+   "t": "davr burilish yasovchi",
+   "e": "",
+   "l": "C1",
+   "p": "kakkiteki"
+  },
+  {
+   "w": "あえて",
+   "t": "ataylab, jur'at etib",
+   "e": "",
+   "l": "C1",
+   "p": "aete"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "私は 毎日 パンを 食べます",
+   "t": "Men har kuni non yeyman",
+   "l": "A1"
+  },
+  {
+   "s": "母は 朝 コーヒーを 飲みます",
+   "t": "Onam ertalab qahva ichadi",
+   "l": "A1"
+  },
+  {
+   "s": "私の 家は 大きいです",
+   "t": "Mening uyim katta",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 天気が いいです",
+   "t": "Bugun ob-havo yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "私は 店で 牛乳を 買います",
+   "t": "Men do'konda sut sotib olaman",
+   "l": "A1"
+  },
+  {
+   "s": "父は 駅へ 行きます",
+   "t": "Otam bekatga boradi",
+   "l": "A1"
+  },
+  {
+   "s": "私は 日曜日に 本を 読みます",
+   "t": "Men yakshanba kuni kitob o'qiyman",
+   "l": "A1"
+  },
+  {
+   "s": "この りんごは 赤いです",
+   "t": "Bu olma qizil",
+   "l": "A1"
+  },
+  {
+   "s": "弟は 部屋で 寝ます",
+   "t": "Ukam xonada uxlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "私は 夜 テレビを 見ます",
+   "t": "Men kechqurun televizor ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "姉は 毎朝 водを 飲みます",
+   "t": "Opam har ertalab suv ichadi",
+   "l": "A1"
+  },
+  {
+   "s": "明日は 雨が 降ります",
+   "t": "Ertaga yomg'ir yog'adi",
+   "l": "A1"
+  },
+  {
+   "s": "私は バスで 学校へ 行きます",
+   "t": "Men avtobusda maktabga boraman",
+   "l": "A1"
+  },
+  {
+   "s": "友達と 公園で 遊びます",
+   "t": "Do'stim bilan bog'da o'ynayman",
+   "l": "A1"
+  },
+  {
+   "s": "この かばんは 黒いです",
+   "t": "Bu sumka qora",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎晩 ご飯を 作ります",
+   "t": "Men har kecha ovqat tayyorlayman",
+   "l": "A1"
+  },
+  {
+   "s": "今日は とても 暑いです",
+   "t": "Bugun juda issiq",
+   "l": "A1"
+  },
+  {
+   "s": "祖母は 台所に います",
+   "t": "Buvim oshxonada",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎週 映画を 見ます",
+   "t": "Men har hafta kino ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎日 会社に 行きます",
+   "t": "Men har kuni kompaniyaga boraman",
+   "l": "A1"
+  },
+  {
+   "s": "私は 学校で 日本語を 勉強します",
+   "t": "Men maktabda yapon tilini o'rganaman",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 頭が 痛いです",
+   "t": "Bugun boshim og'riyapti",
+   "l": "A1"
+  },
+  {
+   "s": "私は とても 嬉しいです",
+   "t": "Men juda xursandman",
+   "l": "A1"
+  },
+  {
+   "s": "この 本は 面白いです",
+   "t": "Bu kitob qiziqarli",
+   "l": "A1"
+  },
+  {
+   "s": "明日は 友達と 映画を 見ます",
+   "t": "Ertaga do'stim bilan kino ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "父は 病院で 働きます",
+   "t": "Dadam kasalxonada ishlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎朝 水を 飲みます",
+   "t": "Men har ertalab suv ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "私は 犬が 好きです",
+   "t": "Men itni yaxshi ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "先生は 学校で 教えます",
+   "t": "O'qituvchi maktabda dars beradi",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 仕事が 忙しいです",
+   "t": "Bugun ish band",
+   "l": "A1"
+  },
+  {
+   "s": "私は 来週 旅行します",
+   "t": "Men kelasi hafta sayohat qilaman",
+   "l": "A1"
+  },
+  {
+   "s": "母は 毎日 薬を 飲みます",
+   "t": "Onam har kuni dori ichadi",
+   "l": "A1"
+  },
+  {
+   "s": "私は 今日 とても 疲れました",
+   "t": "Men bugun juda charchadim",
+   "l": "A1"
+  },
+  {
+   "s": "日本の 料理は おいしいです",
+   "t": "Yapon taomlari mazali",
+   "l": "A1"
+  },
+  {
+   "s": "私たちは 毎日 学校へ 行きます",
+   "t": "Biz har kuni maktabga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "私は 日曜日に 友達に 会います",
+   "t": "Men yakshanba kuni do'stim bilan uchrashaman",
+   "l": "A1"
+  },
+  {
+   "s": "この 町は 静かで 安全です",
+   "t": "Bu shahar tinch va xavfsiz",
+   "l": "A1"
+  },
+  {
+   "s": "私は 朝 七時に 起きます",
+   "t": "Men ertalab soat yettida turaman",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎朝 パンを 食べます",
+   "t": "Men har kuni ertalab non yeyman",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 友達と 映画を 見ました",
+   "t": "Kecha do'stim bilan kino ko'rdim",
+   "l": "A2"
+  },
+  {
+   "s": "明日 スーパーで 野菜を 買います",
+   "t": "Ertaga supermarketda sabzavot sotib olaman",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 天気が とても いいです",
+   "t": "Bugun ob-havo juda yaxshi",
+   "l": "A2"
+  },
+  {
+   "s": "私の 家は 駅から 近いです",
+   "t": "Mening uyim bekatga yaqin",
+   "l": "A2"
+  },
+  {
+   "s": "週末に 家族と 旅行に 行きます",
+   "t": "Dam olish kunlari oilam bilan sayohatga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "昨日の 夜は 雨が 降りました",
+   "t": "Kecha kechqurun yomg'ir yog'di",
+   "l": "A2"
+  },
+  {
+   "s": "私は 夕食に カレーを 作りました",
+   "t": "Men kechki ovqatga kori tayyorladim",
+   "l": "A2"
+  },
+  {
+   "s": "駅で 友達に 会いました",
+   "t": "Bekatda do'stim bilan uchrashdim",
+   "l": "A2"
+  },
+  {
+   "s": "私は 来週 京都へ 行きます",
+   "t": "Men kelasi hafta Kiotoga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "この 店の ラーメンは 安くて おいしいです",
+   "t": "Bu do'konning ramen taomi arzon va mazali",
+   "l": "A2"
+  },
+  {
+   "s": "私は 毎日 公園を 散歩します",
+   "t": "Men har kuni parkda sayr qilaman",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 新しい くつを 買いました",
+   "t": "Kecha yangi poyabzal sotib oldim",
+   "l": "A2"
+  },
+  {
+   "s": "明日は 朝 六時に 起きます",
+   "t": "Ertaga ertalab soat oltida turaman",
+   "l": "A2"
+  },
+  {
+   "s": "私は 週末に 部屋を 掃除しました",
+   "t": "Men dam olish kunida xonani tozaladim",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 寒いので コートを 着ます",
+   "t": "Bugun sovuq bo'lgani uchun palto kiyaman",
+   "l": "A2"
+  },
+  {
+   "s": "私は 昨日 図書館で 本を 読みました",
+   "t": "Men kecha kutubxonada kitob o'qidim",
+   "l": "A2"
+  },
+  {
+   "s": "来月 友達と 海へ 行きます",
+   "t": "Kelasi oy do'stim bilan dengizga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "母は 毎晩 台所で 料理を します",
+   "t": "Onam har kecha oshxonada ovqat pishiradi",
+   "l": "A2"
+  },
+  {
+   "s": "私は 昨日 会社で 働きました",
+   "t": "Men kecha kompaniyada ishladim",
+   "l": "A2"
+  },
+  {
+   "s": "明日 友達と 日本語を 勉強します",
+   "t": "Ertaga do'stim bilan yapon tilini o'rganaman",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 頭が 痛かったです",
+   "t": "Kecha boshim og'ridi",
+   "l": "A2"
+  },
+  {
+   "s": "私は 試験の 結果が 心配です",
+   "t": "Men imtihon natijasidan xavotirdaman",
+   "l": "A2"
+  },
+  {
+   "s": "来週 病院へ 行く つもりです",
+   "t": "Kelgusi hafta kasalxonaga bormoqchiman",
+   "l": "A2"
+  },
+  {
+   "s": "この 映画は とても 面白いと 思います",
+   "t": "Menimcha, bu film juda qiziqarli",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 仕事が 少し 忙しかったです",
+   "t": "Bugun ish biroz band edi",
+   "l": "A2"
+  },
+  {
+   "s": "先生は 私たちに 宿題を 出しました",
+   "t": "O'qituvchi bizga uy vazifasi berdi",
+   "l": "A2"
+  },
+  {
+   "s": "私は 試合に 勝って とても うれしかったです",
+   "t": "Men o'yinda g'alaba qozonib juda xursand bo'ldim",
+   "l": "A2"
+  },
+  {
+   "s": "来年 大学を 卒業する 予定です",
+   "t": "Kelgusi yil universitetni tugatishni rejalashtirganman",
+   "l": "A2"
+  },
+  {
+   "s": "健康の ために 毎朝 走っています",
+   "t": "Sog'liq uchun har kuni ertalab yuguraman",
+   "l": "A2"
+  },
+  {
+   "s": "私は 彼の 意見に 賛成です",
+   "t": "Men uning fikriga qo'shilaman",
+   "l": "A2"
+  },
+  {
+   "s": "電車の 中で 若い 人が 席を 譲りました",
+   "t": "Poyezdda bir yosh kishi joyini bo'shatib berdi",
+   "l": "A2"
+  },
+  {
+   "s": "昨日は 熱が あって 学校を 休みました",
+   "t": "Kecha isitmam bo'lgani uchun maktabga bormadim",
+   "l": "A2"
+  },
+  {
+   "s": "私は 将来 先生に なりたいです",
+   "t": "Men kelajakda o'qituvchi bo'lishni xohlayman",
+   "l": "A2"
+  },
+  {
+   "s": "会議は 三時に 始まる 予定です",
+   "t": "Yig'ilish soat uchda boshlanishi rejalashtirilgan",
+   "l": "A2"
+  },
+  {
+   "s": "日本では 毎年 たくさんの 人が 旅行します",
+   "t": "Yaponiyada har yili ko'p odam sayohat qiladi",
+   "l": "A2"
+  },
+  {
+   "s": "私は 毎晩 日本語の 宿題を します",
+   "t": "Men har kecha yapon tili uy vazifasini bajaraman",
+   "l": "A2"
+  },
+  {
+   "s": "医者は 薬を 飲んで 早く 寝ると 言いました",
+   "t": "Shifokor dori ichib erta yotishni aytdi",
+   "l": "A2"
+  },
+  {
+   "s": "お年寄りに 親切に する ことは 大切です",
+   "t": "Keksalarga mehribon bo'lish muhim",
+   "l": "A2"
+  },
+  {
+   "s": "最近 忙しくて 友達と 会う 時間が ありません",
+   "t": "So'nggi paytlarda band bo'lganim uchun do'stlarim bilan uchrashishga vaqtim yo'q",
+   "l": "B1"
+  },
+  {
+   "s": "今日は 雨が 降りそうだから 傘を 持って 行きます",
+   "t": "Bugun yomg'ir yog'adiganga o'xshagani uchun soyabon olib ketaman",
+   "l": "B1"
+  },
+  {
+   "s": "この 店の パンは 安くて とても おいしいと 思います",
+   "t": "Menimcha, bu do'konning noni arzon va juda mazali",
+   "l": "B1"
+  },
+  {
+   "s": "週末は 家で ゆっくり 映画を 見るのが 好きです",
+   "t": "Dam olish kunlari uyda dam olib film ko'rishni yaxshi ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "新しい 靴を 買う 前に 値段を 比べました",
+   "t": "Yangi poyabzal sotib olishdan oldin narxlarni solishtirdim",
+   "l": "B1"
+  },
+  {
+   "s": "京都への 旅行は 私に とって 忘れられない 経験でした",
+   "t": "Kiotoga sayohat men uchun unutilmas tajriba bo'ldi",
+   "l": "B1"
+  },
+  {
+   "s": "毎朝 早く 起きて 近くの 公園を 散歩します",
+   "t": "Har kuni ertalab erta turib yaqin atrofdagi parkda sayr qilaman",
+   "l": "B1"
+  },
+  {
+   "s": "日本語を 上手に 話せるように 毎日 練習しています",
+   "t": "Yapon tilida yaxshi gapira olish uchun har kuni mashq qilyapman",
+   "l": "B1"
+  },
+  {
+   "s": "台所が 狭いので 新しい 冷蔵庫を 置く 場所が ありません",
+   "t": "Oshxona tor bo'lgani uchun yangi muzlatgich qo'yadigan joy yo'q",
+   "l": "B1"
+  },
+  {
+   "s": "駅から 家まで 歩いて 二十分ぐらい かかります",
+   "t": "Bekatdan uygacha piyoda taxminan yigirma daqiqa ketadi",
+   "l": "B1"
+  },
+  {
+   "s": "夏休みに 家族と 一緒に 海へ 行く 予定です",
+   "t": "Yozgi ta'tilda oilam bilan birga dengizga borishni rejalashtirganman",
+   "l": "B1"
+  },
+  {
+   "s": "今夜は 寒くなると 聞いたので 暖かい 服を 着ました",
+   "t": "Bugun kechqurun sovuq bo'lishini eshitganim uchun iliq kiyindim",
+   "l": "B1"
+  },
+  {
+   "s": "スーパーで 野菜が 安かったので たくさん 買ってしまいました",
+   "t": "Supermarketda sabzavotlar arzon bo'lgani uchun ko'p sotib olib qo'ydim",
+   "l": "B1"
+  },
+  {
+   "s": "料理は あまり 得意では ありませんが 作るのは 楽しいです",
+   "t": "Ovqat pishirishda unchalik usta emasman, lekin pishirish yoqimli",
+   "l": "B1"
+  },
+  {
+   "s": "来月 友達の 結婚式に 出席するために 東京へ 行きます",
+   "t": "Kelasi oy do'stimning to'yiga qatnashish uchun Tokioga boraman",
+   "l": "B1"
+  },
+  {
+   "s": "部屋を もっと 広く 使うために 家具を 減らしました",
+   "t": "Xonadan kengroq foydalanish uchun mebellarni kamaytirdim",
+   "l": "B1"
+  },
+  {
+   "s": "仕事が 終わった あとで 友達と 食事に 行くことにしました",
+   "t": "Ish tugagandan keyin do'stlarim bilan ovqatlanishga borishga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "天気が いい 日は 自転車で 買い物に 行くのが 好きです",
+   "t": "Havo yaxshi kunlari velosipedda xarid qilishga borishni yaxshi ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "私は 来年 海外で 働きたいと 思っています",
+   "t": "Men kelasi yil chet elda ishlashni xohlayapman",
+   "l": "B1"
+  },
+  {
+   "s": "健康の ために 毎朝 三十分 歩くように しています",
+   "t": "Salomatlik uchun har kuni ertalab o'ttiz daqiqa yurishga harakat qilaman",
+   "l": "B1"
+  },
+  {
+   "s": "この 問題について あなたは どう 思いますか",
+   "t": "Bu muammo haqida siz qanday fikrdasiz",
+   "l": "B1"
+  },
+  {
+   "s": "試験に 合格できて 本当に ほっとしました",
+   "t": "Imtihondan o'ta olganimdan haqiqatan ham yengil tortdim",
+   "l": "B1"
+  },
+  {
+   "s": "最近 仕事が 忙しくて 趣味の 時間が ありません",
+   "t": "So'nggi paytlarda ish ko'p bo'lgani uchun hobbim uchun vaqtim yo'q",
+   "l": "B1"
+  },
+  {
+   "s": "将来の ために 今から 英語を 勉強するつもりです",
+   "t": "Kelajak uchun hozirdan boshlab ingliz tilini o'rganmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "若い 人たちの 意見を もっと 聞くべきだと 思います",
+   "t": "Yoshlarning fikrini ko'proq tinglash kerak deb o'ylayman",
+   "l": "B1"
+  },
+  {
+   "s": "彼は 経験が 豊富なので 会社で とても 頼られています",
+   "t": "U tajribali bo'lgani uchun kompaniyada juda ishonchli hisoblanadi",
+   "l": "B1"
+  },
+  {
+   "s": "風邪を ひいたので 今日は 早く 家に 帰ります",
+   "t": "Shamollab qolganim uchun bugun uyga erta qaytaman",
+   "l": "B1"
+  },
+  {
+   "s": "大切な 決定を する前に よく 考えた ほうがいいです",
+   "t": "Muhim qaror qabul qilishdan oldin yaxshilab o'ylagan ma'qul",
+   "l": "B1"
+  },
+  {
+   "s": "日本語を 話せるように なって 世界が 広がりました",
+   "t": "Yapon tilida gapira oladigan bo'lganimdan keyin dunyom kengaydi",
+   "l": "B1"
+  },
+  {
+   "s": "将来の 仕事について 両親と 真剣に 話し合いました",
+   "t": "Kelajakdagi kasb haqida ota-onam bilan jiddiy suhbatlashdim",
+   "l": "B1"
+  },
+  {
+   "s": "最近 ストレスが たまって よく 眠れません",
+   "t": "So'nggi paytlarda stress to'planib, yaxshi uxlay olmayapman",
+   "l": "B1"
+  },
+  {
+   "s": "環境を 守るために 私たちが できることを 考えましょう",
+   "t": "Atrof-muhitni asrash uchun biz qila oladigan ishlarni o'ylab ko'raylik",
+   "l": "B1"
+  },
+  {
+   "s": "この 計画が うまく いくか どうか 少し 不安です",
+   "t": "Bu reja yaxshi ketadimi yo'qmi, biroz xavotirdaman",
+   "l": "B1"
+  },
+  {
+   "s": "新しい 技術を 学ぶことは 仕事に とても 役に立ちます",
+   "t": "Yangi texnologiyalarni o'rganish ish uchun juda foydali",
+   "l": "B1"
+  },
+  {
+   "s": "社会の 高齢化は 日本の 大きな 課題だと 言われています",
+   "t": "Jamiyatning qarishi Yaponiyaning katta muammosi deb aytiladi",
+   "l": "B1"
+  },
+  {
+   "s": "友達に 励まされて もう 一度 挑戦する 決心を しました",
+   "t": "Do'stim ruhlantirgani uchun yana bir bor urinib ko'rishga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "試験の 結果を 見て 自分の 努力が 足りないと 気づきました",
+   "t": "Imtihon natijasini ko'rib, o'z harakatim yetarli emasligini tushundim",
+   "l": "B1"
+  },
+  {
+   "s": "たくさんの 人が 週末に 家族と 公園で 過ごしています",
+   "t": "Ko'p odamlar dam olish kunlarida oilasi bilan parkda vaqt o'tkazadi",
+   "l": "B1"
+  },
+  {
+   "s": "雨が 降りそうなので 傘を 持って 出かけた ほうが いいと 思います",
+   "t": "Yomg'ir yog'adigan ko'rinadi, shuning uchun soyabon olib chiqqan yaxshi deb o'ylayman",
+   "l": "B2"
+  },
+  {
+   "s": "週末は 家で 映画を 見ながら ゆっくり 過ごすのが 好きです",
+   "t": "Dam olish kunlari uyda film ko'rib, shoshilmay vaqt o'tkazishni yaxshi ko'raman",
+   "l": "B2"
+  },
+  {
+   "s": "新しい 冷蔵庫を 買う前に 値段を 比べてみる つもりです",
+   "t": "Yangi muzlatgich sotib olishdan oldin narxlarni solishtirib ko'rmoqchiman",
+   "l": "B2"
+  },
+  {
+   "s": "電車が 遅れたせいで 大事な 会議に 間に合いませんでした",
+   "t": "Poyezd kechikkani sababli muhim yig'ilishga ulgurmadim",
+   "l": "B2"
+  },
+  {
+   "s": "この 店の カレーは 辛すぎて 私には 食べられませんでした",
+   "t": "Bu do'konning karisi juda achchiq edi, men yeya olmadim",
+   "l": "B2"
+  },
+  {
+   "s": "旅行の 計画を 立てる 時は 天気予報を 必ず 確認します",
+   "t": "Sayohat rejasini tuzayotganda ob-havo prognozini albatta tekshiraman",
+   "l": "B2"
+  },
+  {
+   "s": "予約を 変更したいのですが 来週の 土曜日は 空いていますか",
+   "t": "Bronni o'zgartirmoqchi edim, kelasi haftaning shanba kuni bo'shmi",
+   "l": "B2"
+  },
+  {
+   "s": "スーパーで 野菜が 安く 売られていたので たくさん 買ってしまいました",
+   "t": "Supermarketda sabzavotlar arzon sotilayotgani uchun ko'p sotib olib qo'ydim",
+   "l": "B2"
+  },
+  {
+   "s": "引っ越したばかりなので 家具を もう少し 買い足す 必要が あります",
+   "t": "Endigina ko'chib o'tganim uchun yana biroz mebel sotib olishim kerak",
+   "l": "B2"
+  },
+  {
+   "s": "天気が 良ければ 明日は 公園で 友達と バーベキューを する 予定です",
+   "t": "Ob-havo yaxshi bo'lsa, ertaga bog'da do'stlarim bilan barbekyu qilmoqchiman",
+   "l": "B2"
+  },
+  {
+   "s": "最近 忙しくて 趣味の 時間が ほとんど 取れなくなってしまいました",
+   "t": "So'nggi paytlarda band bo'lib, hobbi uchun deyarli vaqt topa olmay qoldim",
+   "l": "B2"
+  },
+  {
+   "s": "お客様が 来る 前に 部屋を きれいに 片付けておかなければなりません",
+   "t": "Mehmonlar kelishidan oldin xonani yaxshilab tartibga solib qo'yishim kerak",
+   "l": "B2"
+  },
+  {
+   "s": "台風の 影響で 飛行機が 欠航になり 旅行を 延期せざるを 得ませんでした",
+   "t": "Tayfun ta'siri tufayli reys bekor qilindi va sayohatni kechiktirishga majbur bo'ldim",
+   "l": "B2"
+  },
+  {
+   "s": "母が 作ってくれる 味噌汁の 味が 忘れられなくて 時々 恋しくなります",
+   "t": "Onam tayyorlab beradigan miso sho'rvasining ta'mi esimdan chiqmaydi, ba'zan sog'inaman",
+   "l": "B2"
+  },
+  {
+   "s": "安い 店を 探すより 品質の 良い 商品を 選ぶほうが 結局は 得です",
+   "t": "Arzon do'kon qidirgandan ko'ra sifatli mahsulot tanlash oxir-oqibat foydaliroq",
+   "l": "B2"
+  },
+  {
+   "s": "一人暮らしを 始めてから 自分で 料理を する 機会が 増えました",
+   "t": "Yolg'iz yashay boshlaganimdan beri o'zim ovqat pishirish imkoniyatim ko'paydi",
+   "l": "B2"
+  },
+  {
+   "s": "ホテルの 部屋から 見える 夜景が 想像以上に 美しくて 感動しました",
+   "t": "Mehmonxona xonasidan ko'rinadigan tungi manzara tasavvurimdan ham go'zal bo'lib, hayajonlanib ketdim",
+   "l": "B2"
+  },
+  {
+   "s": "夏休みの 間に 少しでも 日本語が 上手になるように 毎日 勉強するつもりです",
+   "t": "Yozgi ta'til davomida yapon tilini hech bo'lmaganda bir oz yaxshilash uchun har kuni o'qimoqchiman",
+   "l": "B2"
+  },
+  {
+   "s": "彼は 上司との 交渉に 失敗した 結果 会社を 辞める ことに 決めた",
+   "t": "U boshlig'i bilan muzokarada muvaffaqiyatsizlikka uchragani oqibatida kompaniyadan ketishga qaror qildi",
+   "l": "B2"
+  },
+  {
+   "s": "試験に 合格 するためには 毎日 少しずつ 勉強を 続ける 必要が あります",
+   "t": "Imtihondan o'tish uchun har kuni oz-ozdan o'qishni davom ettirish kerak",
+   "l": "B2"
+  },
+  {
+   "s": "医者に 運動不足が 原因で 腰痛に なったと 言われて 驚いた",
+   "t": "Shifokor bel og'rig'i harakatsizlik tufayli paydo bo'lganini aytganda hayron qoldim",
+   "l": "B2"
+  },
+  {
+   "s": "将来の ことを 考えると 不安で 夜も 眠れなく なってしまう",
+   "t": "Kelajak haqida o'ylasam, xavotirdan kechalari ham uxlay olmay qolaman",
+   "l": "B2"
+  },
+  {
+   "s": "私は 若者の 投票率が 低い 問題を もっと 真剣に 考える べきだと 思います",
+   "t": "Menimcha, yoshlarning ovoz berishdagi faolligi past bo'lgan muammoni jiddiyroq o'ylash kerak",
+   "l": "B2"
+  },
+  {
+   "s": "今回の 出張は 取引先との 関係を 深める 良い 機会に なるだろう",
+   "t": "Bu safar hamkor kompaniya bilan munosabatlarni mustahkamlash uchun yaxshi imkoniyat bo'lsa kerak",
+   "l": "B2"
+  },
+  {
+   "s": "締め切りに 間に合わせる ために 昨日は 夜遅くまで 残業 しました",
+   "t": "Muddatga ulgurish uchun kecha kechgacha ortiqcha ishladim",
+   "l": "B2"
+  },
+  {
+   "s": "長年 住み慣れた 町を 離れる ことに 少し ためらいを 感じている",
+   "t": "Uzoq yillar yashab o'rganib qolgan shaharni tark etishdan biroz ikkilanyapman",
+   "l": "B2"
+  },
+  {
+   "s": "高齢化が 進む 日本では 介護の 人手不足が 深刻な 問題に なっている",
+   "t": "Aholi qarib borayotgan Yaponiyada qarovchilar yetishmasligi jiddiy muammoga aylanmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "彼女は 自分の 意見を はっきり 主張する 一方で 他人の 話も よく 聞く",
+   "t": "U o'z fikrini aniq bildirish bilan birga, boshqalarning gaplarini ham yaxshi tinglaydi",
+   "l": "B2"
+  },
+  {
+   "s": "環境問題に 関心が ある 学生が 増えている のは 喜ばしい 傾向だ",
+   "t": "Ekologik muammolarga qiziqadigan talabalar sonining ortib borayotgani quvonarli tendensiya",
+   "l": "B2"
+  },
+  {
+   "s": "病気を 予防する ためには 規則正しい 生活を 心がける ことが 大切です",
+   "t": "Kasallikning oldini olish uchun muntazam turmush tarziga amal qilish muhim",
+   "l": "B2"
+  },
+  {
+   "s": "新しい プロジェクトを 成功させる ために チーム全体で 協力する 必要が ある",
+   "t": "Yangi loyihani muvaffaqiyatli amalga oshirish uchun butun jamoa hamkorlik qilishi kerak",
+   "l": "B2"
+  },
+  {
+   "s": "友人の 無責任な 態度に 腹が 立ったが 我慢して 何も 言わなかった",
+   "t": "Do'stimning mas'uliyatsiz xatti-harakatidan jahlim chiqdi, lekin sabr qilib hech narsa demadim",
+   "l": "B2"
+  },
+  {
+   "s": "最近 インターネットで 情報を 簡単に 手に入れられる 反面 誤った 情報も 多い",
+   "t": "So'nggi paytlarda internetda ma'lumotni oson olish mumkin, ammo noto'g'ri ma'lumotlar ham ko'p",
+   "l": "B2"
+  },
+  {
+   "s": "上司に 新しい 企画を 提案した ところ 予算が 足りないと 断られて しまった",
+   "t": "Boshliqqa yangi loyihani taklif qilgan edim, byudjet yetarli emas deb rad etishdi",
+   "l": "B2"
+  },
+  {
+   "s": "留学を 経験した ことで 自分の 考え方が 大きく 変わった と 感じる",
+   "t": "Chet elda o'qish tajribasi tufayli fikrlash tarzim katta o'zgarganini his qilaman",
+   "l": "B2"
+  },
+  {
+   "s": "人口が 都市部に 集中 する 傾向は 地方の 衰退を 招く 恐れが ある",
+   "t": "Aholining shaharlarda to'planish tendensiyasi viloyatlarning tanazzuliga olib kelishi mumkin",
+   "l": "B2"
+  },
+  {
+   "s": "私は 来年 までに 資格を 取って 転職 する つもりで 準備を 進めて いる",
+   "t": "Men kkelasi yilgacha malaka olib, ish joyimni almashtirmoqchiman va tayyorgarlik ko'ryapman",
+   "l": "B2"
+  },
+  {
+   "s": "長年 住み慣れた 古い家を 手放すのは 思った以上に つらい決断だった",
+   "t": "Uzoq yillar yashab o'rganib qolgan eski uyni qo'ldan chiqarish o'ylaganimdan ham og'ir qaror bo'ldi",
+   "l": "C1"
+  },
+  {
+   "s": "スーパーで 値段を 慎重に 比べてから 一番お得な 商品を 選ぶのが 私の習慣だ",
+   "t": "Supermarketda narxlarni sinchiklab solishtirib, eng foydali mahsulotni tanlash mening odatim",
+   "l": "C1"
+  },
+  {
+   "s": "台風の 影響で 予定していた 旅行を 急遽 取りやめざるを 得なかった",
+   "t": "Tayfun ta'siri tufayli rejalashtirilgan sayohatni shoshilinch bekor qilishga majbur bo'ldik",
+   "l": "C1"
+  },
+  {
+   "s": "この地方の 郷土料理は 素材の 味を 最大限に 生かした 素朴な 味わいが 魅力だ",
+   "t": "Bu hududning milliy taomlari mahsulotning ta'mini maksimal darajada saqlab qolgan oddiy mazasi bilan jozibali",
+   "l": "C1"
+  },
+  {
+   "s": "休日は 携帯電話を 手の届かない所に 置いて 読書に 没頭するようにしている",
+   "t": "Dam olish kunlari telefonni qo'l yetmas joyga qo'yib, kitob o'qishga sho'ng'ishga harakat qilaman",
+   "l": "C1"
+  },
+  {
+   "s": "梅雨の時期は 湿気が 多く 洗濯物が なかなか 乾かないのが 悩みの種だ",
+   "t": "Yomg'irli mavsumda namlik ko'p bo'lib, kirlarning qurimay qolishi bosh og'rig'i",
+   "l": "C1"
+  },
+  {
+   "s": "彼女は 細部に 至るまで 綿密に 旅行の 計画を 立てる 性格だ",
+   "t": "U sayohat rejasini eng mayda tafsilotlarigacha sinchiklab tuzadigan xarakterga ega",
+   "l": "C1"
+  },
+  {
+   "s": "最近 野菜の 価格が 前例のない 水準まで 高騰して 家計を 圧迫している",
+   "t": "So'nggi paytlarda sabzavot narxi misli ko'rilmagan darajaga ko'tarilib, oila byudjetiga bosim o'tkazmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "引っ越し先の 部屋は 日当たりが 良く 風通しも 申し分なかった",
+   "t": "Ko'chib o'tgan xonamiz quyoshli va shamollatilishi ham a'lo edi",
+   "l": "C1"
+  },
+  {
+   "s": "長時間の 移動で 疲れ切っていたので ホテルに 着くなり ベッドに 倒れ込んだ",
+   "t": "Uzoq yo'ldan juda charchaganim uchun mehmonxonaga yetib kelishim bilan to'shakka yiqildim",
+   "l": "C1"
+  },
+  {
+   "s": "料理の 腕を 上げるために 毎週末 新しい レシピに 挑戦することにしている",
+   "t": "Pazandalik mahoratimni oshirish uchun har hafta oxirida yangi retseptlarni sinab ko'raman",
+   "l": "C1"
+  },
+  {
+   "s": "天気予報によると 明日は 午後から 急激に 気温が 下がり 雪になる 見込みだ",
+   "t": "Ob-havo bashoratiga ko'ra ertaga tushdan keyin harorat keskin pasayib, qor yog'ishi kutilmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "骨董市場で 見つけた 古い 茶碗は 値段の割に 驚くほど 品質が 良かった",
+   "t": "Antiqa bozorda topgan eski piyolam narxiga nisbatan hayratlanarli darajada sifatli ekan",
+   "l": "C1"
+  },
+  {
+   "s": "隣の 住人との 付き合いは 適度な 距離を 保つのが 円満の 秘訣だと 思う",
+   "t": "Qo'shnilar bilan munosabatda o'rtacha masofani saqlash totuvlikning siri deb o'ylayman",
+   "l": "C1"
+  },
+  {
+   "s": "この 温泉旅館は 老舗ならではの きめ細やかな おもてなしで 評判を 呼んでいる",
+   "t": "Bu issiq buloq mehmonxonasi qadimiy muassasalarga xos nozik xizmat ko'rsatishi bilan shuhrat qozongan",
+   "l": "C1"
+  },
+  {
+   "s": "締め切りが 迫っていたにもかかわらず 友人の 誘いを 断りきれず 映画を 観に行った",
+   "t": "Muddat yaqinlashib qolganiga qaramay, do'stimning taklifini rad eta olmay kinoga bordim",
+   "l": "C1"
+  },
+  {
+   "s": "冷蔵庫に 残っていた 食材を 無駄なく 使い切るのも 立派な 節約術の 一つだ",
+   "t": "Muzlatgichda qolgan masalliqlarni isrof qilmay to'liq ishlatish ham yaxshi tejamkorlik usullaridan biri",
+   "l": "C1"
+  },
+  {
+   "s": "山登りの 魅力は 頂上からの 絶景だけでなく そこへ 至る 過程にも ある",
+   "t": "Tog'ga chiqishning jozibasi cho'qqidan ochiladigan manzaragina emas, balki unga yetib borish jarayonida ham bor",
+   "l": "C1"
+  },
+  {
+   "s": "長引く 不況の 影響で 外食を 控え 自炊する 家庭が 着実に 増えている",
+   "t": "Cho'zilib ketgan inqiroz ta'sirida tashqarida ovqatlanishni kamaytirib, uyda pishirayotgan oilalar izchil ko'paymoqda",
+   "l": "C1"
+  },
+  {
+   "s": "彼の 緻密な 計画は 会社の 将来を 大きく 左右する 可能性が ある",
+   "t": "Uning puxta rejasi kompaniyaning kelajagiga katta ta'sir ko'rsatishi mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "前例のない 経済危機が 多くの 家庭の 生活を 脅かして いる",
+   "t": "Misli ko'rilmagan iqtisodiy inqiroz ko'plab oilalarning hayotiga xavf solmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "過度な 残業は 社員の 健康を 著しく 損なう 恐れが ある",
+   "t": "Haddan tashqari qo'shimcha ish xodimlarning sog'lig'iga jiddiy zarar yetkazishi mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "彼女は 周囲の 反対を 押し切って 留学する 決意を 固めた",
+   "t": "U atrofdagilarning qarshiligiga qaramay xorijda o'qishga qat'iy qaror qildi",
+   "l": "C1"
+  },
+  {
+   "s": "この 新しい 制度は 若者の 就職難を 解消する 一助に なる だろう",
+   "t": "Bu yangi tizim yoshlarning ish topish qiyinchiligini hal qilishga yordam beradi",
+   "l": "C1"
+  },
+  {
+   "s": "私は 彼の 発言が 議論の 本質を 見失って いると 感じた",
+   "t": "Men uning gapi munozaraning mohiyatini yo'qotgan deb his qildim",
+   "l": "C1"
+  },
+  {
+   "s": "長年の 研究の 成果が ようやく 学会で 高く 評価される ように なった",
+   "t": "Uzoq yillik tadqiqot natijalari nihoyat ilmiy anjumanda yuqori baholana boshladi",
+   "l": "C1"
+  },
+  {
+   "s": "不確かな 情報に 惑わされず 冷静に 状況を 判断する ことが 重要だ",
+   "t": "Noaniq ma'lumotlarga aldanmay, vaziyatni xotirjam baholash muhim",
+   "l": "C1"
+  },
+  {
+   "s": "上司は 私の 提案を 現実離れして いると 一蹴した",
+   "t": "Boshliq mening taklifimni haqiqatdan uzoq deb rad etdi",
+   "l": "C1"
+  },
+  {
+   "s": "高齢化が 進む 社会では 医療制度の 見直しが 避けて 通れない 課題だ",
+   "t": "Qarish jarayoni kuchayayotgan jamiyatda sog'liqni saqlash tizimini qayta ko'rib chiqish chetlab o'tib bo'lmaydigan vazifadir",
+   "l": "C1"
+  },
+  {
+   "s": "彼は 失敗を 恐れずに 新しい 分野に 果敢に 挑戦して いる",
+   "t": "U muvaffaqiyatsizlikdan qo'rqmay yangi sohada jasorat bilan sinab ko'rmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "ストレスが 長期間 続くと 心身に 深刻な 影響を 及ぼす 恐れが ある",
+   "t": "Stress uzoq davom etsa, tana va ruhiyatga jiddiy ta'sir ko'rsatishi mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "環境問題に 対する 企業の 責任が 以前にも 増して 問われて いる",
+   "t": "Ekologik muammolar bo'yicha korxonalarning mas'uliyati ilgarigidan ham ko'proq so'ralmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "彼女の 繊細な 気遣いに 私は 何度も 救われて きた",
+   "t": "Uning nozik e'tiboridan men ko'p marta najot topganman",
+   "l": "C1"
+  },
+  {
+   "s": "この 論文は 従来の 学説を 根底から 覆す 可能性を 秘めて いる",
+   "t": "Bu maqola an'anaviy nazariyalarni tubdan ag'darib tashlash imkoniyatini o'zida mujassam etgan",
+   "l": "C1"
+  },
+  {
+   "s": "私たちは 互いの 価値観の 違いを 尊重しながら 協力する 必要が ある",
+   "t": "Biz bir-birimizning qadriyatlaridagi farqlarni hurmat qilgan holda hamkorlik qilishimiz kerak",
+   "l": "C1"
+  },
+  {
+   "s": "締め切りが 迫って いるにも かかわらず 作業は 一向に 進んで いない",
+   "t": "Muddat yaqinlashib kelayotganiga qaramay, ish umuman oldinga siljimayapti",
+   "l": "C1"
+  },
+  {
+   "s": "彼の 巧みな 話術に 聴衆は すっかり 引き込まれて しまった",
+   "t": "Uning mohirona nutqi tinglovchilarni butunlay o'ziga tortib oldi",
+   "l": "C1"
+  },
+  {
+   "s": "将来の 不安を 抱えつつも 彼は 一歩ずつ 着実に 前へ 進んで いる",
+   "t": "Kelajak haqidagi xavotirga qaramay, u qadam-baqadam ishonchli oldinga intilmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "その 政策は 格差の 拡大を 助長する として 厳しく 批判された",
+   "t": "Bu siyosat tengsizlikning kengayishiga olib keladi deb qattiq tanqid qilindi",
+   "l": "C1"
+  }
+ ],
+ "bosliqsiz": true
+}

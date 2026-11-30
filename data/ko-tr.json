@@ -2027,7 +2027,7 @@
   },
   {
    "w": "세탁기",
-   "t": "çamaƟır makinesi",
+   "t": "Çamaşır makinesi",
    "e": "",
    "l": "B2",
    "p": "setakgi"
@@ -2048,21 +2048,21 @@
   },
   {
    "w": "입맛",
-   "t": "iƟtah, damak tadı",
+   "t": "İştah",
    "e": "",
    "l": "B2",
    "p": "immat"
   },
   {
    "w": "간식",
-   "t": "atıƟtırmalık",
+   "t": "Atıştırmalık",
    "e": "",
    "l": "B2",
    "p": "gansik"
   },
   {
    "w": "주문하다",
-   "t": "sipariƟ vermek",
+   "t": "Sipariş vermek",
    "e": "",
    "l": "B2",
    "p": "jumunhada"
@@ -2111,7 +2111,7 @@
   },
   {
    "w": "교통체슝",
-   "t": "trafik sıkıƟıklığı",
+   "t": "Trafik sıkışıklığı",
    "e": "",
    "l": "B2",
    "p": "gyotongcheung"
@@ -2160,7 +2160,7 @@
   },
   {
    "w": "쎈과",
-   "t": "aƟım",
+   "t": "Sonuç",
    "e": "",
    "l": "B2",
    "p": "chogwa"

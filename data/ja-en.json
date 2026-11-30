@@ -1,0 +1,3967 @@
+{
+ "lang": "ja",
+ "ui": "en",
+ "words": [
+  {
+   "w": "家族",
+   "t": "family",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "kazoku"
+  },
+  {
+   "w": "お父さん",
+   "t": "father",
+   "e": "👨",
+   "l": "A1",
+   "p": "otōsan"
+  },
+  {
+   "w": "お母さん",
+   "t": "mother",
+   "e": "👩",
+   "l": "A1",
+   "p": "okāsan"
+  },
+  {
+   "w": "兄",
+   "t": "older brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "ani"
+  },
+  {
+   "w": "姉",
+   "t": "older sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "ane"
+  },
+  {
+   "w": "弟",
+   "t": "younger brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "otōto"
+  },
+  {
+   "w": "妹",
+   "t": "younger sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "imōto"
+  },
+  {
+   "w": "おじいさん",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A1",
+   "p": "ojīsan"
+  },
+  {
+   "w": "おばあさん",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A1",
+   "p": "obāsan"
+  },
+  {
+   "w": "子ども",
+   "t": "child",
+   "e": "🧒",
+   "l": "A1",
+   "p": "kodomo"
+  },
+  {
+   "w": "赤ちゃん",
+   "t": "baby",
+   "e": "👶",
+   "l": "A1",
+   "p": "akachan"
+  },
+  {
+   "w": "友だち",
+   "t": "friend",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "tomodachi"
+  },
+  {
+   "w": "先生",
+   "t": "teacher",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "sensei"
+  },
+  {
+   "w": "男の人",
+   "t": "man",
+   "e": "👨",
+   "l": "A1",
+   "p": "otoko no hito"
+  },
+  {
+   "w": "女の人",
+   "t": "woman",
+   "e": "👩",
+   "l": "A1",
+   "p": "onna no hito"
+  },
+  {
+   "w": "体",
+   "t": "body",
+   "e": "🧍",
+   "l": "A1",
+   "p": "karada"
+  },
+  {
+   "w": "頭",
+   "t": "head",
+   "e": "",
+   "l": "A1",
+   "p": "atama"
+  },
+  {
+   "w": "顔",
+   "t": "face",
+   "e": "🙂",
+   "l": "A1",
+   "p": "kao"
+  },
+  {
+   "w": "目",
+   "t": "eye",
+   "e": "👁️",
+   "l": "A1",
+   "p": "me"
+  },
+  {
+   "w": "耳",
+   "t": "ear",
+   "e": "👂",
+   "l": "A1",
+   "p": "mimi"
+  },
+  {
+   "w": "鼻",
+   "t": "nose",
+   "e": "👃",
+   "l": "A1",
+   "p": "hana"
+  },
+  {
+   "w": "口",
+   "t": "mouth",
+   "e": "👄",
+   "l": "A1",
+   "p": "kuchi"
+  },
+  {
+   "w": "手",
+   "t": "hand",
+   "e": "✋",
+   "l": "A1",
+   "p": "te"
+  },
+  {
+   "w": "足",
+   "t": "leg, foot",
+   "e": "🦶",
+   "l": "A1",
+   "p": "ashi"
+  },
+  {
+   "w": "歯",
+   "t": "tooth",
+   "e": "🦷",
+   "l": "A1",
+   "p": "ha"
+  },
+  {
+   "w": "元気",
+   "t": "healthy, well",
+   "e": "💪",
+   "l": "A1",
+   "p": "genki"
+  },
+  {
+   "w": "病気",
+   "t": "illness",
+   "e": "🤒",
+   "l": "A1",
+   "p": "byōki"
+  },
+  {
+   "w": "薬",
+   "t": "medicine",
+   "e": "💊",
+   "l": "A1",
+   "p": "kusuri"
+  },
+  {
+   "w": "医者",
+   "t": "doctor",
+   "e": "🧑‍⚕️",
+   "l": "A1",
+   "p": "isha"
+  },
+  {
+   "w": "病院",
+   "t": "hospital",
+   "e": "🏥",
+   "l": "A1",
+   "p": "byōin"
+  },
+  {
+   "w": "痛い",
+   "t": "painful, hurts",
+   "e": "😣",
+   "l": "A1",
+   "p": "itai"
+  },
+  {
+   "w": "うれしい",
+   "t": "happy, glad",
+   "e": "😊",
+   "l": "A1",
+   "p": "ureshii"
+  },
+  {
+   "w": "悲しい",
+   "t": "sad",
+   "e": "😢",
+   "l": "A1",
+   "p": "kanashii"
+  },
+  {
+   "w": "楽しい",
+   "t": "fun, enjoyable",
+   "e": "🎉",
+   "l": "A1",
+   "p": "tanoshii"
+  },
+  {
+   "w": "怖い",
+   "t": "scary",
+   "e": "😨",
+   "l": "A1",
+   "p": "kowai"
+  },
+  {
+   "w": "優しい",
+   "t": "kind, gentle",
+   "e": "🥰",
+   "l": "A1",
+   "p": "yasashii"
+  },
+  {
+   "w": "好き",
+   "t": "like",
+   "e": "❤️",
+   "l": "A1",
+   "p": "suki"
+  },
+  {
+   "w": "元気ですか",
+   "t": "How are you?",
+   "e": "🙋",
+   "l": "A1",
+   "p": "genki desu ka"
+  },
+  {
+   "w": "恋人",
+   "t": "boyfriend, girlfriend",
+   "e": "💑",
+   "l": "A1",
+   "p": "koibito"
+  },
+  {
+   "w": "家",
+   "t": "house",
+   "e": "🏠",
+   "l": "A1",
+   "p": "ie"
+  },
+  {
+   "w": "部屋",
+   "t": "room",
+   "e": "🚪",
+   "l": "A1",
+   "p": "heya"
+  },
+  {
+   "w": "窓",
+   "t": "window",
+   "e": "🪟",
+   "l": "A1",
+   "p": "mado"
+  },
+  {
+   "w": "机",
+   "t": "desk",
+   "e": "",
+   "l": "A1",
+   "p": "tsukue"
+  },
+  {
+   "w": "椅子",
+   "t": "chair",
+   "e": "🪑",
+   "l": "A1",
+   "p": "isu"
+  },
+  {
+   "w": "ご飯",
+   "t": "cooked rice, meal",
+   "e": "🍚",
+   "l": "A1",
+   "p": "gohan"
+  },
+  {
+   "w": "パン",
+   "t": "bread",
+   "e": "🍞",
+   "l": "A1",
+   "p": "pan"
+  },
+  {
+   "w": "卵",
+   "t": "egg",
+   "e": "🥚",
+   "l": "A1",
+   "p": "tamago"
+  },
+  {
+   "w": "魚",
+   "t": "fish",
+   "e": "🐟",
+   "l": "A1",
+   "p": "sakana"
+  },
+  {
+   "w": "肉",
+   "t": "meat",
+   "e": "🥩",
+   "l": "A1",
+   "p": "niku"
+  },
+  {
+   "w": "野菜",
+   "t": "vegetables",
+   "e": "🥬",
+   "l": "A1",
+   "p": "yasai"
+  },
+  {
+   "w": "果物",
+   "t": "fruit",
+   "e": "🍎",
+   "l": "A1",
+   "p": "kudamono"
+  },
+  {
+   "w": "水",
+   "t": "water",
+   "e": "💧",
+   "l": "A1",
+   "p": "mizu"
+  },
+  {
+   "w": "お茶",
+   "t": "tea",
+   "e": "🍵",
+   "l": "A1",
+   "p": "ocha"
+  },
+  {
+   "w": "牛乳",
+   "t": "milk",
+   "e": "🥛",
+   "l": "A1",
+   "p": "gyūnyū"
+  },
+  {
+   "w": "服",
+   "t": "clothes",
+   "e": "👕",
+   "l": "A1",
+   "p": "fuku"
+  },
+  {
+   "w": "靴",
+   "t": "shoes",
+   "e": "👟",
+   "l": "A1",
+   "p": "kutsu"
+  },
+  {
+   "w": "帽子",
+   "t": "hat",
+   "e": "🧢",
+   "l": "A1",
+   "p": "bōshi"
+  },
+  {
+   "w": "かばん",
+   "t": "bag",
+   "e": "👜",
+   "l": "A1",
+   "p": "kaban"
+  },
+  {
+   "w": "店",
+   "t": "shop",
+   "e": "🏪",
+   "l": "A1",
+   "p": "mise"
+  },
+  {
+   "w": "お金",
+   "t": "money",
+   "e": "💴",
+   "l": "A1",
+   "p": "okane"
+  },
+  {
+   "w": "安い",
+   "t": "cheap",
+   "e": "",
+   "l": "A1",
+   "p": "yasui"
+  },
+  {
+   "w": "高い",
+   "t": "expensive, tall",
+   "e": "",
+   "l": "A1",
+   "p": "takai"
+  },
+  {
+   "w": "町",
+   "t": "town",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "machi"
+  },
+  {
+   "w": "駅",
+   "t": "station",
+   "e": "🚉",
+   "l": "A1",
+   "p": "eki"
+  },
+  {
+   "w": "学校",
+   "t": "school",
+   "e": "🏫",
+   "l": "A1",
+   "p": "gakkō"
+  },
+  {
+   "w": "電車",
+   "t": "train",
+   "e": "🚃",
+   "l": "A1",
+   "p": "densha"
+  },
+  {
+   "w": "バス",
+   "t": "bus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "basu"
+  },
+  {
+   "w": "車",
+   "t": "car",
+   "e": "🚗",
+   "l": "A1",
+   "p": "kuruma"
+  },
+  {
+   "w": "自転車",
+   "t": "bicycle",
+   "e": "🚲",
+   "l": "A1",
+   "p": "jitensha"
+  },
+  {
+   "w": "飛行機",
+   "t": "airplane",
+   "e": "✈️",
+   "l": "A1",
+   "p": "hikōki"
+  },
+  {
+   "w": "切符",
+   "t": "ticket",
+   "e": "🎫",
+   "l": "A1",
+   "p": "kippu"
+  },
+  {
+   "w": "旅行",
+   "t": "trip, travel",
+   "e": "🧳",
+   "l": "A1",
+   "p": "ryokō"
+  },
+  {
+   "w": "山",
+   "t": "mountain",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "yama"
+  },
+  {
+   "w": "海",
+   "t": "sea",
+   "e": "🌊",
+   "l": "A1",
+   "p": "umi"
+  },
+  {
+   "w": "花",
+   "t": "flower",
+   "e": "🌸",
+   "l": "A1",
+   "p": "hana"
+  },
+  {
+   "w": "犬",
+   "t": "dog",
+   "e": "🐶",
+   "l": "A1",
+   "p": "inu"
+  },
+  {
+   "w": "猫",
+   "t": "cat",
+   "e": "🐱",
+   "l": "A1",
+   "p": "neko"
+  },
+  {
+   "w": "鳥",
+   "t": "bird",
+   "e": "🐦",
+   "l": "A1",
+   "p": "tori"
+  },
+  {
+   "w": "雨",
+   "t": "rain",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "ame"
+  },
+  {
+   "w": "仕事",
+   "t": "work",
+   "e": "💼",
+   "l": "A1",
+   "p": "shigoto"
+  },
+  {
+   "w": "会社",
+   "t": "company",
+   "e": "🏢",
+   "l": "A1",
+   "p": "kaisha"
+  },
+  {
+   "w": "会社員",
+   "t": "office worker",
+   "e": "🧑‍💼",
+   "l": "A1",
+   "p": "kaishain"
+  },
+  {
+   "w": "学生",
+   "t": "student",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "gakusei"
+  },
+  {
+   "w": "勉強",
+   "t": "study",
+   "e": "📚",
+   "l": "A1",
+   "p": "benkyou"
+  },
+  {
+   "w": "宿題",
+   "t": "homework",
+   "e": "📝",
+   "l": "A1",
+   "p": "shukudai"
+  },
+  {
+   "w": "テスト",
+   "t": "test",
+   "e": "📄",
+   "l": "A1",
+   "p": "tesuto"
+  },
+  {
+   "w": "パソコン",
+   "t": "computer",
+   "e": "💻",
+   "l": "A1",
+   "p": "pasokon"
+  },
+  {
+   "w": "携帯電話",
+   "t": "mobile phone",
+   "e": "📱",
+   "l": "A1",
+   "p": "keitai denwa"
+  },
+  {
+   "w": "インターネット",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "intaanetto"
+  },
+  {
+   "w": "メール",
+   "t": "email",
+   "e": "📧",
+   "l": "A1",
+   "p": "meeru"
+  },
+  {
+   "w": "時間",
+   "t": "time",
+   "e": "⏰",
+   "l": "A1",
+   "p": "jikan"
+  },
+  {
+   "w": "今日",
+   "t": "today",
+   "e": "📅",
+   "l": "A1",
+   "p": "kyou"
+  },
+  {
+   "w": "明日",
+   "t": "tomorrow",
+   "e": "",
+   "l": "A1",
+   "p": "ashita"
+  },
+  {
+   "w": "毎日",
+   "t": "every day",
+   "e": "",
+   "l": "A1",
+   "p": "mainichi"
+  },
+  {
+   "w": "今",
+   "t": "now",
+   "e": "",
+   "l": "A1",
+   "p": "ima"
+  },
+  {
+   "w": "買う",
+   "t": "to buy",
+   "e": "🛒",
+   "l": "A1",
+   "p": "kau"
+  },
+  {
+   "w": "友達",
+   "t": "friend",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "tomodachi"
+  },
+  {
+   "w": "人",
+   "t": "person",
+   "e": "🧍",
+   "l": "A1",
+   "p": "hito"
+  },
+  {
+   "w": "趣味",
+   "t": "hobby",
+   "e": "🎨",
+   "l": "A1",
+   "p": "shumi"
+  },
+  {
+   "w": "音楽",
+   "t": "music",
+   "e": "🎵",
+   "l": "A1",
+   "p": "ongaku"
+  },
+  {
+   "w": "映画",
+   "t": "movie",
+   "e": "🎬",
+   "l": "A1",
+   "p": "eiga"
+  },
+  {
+   "w": "スポーツ",
+   "t": "sports",
+   "e": "⚽",
+   "l": "A1",
+   "p": "supootsu"
+  },
+  {
+   "w": "本",
+   "t": "book",
+   "e": "📖",
+   "l": "A1",
+   "p": "hon"
+  },
+  {
+   "w": "働く",
+   "t": "to work",
+   "e": "",
+   "l": "A1",
+   "p": "hataraku"
+  },
+  {
+   "w": "読む",
+   "t": "to read",
+   "e": "",
+   "l": "A1",
+   "p": "yomu"
+  },
+  {
+   "w": "書く",
+   "t": "to write",
+   "e": "✍️",
+   "l": "A1",
+   "p": "kaku"
+  },
+  {
+   "w": "使う",
+   "t": "to use",
+   "e": "",
+   "l": "A1",
+   "p": "tsukau"
+  },
+  {
+   "w": "新しい",
+   "t": "new",
+   "e": "🆕",
+   "l": "A1",
+   "p": "atarashii"
+  },
+  {
+   "w": "忙しい",
+   "t": "busy",
+   "e": "",
+   "l": "A1",
+   "p": "isogashii"
+  },
+  {
+   "w": "難しい",
+   "t": "difficult",
+   "e": "",
+   "l": "A1",
+   "p": "muzukashii"
+  },
+  {
+   "w": "とても",
+   "t": "very",
+   "e": "",
+   "l": "A1",
+   "p": "totemo"
+  },
+  {
+   "w": "両親",
+   "t": "parents",
+   "e": "👫",
+   "l": "A2",
+   "p": "ryoushin"
+  },
+  {
+   "w": "兄弟",
+   "t": "brothers, siblings",
+   "e": "",
+   "l": "A2",
+   "p": "kyoudai"
+  },
+  {
+   "w": "祖父",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A2",
+   "p": "sofu"
+  },
+  {
+   "w": "祖母",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A2",
+   "p": "sobo"
+  },
+  {
+   "w": "親戚",
+   "t": "relative",
+   "e": "",
+   "l": "A2",
+   "p": "shinseki"
+  },
+  {
+   "w": "夫",
+   "t": "husband",
+   "e": "",
+   "l": "A2",
+   "p": "otto"
+  },
+  {
+   "w": "妻",
+   "t": "wife",
+   "e": "",
+   "l": "A2",
+   "p": "tsuma"
+  },
+  {
+   "w": "近所の人",
+   "t": "neighbor",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "kinjo no hito"
+  },
+  {
+   "w": "お腹",
+   "t": "stomach, belly",
+   "e": "",
+   "l": "A2",
+   "p": "onaka"
+  },
+  {
+   "w": "背中",
+   "t": "back",
+   "e": "",
+   "l": "A2",
+   "p": "senaka"
+  },
+  {
+   "w": "風邪",
+   "t": "cold",
+   "e": "🤧",
+   "l": "A2",
+   "p": "kaze"
+  },
+  {
+   "w": "熱",
+   "t": "fever",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "netsu"
+  },
+  {
+   "w": "疲れる",
+   "t": "to get tired",
+   "e": "😩",
+   "l": "A2",
+   "p": "tsukareru"
+  },
+  {
+   "w": "嬉しい",
+   "t": "happy, glad",
+   "e": "😊",
+   "l": "A2",
+   "p": "ureshii"
+  },
+  {
+   "w": "心配する",
+   "t": "to worry",
+   "e": "😟",
+   "l": "A2",
+   "p": "shinpai suru"
+  },
+  {
+   "w": "親切",
+   "t": "kind, helpful",
+   "e": "",
+   "l": "A2",
+   "p": "shinsetsu"
+  },
+  {
+   "w": "真面目",
+   "t": "serious, diligent",
+   "e": "",
+   "l": "A2",
+   "p": "majime"
+  },
+  {
+   "w": "恥ずかしい",
+   "t": "embarrassed, shy",
+   "e": "😳",
+   "l": "A2",
+   "p": "hazukashii"
+  },
+  {
+   "w": "仲がいい",
+   "t": "get along well",
+   "e": "🤝",
+   "l": "A2",
+   "p": "naka ga ii"
+  },
+  {
+   "w": "台所",
+   "t": "kitchen",
+   "e": "🍳",
+   "l": "A2",
+   "p": "daidokoro"
+  },
+  {
+   "w": "階段",
+   "t": "stairs",
+   "e": "",
+   "l": "A2",
+   "p": "kaidan"
+  },
+  {
+   "w": "冷蔵庫",
+   "t": "refrigerator",
+   "e": "🧊",
+   "l": "A2",
+   "p": "reizōko"
+  },
+  {
+   "w": "飲み物",
+   "t": "drink",
+   "e": "🥤",
+   "l": "A2",
+   "p": "nomimono"
+  },
+  {
+   "w": "朝ご飯",
+   "t": "breakfast",
+   "e": "🍞",
+   "l": "A2",
+   "p": "asagohan"
+  },
+  {
+   "w": "レストラン",
+   "t": "restaurant",
+   "e": "🍽️",
+   "l": "A2",
+   "p": "resutoran"
+  },
+  {
+   "w": "シャツ",
+   "t": "shirt",
+   "e": "👕",
+   "l": "A2",
+   "p": "shatsu"
+  },
+  {
+   "w": "ズボン",
+   "t": "trousers",
+   "e": "👖",
+   "l": "A2",
+   "p": "zubon"
+  },
+  {
+   "w": "買い物",
+   "t": "shopping",
+   "e": "🛍️",
+   "l": "A2",
+   "p": "kaimono"
+  },
+  {
+   "w": "銀行",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A2",
+   "p": "ginkō"
+  },
+  {
+   "w": "図書館",
+   "t": "library",
+   "e": "📚",
+   "l": "A2",
+   "p": "toshokan"
+  },
+  {
+   "w": "公園",
+   "t": "park",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "kōen"
+  },
+  {
+   "w": "道",
+   "t": "road",
+   "e": "🛣️",
+   "l": "A2",
+   "p": "michi"
+  },
+  {
+   "w": "空港",
+   "t": "airport",
+   "e": "🛫",
+   "l": "A2",
+   "p": "kūkō"
+  },
+  {
+   "w": "曇り",
+   "t": "cloudy weather",
+   "e": "☁️",
+   "l": "A2",
+   "p": "kumori"
+  },
+  {
+   "w": "会議",
+   "t": "meeting",
+   "e": "",
+   "l": "A2",
+   "p": "kaigi"
+  },
+  {
+   "w": "試験",
+   "t": "exam",
+   "e": "📝",
+   "l": "A2",
+   "p": "shiken"
+  },
+  {
+   "w": "授業",
+   "t": "class",
+   "e": "👩‍🏫",
+   "l": "A2",
+   "p": "jugyou"
+  },
+  {
+   "w": "大学",
+   "t": "university",
+   "e": "🎓",
+   "l": "A2",
+   "p": "daigaku"
+  },
+  {
+   "w": "予定",
+   "t": "plan",
+   "e": "📅",
+   "l": "A2",
+   "p": "yotei"
+  },
+  {
+   "w": "今週",
+   "t": "this week",
+   "e": "🗓️",
+   "l": "A2",
+   "p": "konshuu"
+  },
+  {
+   "w": "来月",
+   "t": "next month",
+   "e": "📆",
+   "l": "A2",
+   "p": "raigetsu"
+  },
+  {
+   "w": "給料",
+   "t": "salary",
+   "e": "💵",
+   "l": "A2",
+   "p": "kyuuryou"
+  },
+  {
+   "w": "値段",
+   "t": "price",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "nedan"
+  },
+  {
+   "w": "払う",
+   "t": "to pay",
+   "e": "💳",
+   "l": "A2",
+   "p": "harau"
+  },
+  {
+   "w": "社会",
+   "t": "society",
+   "e": "",
+   "l": "A2",
+   "p": "shakai"
+  },
+  {
+   "w": "ニュース",
+   "t": "news",
+   "e": "📰",
+   "l": "A2",
+   "p": "nyuusu"
+  },
+  {
+   "w": "写真",
+   "t": "photo",
+   "e": "📷",
+   "l": "A2",
+   "p": "shashin"
+  },
+  {
+   "w": "習う",
+   "t": "to learn",
+   "e": "",
+   "l": "A2",
+   "p": "narau"
+  },
+  {
+   "w": "便利",
+   "t": "convenient",
+   "e": "",
+   "l": "A2",
+   "p": "benri"
+  },
+  {
+   "w": "簡単",
+   "t": "easy",
+   "e": "",
+   "l": "A2",
+   "p": "kantan"
+  },
+  {
+   "w": "大切",
+   "t": "important",
+   "e": "",
+   "l": "A2",
+   "p": "taisetsu"
+  },
+  {
+   "w": "いつも",
+   "t": "always",
+   "e": "",
+   "l": "A2",
+   "p": "itsumo"
+  },
+  {
+   "w": "たまに",
+   "t": "sometimes",
+   "e": "",
+   "l": "A2",
+   "p": "tamani"
+  },
+  {
+   "w": "もうすぐ",
+   "t": "soon",
+   "e": "",
+   "l": "A2",
+   "p": "mousugu"
+  },
+  {
+   "w": "世代",
+   "t": "generation",
+   "e": "",
+   "l": "B1",
+   "p": "sedai"
+  },
+  {
+   "w": "性格",
+   "t": "personality",
+   "e": "",
+   "l": "B1",
+   "p": "seikaku"
+  },
+  {
+   "w": "厳しい",
+   "t": "strict",
+   "e": "",
+   "l": "B1",
+   "p": "kibishii"
+  },
+  {
+   "w": "頑固",
+   "t": "stubborn",
+   "e": "",
+   "l": "B1",
+   "p": "ganko"
+  },
+  {
+   "w": "正直",
+   "t": "honest",
+   "e": "",
+   "l": "B1",
+   "p": "shoujiki"
+  },
+  {
+   "w": "不安",
+   "t": "anxiety",
+   "e": "",
+   "l": "B1",
+   "p": "fuan"
+  },
+  {
+   "w": "緊張",
+   "t": "nervousness",
+   "e": "",
+   "l": "B1",
+   "p": "kinchou"
+  },
+  {
+   "w": "安心",
+   "t": "relief",
+   "e": "",
+   "l": "B1",
+   "p": "anshin"
+  },
+  {
+   "w": "感動",
+   "t": "deep emotion",
+   "e": "",
+   "l": "B1",
+   "p": "kandou"
+  },
+  {
+   "w": "後悔",
+   "t": "regret",
+   "e": "",
+   "l": "B1",
+   "p": "koukai"
+  },
+  {
+   "w": "我慢",
+   "t": "patience, endurance",
+   "e": "",
+   "l": "B1",
+   "p": "gaman"
+  },
+  {
+   "w": "嫉妬",
+   "t": "jealousy",
+   "e": "",
+   "l": "B1",
+   "p": "shitto"
+  },
+  {
+   "w": "信頼",
+   "t": "trust",
+   "e": "",
+   "l": "B1",
+   "p": "shinrai"
+  },
+  {
+   "w": "尊敬",
+   "t": "respect",
+   "e": "",
+   "l": "B1",
+   "p": "sonkei"
+  },
+  {
+   "w": "喧嘩",
+   "t": "quarrel",
+   "e": "",
+   "l": "B1",
+   "p": "kenka"
+  },
+  {
+   "w": "仲直り",
+   "t": "making up",
+   "e": "",
+   "l": "B1",
+   "p": "nakanaori"
+  },
+  {
+   "w": "知り合い",
+   "t": "acquaintance",
+   "e": "",
+   "l": "B1",
+   "p": "shiriai"
+  },
+  {
+   "w": "結婚",
+   "t": "marriage",
+   "e": "",
+   "l": "B1",
+   "p": "kekkon"
+  },
+  {
+   "w": "離婚",
+   "t": "divorce",
+   "e": "",
+   "l": "B1",
+   "p": "rikon"
+  },
+  {
+   "w": "妊娠",
+   "t": "pregnancy",
+   "e": "",
+   "l": "B1",
+   "p": "ninshin"
+  },
+  {
+   "w": "子育て",
+   "t": "child-rearing",
+   "e": "",
+   "l": "B1",
+   "p": "kosodate"
+  },
+  {
+   "w": "思春期",
+   "t": "adolescence",
+   "e": "",
+   "l": "B1",
+   "p": "shishunki"
+  },
+  {
+   "w": "高齢者",
+   "t": "elderly person",
+   "e": "",
+   "l": "B1",
+   "p": "koureisha"
+  },
+  {
+   "w": "体調",
+   "t": "physical condition",
+   "e": "",
+   "l": "B1",
+   "p": "taichou"
+  },
+  {
+   "w": "症状",
+   "t": "symptom",
+   "e": "",
+   "l": "B1",
+   "p": "shoujou"
+  },
+  {
+   "w": "怪我",
+   "t": "injury",
+   "e": "",
+   "l": "B1",
+   "p": "kega"
+  },
+  {
+   "w": "診察",
+   "t": "medical examination",
+   "e": "",
+   "l": "B1",
+   "p": "shinsatsu"
+  },
+  {
+   "w": "入院",
+   "t": "hospitalization",
+   "e": "",
+   "l": "B1",
+   "p": "nyuuin"
+  },
+  {
+   "w": "予防",
+   "t": "prevention",
+   "e": "",
+   "l": "B1",
+   "p": "yobou"
+  },
+  {
+   "w": "睡眠",
+   "t": "sleep",
+   "e": "",
+   "l": "B1",
+   "p": "suimin"
+  },
+  {
+   "w": "疲れ",
+   "t": "fatigue",
+   "e": "",
+   "l": "B1",
+   "p": "tsukare"
+  },
+  {
+   "w": "ストレス",
+   "t": "stress",
+   "e": "",
+   "l": "B1",
+   "p": "sutoresu"
+  },
+  {
+   "w": "筋肉",
+   "t": "muscle",
+   "e": "",
+   "l": "B1",
+   "p": "kinniku"
+  },
+  {
+   "w": "姿勢",
+   "t": "posture",
+   "e": "",
+   "l": "B1",
+   "p": "shisei"
+  },
+  {
+   "w": "引っ越し",
+   "t": "moving house",
+   "e": "",
+   "l": "B1",
+   "p": "hikkoshi"
+  },
+  {
+   "w": "家賃",
+   "t": "rent",
+   "e": "",
+   "l": "B1",
+   "p": "yachin"
+  },
+  {
+   "w": "掃除",
+   "t": "cleaning",
+   "e": "",
+   "l": "B1",
+   "p": "souji"
+  },
+  {
+   "w": "家具",
+   "t": "furniture",
+   "e": "",
+   "l": "B1",
+   "p": "kagu"
+  },
+  {
+   "w": "近所",
+   "t": "neighborhood",
+   "e": "",
+   "l": "B1",
+   "p": "kinjo"
+  },
+  {
+   "w": "材料",
+   "t": "ingredients",
+   "e": "",
+   "l": "B1",
+   "p": "zairyou"
+  },
+  {
+   "w": "味付け",
+   "t": "seasoning",
+   "e": "",
+   "l": "B1",
+   "p": "ajitsuke"
+  },
+  {
+   "w": "食欲",
+   "t": "appetite",
+   "e": "",
+   "l": "B1",
+   "p": "shokuyoku"
+  },
+  {
+   "w": "栄養",
+   "t": "nutrition",
+   "e": "",
+   "l": "B1",
+   "p": "eiyou"
+  },
+  {
+   "w": "予約",
+   "t": "reservation",
+   "e": "",
+   "l": "B1",
+   "p": "yoyaku"
+  },
+  {
+   "w": "流行",
+   "t": "trend",
+   "e": "",
+   "l": "B1",
+   "p": "ryuukou"
+  },
+  {
+   "w": "似合う",
+   "t": "to suit",
+   "e": "",
+   "l": "B1",
+   "p": "niau"
+  },
+  {
+   "w": "サイズ",
+   "t": "size",
+   "e": "",
+   "l": "B1",
+   "p": "saizu"
+  },
+  {
+   "w": "試着",
+   "t": "trying on clothes",
+   "e": "",
+   "l": "B1",
+   "p": "shichaku"
+  },
+  {
+   "w": "割引",
+   "t": "discount",
+   "e": "",
+   "l": "B1",
+   "p": "waribiki"
+  },
+  {
+   "w": "返品",
+   "t": "return (of goods)",
+   "e": "",
+   "l": "B1",
+   "p": "henpin"
+  },
+  {
+   "w": "無駄遣い",
+   "t": "wasteful spending",
+   "e": "",
+   "l": "B1",
+   "p": "mudazukai"
+  },
+  {
+   "w": "商店街",
+   "t": "shopping street",
+   "e": "",
+   "l": "B1",
+   "p": "shoutengai"
+  },
+  {
+   "w": "交差点",
+   "t": "intersection",
+   "e": "",
+   "l": "B1",
+   "p": "kousaten"
+  },
+  {
+   "w": "渋滞",
+   "t": "traffic jam",
+   "e": "",
+   "l": "B1",
+   "p": "juutai"
+  },
+  {
+   "w": "騒音",
+   "t": "noise",
+   "e": "",
+   "l": "B1",
+   "p": "souon"
+  },
+  {
+   "w": "乗り換え",
+   "t": "transfer (between trains)",
+   "e": "",
+   "l": "B1",
+   "p": "norikae"
+  },
+  {
+   "w": "終電",
+   "t": "last train",
+   "e": "",
+   "l": "B1",
+   "p": "shuuden"
+  },
+  {
+   "w": "遅延",
+   "t": "delay",
+   "e": "",
+   "l": "B1",
+   "p": "chien"
+  },
+  {
+   "w": "定期券",
+   "t": "commuter pass",
+   "e": "",
+   "l": "B1",
+   "p": "teikiken"
+  },
+  {
+   "w": "航空券",
+   "t": "plane ticket",
+   "e": "",
+   "l": "B1",
+   "p": "koukuuken"
+  },
+  {
+   "w": "観光",
+   "t": "sightseeing",
+   "e": "",
+   "l": "B1",
+   "p": "kankou"
+  },
+  {
+   "w": "荷造り",
+   "t": "packing",
+   "e": "",
+   "l": "B1",
+   "p": "nizukuri"
+  },
+  {
+   "w": "思い出",
+   "t": "memory",
+   "e": "",
+   "l": "B1",
+   "p": "omoide"
+  },
+  {
+   "w": "自然",
+   "t": "nature",
+   "e": "",
+   "l": "B1",
+   "p": "shizen"
+  },
+  {
+   "w": "景色",
+   "t": "scenery",
+   "e": "",
+   "l": "B1",
+   "p": "keshiki"
+  },
+  {
+   "w": "紅葉",
+   "t": "autumn leaves",
+   "e": "",
+   "l": "B1",
+   "p": "kouyou"
+  },
+  {
+   "w": "環境",
+   "t": "environment",
+   "e": "",
+   "l": "B1",
+   "p": "kankyou"
+  },
+  {
+   "w": "野生動物",
+   "t": "wild animals",
+   "e": "",
+   "l": "B1",
+   "p": "yasei doubutsu"
+  },
+  {
+   "w": "飼う",
+   "t": "to keep (a pet)",
+   "e": "",
+   "l": "B1",
+   "p": "kau"
+  },
+  {
+   "w": "天気予報",
+   "t": "weather forecast",
+   "e": "",
+   "l": "B1",
+   "p": "tenki yohou"
+  },
+  {
+   "w": "台風",
+   "t": "typhoon",
+   "e": "",
+   "l": "B1",
+   "p": "taifuu"
+  },
+  {
+   "w": "蒸し暑い",
+   "t": "hot and humid",
+   "e": "",
+   "l": "B1",
+   "p": "mushiatsui"
+  },
+  {
+   "w": "経験",
+   "t": "experience",
+   "e": "",
+   "l": "B1",
+   "p": "keiken"
+  },
+  {
+   "w": "決定",
+   "t": "decision",
+   "e": "",
+   "l": "B1",
+   "p": "kettei"
+  },
+  {
+   "w": "改善する",
+   "t": "to improve",
+   "e": "",
+   "l": "B1",
+   "p": "kaizen suru"
+  },
+  {
+   "w": "締め切り",
+   "t": "deadline",
+   "e": "",
+   "l": "B1",
+   "p": "shimekiri"
+  },
+  {
+   "w": "履歴書",
+   "t": "résumé",
+   "e": "",
+   "l": "B1",
+   "p": "rirekisho"
+  },
+  {
+   "w": "面接",
+   "t": "interview",
+   "e": "",
+   "l": "B1",
+   "p": "mensetsu"
+  },
+  {
+   "w": "昇進",
+   "t": "promotion",
+   "e": "",
+   "l": "B1",
+   "p": "shōshin"
+  },
+  {
+   "w": "残業",
+   "t": "overtime",
+   "e": "",
+   "l": "B1",
+   "p": "zangyō"
+  },
+  {
+   "w": "成績",
+   "t": "grades",
+   "e": "",
+   "l": "B1",
+   "p": "seiseki"
+  },
+  {
+   "w": "締結する",
+   "t": "to conclude",
+   "e": "",
+   "l": "B1",
+   "p": "teiketsu suru"
+  },
+  {
+   "w": "奨学金",
+   "t": "scholarship",
+   "e": "",
+   "l": "B1",
+   "p": "shōgakukin"
+  },
+  {
+   "w": "技術",
+   "t": "technology",
+   "e": "",
+   "l": "B1",
+   "p": "gijutsu"
+  },
+  {
+   "w": "充電する",
+   "t": "to charge",
+   "e": "",
+   "l": "B1",
+   "p": "jūden suru"
+  },
+  {
+   "w": "画面",
+   "t": "screen",
+   "e": "",
+   "l": "B1",
+   "p": "gamen"
+  },
+  {
+   "w": "保存する",
+   "t": "to save",
+   "e": "",
+   "l": "B1",
+   "p": "hozon suru"
+  },
+  {
+   "w": "故障",
+   "t": "breakdown",
+   "e": "",
+   "l": "B1",
+   "p": "koshō"
+  },
+  {
+   "w": "締め切る",
+   "t": "to close off",
+   "e": "",
+   "l": "B1",
+   "p": "shimekiru"
+  },
+  {
+   "w": "間に合う",
+   "t": "to be in time",
+   "e": "",
+   "l": "B1",
+   "p": "ma ni au"
+  },
+  {
+   "w": "遅刻する",
+   "t": "to be late",
+   "e": "",
+   "l": "B1",
+   "p": "chikoku suru"
+  },
+  {
+   "w": "節約する",
+   "t": "to save money",
+   "e": "",
+   "l": "B1",
+   "p": "setsuyaku suru"
+  },
+  {
+   "w": "貯金",
+   "t": "savings",
+   "e": "",
+   "l": "B1",
+   "p": "chokin"
+  },
+  {
+   "w": "税金",
+   "t": "tax",
+   "e": "",
+   "l": "B1",
+   "p": "zeikin"
+  },
+  {
+   "w": "支払う",
+   "t": "to pay",
+   "e": "",
+   "l": "B1",
+   "p": "shiharau"
+  },
+  {
+   "w": "ボランティア",
+   "t": "volunteer",
+   "e": "",
+   "l": "B1",
+   "p": "borantia"
+  },
+  {
+   "w": "釣り",
+   "t": "fishing",
+   "e": "",
+   "l": "B1",
+   "p": "tsuri"
+  },
+  {
+   "w": "続ける",
+   "t": "to continue",
+   "e": "",
+   "l": "B1",
+   "p": "tsuzukeru"
+  },
+  {
+   "w": "諦める",
+   "t": "to give up",
+   "e": "",
+   "l": "B1",
+   "p": "akirameru"
+  },
+  {
+   "w": "大切な",
+   "t": "important",
+   "e": "",
+   "l": "B1",
+   "p": "taisetsu na"
+  },
+  {
+   "w": "正直な",
+   "t": "honest",
+   "e": "",
+   "l": "B1",
+   "p": "shōjiki na"
+  },
+  {
+   "w": "めったに",
+   "t": "rarely",
+   "e": "",
+   "l": "B1",
+   "p": "mettani"
+  },
+  {
+   "w": "遠慮",
+   "t": "reserve, restraint",
+   "e": "",
+   "l": "B2",
+   "p": "enryo"
+  },
+  {
+   "w": "誠実",
+   "t": "sincere, honest",
+   "e": "",
+   "l": "B2",
+   "p": "seijitsu"
+  },
+  {
+   "w": "介護",
+   "t": "nursing care",
+   "e": "",
+   "l": "B2",
+   "p": "kaigo"
+  },
+  {
+   "w": "免疫",
+   "t": "immunity",
+   "e": "",
+   "l": "B2",
+   "p": "men'eki"
+  },
+  {
+   "w": "治療",
+   "t": "treatment",
+   "e": "",
+   "l": "B2",
+   "p": "chiryō"
+  },
+  {
+   "w": "疲労",
+   "t": "fatigue",
+   "e": "",
+   "l": "B2",
+   "p": "hirō"
+  },
+  {
+   "w": "関節",
+   "t": "joint",
+   "e": "",
+   "l": "B2",
+   "p": "kansetsu"
+  },
+  {
+   "w": "内臓",
+   "t": "internal organs",
+   "e": "",
+   "l": "B2",
+   "p": "naizō"
+  },
+  {
+   "w": "憧れ",
+   "t": "admiration, longing",
+   "e": "",
+   "l": "B2",
+   "p": "akogare"
+  },
+  {
+   "w": "感謝",
+   "t": "gratitude",
+   "e": "",
+   "l": "B2",
+   "p": "kansha"
+  },
+  {
+   "w": "孤独",
+   "t": "loneliness",
+   "e": "",
+   "l": "B2",
+   "p": "kodoku"
+  },
+  {
+   "w": "落ち込む",
+   "t": "to feel down",
+   "e": "",
+   "l": "B2",
+   "p": "ochikomu"
+  },
+  {
+   "w": "図々しい",
+   "t": "shameless, pushy",
+   "e": "",
+   "l": "B2",
+   "p": "zuzushii"
+  },
+  {
+   "w": "几帳面",
+   "t": "meticulous",
+   "e": "",
+   "l": "B2",
+   "p": "kichōmen"
+  },
+  {
+   "w": "謙虚",
+   "t": "humble",
+   "e": "",
+   "l": "B2",
+   "p": "kenkyo"
+  },
+  {
+   "w": "短気",
+   "t": "short-tempered",
+   "e": "",
+   "l": "B2",
+   "p": "tanki"
+  },
+  {
+   "w": "思いやり",
+   "t": "consideration, compassion",
+   "e": "",
+   "l": "B2",
+   "p": "omoiyari"
+  },
+  {
+   "w": "口論",
+   "t": "quarrel",
+   "e": "",
+   "l": "B2",
+   "p": "kōron"
+  },
+  {
+   "w": "裏切る",
+   "t": "to betray",
+   "e": "",
+   "l": "B2",
+   "p": "uragiru"
+  },
+  {
+   "w": "支える",
+   "t": "to support",
+   "e": "",
+   "l": "B2",
+   "p": "sasaeru"
+  },
+  {
+   "w": "頼る",
+   "t": "to rely on",
+   "e": "",
+   "l": "B2",
+   "p": "tayoru"
+  },
+  {
+   "w": "世話",
+   "t": "care, looking after",
+   "e": "",
+   "l": "B2",
+   "p": "sewa"
+  },
+  {
+   "w": "反抗",
+   "t": "rebellion, defiance",
+   "e": "",
+   "l": "B2",
+   "p": "hankō"
+  },
+  {
+   "w": "同情",
+   "t": "sympathy",
+   "e": "",
+   "l": "B2",
+   "p": "dōjō"
+  },
+  {
+   "w": "忍耐",
+   "t": "perseverance",
+   "e": "",
+   "l": "B2",
+   "p": "nintai"
+  },
+  {
+   "w": "健康診断",
+   "t": "medical checkup",
+   "e": "",
+   "l": "B2",
+   "p": "kenkō shindan"
+  },
+  {
+   "w": "引っ越す",
+   "t": "to move house",
+   "e": "",
+   "l": "B2",
+   "p": "hikkosu"
+  },
+  {
+   "w": "収納",
+   "t": "storage",
+   "e": "",
+   "l": "B2",
+   "p": "shūnō"
+  },
+  {
+   "w": "換気",
+   "t": "ventilation",
+   "e": "",
+   "l": "B2",
+   "p": "kanki"
+  },
+  {
+   "w": "調味料",
+   "t": "seasoning",
+   "e": "",
+   "l": "B2",
+   "p": "chōmiryō"
+  },
+  {
+   "w": "賞味期限",
+   "t": "best-before date",
+   "e": "",
+   "l": "B2",
+   "p": "shōmi kigen"
+  },
+  {
+   "w": "空腹",
+   "t": "empty stomach",
+   "e": "",
+   "l": "B2",
+   "p": "kūfuku"
+  },
+  {
+   "w": "炒める",
+   "t": "to stir-fry",
+   "e": "",
+   "l": "B2",
+   "p": "itameru"
+  },
+  {
+   "w": "煮込む",
+   "t": "to simmer",
+   "e": "",
+   "l": "B2",
+   "p": "nikomu"
+  },
+  {
+   "w": "乾杯",
+   "t": "toast, cheers",
+   "e": "",
+   "l": "B2",
+   "p": "kanpai"
+  },
+  {
+   "w": "上着",
+   "t": "jacket, outerwear",
+   "e": "",
+   "l": "B2",
+   "p": "uwagi"
+  },
+  {
+   "w": "値引き",
+   "t": "discount",
+   "e": "",
+   "l": "B2",
+   "p": "nebiki"
+  },
+  {
+   "w": "領収書",
+   "t": "receipt",
+   "e": "",
+   "l": "B2",
+   "p": "ryōshūsho"
+  },
+  {
+   "w": "予算",
+   "t": "budget",
+   "e": "",
+   "l": "B2",
+   "p": "yosan"
+  },
+  {
+   "w": "繁華街",
+   "t": "busy downtown area",
+   "e": "",
+   "l": "B2",
+   "p": "hankagai"
+  },
+  {
+   "w": "歩道橋",
+   "t": "pedestrian bridge",
+   "e": "",
+   "l": "B2",
+   "p": "hodōkyō"
+  },
+  {
+   "w": "改札",
+   "t": "ticket gate",
+   "e": "",
+   "l": "B2",
+   "p": "kaisatsu"
+  },
+  {
+   "w": "乗り換える",
+   "t": "to transfer",
+   "e": "",
+   "l": "B2",
+   "p": "norikaeru"
+  },
+  {
+   "w": "荷物",
+   "t": "luggage",
+   "e": "",
+   "l": "B2",
+   "p": "nimotsu"
+  },
+  {
+   "w": "出発",
+   "t": "departure",
+   "e": "",
+   "l": "B2",
+   "p": "shuppatsu"
+  },
+  {
+   "w": "観光地",
+   "t": "tourist spot",
+   "e": "",
+   "l": "B2",
+   "p": "kankōchi"
+  },
+  {
+   "w": "宿泊",
+   "t": "lodging, stay",
+   "e": "",
+   "l": "B2",
+   "p": "shukuhaku"
+  },
+  {
+   "w": "森林",
+   "t": "forest",
+   "e": "",
+   "l": "B2",
+   "p": "shinrin"
+  },
+  {
+   "w": "渓谷",
+   "t": "gorge, valley",
+   "e": "",
+   "l": "B2",
+   "p": "keikoku"
+  },
+  {
+   "w": "絶滅",
+   "t": "extinction",
+   "e": "",
+   "l": "B2",
+   "p": "zetsumetsu"
+  },
+  {
+   "w": "交渉する",
+   "t": "to negotiate",
+   "e": "",
+   "l": "B2",
+   "p": "koushou suru"
+  },
+  {
+   "w": "結果",
+   "t": "result",
+   "e": "",
+   "l": "B2",
+   "p": "kekka"
+  },
+  {
+   "w": "研究",
+   "t": "research",
+   "e": "",
+   "l": "B2",
+   "p": "kenkyuu"
+  },
+  {
+   "w": "論文",
+   "t": "thesis",
+   "e": "",
+   "l": "B2",
+   "p": "ronbun"
+  },
+  {
+   "w": "開発する",
+   "t": "to develop",
+   "e": "",
+   "l": "B2",
+   "p": "kaihatsu suru"
+  },
+  {
+   "w": "個人情報",
+   "t": "personal information",
+   "e": "",
+   "l": "B2",
+   "p": "kojin jouhou"
+  },
+  {
+   "w": "効率",
+   "t": "efficiency",
+   "e": "",
+   "l": "B2",
+   "p": "kouritsu"
+  },
+  {
+   "w": "延期する",
+   "t": "to postpone",
+   "e": "",
+   "l": "B2",
+   "p": "enki suru"
+  },
+  {
+   "w": "貯金する",
+   "t": "to save money",
+   "e": "",
+   "l": "B2",
+   "p": "chokin suru"
+  },
+  {
+   "w": "借金",
+   "t": "debt",
+   "e": "",
+   "l": "B2",
+   "p": "shakkin"
+  },
+  {
+   "w": "景気",
+   "t": "economic conditions",
+   "e": "",
+   "l": "B2",
+   "p": "keiki"
+  },
+  {
+   "w": "環境問題",
+   "t": "environmental issue",
+   "e": "",
+   "l": "B2",
+   "p": "kankyou mondai"
+  },
+  {
+   "w": "少子化",
+   "t": "declining birthrate",
+   "e": "",
+   "l": "B2",
+   "p": "shoushika"
+  },
+  {
+   "w": "登山",
+   "t": "mountain climbing",
+   "e": "",
+   "l": "B2",
+   "p": "tozan"
+  },
+  {
+   "w": "ためらう",
+   "t": "to hesitate",
+   "e": "",
+   "l": "B2",
+   "p": "tamerau"
+  },
+  {
+   "w": "主張する",
+   "t": "to insist",
+   "e": "",
+   "l": "B2",
+   "p": "shuchou suru"
+  },
+  {
+   "w": "消極的",
+   "t": "passive, negative",
+   "e": "",
+   "l": "B2",
+   "p": "shoukyokuteki"
+  },
+  {
+   "w": "積極的",
+   "t": "proactive",
+   "e": "",
+   "l": "B2",
+   "p": "sekkyokuteki"
+  },
+  {
+   "w": "深刻",
+   "t": "serious, severe",
+   "e": "",
+   "l": "B2",
+   "p": "shinkoku"
+  },
+  {
+   "w": "確実に",
+   "t": "surely",
+   "e": "",
+   "l": "B2",
+   "p": "kakujitsu ni"
+  },
+  {
+   "w": "次第に",
+   "t": "gradually",
+   "e": "",
+   "l": "B2",
+   "p": "shidai ni"
+  },
+  {
+   "w": "思い切って",
+   "t": "boldly",
+   "e": "",
+   "l": "B2",
+   "p": "omoikitte"
+  },
+  {
+   "w": "責任",
+   "t": "responsibility",
+   "e": "",
+   "l": "B2",
+   "p": "sekinin"
+  },
+  {
+   "w": "疎遠",
+   "t": "estrangement",
+   "e": "",
+   "l": "C1",
+   "p": "soen"
+  },
+  {
+   "w": "親孝行",
+   "t": "filial piety",
+   "e": "",
+   "l": "C1",
+   "p": "oyakōkō"
+  },
+  {
+   "w": "劣等感",
+   "t": "inferiority complex",
+   "e": "",
+   "l": "C1",
+   "p": "rettōkan"
+  },
+  {
+   "w": "焦燥",
+   "t": "irritation",
+   "e": "",
+   "l": "C1",
+   "p": "shōsō"
+  },
+  {
+   "w": "安堵",
+   "t": "relief",
+   "e": "",
+   "l": "C1",
+   "p": "ando"
+  },
+  {
+   "w": "憂鬱",
+   "t": "melancholy",
+   "e": "",
+   "l": "C1",
+   "p": "yūutsu"
+  },
+  {
+   "w": "衰弱",
+   "t": "debilitation",
+   "e": "",
+   "l": "C1",
+   "p": "suijaku"
+  },
+  {
+   "w": "持病",
+   "t": "chronic illness",
+   "e": "",
+   "l": "C1",
+   "p": "jibyō"
+  },
+  {
+   "w": "回復",
+   "t": "recovery",
+   "e": "",
+   "l": "C1",
+   "p": "kaifuku"
+  },
+  {
+   "w": "疲労困憊",
+   "t": "utter exhaustion",
+   "e": "",
+   "l": "C1",
+   "p": "hirō konpai"
+  },
+  {
+   "w": "骨身にこたえる",
+   "t": "to cut to the bone",
+   "e": "",
+   "l": "C1",
+   "p": "honemi ni kotaeru"
+  },
+  {
+   "w": "眉をひそめる",
+   "t": "to frown",
+   "e": "",
+   "l": "C1",
+   "p": "mayu o hisomeru"
+  },
+  {
+   "w": "肩を落とす",
+   "t": "to be dejected",
+   "e": "",
+   "l": "C1",
+   "p": "kata o otosu"
+  },
+  {
+   "w": "腹を割る",
+   "t": "to speak frankly",
+   "e": "",
+   "l": "C1",
+   "p": "hara o waru"
+  },
+  {
+   "w": "気が置けない",
+   "t": "at ease with",
+   "e": "",
+   "l": "C1",
+   "p": "ki ga okenai"
+  },
+  {
+   "w": "絆",
+   "t": "bond",
+   "e": "",
+   "l": "C1",
+   "p": "kizuna"
+  },
+  {
+   "w": "仲違い",
+   "t": "falling out",
+   "e": "",
+   "l": "C1",
+   "p": "nakatagai"
+  },
+  {
+   "w": "和解",
+   "t": "reconciliation",
+   "e": "",
+   "l": "C1",
+   "p": "wakai"
+  },
+  {
+   "w": "親戚付き合い",
+   "t": "relations with relatives",
+   "e": "",
+   "l": "C1",
+   "p": "shinseki zukiai"
+  },
+  {
+   "w": "世代間",
+   "t": "intergenerational",
+   "e": "",
+   "l": "C1",
+   "p": "sedaikan"
+  },
+  {
+   "w": "家系",
+   "t": "lineage",
+   "e": "",
+   "l": "C1",
+   "p": "kakei"
+  },
+  {
+   "w": "扶養",
+   "t": "support (dependents)",
+   "e": "",
+   "l": "C1",
+   "p": "fuyō"
+  },
+  {
+   "w": "気丈",
+   "t": "strong-willed",
+   "e": "",
+   "l": "C1",
+   "p": "kijō"
+  },
+  {
+   "w": "打ち解ける",
+   "t": "to open up",
+   "e": "",
+   "l": "C1",
+   "p": "uchitokeru"
+  },
+  {
+   "w": "陰口",
+   "t": "backbiting",
+   "e": "",
+   "l": "C1",
+   "p": "kageguchi"
+  },
+  {
+   "w": "動悸",
+   "t": "palpitation",
+   "e": "",
+   "l": "C1",
+   "p": "dōki"
+  },
+  {
+   "w": "苛立ち",
+   "t": "irritation",
+   "e": "",
+   "l": "C1",
+   "p": "iradachi"
+  },
+  {
+   "w": "支え合う",
+   "t": "to support each other",
+   "e": "",
+   "l": "C1",
+   "p": "sasaeau"
+  },
+  {
+   "w": "素振り",
+   "t": "demeanor",
+   "e": "",
+   "l": "C1",
+   "p": "soburi"
+  },
+  {
+   "w": "畳",
+   "t": "tatami mat",
+   "e": "",
+   "l": "C1",
+   "p": "tatami"
+  },
+  {
+   "w": "押し入れ",
+   "t": "closet (Japanese-style)",
+   "e": "",
+   "l": "C1",
+   "p": "oshiire"
+  },
+  {
+   "w": "改装",
+   "t": "renovation",
+   "e": "",
+   "l": "C1",
+   "p": "kaisō"
+  },
+  {
+   "w": "風通し",
+   "t": "ventilation",
+   "e": "",
+   "l": "C1",
+   "p": "kazetōshi"
+  },
+  {
+   "w": "旬",
+   "t": "peak season (of food)",
+   "e": "",
+   "l": "C1",
+   "p": "shun"
+  },
+  {
+   "w": "出汁",
+   "t": "dashi stock",
+   "e": "",
+   "l": "C1",
+   "p": "dashi"
+  },
+  {
+   "w": "風味",
+   "t": "flavor, savor",
+   "e": "",
+   "l": "C1",
+   "p": "fūmi"
+  },
+  {
+   "w": "晩酌",
+   "t": "evening drink",
+   "e": "",
+   "l": "C1",
+   "p": "banshaku"
+  },
+  {
+   "w": "仕立てる",
+   "t": "to tailor, to make",
+   "e": "",
+   "l": "C1",
+   "p": "shitateru"
+  },
+  {
+   "w": "着こなし",
+   "t": "way of wearing clothes",
+   "e": "",
+   "l": "C1",
+   "p": "kikonashi"
+  },
+  {
+   "w": "丈",
+   "t": "length (of garment)",
+   "e": "",
+   "l": "C1",
+   "p": "take"
+  },
+  {
+   "w": "寸法",
+   "t": "measurements",
+   "e": "",
+   "l": "C1",
+   "p": "sunpō"
+  },
+  {
+   "w": "着物",
+   "t": "kimono",
+   "e": "",
+   "l": "C1",
+   "p": "kimono"
+  },
+  {
+   "w": "値切る",
+   "t": "to haggle",
+   "e": "",
+   "l": "C1",
+   "p": "negiru"
+  },
+  {
+   "w": "品揃え",
+   "t": "product selection",
+   "e": "",
+   "l": "C1",
+   "p": "shinzoroe"
+  },
+  {
+   "w": "路地",
+   "t": "alley",
+   "e": "",
+   "l": "C1",
+   "p": "roji"
+  },
+  {
+   "w": "再開発",
+   "t": "redevelopment",
+   "e": "",
+   "l": "C1",
+   "p": "saikaihatsu"
+  },
+  {
+   "w": "遠回り",
+   "t": "detour",
+   "e": "",
+   "l": "C1",
+   "p": "toomawari"
+  },
+  {
+   "w": "道中",
+   "t": "on the way, en route",
+   "e": "",
+   "l": "C1",
+   "p": "dōchū"
+  },
+  {
+   "w": "名所",
+   "t": "famous sight",
+   "e": "",
+   "l": "C1",
+   "p": "meisho"
+  },
+  {
+   "w": "手配",
+   "t": "arrangement, booking",
+   "e": "",
+   "l": "C1",
+   "p": "tehai"
+  },
+  {
+   "w": "木漏れ日",
+   "t": "sunlight filtering through trees",
+   "e": "",
+   "l": "C1",
+   "p": "komorebi"
+  },
+  {
+   "w": "せせらぎ",
+   "t": "murmur of a stream",
+   "e": "",
+   "l": "C1",
+   "p": "seseragi"
+  },
+  {
+   "w": "生態系",
+   "t": "ecosystem",
+   "e": "",
+   "l": "C1",
+   "p": "seitaikei"
+  },
+  {
+   "w": "渡り鳥",
+   "t": "migratory bird",
+   "e": "",
+   "l": "C1",
+   "p": "wataridori"
+  },
+  {
+   "w": "冬眠",
+   "t": "hibernation",
+   "e": "",
+   "l": "C1",
+   "p": "tōmin"
+  },
+  {
+   "w": "野良猫",
+   "t": "stray cat",
+   "e": "",
+   "l": "C1",
+   "p": "noraneko"
+  },
+  {
+   "w": "土砂降り",
+   "t": "downpour",
+   "e": "",
+   "l": "C1",
+   "p": "doshaburi"
+  },
+  {
+   "w": "綿密",
+   "t": "meticulous",
+   "e": "",
+   "l": "C1",
+   "p": "menmitsu"
+  },
+  {
+   "w": "前例のない",
+   "t": "unprecedented",
+   "e": "",
+   "l": "C1",
+   "p": "zenrei no nai"
+  },
+  {
+   "w": "損なう",
+   "t": "to undermine, to harm",
+   "e": "",
+   "l": "C1",
+   "p": "sokonau"
+  },
+  {
+   "w": "取引先",
+   "t": "business client",
+   "e": "",
+   "l": "C1",
+   "p": "torihikisaki"
+  },
+  {
+   "w": "探究",
+   "t": "inquiry, investigation",
+   "e": "",
+   "l": "C1",
+   "p": "tankyū"
+  },
+  {
+   "w": "習得",
+   "t": "acquisition, mastery",
+   "e": "",
+   "l": "C1",
+   "p": "shūtoku"
+  },
+  {
+   "w": "人工知能",
+   "t": "artificial intelligence",
+   "e": "",
+   "l": "C1",
+   "p": "jinkō chinō"
+  },
+  {
+   "w": "暗号化",
+   "t": "encryption",
+   "e": "",
+   "l": "C1",
+   "p": "angōka"
+  },
+  {
+   "w": "互換性",
+   "t": "compatibility",
+   "e": "",
+   "l": "C1",
+   "p": "gokansei"
+  },
+  {
+   "w": "更新",
+   "t": "update, renewal",
+   "e": "",
+   "l": "C1",
+   "p": "kōshin"
+  },
+  {
+   "w": "普及",
+   "t": "spread, diffusion",
+   "e": "",
+   "l": "C1",
+   "p": "fukyū"
+  },
+  {
+   "w": "瞬く間に",
+   "t": "in the blink of an eye",
+   "e": "",
+   "l": "C1",
+   "p": "matataku ma ni"
+  },
+  {
+   "w": "徐々に",
+   "t": "gradually",
+   "e": "",
+   "l": "C1",
+   "p": "jojo ni"
+  },
+  {
+   "w": "頻繁に",
+   "t": "frequently",
+   "e": "",
+   "l": "C1",
+   "p": "hinpan ni"
+  },
+  {
+   "w": "長期的",
+   "t": "long-term",
+   "e": "",
+   "l": "C1",
+   "p": "chōkiteki"
+  },
+  {
+   "w": "赤字",
+   "t": "deficit",
+   "e": "",
+   "l": "C1",
+   "p": "akaji"
+  },
+  {
+   "w": "投資",
+   "t": "investment",
+   "e": "",
+   "l": "C1",
+   "p": "tōshi"
+  },
+  {
+   "w": "節約",
+   "t": "saving, economizing",
+   "e": "",
+   "l": "C1",
+   "p": "setsuyaku"
+  },
+  {
+   "w": "貢献",
+   "t": "contribution",
+   "e": "",
+   "l": "C1",
+   "p": "kōken"
+  },
+  {
+   "w": "格差",
+   "t": "disparity, gap",
+   "e": "",
+   "l": "C1",
+   "p": "kakusa"
+  },
+  {
+   "w": "少子高齢化",
+   "t": "declining birthrate and aging population",
+   "e": "",
+   "l": "C1",
+   "p": "shōshi kōreika"
+  },
+  {
+   "w": "偏見",
+   "t": "prejudice",
+   "e": "",
+   "l": "C1",
+   "p": "henken"
+  },
+  {
+   "w": "共存",
+   "t": "coexistence",
+   "e": "",
+   "l": "C1",
+   "p": "kyōzon"
+  },
+  {
+   "w": "没頭する",
+   "t": "to be absorbed in",
+   "e": "",
+   "l": "C1",
+   "p": "bottō suru"
+  },
+  {
+   "w": "陶芸",
+   "t": "pottery",
+   "e": "",
+   "l": "C1",
+   "p": "tōgei"
+  },
+  {
+   "w": "克服する",
+   "t": "to overcome",
+   "e": "",
+   "l": "C1",
+   "p": "kokufuku suru"
+  },
+  {
+   "w": "促進する",
+   "t": "to promote, to accelerate",
+   "e": "",
+   "l": "C1",
+   "p": "sokushin suru"
+  },
+  {
+   "w": "妥協する",
+   "t": "to compromise",
+   "e": "",
+   "l": "C1",
+   "p": "dakyō suru"
+  },
+  {
+   "w": "曖昧",
+   "t": "ambiguous, vague",
+   "e": "",
+   "l": "C1",
+   "p": "aimai"
+  },
+  {
+   "w": "顕著",
+   "t": "remarkable, striking",
+   "e": "",
+   "l": "C1",
+   "p": "kencho"
+  },
+  {
+   "w": "画期的",
+   "t": "groundbreaking",
+   "e": "",
+   "l": "C1",
+   "p": "kakkiteki"
+  },
+  {
+   "w": "あえて",
+   "t": "dare to, purposely",
+   "e": "",
+   "l": "C1",
+   "p": "aete"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "私は 毎日 パンを 食べます",
+   "t": "I eat bread every day",
+   "l": "A1"
+  },
+  {
+   "s": "母は 朝 コーヒーを 飲みます",
+   "t": "My mother drinks coffee in the morning",
+   "l": "A1"
+  },
+  {
+   "s": "私の 家は 大きいです",
+   "t": "My house is big",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 天気が いいです",
+   "t": "The weather is nice today",
+   "l": "A1"
+  },
+  {
+   "s": "私は 店で 牛乳を 買います",
+   "t": "I buy milk at the store",
+   "l": "A1"
+  },
+  {
+   "s": "父は 駅へ 行きます",
+   "t": "My father goes to the station",
+   "l": "A1"
+  },
+  {
+   "s": "私は 日曜日に 本を 読みます",
+   "t": "I read a book on Sunday",
+   "l": "A1"
+  },
+  {
+   "s": "この りんごは 赤いです",
+   "t": "This apple is red",
+   "l": "A1"
+  },
+  {
+   "s": "弟は 部屋で 寝ます",
+   "t": "My younger brother sleeps in the room",
+   "l": "A1"
+  },
+  {
+   "s": "私は 夜 テレビを 見ます",
+   "t": "I watch TV at night",
+   "l": "A1"
+  },
+  {
+   "s": "姉は 毎朝 водを 飲みます",
+   "t": "My older sister drinks water every morning",
+   "l": "A1"
+  },
+  {
+   "s": "明日は 雨が 降ります",
+   "t": "It will rain tomorrow",
+   "l": "A1"
+  },
+  {
+   "s": "私は バスで 学校へ 行きます",
+   "t": "I go to school by bus",
+   "l": "A1"
+  },
+  {
+   "s": "友達と 公園で 遊びます",
+   "t": "I play in the park with a friend",
+   "l": "A1"
+  },
+  {
+   "s": "この かばんは 黒いです",
+   "t": "This bag is black",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎晩 ご飯を 作ります",
+   "t": "I cook a meal every evening",
+   "l": "A1"
+  },
+  {
+   "s": "今日は とても 暑いです",
+   "t": "It is very hot today",
+   "l": "A1"
+  },
+  {
+   "s": "祖母は 台所に います",
+   "t": "My grandmother is in the kitchen",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎週 映画を 見ます",
+   "t": "I watch a movie every week",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎日 会社に 行きます",
+   "t": "I go to the company every day",
+   "l": "A1"
+  },
+  {
+   "s": "私は 学校で 日本語を 勉強します",
+   "t": "I study Japanese at school",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 頭が 痛いです",
+   "t": "I have a headache today",
+   "l": "A1"
+  },
+  {
+   "s": "私は とても 嬉しいです",
+   "t": "I am very happy",
+   "l": "A1"
+  },
+  {
+   "s": "この 本は 面白いです",
+   "t": "This book is interesting",
+   "l": "A1"
+  },
+  {
+   "s": "明日は 友達と 映画を 見ます",
+   "t": "Tomorrow I will watch a movie with a friend",
+   "l": "A1"
+  },
+  {
+   "s": "父は 病院で 働きます",
+   "t": "My father works at a hospital",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎朝 水を 飲みます",
+   "t": "I drink water every morning",
+   "l": "A1"
+  },
+  {
+   "s": "私は 犬が 好きです",
+   "t": "I like dogs",
+   "l": "A1"
+  },
+  {
+   "s": "先生は 学校で 教えます",
+   "t": "The teacher teaches at school",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 仕事が 忙しいです",
+   "t": "I am busy with work today",
+   "l": "A1"
+  },
+  {
+   "s": "私は 来週 旅行します",
+   "t": "I will travel next week",
+   "l": "A1"
+  },
+  {
+   "s": "母は 毎日 薬を 飲みます",
+   "t": "My mother takes medicine every day",
+   "l": "A1"
+  },
+  {
+   "s": "私は 今日 とても 疲れました",
+   "t": "I am very tired today",
+   "l": "A1"
+  },
+  {
+   "s": "日本の 料理は おいしいです",
+   "t": "Japanese food is delicious",
+   "l": "A1"
+  },
+  {
+   "s": "私たちは 毎日 学校へ 行きます",
+   "t": "We go to school every day",
+   "l": "A1"
+  },
+  {
+   "s": "私は 日曜日に 友達に 会います",
+   "t": "I meet my friend on Sunday",
+   "l": "A1"
+  },
+  {
+   "s": "この 町は 静かで 安全です",
+   "t": "This town is quiet and safe",
+   "l": "A1"
+  },
+  {
+   "s": "私は 朝 七時に 起きます",
+   "t": "I wake up at seven in the morning",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎朝 パンを 食べます",
+   "t": "I eat bread every morning",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 友達と 映画を 見ました",
+   "t": "Yesterday I watched a movie with a friend",
+   "l": "A2"
+  },
+  {
+   "s": "明日 スーパーで 野菜を 買います",
+   "t": "Tomorrow I will buy vegetables at the supermarket",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 天気が とても いいです",
+   "t": "The weather is very nice today",
+   "l": "A2"
+  },
+  {
+   "s": "私の 家は 駅から 近いです",
+   "t": "My house is close to the station",
+   "l": "A2"
+  },
+  {
+   "s": "週末に 家族と 旅行に 行きます",
+   "t": "I will go on a trip with my family on the weekend",
+   "l": "A2"
+  },
+  {
+   "s": "昨日の 夜は 雨が 降りました",
+   "t": "It rained last night",
+   "l": "A2"
+  },
+  {
+   "s": "私は 夕食に カレーを 作りました",
+   "t": "I made curry for dinner",
+   "l": "A2"
+  },
+  {
+   "s": "駅で 友達に 会いました",
+   "t": "I met a friend at the station",
+   "l": "A2"
+  },
+  {
+   "s": "私は 来週 京都へ 行きます",
+   "t": "I will go to Kyoto next week",
+   "l": "A2"
+  },
+  {
+   "s": "この 店の ラーメンは 安くて おいしいです",
+   "t": "The ramen at this shop is cheap and delicious",
+   "l": "A2"
+  },
+  {
+   "s": "私は 毎日 公園を 散歩します",
+   "t": "I take a walk in the park every day",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 新しい くつを 買いました",
+   "t": "I bought new shoes yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "明日は 朝 六時に 起きます",
+   "t": "Tomorrow I will get up at six in the morning",
+   "l": "A2"
+  },
+  {
+   "s": "私は 週末に 部屋を 掃除しました",
+   "t": "I cleaned my room on the weekend",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 寒いので コートを 着ます",
+   "t": "It is cold today, so I will wear a coat",
+   "l": "A2"
+  },
+  {
+   "s": "私は 昨日 図書館で 本を 読みました",
+   "t": "I read a book at the library yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "来月 友達と 海へ 行きます",
+   "t": "Next month I will go to the sea with a friend",
+   "l": "A2"
+  },
+  {
+   "s": "母は 毎晩 台所で 料理を します",
+   "t": "My mother cooks in the kitchen every evening",
+   "l": "A2"
+  },
+  {
+   "s": "私は 昨日 会社で 働きました",
+   "t": "I worked at the company yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "明日 友達と 日本語を 勉強します",
+   "t": "Tomorrow I will study Japanese with my friend",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 頭が 痛かったです",
+   "t": "I had a headache yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "私は 試験の 結果が 心配です",
+   "t": "I am worried about the exam results",
+   "l": "A2"
+  },
+  {
+   "s": "来週 病院へ 行く つもりです",
+   "t": "I plan to go to the hospital next week",
+   "l": "A2"
+  },
+  {
+   "s": "この 映画は とても 面白いと 思います",
+   "t": "I think this movie is very interesting",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 仕事が 少し 忙しかったです",
+   "t": "Work was a little busy today",
+   "l": "A2"
+  },
+  {
+   "s": "先生は 私たちに 宿題を 出しました",
+   "t": "The teacher gave us homework",
+   "l": "A2"
+  },
+  {
+   "s": "私は 試合に 勝って とても うれしかったです",
+   "t": "I won the game and was very happy",
+   "l": "A2"
+  },
+  {
+   "s": "来年 大学を 卒業する 予定です",
+   "t": "I plan to graduate from university next year",
+   "l": "A2"
+  },
+  {
+   "s": "健康の ために 毎朝 走っています",
+   "t": "I run every morning for my health",
+   "l": "A2"
+  },
+  {
+   "s": "私は 彼の 意見に 賛成です",
+   "t": "I agree with his opinion",
+   "l": "A2"
+  },
+  {
+   "s": "電車の 中で 若い 人が 席を 譲りました",
+   "t": "A young person gave up their seat on the train",
+   "l": "A2"
+  },
+  {
+   "s": "昨日は 熱が あって 学校を 休みました",
+   "t": "I had a fever yesterday, so I was absent from school",
+   "l": "A2"
+  },
+  {
+   "s": "私は 将来 先生に なりたいです",
+   "t": "I want to become a teacher in the future",
+   "l": "A2"
+  },
+  {
+   "s": "会議は 三時に 始まる 予定です",
+   "t": "The meeting is scheduled to start at three o'clock",
+   "l": "A2"
+  },
+  {
+   "s": "日本では 毎年 たくさんの 人が 旅行します",
+   "t": "In Japan, many people travel every year",
+   "l": "A2"
+  },
+  {
+   "s": "私は 毎晩 日本語の 宿題を します",
+   "t": "I do my Japanese homework every night",
+   "l": "A2"
+  },
+  {
+   "s": "医者は 薬を 飲んで 早く 寝ると 言いました",
+   "t": "The doctor said to take medicine and go to bed early",
+   "l": "A2"
+  },
+  {
+   "s": "お年寄りに 親切に する ことは 大切です",
+   "t": "It is important to be kind to elderly people",
+   "l": "A2"
+  },
+  {
+   "s": "最近 忙しくて 友達と 会う 時間が ありません",
+   "t": "I've been so busy lately that I have no time to meet my friends",
+   "l": "B1"
+  },
+  {
+   "s": "今日は 雨が 降りそうだから 傘を 持って 行きます",
+   "t": "It looks like it will rain today, so I'll take an umbrella",
+   "l": "B1"
+  },
+  {
+   "s": "この 店の パンは 安くて とても おいしいと 思います",
+   "t": "I think the bread at this shop is cheap and very delicious",
+   "l": "B1"
+  },
+  {
+   "s": "週末は 家で ゆっくり 映画を 見るのが 好きです",
+   "t": "On weekends I like to relax at home and watch movies",
+   "l": "B1"
+  },
+  {
+   "s": "新しい 靴を 買う 前に 値段を 比べました",
+   "t": "Before buying new shoes, I compared the prices",
+   "l": "B1"
+  },
+  {
+   "s": "京都への 旅行は 私に とって 忘れられない 経験でした",
+   "t": "The trip to Kyoto was an unforgettable experience for me",
+   "l": "B1"
+  },
+  {
+   "s": "毎朝 早く 起きて 近くの 公園を 散歩します",
+   "t": "Every morning I get up early and take a walk in the nearby park",
+   "l": "B1"
+  },
+  {
+   "s": "日本語を 上手に 話せるように 毎日 練習しています",
+   "t": "I practice every day so that I can speak Japanese well",
+   "l": "B1"
+  },
+  {
+   "s": "台所が 狭いので 新しい 冷蔵庫を 置く 場所が ありません",
+   "t": "The kitchen is small, so there is no space for a new refrigerator",
+   "l": "B1"
+  },
+  {
+   "s": "駅から 家まで 歩いて 二十分ぐらい かかります",
+   "t": "It takes about twenty minutes to walk from the station to my home",
+   "l": "B1"
+  },
+  {
+   "s": "夏休みに 家族と 一緒に 海へ 行く 予定です",
+   "t": "I plan to go to the sea with my family during summer vacation",
+   "l": "B1"
+  },
+  {
+   "s": "今夜は 寒くなると 聞いたので 暖かい 服を 着ました",
+   "t": "I heard it would get cold tonight, so I wore warm clothes",
+   "l": "B1"
+  },
+  {
+   "s": "スーパーで 野菜が 安かったので たくさん 買ってしまいました",
+   "t": "Vegetables were cheap at the supermarket, so I ended up buying a lot",
+   "l": "B1"
+  },
+  {
+   "s": "料理は あまり 得意では ありませんが 作るのは 楽しいです",
+   "t": "I'm not very good at cooking, but I enjoy making food",
+   "l": "B1"
+  },
+  {
+   "s": "来月 友達の 結婚式に 出席するために 東京へ 行きます",
+   "t": "Next month I will go to Tokyo to attend my friend's wedding",
+   "l": "B1"
+  },
+  {
+   "s": "部屋を もっと 広く 使うために 家具を 減らしました",
+   "t": "I reduced my furniture in order to use the room more spaciously",
+   "l": "B1"
+  },
+  {
+   "s": "仕事が 終わった あとで 友達と 食事に 行くことにしました",
+   "t": "I decided to go out for a meal with friends after work",
+   "l": "B1"
+  },
+  {
+   "s": "天気が いい 日は 自転車で 買い物に 行くのが 好きです",
+   "t": "On nice days I like going shopping by bicycle",
+   "l": "B1"
+  },
+  {
+   "s": "私は 来年 海外で 働きたいと 思っています",
+   "t": "I am thinking of wanting to work overseas next year",
+   "l": "B1"
+  },
+  {
+   "s": "健康の ために 毎朝 三十分 歩くように しています",
+   "t": "For my health, I make a point of walking thirty minutes every morning",
+   "l": "B1"
+  },
+  {
+   "s": "この 問題について あなたは どう 思いますか",
+   "t": "What do you think about this problem",
+   "l": "B1"
+  },
+  {
+   "s": "試験に 合格できて 本当に ほっとしました",
+   "t": "I was really relieved to have passed the exam",
+   "l": "B1"
+  },
+  {
+   "s": "最近 仕事が 忙しくて 趣味の 時間が ありません",
+   "t": "Work has been busy lately, so I have no time for hobbies",
+   "l": "B1"
+  },
+  {
+   "s": "将来の ために 今から 英語を 勉強するつもりです",
+   "t": "I plan to study English starting now for the sake of my future",
+   "l": "B1"
+  },
+  {
+   "s": "若い 人たちの 意見を もっと 聞くべきだと 思います",
+   "t": "I think we should listen more to the opinions of young people",
+   "l": "B1"
+  },
+  {
+   "s": "彼は 経験が 豊富なので 会社で とても 頼られています",
+   "t": "Because he has a lot of experience, he is greatly relied upon at the company",
+   "l": "B1"
+  },
+  {
+   "s": "風邪を ひいたので 今日は 早く 家に 帰ります",
+   "t": "Since I caught a cold, I will go home early today",
+   "l": "B1"
+  },
+  {
+   "s": "大切な 決定を する前に よく 考えた ほうがいいです",
+   "t": "It is better to think carefully before making an important decision",
+   "l": "B1"
+  },
+  {
+   "s": "日本語を 話せるように なって 世界が 広がりました",
+   "t": "Since I became able to speak Japanese, my world has expanded",
+   "l": "B1"
+  },
+  {
+   "s": "将来の 仕事について 両親と 真剣に 話し合いました",
+   "t": "I talked seriously with my parents about my future job",
+   "l": "B1"
+  },
+  {
+   "s": "最近 ストレスが たまって よく 眠れません",
+   "t": "Stress has been building up lately and I can't sleep well",
+   "l": "B1"
+  },
+  {
+   "s": "環境を 守るために 私たちが できることを 考えましょう",
+   "t": "Let's think about what we can do to protect the environment",
+   "l": "B1"
+  },
+  {
+   "s": "この 計画が うまく いくか どうか 少し 不安です",
+   "t": "I am a little worried about whether this plan will go well",
+   "l": "B1"
+  },
+  {
+   "s": "新しい 技術を 学ぶことは 仕事に とても 役に立ちます",
+   "t": "Learning new technology is very useful for work",
+   "l": "B1"
+  },
+  {
+   "s": "社会の 高齢化は 日本の 大きな 課題だと 言われています",
+   "t": "The aging of society is said to be a major issue for Japan",
+   "l": "B1"
+  },
+  {
+   "s": "友達に 励まされて もう 一度 挑戦する 決心を しました",
+   "t": "Encouraged by my friend, I made up my mind to try once more",
+   "l": "B1"
+  },
+  {
+   "s": "試験の 結果を 見て 自分の 努力が 足りないと 気づきました",
+   "t": "Seeing the exam results, I realized my own effort was not enough",
+   "l": "B1"
+  },
+  {
+   "s": "たくさんの 人が 週末に 家族と 公園で 過ごしています",
+   "t": "Many people spend their weekends at the park with their families",
+   "l": "B1"
+  },
+  {
+   "s": "雨が 降りそうなので 傘を 持って 出かけた ほうが いいと 思います",
+   "t": "It looks like it's going to rain, so I think it's better to go out with an umbrella",
+   "l": "B2"
+  },
+  {
+   "s": "週末は 家で 映画を 見ながら ゆっくり 過ごすのが 好きです",
+   "t": "On weekends I like to spend time relaxing at home while watching movies",
+   "l": "B2"
+  },
+  {
+   "s": "新しい 冷蔵庫を 買う前に 値段を 比べてみる つもりです",
+   "t": "I intend to compare prices before buying a new refrigerator",
+   "l": "B2"
+  },
+  {
+   "s": "電車が 遅れたせいで 大事な 会議に 間に合いませんでした",
+   "t": "Because the train was delayed, I didn't make it to the important meeting",
+   "l": "B2"
+  },
+  {
+   "s": "この 店の カレーは 辛すぎて 私には 食べられませんでした",
+   "t": "The curry at this restaurant was too spicy for me to eat",
+   "l": "B2"
+  },
+  {
+   "s": "旅行の 計画を 立てる 時は 天気予報を 必ず 確認します",
+   "t": "When making travel plans, I always check the weather forecast",
+   "l": "B2"
+  },
+  {
+   "s": "予約を 変更したいのですが 来週の 土曜日は 空いていますか",
+   "t": "I'd like to change my reservation; are you available next Saturday",
+   "l": "B2"
+  },
+  {
+   "s": "スーパーで 野菜が 安く 売られていたので たくさん 買ってしまいました",
+   "t": "Vegetables were being sold cheaply at the supermarket, so I ended up buying a lot",
+   "l": "B2"
+  },
+  {
+   "s": "引っ越したばかりなので 家具を もう少し 買い足す 必要が あります",
+   "t": "Since I've just moved, I need to buy a bit more furniture",
+   "l": "B2"
+  },
+  {
+   "s": "天気が 良ければ 明日は 公園で 友達と バーベキューを する 予定です",
+   "t": "If the weather is good, I plan to have a barbecue with friends in the park tomorrow",
+   "l": "B2"
+  },
+  {
+   "s": "最近 忙しくて 趣味の 時間が ほとんど 取れなくなってしまいました",
+   "t": "Recently I've been so busy that I can hardly find any time for my hobbies",
+   "l": "B2"
+  },
+  {
+   "s": "お客様が 来る 前に 部屋を きれいに 片付けておかなければなりません",
+   "t": "I have to tidy up the room before the guests arrive",
+   "l": "B2"
+  },
+  {
+   "s": "台風の 影響で 飛行機が 欠航になり 旅行を 延期せざるを 得ませんでした",
+   "t": "Because of the typhoon, flights were cancelled and I had no choice but to postpone my trip",
+   "l": "B2"
+  },
+  {
+   "s": "母が 作ってくれる 味噌汁の 味が 忘れられなくて 時々 恋しくなります",
+   "t": "I can't forget the taste of the miso soup my mother makes, and sometimes I miss it",
+   "l": "B2"
+  },
+  {
+   "s": "安い 店を 探すより 品質の 良い 商品を 選ぶほうが 結局は 得です",
+   "t": "Choosing good-quality products is more economical in the end than searching for cheap stores",
+   "l": "B2"
+  },
+  {
+   "s": "一人暮らしを 始めてから 自分で 料理を する 機会が 増えました",
+   "t": "Since I started living alone, I've had more opportunities to cook for myself",
+   "l": "B2"
+  },
+  {
+   "s": "ホテルの 部屋から 見える 夜景が 想像以上に 美しくて 感動しました",
+   "t": "The night view from the hotel room was more beautiful than I imagined, and I was moved",
+   "l": "B2"
+  },
+  {
+   "s": "夏休みの 間に 少しでも 日本語が 上手になるように 毎日 勉強するつもりです",
+   "t": "During the summer vacation, I intend to study every day so that my Japanese improves even a little",
+   "l": "B2"
+  },
+  {
+   "s": "彼は 上司との 交渉に 失敗した 結果 会社を 辞める ことに 決めた",
+   "t": "As a result of failing in the negotiation with his boss, he decided to quit the company",
+   "l": "B2"
+  },
+  {
+   "s": "試験に 合格 するためには 毎日 少しずつ 勉強を 続ける 必要が あります",
+   "t": "In order to pass the exam, you need to keep studying little by little every day",
+   "l": "B2"
+  },
+  {
+   "s": "医者に 運動不足が 原因で 腰痛に なったと 言われて 驚いた",
+   "t": "I was surprised when the doctor told me that my back pain was caused by lack of exercise",
+   "l": "B2"
+  },
+  {
+   "s": "将来の ことを 考えると 不安で 夜も 眠れなく なってしまう",
+   "t": "When I think about the future, I get so anxious that I can't even sleep at night",
+   "l": "B2"
+  },
+  {
+   "s": "私は 若者の 投票率が 低い 問題を もっと 真剣に 考える べきだと 思います",
+   "t": "I think we should take the problem of low voter turnout among young people more seriously",
+   "l": "B2"
+  },
+  {
+   "s": "今回の 出張は 取引先との 関係を 深める 良い 機会に なるだろう",
+   "t": "This business trip will probably be a good opportunity to deepen our relationship with the client",
+   "l": "B2"
+  },
+  {
+   "s": "締め切りに 間に合わせる ために 昨日は 夜遅くまで 残業 しました",
+   "t": "I worked overtime until late last night in order to meet the deadline",
+   "l": "B2"
+  },
+  {
+   "s": "長年 住み慣れた 町を 離れる ことに 少し ためらいを 感じている",
+   "t": "I feel a little hesitant about leaving the town I have been used to living in for many years",
+   "l": "B2"
+  },
+  {
+   "s": "高齢化が 進む 日本では 介護の 人手不足が 深刻な 問題に なっている",
+   "t": "In Japan, where the population is aging, the shortage of caregivers has become a serious problem",
+   "l": "B2"
+  },
+  {
+   "s": "彼女は 自分の 意見を はっきり 主張する 一方で 他人の 話も よく 聞く",
+   "t": "While she asserts her own opinion clearly, she also listens carefully to others",
+   "l": "B2"
+  },
+  {
+   "s": "環境問題に 関心が ある 学生が 増えている のは 喜ばしい 傾向だ",
+   "t": "It is a welcome trend that the number of students interested in environmental issues is increasing",
+   "l": "B2"
+  },
+  {
+   "s": "病気を 予防する ためには 規則正しい 生活を 心がける ことが 大切です",
+   "t": "In order to prevent illness, it is important to make an effort to live a regular lifestyle",
+   "l": "B2"
+  },
+  {
+   "s": "新しい プロジェクトを 成功させる ために チーム全体で 協力する 必要が ある",
+   "t": "The whole team needs to cooperate in order to make the new project a success",
+   "l": "B2"
+  },
+  {
+   "s": "友人の 無責任な 態度に 腹が 立ったが 我慢して 何も 言わなかった",
+   "t": "I was angry at my friend's irresponsible attitude, but I held back and said nothing",
+   "l": "B2"
+  },
+  {
+   "s": "最近 インターネットで 情報を 簡単に 手に入れられる 反面 誤った 情報も 多い",
+   "t": "Recently, although information is easy to obtain on the internet, there is also a lot of false information",
+   "l": "B2"
+  },
+  {
+   "s": "上司に 新しい 企画を 提案した ところ 予算が 足りないと 断られて しまった",
+   "t": "When I proposed a new plan to my boss, it was turned down because the budget was insufficient",
+   "l": "B2"
+  },
+  {
+   "s": "留学を 経験した ことで 自分の 考え方が 大きく 変わった と 感じる",
+   "t": "I feel that studying abroad greatly changed the way I think",
+   "l": "B2"
+  },
+  {
+   "s": "人口が 都市部に 集中 する 傾向は 地方の 衰退を 招く 恐れが ある",
+   "t": "The tendency for the population to concentrate in urban areas may lead to the decline of rural regions",
+   "l": "B2"
+  },
+  {
+   "s": "私は 来年 までに 資格を 取って 転職 する つもりで 準備を 進めて いる",
+   "t": "I am preparing with the intention of getting a qualification and changing jobs by next year",
+   "l": "B2"
+  },
+  {
+   "s": "長年 住み慣れた 古い家を 手放すのは 思った以上に つらい決断だった",
+   "t": "Giving up the old house I had grown used to over many years was a harder decision than I had expected",
+   "l": "C1"
+  },
+  {
+   "s": "スーパーで 値段を 慎重に 比べてから 一番お得な 商品を 選ぶのが 私の習慣だ",
+   "t": "It is my habit to carefully compare prices at the supermarket and then choose the best-value product",
+   "l": "C1"
+  },
+  {
+   "s": "台風の 影響で 予定していた 旅行を 急遽 取りやめざるを 得なかった",
+   "t": "Because of the typhoon, we had no choice but to abruptly cancel the trip we had planned",
+   "l": "C1"
+  },
+  {
+   "s": "この地方の 郷土料理は 素材の 味を 最大限に 生かした 素朴な 味わいが 魅力だ",
+   "t": "The charm of this region's local cuisine lies in its simple flavors that make the most of the ingredients",
+   "l": "C1"
+  },
+  {
+   "s": "休日は 携帯電話を 手の届かない所に 置いて 読書に 没頭するようにしている",
+   "t": "On days off I make a point of putting my phone out of reach and immersing myself in reading",
+   "l": "C1"
+  },
+  {
+   "s": "梅雨の時期は 湿気が 多く 洗濯物が なかなか 乾かないのが 悩みの種だ",
+   "t": "During the rainy season the humidity is high, and laundry that just won't dry is a constant worry",
+   "l": "C1"
+  },
+  {
+   "s": "彼女は 細部に 至るまで 綿密に 旅行の 計画を 立てる 性格だ",
+   "t": "She is the type of person who plans a trip meticulously down to the smallest detail",
+   "l": "C1"
+  },
+  {
+   "s": "最近 野菜の 価格が 前例のない 水準まで 高騰して 家計を 圧迫している",
+   "t": "Recently, vegetable prices have soared to unprecedented levels, putting pressure on household budgets",
+   "l": "C1"
+  },
+  {
+   "s": "引っ越し先の 部屋は 日当たりが 良く 風通しも 申し分なかった",
+   "t": "The room we moved into got plenty of sunlight, and the ventilation was perfect too",
+   "l": "C1"
+  },
+  {
+   "s": "長時間の 移動で 疲れ切っていたので ホテルに 着くなり ベッドに 倒れ込んだ",
+   "t": "I was exhausted from the long journey, so I collapsed onto the bed as soon as I reached the hotel",
+   "l": "C1"
+  },
+  {
+   "s": "料理の 腕を 上げるために 毎週末 新しい レシピに 挑戦することにしている",
+   "t": "To improve my cooking skills, I make a point of trying a new recipe every weekend",
+   "l": "C1"
+  },
+  {
+   "s": "天気予報によると 明日は 午後から 急激に 気温が 下がり 雪になる 見込みだ",
+   "t": "According to the weather forecast, temperatures are expected to drop sharply tomorrow afternoon and turn to snow",
+   "l": "C1"
+  },
+  {
+   "s": "骨董市場で 見つけた 古い 茶碗は 値段の割に 驚くほど 品質が 良かった",
+   "t": "The old tea bowl I found at the antique market was surprisingly good quality for its price",
+   "l": "C1"
+  },
+  {
+   "s": "隣の 住人との 付き合いは 適度な 距離を 保つのが 円満の 秘訣だと 思う",
+   "t": "I think keeping a moderate distance is the secret to getting along well with the neighbors",
+   "l": "C1"
+  },
+  {
+   "s": "この 温泉旅館は 老舗ならではの きめ細やかな おもてなしで 評判を 呼んでいる",
+   "t": "This hot spring inn has earned a reputation for the attentive hospitality that only a long-established business can offer",
+   "l": "C1"
+  },
+  {
+   "s": "締め切りが 迫っていたにもかかわらず 友人の 誘いを 断りきれず 映画を 観に行った",
+   "t": "Even though the deadline was approaching, I couldn't turn down my friend's invitation and went to see a movie",
+   "l": "C1"
+  },
+  {
+   "s": "冷蔵庫に 残っていた 食材を 無駄なく 使い切るのも 立派な 節約術の 一つだ",
+   "t": "Using up the leftover ingredients in the fridge without waste is also one fine way of saving money",
+   "l": "C1"
+  },
+  {
+   "s": "山登りの 魅力は 頂上からの 絶景だけでなく そこへ 至る 過程にも ある",
+   "t": "The appeal of mountain climbing lies not only in the spectacular view from the summit but also in the process of getting there",
+   "l": "C1"
+  },
+  {
+   "s": "長引く 不況の 影響で 外食を 控え 自炊する 家庭が 着実に 増えている",
+   "t": "Due to the prolonged recession, the number of households cutting back on eating out and cooking at home is steadily increasing",
+   "l": "C1"
+  },
+  {
+   "s": "彼の 緻密な 計画は 会社の 将来を 大きく 左右する 可能性が ある",
+   "t": "His meticulous plan could greatly influence the future of the company",
+   "l": "C1"
+  },
+  {
+   "s": "前例のない 経済危機が 多くの 家庭の 生活を 脅かして いる",
+   "t": "An unprecedented economic crisis is threatening the lives of many families",
+   "l": "C1"
+  },
+  {
+   "s": "過度な 残業は 社員の 健康を 著しく 損なう 恐れが ある",
+   "t": "Excessive overtime may seriously damage employees' health",
+   "l": "C1"
+  },
+  {
+   "s": "彼女は 周囲の 反対を 押し切って 留学する 決意を 固めた",
+   "t": "She firmed up her resolve to study abroad despite opposition from those around her",
+   "l": "C1"
+  },
+  {
+   "s": "この 新しい 制度は 若者の 就職難を 解消する 一助に なる だろう",
+   "t": "This new system will probably help to resolve the difficulty young people face in finding jobs",
+   "l": "C1"
+  },
+  {
+   "s": "私は 彼の 発言が 議論の 本質を 見失って いると 感じた",
+   "t": "I felt that his remarks had lost sight of the essence of the discussion",
+   "l": "C1"
+  },
+  {
+   "s": "長年の 研究の 成果が ようやく 学会で 高く 評価される ように なった",
+   "t": "The results of his long years of research have finally come to be highly valued at academic conferences",
+   "l": "C1"
+  },
+  {
+   "s": "不確かな 情報に 惑わされず 冷静に 状況を 判断する ことが 重要だ",
+   "t": "It is important to judge the situation calmly without being misled by uncertain information",
+   "l": "C1"
+  },
+  {
+   "s": "上司は 私の 提案を 現実離れして いると 一蹴した",
+   "t": "My boss dismissed my proposal as unrealistic",
+   "l": "C1"
+  },
+  {
+   "s": "高齢化が 進む 社会では 医療制度の 見直しが 避けて 通れない 課題だ",
+   "t": "In a rapidly aging society, reviewing the healthcare system is an unavoidable issue",
+   "l": "C1"
+  },
+  {
+   "s": "彼は 失敗を 恐れずに 新しい 分野に 果敢に 挑戦して いる",
+   "t": "He is boldly taking on a new field without fearing failure",
+   "l": "C1"
+  },
+  {
+   "s": "ストレスが 長期間 続くと 心身に 深刻な 影響を 及ぼす 恐れが ある",
+   "t": "If stress continues for a long time, it may have serious effects on body and mind",
+   "l": "C1"
+  },
+  {
+   "s": "環境問題に 対する 企業の 責任が 以前にも 増して 問われて いる",
+   "t": "Corporate responsibility for environmental issues is being questioned more than ever before",
+   "l": "C1"
+  },
+  {
+   "s": "彼女の 繊細な 気遣いに 私は 何度も 救われて きた",
+   "t": "I have been saved many times by her delicate consideration",
+   "l": "C1"
+  },
+  {
+   "s": "この 論文は 従来の 学説を 根底から 覆す 可能性を 秘めて いる",
+   "t": "This paper holds the potential to overturn conventional theories from the ground up",
+   "l": "C1"
+  },
+  {
+   "s": "私たちは 互いの 価値観の 違いを 尊重しながら 協力する 必要が ある",
+   "t": "We need to cooperate while respecting each other's differences in values",
+   "l": "C1"
+  },
+  {
+   "s": "締め切りが 迫って いるにも かかわらず 作業は 一向に 進んで いない",
+   "t": "Despite the approaching deadline, the work is not progressing at all",
+   "l": "C1"
+  },
+  {
+   "s": "彼の 巧みな 話術に 聴衆は すっかり 引き込まれて しまった",
+   "t": "The audience was completely drawn in by his skillful oratory",
+   "l": "C1"
+  },
+  {
+   "s": "将来の 不安を 抱えつつも 彼は 一歩ずつ 着実に 前へ 進んで いる",
+   "t": "Though harboring anxiety about the future, he is steadily moving forward step by step",
+   "l": "C1"
+  },
+  {
+   "s": "その 政策は 格差の 拡大を 助長する として 厳しく 批判された",
+   "t": "That policy was severely criticized as promoting the widening of inequality",
+   "l": "C1"
+  }
+ ],
+ "bosliqsiz": true
+}

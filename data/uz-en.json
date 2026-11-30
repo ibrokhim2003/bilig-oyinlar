@@ -619,25 +619,11 @@
    "p": "vaqt"
   },
   {
-   "w": "bugun",
-   "t": "today",
-   "e": "",
-   "l": "A1",
-   "p": "bugun"
-  },
-  {
    "w": "ertaga",
    "t": "tomorrow",
    "e": "",
    "l": "A1",
    "p": "ertaga"
-  },
-  {
-   "w": "kecha",
-   "t": "yesterday",
-   "e": "",
-   "l": "A1",
-   "p": "kecha"
   },
   {
    "w": "odamlar",

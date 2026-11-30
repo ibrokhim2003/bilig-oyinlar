@@ -1222,7 +1222,7 @@
   },
   {
    "w": "salary",
-   "t": "maaĹź",
+   "t": "maaş",
    "e": "",
    "l": "A2",
    "p": "sali ri"
@@ -1243,7 +1243,7 @@
   },
   {
    "w": "colleague",
-   "t": "iĹź arkadaĹźÄ±",
+   "t": "iş arkadaşı",
    "e": "",
    "l": "A2",
    "p": "kolig"
@@ -1285,7 +1285,7 @@
   },
   {
    "w": "password",
-   "t": "Ĺźifre",
+   "t": "şifre",
    "e": "🔑",
    "l": "A2",
    "p": "pasvord"

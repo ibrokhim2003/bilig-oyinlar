@@ -1,0 +1,3967 @@
+{
+ "lang": "ja",
+ "ui": "tr",
+ "words": [
+  {
+   "w": "家族",
+   "t": "aile",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "kazoku"
+  },
+  {
+   "w": "お父さん",
+   "t": "baba",
+   "e": "👨",
+   "l": "A1",
+   "p": "otōsan"
+  },
+  {
+   "w": "お母さん",
+   "t": "anne",
+   "e": "👩",
+   "l": "A1",
+   "p": "okāsan"
+  },
+  {
+   "w": "兄",
+   "t": "ağabey",
+   "e": "👦",
+   "l": "A1",
+   "p": "ani"
+  },
+  {
+   "w": "姉",
+   "t": "abla",
+   "e": "👧",
+   "l": "A1",
+   "p": "ane"
+  },
+  {
+   "w": "弟",
+   "t": "erkek kardeş",
+   "e": "👦",
+   "l": "A1",
+   "p": "otōto"
+  },
+  {
+   "w": "妹",
+   "t": "kız kardeş",
+   "e": "👧",
+   "l": "A1",
+   "p": "imōto"
+  },
+  {
+   "w": "おじいさん",
+   "t": "dede",
+   "e": "👴",
+   "l": "A1",
+   "p": "ojīsan"
+  },
+  {
+   "w": "おばあさん",
+   "t": "nine",
+   "e": "👵",
+   "l": "A1",
+   "p": "obāsan"
+  },
+  {
+   "w": "子ども",
+   "t": "çocuk",
+   "e": "🧒",
+   "l": "A1",
+   "p": "kodomo"
+  },
+  {
+   "w": "赤ちゃん",
+   "t": "bebek",
+   "e": "👶",
+   "l": "A1",
+   "p": "akachan"
+  },
+  {
+   "w": "友だち",
+   "t": "arkadaş",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "tomodachi"
+  },
+  {
+   "w": "先生",
+   "t": "öğretmen",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "sensei"
+  },
+  {
+   "w": "男の人",
+   "t": "erkek",
+   "e": "👨",
+   "l": "A1",
+   "p": "otoko no hito"
+  },
+  {
+   "w": "女の人",
+   "t": "kadın",
+   "e": "👩",
+   "l": "A1",
+   "p": "onna no hito"
+  },
+  {
+   "w": "体",
+   "t": "vücut",
+   "e": "🧍",
+   "l": "A1",
+   "p": "karada"
+  },
+  {
+   "w": "頭",
+   "t": "baş",
+   "e": "",
+   "l": "A1",
+   "p": "atama"
+  },
+  {
+   "w": "顔",
+   "t": "yüz",
+   "e": "🙂",
+   "l": "A1",
+   "p": "kao"
+  },
+  {
+   "w": "目",
+   "t": "göz",
+   "e": "👁️",
+   "l": "A1",
+   "p": "me"
+  },
+  {
+   "w": "耳",
+   "t": "kulak",
+   "e": "👂",
+   "l": "A1",
+   "p": "mimi"
+  },
+  {
+   "w": "鼻",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "hana"
+  },
+  {
+   "w": "口",
+   "t": "ağız",
+   "e": "👄",
+   "l": "A1",
+   "p": "kuchi"
+  },
+  {
+   "w": "手",
+   "t": "el",
+   "e": "✋",
+   "l": "A1",
+   "p": "te"
+  },
+  {
+   "w": "足",
+   "t": "ayak",
+   "e": "🦶",
+   "l": "A1",
+   "p": "ashi"
+  },
+  {
+   "w": "歯",
+   "t": "diş",
+   "e": "🦷",
+   "l": "A1",
+   "p": "ha"
+  },
+  {
+   "w": "元気",
+   "t": "sağlıklı, iyi",
+   "e": "💪",
+   "l": "A1",
+   "p": "genki"
+  },
+  {
+   "w": "病気",
+   "t": "hastalık",
+   "e": "🤒",
+   "l": "A1",
+   "p": "byōki"
+  },
+  {
+   "w": "薬",
+   "t": "ilaç",
+   "e": "💊",
+   "l": "A1",
+   "p": "kusuri"
+  },
+  {
+   "w": "医者",
+   "t": "doktor",
+   "e": "🧑‍⚕️",
+   "l": "A1",
+   "p": "isha"
+  },
+  {
+   "w": "病院",
+   "t": "hastane",
+   "e": "🏥",
+   "l": "A1",
+   "p": "byōin"
+  },
+  {
+   "w": "痛い",
+   "t": "ağrılı, acıyor",
+   "e": "😣",
+   "l": "A1",
+   "p": "itai"
+  },
+  {
+   "w": "うれしい",
+   "t": "mutlu",
+   "e": "😊",
+   "l": "A1",
+   "p": "ureshii"
+  },
+  {
+   "w": "悲しい",
+   "t": "üzgün",
+   "e": "😢",
+   "l": "A1",
+   "p": "kanashii"
+  },
+  {
+   "w": "楽しい",
+   "t": "eğlenceli",
+   "e": "🎉",
+   "l": "A1",
+   "p": "tanoshii"
+  },
+  {
+   "w": "怖い",
+   "t": "korkutucu",
+   "e": "😨",
+   "l": "A1",
+   "p": "kowai"
+  },
+  {
+   "w": "優しい",
+   "t": "nazik, iyi kalpli",
+   "e": "🥰",
+   "l": "A1",
+   "p": "yasashii"
+  },
+  {
+   "w": "好き",
+   "t": "sevmek",
+   "e": "❤️",
+   "l": "A1",
+   "p": "suki"
+  },
+  {
+   "w": "元気ですか",
+   "t": "nasılsınız?",
+   "e": "🙋",
+   "l": "A1",
+   "p": "genki desu ka"
+  },
+  {
+   "w": "恋人",
+   "t": "sevgili",
+   "e": "💑",
+   "l": "A1",
+   "p": "koibito"
+  },
+  {
+   "w": "家",
+   "t": "ev",
+   "e": "🏠",
+   "l": "A1",
+   "p": "ie"
+  },
+  {
+   "w": "部屋",
+   "t": "oda",
+   "e": "🚪",
+   "l": "A1",
+   "p": "heya"
+  },
+  {
+   "w": "窓",
+   "t": "pencere",
+   "e": "🪟",
+   "l": "A1",
+   "p": "mado"
+  },
+  {
+   "w": "机",
+   "t": "masa",
+   "e": "",
+   "l": "A1",
+   "p": "tsukue"
+  },
+  {
+   "w": "椅子",
+   "t": "sandalye",
+   "e": "🪑",
+   "l": "A1",
+   "p": "isu"
+  },
+  {
+   "w": "ご飯",
+   "t": "pilav, yemek",
+   "e": "🍚",
+   "l": "A1",
+   "p": "gohan"
+  },
+  {
+   "w": "パン",
+   "t": "ekmek",
+   "e": "🍞",
+   "l": "A1",
+   "p": "pan"
+  },
+  {
+   "w": "卵",
+   "t": "yumurta",
+   "e": "🥚",
+   "l": "A1",
+   "p": "tamago"
+  },
+  {
+   "w": "魚",
+   "t": "balık",
+   "e": "🐟",
+   "l": "A1",
+   "p": "sakana"
+  },
+  {
+   "w": "肉",
+   "t": "et",
+   "e": "🥩",
+   "l": "A1",
+   "p": "niku"
+  },
+  {
+   "w": "野菜",
+   "t": "sebze",
+   "e": "🥬",
+   "l": "A1",
+   "p": "yasai"
+  },
+  {
+   "w": "果物",
+   "t": "meyve",
+   "e": "🍎",
+   "l": "A1",
+   "p": "kudamono"
+  },
+  {
+   "w": "水",
+   "t": "su",
+   "e": "💧",
+   "l": "A1",
+   "p": "mizu"
+  },
+  {
+   "w": "お茶",
+   "t": "çay",
+   "e": "🍵",
+   "l": "A1",
+   "p": "ocha"
+  },
+  {
+   "w": "牛乳",
+   "t": "süt",
+   "e": "🥛",
+   "l": "A1",
+   "p": "gyūnyū"
+  },
+  {
+   "w": "服",
+   "t": "giysi",
+   "e": "👕",
+   "l": "A1",
+   "p": "fuku"
+  },
+  {
+   "w": "靴",
+   "t": "ayakkabı",
+   "e": "👟",
+   "l": "A1",
+   "p": "kutsu"
+  },
+  {
+   "w": "帽子",
+   "t": "şapka",
+   "e": "🧢",
+   "l": "A1",
+   "p": "bōshi"
+  },
+  {
+   "w": "かばん",
+   "t": "çanta",
+   "e": "👜",
+   "l": "A1",
+   "p": "kaban"
+  },
+  {
+   "w": "店",
+   "t": "dükkan",
+   "e": "🏪",
+   "l": "A1",
+   "p": "mise"
+  },
+  {
+   "w": "お金",
+   "t": "para",
+   "e": "💴",
+   "l": "A1",
+   "p": "okane"
+  },
+  {
+   "w": "安い",
+   "t": "ucuz",
+   "e": "",
+   "l": "A1",
+   "p": "yasui"
+  },
+  {
+   "w": "高い",
+   "t": "pahalı, yüksek",
+   "e": "",
+   "l": "A1",
+   "p": "takai"
+  },
+  {
+   "w": "町",
+   "t": "kasaba",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "machi"
+  },
+  {
+   "w": "駅",
+   "t": "istasyon",
+   "e": "🚉",
+   "l": "A1",
+   "p": "eki"
+  },
+  {
+   "w": "学校",
+   "t": "okul",
+   "e": "🏫",
+   "l": "A1",
+   "p": "gakkō"
+  },
+  {
+   "w": "電車",
+   "t": "tren",
+   "e": "🚃",
+   "l": "A1",
+   "p": "densha"
+  },
+  {
+   "w": "バス",
+   "t": "otobüs",
+   "e": "🚌",
+   "l": "A1",
+   "p": "basu"
+  },
+  {
+   "w": "車",
+   "t": "araba",
+   "e": "🚗",
+   "l": "A1",
+   "p": "kuruma"
+  },
+  {
+   "w": "自転車",
+   "t": "bisiklet",
+   "e": "🚲",
+   "l": "A1",
+   "p": "jitensha"
+  },
+  {
+   "w": "飛行機",
+   "t": "uçak",
+   "e": "✈️",
+   "l": "A1",
+   "p": "hikōki"
+  },
+  {
+   "w": "切符",
+   "t": "bilet",
+   "e": "🎫",
+   "l": "A1",
+   "p": "kippu"
+  },
+  {
+   "w": "旅行",
+   "t": "seyahat",
+   "e": "🧳",
+   "l": "A1",
+   "p": "ryokō"
+  },
+  {
+   "w": "山",
+   "t": "dağ",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "yama"
+  },
+  {
+   "w": "海",
+   "t": "deniz",
+   "e": "🌊",
+   "l": "A1",
+   "p": "umi"
+  },
+  {
+   "w": "花",
+   "t": "çiçek",
+   "e": "🌸",
+   "l": "A1",
+   "p": "hana"
+  },
+  {
+   "w": "犬",
+   "t": "köpek",
+   "e": "🐶",
+   "l": "A1",
+   "p": "inu"
+  },
+  {
+   "w": "猫",
+   "t": "kedi",
+   "e": "🐱",
+   "l": "A1",
+   "p": "neko"
+  },
+  {
+   "w": "鳥",
+   "t": "kuş",
+   "e": "🐦",
+   "l": "A1",
+   "p": "tori"
+  },
+  {
+   "w": "雨",
+   "t": "yağmur",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "ame"
+  },
+  {
+   "w": "仕事",
+   "t": "iş",
+   "e": "💼",
+   "l": "A1",
+   "p": "shigoto"
+  },
+  {
+   "w": "会社",
+   "t": "şirket",
+   "e": "🏢",
+   "l": "A1",
+   "p": "kaisha"
+  },
+  {
+   "w": "会社員",
+   "t": "şirket çalışanı",
+   "e": "🧑‍💼",
+   "l": "A1",
+   "p": "kaishain"
+  },
+  {
+   "w": "学生",
+   "t": "öğrenci",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "gakusei"
+  },
+  {
+   "w": "勉強",
+   "t": "ders çalışma",
+   "e": "📚",
+   "l": "A1",
+   "p": "benkyou"
+  },
+  {
+   "w": "宿題",
+   "t": "ödev",
+   "e": "📝",
+   "l": "A1",
+   "p": "shukudai"
+  },
+  {
+   "w": "テスト",
+   "t": "sınav",
+   "e": "📄",
+   "l": "A1",
+   "p": "tesuto"
+  },
+  {
+   "w": "パソコン",
+   "t": "bilgisayar",
+   "e": "💻",
+   "l": "A1",
+   "p": "pasokon"
+  },
+  {
+   "w": "携帯電話",
+   "t": "cep telefonu",
+   "e": "📱",
+   "l": "A1",
+   "p": "keitai denwa"
+  },
+  {
+   "w": "インターネット",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "intaanetto"
+  },
+  {
+   "w": "メール",
+   "t": "e-posta",
+   "e": "📧",
+   "l": "A1",
+   "p": "meeru"
+  },
+  {
+   "w": "時間",
+   "t": "zaman",
+   "e": "⏰",
+   "l": "A1",
+   "p": "jikan"
+  },
+  {
+   "w": "今日",
+   "t": "bugün",
+   "e": "📅",
+   "l": "A1",
+   "p": "kyou"
+  },
+  {
+   "w": "明日",
+   "t": "yarın",
+   "e": "",
+   "l": "A1",
+   "p": "ashita"
+  },
+  {
+   "w": "毎日",
+   "t": "her gün",
+   "e": "",
+   "l": "A1",
+   "p": "mainichi"
+  },
+  {
+   "w": "今",
+   "t": "şimdi",
+   "e": "",
+   "l": "A1",
+   "p": "ima"
+  },
+  {
+   "w": "買う",
+   "t": "satın almak",
+   "e": "🛒",
+   "l": "A1",
+   "p": "kau"
+  },
+  {
+   "w": "友達",
+   "t": "arkadaş",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "tomodachi"
+  },
+  {
+   "w": "人",
+   "t": "insan",
+   "e": "🧍",
+   "l": "A1",
+   "p": "hito"
+  },
+  {
+   "w": "趣味",
+   "t": "hobi",
+   "e": "🎨",
+   "l": "A1",
+   "p": "shumi"
+  },
+  {
+   "w": "音楽",
+   "t": "müzik",
+   "e": "🎵",
+   "l": "A1",
+   "p": "ongaku"
+  },
+  {
+   "w": "映画",
+   "t": "film",
+   "e": "🎬",
+   "l": "A1",
+   "p": "eiga"
+  },
+  {
+   "w": "スポーツ",
+   "t": "spor",
+   "e": "⚽",
+   "l": "A1",
+   "p": "supootsu"
+  },
+  {
+   "w": "本",
+   "t": "kitap",
+   "e": "📖",
+   "l": "A1",
+   "p": "hon"
+  },
+  {
+   "w": "働く",
+   "t": "çalışmak",
+   "e": "",
+   "l": "A1",
+   "p": "hataraku"
+  },
+  {
+   "w": "読む",
+   "t": "okumak",
+   "e": "",
+   "l": "A1",
+   "p": "yomu"
+  },
+  {
+   "w": "書く",
+   "t": "yazmak",
+   "e": "✍️",
+   "l": "A1",
+   "p": "kaku"
+  },
+  {
+   "w": "使う",
+   "t": "kullanmak",
+   "e": "",
+   "l": "A1",
+   "p": "tsukau"
+  },
+  {
+   "w": "新しい",
+   "t": "yeni",
+   "e": "🆕",
+   "l": "A1",
+   "p": "atarashii"
+  },
+  {
+   "w": "忙しい",
+   "t": "meşgul",
+   "e": "",
+   "l": "A1",
+   "p": "isogashii"
+  },
+  {
+   "w": "難しい",
+   "t": "zor",
+   "e": "",
+   "l": "A1",
+   "p": "muzukashii"
+  },
+  {
+   "w": "とても",
+   "t": "çok",
+   "e": "",
+   "l": "A1",
+   "p": "totemo"
+  },
+  {
+   "w": "両親",
+   "t": "ebeveynler",
+   "e": "👫",
+   "l": "A2",
+   "p": "ryoushin"
+  },
+  {
+   "w": "兄弟",
+   "t": "kardeşler",
+   "e": "",
+   "l": "A2",
+   "p": "kyoudai"
+  },
+  {
+   "w": "祖父",
+   "t": "büyükbaba",
+   "e": "👴",
+   "l": "A2",
+   "p": "sofu"
+  },
+  {
+   "w": "祖母",
+   "t": "büyükanne",
+   "e": "👵",
+   "l": "A2",
+   "p": "sobo"
+  },
+  {
+   "w": "親戚",
+   "t": "akraba",
+   "e": "",
+   "l": "A2",
+   "p": "shinseki"
+  },
+  {
+   "w": "夫",
+   "t": "koca",
+   "e": "",
+   "l": "A2",
+   "p": "otto"
+  },
+  {
+   "w": "妻",
+   "t": "eş (karı)",
+   "e": "",
+   "l": "A2",
+   "p": "tsuma"
+  },
+  {
+   "w": "近所の人",
+   "t": "komşu",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "kinjo no hito"
+  },
+  {
+   "w": "お腹",
+   "t": "karın",
+   "e": "",
+   "l": "A2",
+   "p": "onaka"
+  },
+  {
+   "w": "背中",
+   "t": "sırt",
+   "e": "",
+   "l": "A2",
+   "p": "senaka"
+  },
+  {
+   "w": "風邪",
+   "t": "soğuk algınlığı",
+   "e": "🤧",
+   "l": "A2",
+   "p": "kaze"
+  },
+  {
+   "w": "熱",
+   "t": "ateş",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "netsu"
+  },
+  {
+   "w": "疲れる",
+   "t": "yorulmak",
+   "e": "😩",
+   "l": "A2",
+   "p": "tsukareru"
+  },
+  {
+   "w": "嬉しい",
+   "t": "sevinçli",
+   "e": "😊",
+   "l": "A2",
+   "p": "ureshii"
+  },
+  {
+   "w": "心配する",
+   "t": "endişelenmek",
+   "e": "😟",
+   "l": "A2",
+   "p": "shinpai suru"
+  },
+  {
+   "w": "親切",
+   "t": "yardımsever",
+   "e": "",
+   "l": "A2",
+   "p": "shinsetsu"
+  },
+  {
+   "w": "真面目",
+   "t": "ciddi",
+   "e": "",
+   "l": "A2",
+   "p": "majime"
+  },
+  {
+   "w": "恥ずかしい",
+   "t": "utangaç",
+   "e": "😳",
+   "l": "A2",
+   "p": "hazukashii"
+  },
+  {
+   "w": "仲がいい",
+   "t": "iyi geçinmek",
+   "e": "🤝",
+   "l": "A2",
+   "p": "naka ga ii"
+  },
+  {
+   "w": "台所",
+   "t": "mutfak",
+   "e": "🍳",
+   "l": "A2",
+   "p": "daidokoro"
+  },
+  {
+   "w": "階段",
+   "t": "merdiven",
+   "e": "",
+   "l": "A2",
+   "p": "kaidan"
+  },
+  {
+   "w": "冷蔵庫",
+   "t": "buzdolabı",
+   "e": "🧊",
+   "l": "A2",
+   "p": "reizōko"
+  },
+  {
+   "w": "飲み物",
+   "t": "içecek",
+   "e": "🥤",
+   "l": "A2",
+   "p": "nomimono"
+  },
+  {
+   "w": "朝ご飯",
+   "t": "kahvaltı",
+   "e": "🍞",
+   "l": "A2",
+   "p": "asagohan"
+  },
+  {
+   "w": "レストラン",
+   "t": "restoran",
+   "e": "🍽️",
+   "l": "A2",
+   "p": "resutoran"
+  },
+  {
+   "w": "シャツ",
+   "t": "gömlek",
+   "e": "👕",
+   "l": "A2",
+   "p": "shatsu"
+  },
+  {
+   "w": "ズボン",
+   "t": "pantolon",
+   "e": "👖",
+   "l": "A2",
+   "p": "zubon"
+  },
+  {
+   "w": "買い物",
+   "t": "alışveriş",
+   "e": "🛍️",
+   "l": "A2",
+   "p": "kaimono"
+  },
+  {
+   "w": "銀行",
+   "t": "banka",
+   "e": "🏦",
+   "l": "A2",
+   "p": "ginkō"
+  },
+  {
+   "w": "図書館",
+   "t": "kütüphane",
+   "e": "📚",
+   "l": "A2",
+   "p": "toshokan"
+  },
+  {
+   "w": "公園",
+   "t": "park",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "kōen"
+  },
+  {
+   "w": "道",
+   "t": "yol",
+   "e": "🛣️",
+   "l": "A2",
+   "p": "michi"
+  },
+  {
+   "w": "空港",
+   "t": "havalimanı",
+   "e": "🛫",
+   "l": "A2",
+   "p": "kūkō"
+  },
+  {
+   "w": "曇り",
+   "t": "bulutlu hava",
+   "e": "☁️",
+   "l": "A2",
+   "p": "kumori"
+  },
+  {
+   "w": "会議",
+   "t": "toplantı",
+   "e": "",
+   "l": "A2",
+   "p": "kaigi"
+  },
+  {
+   "w": "試験",
+   "t": "sınav",
+   "e": "📝",
+   "l": "A2",
+   "p": "shiken"
+  },
+  {
+   "w": "授業",
+   "t": "ders",
+   "e": "👩‍🏫",
+   "l": "A2",
+   "p": "jugyou"
+  },
+  {
+   "w": "大学",
+   "t": "üniversite",
+   "e": "🎓",
+   "l": "A2",
+   "p": "daigaku"
+  },
+  {
+   "w": "予定",
+   "t": "program",
+   "e": "📅",
+   "l": "A2",
+   "p": "yotei"
+  },
+  {
+   "w": "今週",
+   "t": "bu hafta",
+   "e": "🗓️",
+   "l": "A2",
+   "p": "konshuu"
+  },
+  {
+   "w": "来月",
+   "t": "gelecek ay",
+   "e": "📆",
+   "l": "A2",
+   "p": "raigetsu"
+  },
+  {
+   "w": "給料",
+   "t": "maaş",
+   "e": "💵",
+   "l": "A2",
+   "p": "kyuuryou"
+  },
+  {
+   "w": "値段",
+   "t": "fiyat",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "nedan"
+  },
+  {
+   "w": "払う",
+   "t": "ödemek",
+   "e": "💳",
+   "l": "A2",
+   "p": "harau"
+  },
+  {
+   "w": "社会",
+   "t": "toplum",
+   "e": "",
+   "l": "A2",
+   "p": "shakai"
+  },
+  {
+   "w": "ニュース",
+   "t": "haberler",
+   "e": "📰",
+   "l": "A2",
+   "p": "nyuusu"
+  },
+  {
+   "w": "写真",
+   "t": "fotoğraf",
+   "e": "📷",
+   "l": "A2",
+   "p": "shashin"
+  },
+  {
+   "w": "習う",
+   "t": "öğrenmek",
+   "e": "",
+   "l": "A2",
+   "p": "narau"
+  },
+  {
+   "w": "便利",
+   "t": "kullanışlı",
+   "e": "",
+   "l": "A2",
+   "p": "benri"
+  },
+  {
+   "w": "簡単",
+   "t": "kolay",
+   "e": "",
+   "l": "A2",
+   "p": "kantan"
+  },
+  {
+   "w": "大切",
+   "t": "önemli",
+   "e": "",
+   "l": "A2",
+   "p": "taisetsu"
+  },
+  {
+   "w": "いつも",
+   "t": "her zaman",
+   "e": "",
+   "l": "A2",
+   "p": "itsumo"
+  },
+  {
+   "w": "たまに",
+   "t": "ara sıra",
+   "e": "",
+   "l": "A2",
+   "p": "tamani"
+  },
+  {
+   "w": "もうすぐ",
+   "t": "yakında",
+   "e": "",
+   "l": "A2",
+   "p": "mousugu"
+  },
+  {
+   "w": "世代",
+   "t": "nesil",
+   "e": "",
+   "l": "B1",
+   "p": "sedai"
+  },
+  {
+   "w": "性格",
+   "t": "karakter",
+   "e": "",
+   "l": "B1",
+   "p": "seikaku"
+  },
+  {
+   "w": "厳しい",
+   "t": "sert",
+   "e": "",
+   "l": "B1",
+   "p": "kibishii"
+  },
+  {
+   "w": "頑固",
+   "t": "inatçı",
+   "e": "",
+   "l": "B1",
+   "p": "ganko"
+  },
+  {
+   "w": "正直",
+   "t": "dürüst",
+   "e": "",
+   "l": "B1",
+   "p": "shoujiki"
+  },
+  {
+   "w": "不安",
+   "t": "endişe",
+   "e": "",
+   "l": "B1",
+   "p": "fuan"
+  },
+  {
+   "w": "緊張",
+   "t": "gerginlik",
+   "e": "",
+   "l": "B1",
+   "p": "kinchou"
+  },
+  {
+   "w": "安心",
+   "t": "rahatlama",
+   "e": "",
+   "l": "B1",
+   "p": "anshin"
+  },
+  {
+   "w": "感動",
+   "t": "duygulanma",
+   "e": "",
+   "l": "B1",
+   "p": "kandou"
+  },
+  {
+   "w": "後悔",
+   "t": "pişmanlık",
+   "e": "",
+   "l": "B1",
+   "p": "koukai"
+  },
+  {
+   "w": "我慢",
+   "t": "sabır",
+   "e": "",
+   "l": "B1",
+   "p": "gaman"
+  },
+  {
+   "w": "嫉妬",
+   "t": "kıskançlık",
+   "e": "",
+   "l": "B1",
+   "p": "shitto"
+  },
+  {
+   "w": "信頼",
+   "t": "güven",
+   "e": "",
+   "l": "B1",
+   "p": "shinrai"
+  },
+  {
+   "w": "尊敬",
+   "t": "saygı",
+   "e": "",
+   "l": "B1",
+   "p": "sonkei"
+  },
+  {
+   "w": "喧嘩",
+   "t": "kavga",
+   "e": "",
+   "l": "B1",
+   "p": "kenka"
+  },
+  {
+   "w": "仲直り",
+   "t": "barışma",
+   "e": "",
+   "l": "B1",
+   "p": "nakanaori"
+  },
+  {
+   "w": "知り合い",
+   "t": "tanıdık",
+   "e": "",
+   "l": "B1",
+   "p": "shiriai"
+  },
+  {
+   "w": "結婚",
+   "t": "evlilik",
+   "e": "",
+   "l": "B1",
+   "p": "kekkon"
+  },
+  {
+   "w": "離婚",
+   "t": "boşanma",
+   "e": "",
+   "l": "B1",
+   "p": "rikon"
+  },
+  {
+   "w": "妊娠",
+   "t": "hamilelik",
+   "e": "",
+   "l": "B1",
+   "p": "ninshin"
+  },
+  {
+   "w": "子育て",
+   "t": "çocuk yetiştirme",
+   "e": "",
+   "l": "B1",
+   "p": "kosodate"
+  },
+  {
+   "w": "思春期",
+   "t": "ergenlik",
+   "e": "",
+   "l": "B1",
+   "p": "shishunki"
+  },
+  {
+   "w": "高齢者",
+   "t": "yaşlı kişi",
+   "e": "",
+   "l": "B1",
+   "p": "koureisha"
+  },
+  {
+   "w": "体調",
+   "t": "sağlık durumu",
+   "e": "",
+   "l": "B1",
+   "p": "taichou"
+  },
+  {
+   "w": "症状",
+   "t": "belirti",
+   "e": "",
+   "l": "B1",
+   "p": "shoujou"
+  },
+  {
+   "w": "怪我",
+   "t": "yaralanma",
+   "e": "",
+   "l": "B1",
+   "p": "kega"
+  },
+  {
+   "w": "診察",
+   "t": "muayene",
+   "e": "",
+   "l": "B1",
+   "p": "shinsatsu"
+  },
+  {
+   "w": "入院",
+   "t": "hastaneye yatış",
+   "e": "",
+   "l": "B1",
+   "p": "nyuuin"
+  },
+  {
+   "w": "予防",
+   "t": "önleme",
+   "e": "",
+   "l": "B1",
+   "p": "yobou"
+  },
+  {
+   "w": "睡眠",
+   "t": "uyku",
+   "e": "",
+   "l": "B1",
+   "p": "suimin"
+  },
+  {
+   "w": "疲れ",
+   "t": "yorgunluk",
+   "e": "",
+   "l": "B1",
+   "p": "tsukare"
+  },
+  {
+   "w": "ストレス",
+   "t": "stres",
+   "e": "",
+   "l": "B1",
+   "p": "sutoresu"
+  },
+  {
+   "w": "筋肉",
+   "t": "kas",
+   "e": "",
+   "l": "B1",
+   "p": "kinniku"
+  },
+  {
+   "w": "姿勢",
+   "t": "duruş",
+   "e": "",
+   "l": "B1",
+   "p": "shisei"
+  },
+  {
+   "w": "引っ越し",
+   "t": "taşınma",
+   "e": "",
+   "l": "B1",
+   "p": "hikkoshi"
+  },
+  {
+   "w": "家賃",
+   "t": "kira",
+   "e": "",
+   "l": "B1",
+   "p": "yachin"
+  },
+  {
+   "w": "掃除",
+   "t": "temizlik",
+   "e": "",
+   "l": "B1",
+   "p": "souji"
+  },
+  {
+   "w": "家具",
+   "t": "mobilya",
+   "e": "",
+   "l": "B1",
+   "p": "kagu"
+  },
+  {
+   "w": "近所",
+   "t": "mahalle",
+   "e": "",
+   "l": "B1",
+   "p": "kinjo"
+  },
+  {
+   "w": "材料",
+   "t": "malzeme",
+   "e": "",
+   "l": "B1",
+   "p": "zairyou"
+  },
+  {
+   "w": "味付け",
+   "t": "tatlandırma",
+   "e": "",
+   "l": "B1",
+   "p": "ajitsuke"
+  },
+  {
+   "w": "食欲",
+   "t": "iştah",
+   "e": "",
+   "l": "B1",
+   "p": "shokuyoku"
+  },
+  {
+   "w": "栄養",
+   "t": "beslenme",
+   "e": "",
+   "l": "B1",
+   "p": "eiyou"
+  },
+  {
+   "w": "予約",
+   "t": "rezervasyon",
+   "e": "",
+   "l": "B1",
+   "p": "yoyaku"
+  },
+  {
+   "w": "流行",
+   "t": "moda",
+   "e": "",
+   "l": "B1",
+   "p": "ryuukou"
+  },
+  {
+   "w": "似合う",
+   "t": "yakışmak",
+   "e": "",
+   "l": "B1",
+   "p": "niau"
+  },
+  {
+   "w": "サイズ",
+   "t": "beden",
+   "e": "",
+   "l": "B1",
+   "p": "saizu"
+  },
+  {
+   "w": "試着",
+   "t": "deneme (giysi)",
+   "e": "",
+   "l": "B1",
+   "p": "shichaku"
+  },
+  {
+   "w": "割引",
+   "t": "indirim",
+   "e": "",
+   "l": "B1",
+   "p": "waribiki"
+  },
+  {
+   "w": "返品",
+   "t": "iade",
+   "e": "",
+   "l": "B1",
+   "p": "henpin"
+  },
+  {
+   "w": "無駄遣い",
+   "t": "israf",
+   "e": "",
+   "l": "B1",
+   "p": "mudazukai"
+  },
+  {
+   "w": "商店街",
+   "t": "çarşı sokağı",
+   "e": "",
+   "l": "B1",
+   "p": "shoutengai"
+  },
+  {
+   "w": "交差点",
+   "t": "kavşak",
+   "e": "",
+   "l": "B1",
+   "p": "kousaten"
+  },
+  {
+   "w": "渋滞",
+   "t": "trafik sıkışıklığı",
+   "e": "",
+   "l": "B1",
+   "p": "juutai"
+  },
+  {
+   "w": "騒音",
+   "t": "gürültü",
+   "e": "",
+   "l": "B1",
+   "p": "souon"
+  },
+  {
+   "w": "乗り換え",
+   "t": "aktarma",
+   "e": "",
+   "l": "B1",
+   "p": "norikae"
+  },
+  {
+   "w": "終電",
+   "t": "son tren",
+   "e": "",
+   "l": "B1",
+   "p": "shuuden"
+  },
+  {
+   "w": "遅延",
+   "t": "gecikme",
+   "e": "",
+   "l": "B1",
+   "p": "chien"
+  },
+  {
+   "w": "定期券",
+   "t": "abonman kart",
+   "e": "",
+   "l": "B1",
+   "p": "teikiken"
+  },
+  {
+   "w": "航空券",
+   "t": "uçak bileti",
+   "e": "",
+   "l": "B1",
+   "p": "koukuuken"
+  },
+  {
+   "w": "観光",
+   "t": "gezi, turizm",
+   "e": "",
+   "l": "B1",
+   "p": "kankou"
+  },
+  {
+   "w": "荷造り",
+   "t": "bavul hazırlama",
+   "e": "",
+   "l": "B1",
+   "p": "nizukuri"
+  },
+  {
+   "w": "思い出",
+   "t": "anı",
+   "e": "",
+   "l": "B1",
+   "p": "omoide"
+  },
+  {
+   "w": "自然",
+   "t": "doğa",
+   "e": "",
+   "l": "B1",
+   "p": "shizen"
+  },
+  {
+   "w": "景色",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "keshiki"
+  },
+  {
+   "w": "紅葉",
+   "t": "sonbahar yaprakları",
+   "e": "",
+   "l": "B1",
+   "p": "kouyou"
+  },
+  {
+   "w": "環境",
+   "t": "çevre",
+   "e": "",
+   "l": "B1",
+   "p": "kankyou"
+  },
+  {
+   "w": "野生動物",
+   "t": "vahşi hayvanlar",
+   "e": "",
+   "l": "B1",
+   "p": "yasei doubutsu"
+  },
+  {
+   "w": "飼う",
+   "t": "beslemek (evcil hayvan)",
+   "e": "",
+   "l": "B1",
+   "p": "kau"
+  },
+  {
+   "w": "天気予報",
+   "t": "hava tahmini",
+   "e": "",
+   "l": "B1",
+   "p": "tenki yohou"
+  },
+  {
+   "w": "台風",
+   "t": "tayfun",
+   "e": "",
+   "l": "B1",
+   "p": "taifuu"
+  },
+  {
+   "w": "蒸し暑い",
+   "t": "bunaltıcı sıcak",
+   "e": "",
+   "l": "B1",
+   "p": "mushiatsui"
+  },
+  {
+   "w": "経験",
+   "t": "deneyim",
+   "e": "",
+   "l": "B1",
+   "p": "keiken"
+  },
+  {
+   "w": "決定",
+   "t": "karar",
+   "e": "",
+   "l": "B1",
+   "p": "kettei"
+  },
+  {
+   "w": "改善する",
+   "t": "iyileştirmek",
+   "e": "",
+   "l": "B1",
+   "p": "kaizen suru"
+  },
+  {
+   "w": "締め切り",
+   "t": "son teslim tarihi",
+   "e": "",
+   "l": "B1",
+   "p": "shimekiri"
+  },
+  {
+   "w": "履歴書",
+   "t": "özgeçmiş",
+   "e": "",
+   "l": "B1",
+   "p": "rirekisho"
+  },
+  {
+   "w": "面接",
+   "t": "mülakat",
+   "e": "",
+   "l": "B1",
+   "p": "mensetsu"
+  },
+  {
+   "w": "昇進",
+   "t": "terfi",
+   "e": "",
+   "l": "B1",
+   "p": "shōshin"
+  },
+  {
+   "w": "残業",
+   "t": "fazla mesai",
+   "e": "",
+   "l": "B1",
+   "p": "zangyō"
+  },
+  {
+   "w": "成績",
+   "t": "notlar",
+   "e": "",
+   "l": "B1",
+   "p": "seiseki"
+  },
+  {
+   "w": "締結する",
+   "t": "akdetmek",
+   "e": "",
+   "l": "B1",
+   "p": "teiketsu suru"
+  },
+  {
+   "w": "奨学金",
+   "t": "burs",
+   "e": "",
+   "l": "B1",
+   "p": "shōgakukin"
+  },
+  {
+   "w": "技術",
+   "t": "teknoloji",
+   "e": "",
+   "l": "B1",
+   "p": "gijutsu"
+  },
+  {
+   "w": "充電する",
+   "t": "şarj etmek",
+   "e": "",
+   "l": "B1",
+   "p": "jūden suru"
+  },
+  {
+   "w": "画面",
+   "t": "ekran",
+   "e": "",
+   "l": "B1",
+   "p": "gamen"
+  },
+  {
+   "w": "保存する",
+   "t": "kaydetmek",
+   "e": "",
+   "l": "B1",
+   "p": "hozon suru"
+  },
+  {
+   "w": "故障",
+   "t": "arıza",
+   "e": "",
+   "l": "B1",
+   "p": "koshō"
+  },
+  {
+   "w": "締め切る",
+   "t": "kapatmak",
+   "e": "",
+   "l": "B1",
+   "p": "shimekiru"
+  },
+  {
+   "w": "間に合う",
+   "t": "yetişmek",
+   "e": "",
+   "l": "B1",
+   "p": "ma ni au"
+  },
+  {
+   "w": "遅刻する",
+   "t": "geç kalmak",
+   "e": "",
+   "l": "B1",
+   "p": "chikoku suru"
+  },
+  {
+   "w": "節約する",
+   "t": "tasarruf etmek",
+   "e": "",
+   "l": "B1",
+   "p": "setsuyaku suru"
+  },
+  {
+   "w": "貯金",
+   "t": "birikim",
+   "e": "",
+   "l": "B1",
+   "p": "chokin"
+  },
+  {
+   "w": "税金",
+   "t": "vergi",
+   "e": "",
+   "l": "B1",
+   "p": "zeikin"
+  },
+  {
+   "w": "支払う",
+   "t": "ödemek",
+   "e": "",
+   "l": "B1",
+   "p": "shiharau"
+  },
+  {
+   "w": "ボランティア",
+   "t": "gönüllü",
+   "e": "",
+   "l": "B1",
+   "p": "borantia"
+  },
+  {
+   "w": "釣り",
+   "t": "balık tutma",
+   "e": "",
+   "l": "B1",
+   "p": "tsuri"
+  },
+  {
+   "w": "続ける",
+   "t": "devam etmek",
+   "e": "",
+   "l": "B1",
+   "p": "tsuzukeru"
+  },
+  {
+   "w": "諦める",
+   "t": "vazgeçmek",
+   "e": "",
+   "l": "B1",
+   "p": "akirameru"
+  },
+  {
+   "w": "大切な",
+   "t": "önemli",
+   "e": "",
+   "l": "B1",
+   "p": "taisetsu na"
+  },
+  {
+   "w": "正直な",
+   "t": "dürüst",
+   "e": "",
+   "l": "B1",
+   "p": "shōjiki na"
+  },
+  {
+   "w": "めったに",
+   "t": "nadiren",
+   "e": "",
+   "l": "B1",
+   "p": "mettani"
+  },
+  {
+   "w": "遠慮",
+   "t": "çekinme",
+   "e": "",
+   "l": "B2",
+   "p": "enryo"
+  },
+  {
+   "w": "誠実",
+   "t": "samimi, dürüst",
+   "e": "",
+   "l": "B2",
+   "p": "seijitsu"
+  },
+  {
+   "w": "介護",
+   "t": "bakım (hasta/yaşlı)",
+   "e": "",
+   "l": "B2",
+   "p": "kaigo"
+  },
+  {
+   "w": "免疫",
+   "t": "bağışıklık",
+   "e": "",
+   "l": "B2",
+   "p": "men'eki"
+  },
+  {
+   "w": "治療",
+   "t": "tedavi",
+   "e": "",
+   "l": "B2",
+   "p": "chiryō"
+  },
+  {
+   "w": "疲労",
+   "t": "yorgunluk",
+   "e": "",
+   "l": "B2",
+   "p": "hirō"
+  },
+  {
+   "w": "関節",
+   "t": "eklem",
+   "e": "",
+   "l": "B2",
+   "p": "kansetsu"
+  },
+  {
+   "w": "内臓",
+   "t": "iç organlar",
+   "e": "",
+   "l": "B2",
+   "p": "naizō"
+  },
+  {
+   "w": "憧れ",
+   "t": "hayranlık, özlem",
+   "e": "",
+   "l": "B2",
+   "p": "akogare"
+  },
+  {
+   "w": "感謝",
+   "t": "minnettarlık",
+   "e": "",
+   "l": "B2",
+   "p": "kansha"
+  },
+  {
+   "w": "孤独",
+   "t": "yalnızlık",
+   "e": "",
+   "l": "B2",
+   "p": "kodoku"
+  },
+  {
+   "w": "落ち込む",
+   "t": "moralini bozmak",
+   "e": "",
+   "l": "B2",
+   "p": "ochikomu"
+  },
+  {
+   "w": "図々しい",
+   "t": "yüzsüz",
+   "e": "",
+   "l": "B2",
+   "p": "zuzushii"
+  },
+  {
+   "w": "几帳面",
+   "t": "titiz",
+   "e": "",
+   "l": "B2",
+   "p": "kichōmen"
+  },
+  {
+   "w": "謙虚",
+   "t": "alçakgönüllü",
+   "e": "",
+   "l": "B2",
+   "p": "kenkyo"
+  },
+  {
+   "w": "短気",
+   "t": "çabuk sinirlenen",
+   "e": "",
+   "l": "B2",
+   "p": "tanki"
+  },
+  {
+   "w": "思いやり",
+   "t": "düşüncelilik",
+   "e": "",
+   "l": "B2",
+   "p": "omoiyari"
+  },
+  {
+   "w": "口論",
+   "t": "tartışma",
+   "e": "",
+   "l": "B2",
+   "p": "kōron"
+  },
+  {
+   "w": "裏切る",
+   "t": "ihanet etmek",
+   "e": "",
+   "l": "B2",
+   "p": "uragiru"
+  },
+  {
+   "w": "支える",
+   "t": "desteklemek",
+   "e": "",
+   "l": "B2",
+   "p": "sasaeru"
+  },
+  {
+   "w": "頼る",
+   "t": "güvenmek, dayanmak",
+   "e": "",
+   "l": "B2",
+   "p": "tayoru"
+  },
+  {
+   "w": "世話",
+   "t": "bakım",
+   "e": "",
+   "l": "B2",
+   "p": "sewa"
+  },
+  {
+   "w": "反抗",
+   "t": "başkaldırı",
+   "e": "",
+   "l": "B2",
+   "p": "hankō"
+  },
+  {
+   "w": "同情",
+   "t": "sempati, acıma",
+   "e": "",
+   "l": "B2",
+   "p": "dōjō"
+  },
+  {
+   "w": "忍耐",
+   "t": "sabır, dayanıklılık",
+   "e": "",
+   "l": "B2",
+   "p": "nintai"
+  },
+  {
+   "w": "健康診断",
+   "t": "sağlık kontrolü",
+   "e": "",
+   "l": "B2",
+   "p": "kenkō shindan"
+  },
+  {
+   "w": "引っ越す",
+   "t": "taşınmak",
+   "e": "",
+   "l": "B2",
+   "p": "hikkosu"
+  },
+  {
+   "w": "収納",
+   "t": "depolama",
+   "e": "",
+   "l": "B2",
+   "p": "shūnō"
+  },
+  {
+   "w": "換気",
+   "t": "havalandırma",
+   "e": "",
+   "l": "B2",
+   "p": "kanki"
+  },
+  {
+   "w": "調味料",
+   "t": "baharat",
+   "e": "",
+   "l": "B2",
+   "p": "chōmiryō"
+  },
+  {
+   "w": "賞味期限",
+   "t": "son tüketim tarihi",
+   "e": "",
+   "l": "B2",
+   "p": "shōmi kigen"
+  },
+  {
+   "w": "空腹",
+   "t": "aç karnına",
+   "e": "",
+   "l": "B2",
+   "p": "kūfuku"
+  },
+  {
+   "w": "炒める",
+   "t": "kavurmak",
+   "e": "",
+   "l": "B2",
+   "p": "itameru"
+  },
+  {
+   "w": "煮込む",
+   "t": "kısık ateşte pişirmek",
+   "e": "",
+   "l": "B2",
+   "p": "nikomu"
+  },
+  {
+   "w": "乾杯",
+   "t": "şerefe",
+   "e": "",
+   "l": "B2",
+   "p": "kanpai"
+  },
+  {
+   "w": "上着",
+   "t": "ceket, üst giysi",
+   "e": "",
+   "l": "B2",
+   "p": "uwagi"
+  },
+  {
+   "w": "値引き",
+   "t": "indirim",
+   "e": "",
+   "l": "B2",
+   "p": "nebiki"
+  },
+  {
+   "w": "領収書",
+   "t": "makbuz",
+   "e": "",
+   "l": "B2",
+   "p": "ryōshūsho"
+  },
+  {
+   "w": "予算",
+   "t": "bütçe",
+   "e": "",
+   "l": "B2",
+   "p": "yosan"
+  },
+  {
+   "w": "繁華街",
+   "t": "işlek merkez",
+   "e": "",
+   "l": "B2",
+   "p": "hankagai"
+  },
+  {
+   "w": "歩道橋",
+   "t": "yaya köprüsü",
+   "e": "",
+   "l": "B2",
+   "p": "hodōkyō"
+  },
+  {
+   "w": "改札",
+   "t": "turnike",
+   "e": "",
+   "l": "B2",
+   "p": "kaisatsu"
+  },
+  {
+   "w": "乗り換える",
+   "t": "aktarma yapmak",
+   "e": "",
+   "l": "B2",
+   "p": "norikaeru"
+  },
+  {
+   "w": "荷物",
+   "t": "bagaj",
+   "e": "",
+   "l": "B2",
+   "p": "nimotsu"
+  },
+  {
+   "w": "出発",
+   "t": "kalkış",
+   "e": "",
+   "l": "B2",
+   "p": "shuppatsu"
+  },
+  {
+   "w": "観光地",
+   "t": "turistik yer",
+   "e": "",
+   "l": "B2",
+   "p": "kankōchi"
+  },
+  {
+   "w": "宿泊",
+   "t": "konaklama",
+   "e": "",
+   "l": "B2",
+   "p": "shukuhaku"
+  },
+  {
+   "w": "森林",
+   "t": "orman",
+   "e": "",
+   "l": "B2",
+   "p": "shinrin"
+  },
+  {
+   "w": "渓谷",
+   "t": "vadi",
+   "e": "",
+   "l": "B2",
+   "p": "keikoku"
+  },
+  {
+   "w": "絶滅",
+   "t": "neslinin tükenmesi",
+   "e": "",
+   "l": "B2",
+   "p": "zetsumetsu"
+  },
+  {
+   "w": "交渉する",
+   "t": "müzakere etmek",
+   "e": "",
+   "l": "B2",
+   "p": "koushou suru"
+  },
+  {
+   "w": "結果",
+   "t": "sonuç",
+   "e": "",
+   "l": "B2",
+   "p": "kekka"
+  },
+  {
+   "w": "研究",
+   "t": "araştırma",
+   "e": "",
+   "l": "B2",
+   "p": "kenkyuu"
+  },
+  {
+   "w": "論文",
+   "t": "makale",
+   "e": "",
+   "l": "B2",
+   "p": "ronbun"
+  },
+  {
+   "w": "開発する",
+   "t": "geliştirmek",
+   "e": "",
+   "l": "B2",
+   "p": "kaihatsu suru"
+  },
+  {
+   "w": "個人情報",
+   "t": "kişisel bilgi",
+   "e": "",
+   "l": "B2",
+   "p": "kojin jouhou"
+  },
+  {
+   "w": "効率",
+   "t": "verimlilik",
+   "e": "",
+   "l": "B2",
+   "p": "kouritsu"
+  },
+  {
+   "w": "延期する",
+   "t": "ertelemek",
+   "e": "",
+   "l": "B2",
+   "p": "enki suru"
+  },
+  {
+   "w": "貯金する",
+   "t": "para biriktirmek",
+   "e": "",
+   "l": "B2",
+   "p": "chokin suru"
+  },
+  {
+   "w": "借金",
+   "t": "borç",
+   "e": "",
+   "l": "B2",
+   "p": "shakkin"
+  },
+  {
+   "w": "景気",
+   "t": "ekonomik durum",
+   "e": "",
+   "l": "B2",
+   "p": "keiki"
+  },
+  {
+   "w": "環境問題",
+   "t": "çevre sorunu",
+   "e": "",
+   "l": "B2",
+   "p": "kankyou mondai"
+  },
+  {
+   "w": "少子化",
+   "t": "doğum oranının düşmesi",
+   "e": "",
+   "l": "B2",
+   "p": "shoushika"
+  },
+  {
+   "w": "登山",
+   "t": "dağcılık",
+   "e": "",
+   "l": "B2",
+   "p": "tozan"
+  },
+  {
+   "w": "ためらう",
+   "t": "tereddüt etmek",
+   "e": "",
+   "l": "B2",
+   "p": "tamerau"
+  },
+  {
+   "w": "主張する",
+   "t": "ısrar etmek",
+   "e": "",
+   "l": "B2",
+   "p": "shuchou suru"
+  },
+  {
+   "w": "消極的",
+   "t": "olumsuz, pasif",
+   "e": "",
+   "l": "B2",
+   "p": "shoukyokuteki"
+  },
+  {
+   "w": "積極的",
+   "t": "aktif, olumlu",
+   "e": "",
+   "l": "B2",
+   "p": "sekkyokuteki"
+  },
+  {
+   "w": "深刻",
+   "t": "ciddi",
+   "e": "",
+   "l": "B2",
+   "p": "shinkoku"
+  },
+  {
+   "w": "確実に",
+   "t": "kesinlikle",
+   "e": "",
+   "l": "B2",
+   "p": "kakujitsu ni"
+  },
+  {
+   "w": "次第に",
+   "t": "giderek",
+   "e": "",
+   "l": "B2",
+   "p": "shidai ni"
+  },
+  {
+   "w": "思い切って",
+   "t": "cesaretle",
+   "e": "",
+   "l": "B2",
+   "p": "omoikitte"
+  },
+  {
+   "w": "責任",
+   "t": "sorumluluk",
+   "e": "",
+   "l": "B2",
+   "p": "sekinin"
+  },
+  {
+   "w": "疎遠",
+   "t": "yabancılaşma",
+   "e": "",
+   "l": "C1",
+   "p": "soen"
+  },
+  {
+   "w": "親孝行",
+   "t": "ebeveyne saygı ve bağlılık",
+   "e": "",
+   "l": "C1",
+   "p": "oyakōkō"
+  },
+  {
+   "w": "劣等感",
+   "t": "aşağılık kompleksi",
+   "e": "",
+   "l": "C1",
+   "p": "rettōkan"
+  },
+  {
+   "w": "焦燥",
+   "t": "sabırsızlık",
+   "e": "",
+   "l": "C1",
+   "p": "shōsō"
+  },
+  {
+   "w": "安堵",
+   "t": "rahatlama",
+   "e": "",
+   "l": "C1",
+   "p": "ando"
+  },
+  {
+   "w": "憂鬱",
+   "t": "melankoli",
+   "e": "",
+   "l": "C1",
+   "p": "yūutsu"
+  },
+  {
+   "w": "衰弱",
+   "t": "zayıflama",
+   "e": "",
+   "l": "C1",
+   "p": "suijaku"
+  },
+  {
+   "w": "持病",
+   "t": "kronik hastalık",
+   "e": "",
+   "l": "C1",
+   "p": "jibyō"
+  },
+  {
+   "w": "回復",
+   "t": "iyileşme",
+   "e": "",
+   "l": "C1",
+   "p": "kaifuku"
+  },
+  {
+   "w": "疲労困憊",
+   "t": "bitkinlik",
+   "e": "",
+   "l": "C1",
+   "p": "hirō konpai"
+  },
+  {
+   "w": "骨身にこたえる",
+   "t": "iliklerine işlemek",
+   "e": "",
+   "l": "C1",
+   "p": "honemi ni kotaeru"
+  },
+  {
+   "w": "眉をひそめる",
+   "t": "kaşlarını çatmak",
+   "e": "",
+   "l": "C1",
+   "p": "mayu o hisomeru"
+  },
+  {
+   "w": "肩を落とす",
+   "t": "omuzları düşmek",
+   "e": "",
+   "l": "C1",
+   "p": "kata o otosu"
+  },
+  {
+   "w": "腹を割る",
+   "t": "içini dökmek",
+   "e": "",
+   "l": "C1",
+   "p": "hara o waru"
+  },
+  {
+   "w": "気が置けない",
+   "t": "samimi, rahat",
+   "e": "",
+   "l": "C1",
+   "p": "ki ga okenai"
+  },
+  {
+   "w": "絆",
+   "t": "bağ",
+   "e": "",
+   "l": "C1",
+   "p": "kizuna"
+  },
+  {
+   "w": "仲違い",
+   "t": "küsme",
+   "e": "",
+   "l": "C1",
+   "p": "nakatagai"
+  },
+  {
+   "w": "和解",
+   "t": "barışma",
+   "e": "",
+   "l": "C1",
+   "p": "wakai"
+  },
+  {
+   "w": "親戚付き合い",
+   "t": "akrabalık ilişkileri",
+   "e": "",
+   "l": "C1",
+   "p": "shinseki zukiai"
+  },
+  {
+   "w": "世代間",
+   "t": "kuşaklar arası",
+   "e": "",
+   "l": "C1",
+   "p": "sedaikan"
+  },
+  {
+   "w": "家系",
+   "t": "soy",
+   "e": "",
+   "l": "C1",
+   "p": "kakei"
+  },
+  {
+   "w": "扶養",
+   "t": "bakım, geçindirme",
+   "e": "",
+   "l": "C1",
+   "p": "fuyō"
+  },
+  {
+   "w": "気丈",
+   "t": "güçlü iradeli",
+   "e": "",
+   "l": "C1",
+   "p": "kijō"
+  },
+  {
+   "w": "打ち解ける",
+   "t": "kaynaşmak",
+   "e": "",
+   "l": "C1",
+   "p": "uchitokeru"
+  },
+  {
+   "w": "陰口",
+   "t": "arkadan konuşma",
+   "e": "",
+   "l": "C1",
+   "p": "kageguchi"
+  },
+  {
+   "w": "動悸",
+   "t": "çarpıntı",
+   "e": "",
+   "l": "C1",
+   "p": "dōki"
+  },
+  {
+   "w": "苛立ち",
+   "t": "huzursuzluk",
+   "e": "",
+   "l": "C1",
+   "p": "iradachi"
+  },
+  {
+   "w": "支え合う",
+   "t": "birbirine destek olmak",
+   "e": "",
+   "l": "C1",
+   "p": "sasaeau"
+  },
+  {
+   "w": "素振り",
+   "t": "tavır, davranış",
+   "e": "",
+   "l": "C1",
+   "p": "soburi"
+  },
+  {
+   "w": "畳",
+   "t": "tatami hasırı",
+   "e": "",
+   "l": "C1",
+   "p": "tatami"
+  },
+  {
+   "w": "押し入れ",
+   "t": "duvar içi dolap",
+   "e": "",
+   "l": "C1",
+   "p": "oshiire"
+  },
+  {
+   "w": "改装",
+   "t": "yenileme",
+   "e": "",
+   "l": "C1",
+   "p": "kaisō"
+  },
+  {
+   "w": "風通し",
+   "t": "havalandırma",
+   "e": "",
+   "l": "C1",
+   "p": "kazetōshi"
+  },
+  {
+   "w": "旬",
+   "t": "mevsimi (en lezzetli dönem)",
+   "e": "",
+   "l": "C1",
+   "p": "shun"
+  },
+  {
+   "w": "出汁",
+   "t": "dashi suyu",
+   "e": "",
+   "l": "C1",
+   "p": "dashi"
+  },
+  {
+   "w": "風味",
+   "t": "lezzet, tat",
+   "e": "",
+   "l": "C1",
+   "p": "fūmi"
+  },
+  {
+   "w": "晩酌",
+   "t": "akşam içkisi",
+   "e": "",
+   "l": "C1",
+   "p": "banshaku"
+  },
+  {
+   "w": "仕立てる",
+   "t": "ısmarlama dikmek",
+   "e": "",
+   "l": "C1",
+   "p": "shitateru"
+  },
+  {
+   "w": "着こなし",
+   "t": "giyinme tarzı",
+   "e": "",
+   "l": "C1",
+   "p": "kikonashi"
+  },
+  {
+   "w": "丈",
+   "t": "boy (giysi)",
+   "e": "",
+   "l": "C1",
+   "p": "take"
+  },
+  {
+   "w": "寸法",
+   "t": "ölçü",
+   "e": "",
+   "l": "C1",
+   "p": "sunpō"
+  },
+  {
+   "w": "着物",
+   "t": "kimono",
+   "e": "",
+   "l": "C1",
+   "p": "kimono"
+  },
+  {
+   "w": "値切る",
+   "t": "pazarlık etmek",
+   "e": "",
+   "l": "C1",
+   "p": "negiru"
+  },
+  {
+   "w": "品揃え",
+   "t": "ürün çeşitliliği",
+   "e": "",
+   "l": "C1",
+   "p": "shinzoroe"
+  },
+  {
+   "w": "路地",
+   "t": "ara sokak",
+   "e": "",
+   "l": "C1",
+   "p": "roji"
+  },
+  {
+   "w": "再開発",
+   "t": "yeniden geliştirme",
+   "e": "",
+   "l": "C1",
+   "p": "saikaihatsu"
+  },
+  {
+   "w": "遠回り",
+   "t": "dolambaçlı yol",
+   "e": "",
+   "l": "C1",
+   "p": "toomawari"
+  },
+  {
+   "w": "道中",
+   "t": "yolda",
+   "e": "",
+   "l": "C1",
+   "p": "dōchū"
+  },
+  {
+   "w": "名所",
+   "t": "görülmeye değer yer",
+   "e": "",
+   "l": "C1",
+   "p": "meisho"
+  },
+  {
+   "w": "手配",
+   "t": "ayarlama, rezervasyon",
+   "e": "",
+   "l": "C1",
+   "p": "tehai"
+  },
+  {
+   "w": "木漏れ日",
+   "t": "yapraklar arasından süzülen güneş",
+   "e": "",
+   "l": "C1",
+   "p": "komorebi"
+  },
+  {
+   "w": "せせらぎ",
+   "t": "dere şırıltısı",
+   "e": "",
+   "l": "C1",
+   "p": "seseragi"
+  },
+  {
+   "w": "生態系",
+   "t": "ekosistem",
+   "e": "",
+   "l": "C1",
+   "p": "seitaikei"
+  },
+  {
+   "w": "渡り鳥",
+   "t": "göçmen kuş",
+   "e": "",
+   "l": "C1",
+   "p": "wataridori"
+  },
+  {
+   "w": "冬眠",
+   "t": "kış uykusu",
+   "e": "",
+   "l": "C1",
+   "p": "tōmin"
+  },
+  {
+   "w": "野良猫",
+   "t": "sokak kedisi",
+   "e": "",
+   "l": "C1",
+   "p": "noraneko"
+  },
+  {
+   "w": "土砂降り",
+   "t": "sağanak yağmur",
+   "e": "",
+   "l": "C1",
+   "p": "doshaburi"
+  },
+  {
+   "w": "綿密",
+   "t": "titiz",
+   "e": "",
+   "l": "C1",
+   "p": "menmitsu"
+  },
+  {
+   "w": "前例のない",
+   "t": "emsalsiz",
+   "e": "",
+   "l": "C1",
+   "p": "zenrei no nai"
+  },
+  {
+   "w": "損なう",
+   "t": "zedelemek, baltalamak",
+   "e": "",
+   "l": "C1",
+   "p": "sokonau"
+  },
+  {
+   "w": "取引先",
+   "t": "iş ortağı",
+   "e": "",
+   "l": "C1",
+   "p": "torihikisaki"
+  },
+  {
+   "w": "探究",
+   "t": "araştırma",
+   "e": "",
+   "l": "C1",
+   "p": "tankyū"
+  },
+  {
+   "w": "習得",
+   "t": "edinme, öğrenme",
+   "e": "",
+   "l": "C1",
+   "p": "shūtoku"
+  },
+  {
+   "w": "人工知能",
+   "t": "yapay zekâ",
+   "e": "",
+   "l": "C1",
+   "p": "jinkō chinō"
+  },
+  {
+   "w": "暗号化",
+   "t": "şifreleme",
+   "e": "",
+   "l": "C1",
+   "p": "angōka"
+  },
+  {
+   "w": "互換性",
+   "t": "uyumluluk",
+   "e": "",
+   "l": "C1",
+   "p": "gokansei"
+  },
+  {
+   "w": "更新",
+   "t": "güncelleme",
+   "e": "",
+   "l": "C1",
+   "p": "kōshin"
+  },
+  {
+   "w": "普及",
+   "t": "yaygınlaşma",
+   "e": "",
+   "l": "C1",
+   "p": "fukyū"
+  },
+  {
+   "w": "瞬く間に",
+   "t": "göz açıp kapayıncaya kadar",
+   "e": "",
+   "l": "C1",
+   "p": "matataku ma ni"
+  },
+  {
+   "w": "徐々に",
+   "t": "yavaş yavaş",
+   "e": "",
+   "l": "C1",
+   "p": "jojo ni"
+  },
+  {
+   "w": "頻繁に",
+   "t": "sık sık",
+   "e": "",
+   "l": "C1",
+   "p": "hinpan ni"
+  },
+  {
+   "w": "長期的",
+   "t": "uzun vadeli",
+   "e": "",
+   "l": "C1",
+   "p": "chōkiteki"
+  },
+  {
+   "w": "赤字",
+   "t": "açık, zarar",
+   "e": "",
+   "l": "C1",
+   "p": "akaji"
+  },
+  {
+   "w": "投資",
+   "t": "yatırım",
+   "e": "",
+   "l": "C1",
+   "p": "tōshi"
+  },
+  {
+   "w": "節約",
+   "t": "tasarruf",
+   "e": "",
+   "l": "C1",
+   "p": "setsuyaku"
+  },
+  {
+   "w": "貢献",
+   "t": "katkı",
+   "e": "",
+   "l": "C1",
+   "p": "kōken"
+  },
+  {
+   "w": "格差",
+   "t": "eşitsizlik",
+   "e": "",
+   "l": "C1",
+   "p": "kakusa"
+  },
+  {
+   "w": "少子高齢化",
+   "t": "azalan doğum oranı ve yaşlanan nüfus",
+   "e": "",
+   "l": "C1",
+   "p": "shōshi kōreika"
+  },
+  {
+   "w": "偏見",
+   "t": "önyargı",
+   "e": "",
+   "l": "C1",
+   "p": "henken"
+  },
+  {
+   "w": "共存",
+   "t": "bir arada yaşama",
+   "e": "",
+   "l": "C1",
+   "p": "kyōzon"
+  },
+  {
+   "w": "没頭する",
+   "t": "kendini kaptırmak",
+   "e": "",
+   "l": "C1",
+   "p": "bottō suru"
+  },
+  {
+   "w": "陶芸",
+   "t": "seramik sanatı",
+   "e": "",
+   "l": "C1",
+   "p": "tōgei"
+  },
+  {
+   "w": "克服する",
+   "t": "üstesinden gelmek",
+   "e": "",
+   "l": "C1",
+   "p": "kokufuku suru"
+  },
+  {
+   "w": "促進する",
+   "t": "teşvik etmek",
+   "e": "",
+   "l": "C1",
+   "p": "sokushin suru"
+  },
+  {
+   "w": "妥協する",
+   "t": "uzlaşmak",
+   "e": "",
+   "l": "C1",
+   "p": "dakyō suru"
+  },
+  {
+   "w": "曖昧",
+   "t": "belirsiz",
+   "e": "",
+   "l": "C1",
+   "p": "aimai"
+  },
+  {
+   "w": "顕著",
+   "t": "belirgin",
+   "e": "",
+   "l": "C1",
+   "p": "kencho"
+  },
+  {
+   "w": "画期的",
+   "t": "çığır açan",
+   "e": "",
+   "l": "C1",
+   "p": "kakkiteki"
+  },
+  {
+   "w": "あえて",
+   "t": "bilerek, göze alarak",
+   "e": "",
+   "l": "C1",
+   "p": "aete"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "私は 毎日 パンを 食べます",
+   "t": "Her gün ekmek yerim",
+   "l": "A1"
+  },
+  {
+   "s": "母は 朝 コーヒーを 飲みます",
+   "t": "Annem sabah kahve içer",
+   "l": "A1"
+  },
+  {
+   "s": "私の 家は 大きいです",
+   "t": "Benim evim büyük",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 天気が いいです",
+   "t": "Bugün hava güzel",
+   "l": "A1"
+  },
+  {
+   "s": "私は 店で 牛乳を 買います",
+   "t": "Mağazadan süt alırım",
+   "l": "A1"
+  },
+  {
+   "s": "父は 駅へ 行きます",
+   "t": "Babam istasyona gider",
+   "l": "A1"
+  },
+  {
+   "s": "私は 日曜日に 本を 読みます",
+   "t": "Pazar günü kitap okurum",
+   "l": "A1"
+  },
+  {
+   "s": "この りんごは 赤いです",
+   "t": "Bu elma kırmızı",
+   "l": "A1"
+  },
+  {
+   "s": "弟は 部屋で 寝ます",
+   "t": "Küçük kardeşim odada uyur",
+   "l": "A1"
+  },
+  {
+   "s": "私は 夜 テレビを 見ます",
+   "t": "Akşam televizyon izlerim",
+   "l": "A1"
+  },
+  {
+   "s": "姉は 毎朝 водを 飲みます",
+   "t": "Ablam her sabah su içer",
+   "l": "A1"
+  },
+  {
+   "s": "明日は 雨が 降ります",
+   "t": "Yarın yağmur yağacak",
+   "l": "A1"
+  },
+  {
+   "s": "私は バスで 学校へ 行きます",
+   "t": "Okula otobüsle giderim",
+   "l": "A1"
+  },
+  {
+   "s": "友達と 公園で 遊びます",
+   "t": "Arkadaşımla parkta oynarım",
+   "l": "A1"
+  },
+  {
+   "s": "この かばんは 黒いです",
+   "t": "Bu çanta siyah",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎晩 ご飯を 作ります",
+   "t": "Her akşam yemek yaparım",
+   "l": "A1"
+  },
+  {
+   "s": "今日は とても 暑いです",
+   "t": "Bugün çok sıcak",
+   "l": "A1"
+  },
+  {
+   "s": "祖母は 台所に います",
+   "t": "Büyükannem mutfakta",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎週 映画を 見ます",
+   "t": "Her hafta film izlerim",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎日 会社に 行きます",
+   "t": "Ben her gün şirkete giderim",
+   "l": "A1"
+  },
+  {
+   "s": "私は 学校で 日本語を 勉強します",
+   "t": "Ben okulda Japonca öğrenirim",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 頭が 痛いです",
+   "t": "Bugün başım ağrıyor",
+   "l": "A1"
+  },
+  {
+   "s": "私は とても 嬉しいです",
+   "t": "Ben çok mutluyum",
+   "l": "A1"
+  },
+  {
+   "s": "この 本は 面白いです",
+   "t": "Bu kitap ilginç",
+   "l": "A1"
+  },
+  {
+   "s": "明日は 友達と 映画を 見ます",
+   "t": "Yarın arkadaşımla film izleyeceğim",
+   "l": "A1"
+  },
+  {
+   "s": "父は 病院で 働きます",
+   "t": "Babam hastanede çalışır",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎朝 水を 飲みます",
+   "t": "Ben her sabah su içerim",
+   "l": "A1"
+  },
+  {
+   "s": "私は 犬が 好きです",
+   "t": "Ben köpekleri severim",
+   "l": "A1"
+  },
+  {
+   "s": "先生は 学校で 教えます",
+   "t": "Öğretmen okulda ders verir",
+   "l": "A1"
+  },
+  {
+   "s": "今日は 仕事が 忙しいです",
+   "t": "Bugün işim yoğun",
+   "l": "A1"
+  },
+  {
+   "s": "私は 来週 旅行します",
+   "t": "Gelecek hafta seyahat edeceğim",
+   "l": "A1"
+  },
+  {
+   "s": "母は 毎日 薬を 飲みます",
+   "t": "Annem her gün ilaç içer",
+   "l": "A1"
+  },
+  {
+   "s": "私は 今日 とても 疲れました",
+   "t": "Bugün çok yoruldum",
+   "l": "A1"
+  },
+  {
+   "s": "日本の 料理は おいしいです",
+   "t": "Japon yemekleri lezzetli",
+   "l": "A1"
+  },
+  {
+   "s": "私たちは 毎日 学校へ 行きます",
+   "t": "Biz her gün okula gideriz",
+   "l": "A1"
+  },
+  {
+   "s": "私は 日曜日に 友達に 会います",
+   "t": "Pazar günü arkadaşımla buluşurum",
+   "l": "A1"
+  },
+  {
+   "s": "この 町は 静かで 安全です",
+   "t": "Bu kasaba sakin ve güvenli",
+   "l": "A1"
+  },
+  {
+   "s": "私は 朝 七時に 起きます",
+   "t": "Ben sabah yedide kalkarım",
+   "l": "A1"
+  },
+  {
+   "s": "私は 毎朝 パンを 食べます",
+   "t": "Ben her sabah ekmek yerim",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 友達と 映画を 見ました",
+   "t": "Dün arkadaşımla film izledim",
+   "l": "A2"
+  },
+  {
+   "s": "明日 スーパーで 野菜を 買います",
+   "t": "Yarın süpermarketten sebze alacağım",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 天気が とても いいです",
+   "t": "Bugün hava çok güzel",
+   "l": "A2"
+  },
+  {
+   "s": "私の 家は 駅から 近いです",
+   "t": "Evim istasyona yakın",
+   "l": "A2"
+  },
+  {
+   "s": "週末に 家族と 旅行に 行きます",
+   "t": "Hafta sonu ailemle seyahate gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "昨日の 夜は 雨が 降りました",
+   "t": "Dün gece yağmur yağdı",
+   "l": "A2"
+  },
+  {
+   "s": "私は 夕食に カレーを 作りました",
+   "t": "Akşam yemeği için köri yaptım",
+   "l": "A2"
+  },
+  {
+   "s": "駅で 友達に 会いました",
+   "t": "İstasyonda bir arkadaşımla karşılaştım",
+   "l": "A2"
+  },
+  {
+   "s": "私は 来週 京都へ 行きます",
+   "t": "Gelecek hafta Kyoto'ya gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "この 店の ラーメンは 安くて おいしいです",
+   "t": "Bu dükkânın rameni hem ucuz hem lezzetli",
+   "l": "A2"
+  },
+  {
+   "s": "私は 毎日 公園を 散歩します",
+   "t": "Her gün parkta yürüyüş yaparım",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 新しい くつを 買いました",
+   "t": "Dün yeni ayakkabı aldım",
+   "l": "A2"
+  },
+  {
+   "s": "明日は 朝 六時に 起きます",
+   "t": "Yarın sabah altıda kalkacağım",
+   "l": "A2"
+  },
+  {
+   "s": "私は 週末に 部屋を 掃除しました",
+   "t": "Hafta sonu odamı temizledim",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 寒いので コートを 着ます",
+   "t": "Bugün hava soğuk olduğu için palto giyeceğim",
+   "l": "A2"
+  },
+  {
+   "s": "私は 昨日 図書館で 本を 読みました",
+   "t": "Dün kütüphanede kitap okudum",
+   "l": "A2"
+  },
+  {
+   "s": "来月 友達と 海へ 行きます",
+   "t": "Gelecek ay arkadaşımla denize gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "母は 毎晩 台所で 料理を します",
+   "t": "Annem her akşam mutfakta yemek yapar",
+   "l": "A2"
+  },
+  {
+   "s": "私は 昨日 会社で 働きました",
+   "t": "Dün şirkette çalıştım",
+   "l": "A2"
+  },
+  {
+   "s": "明日 友達と 日本語を 勉強します",
+   "t": "Yarın arkadaşımla Japonca çalışacağım",
+   "l": "A2"
+  },
+  {
+   "s": "昨日 頭が 痛かったです",
+   "t": "Dün başım ağrıdı",
+   "l": "A2"
+  },
+  {
+   "s": "私は 試験の 結果が 心配です",
+   "t": "Sınav sonucundan endişeliyim",
+   "l": "A2"
+  },
+  {
+   "s": "来週 病院へ 行く つもりです",
+   "t": "Gelecek hafta hastaneye gitmeyi planlıyorum",
+   "l": "A2"
+  },
+  {
+   "s": "この 映画は とても 面白いと 思います",
+   "t": "Bence bu film çok ilginç",
+   "l": "A2"
+  },
+  {
+   "s": "今日は 仕事が 少し 忙しかったです",
+   "t": "Bugün iş biraz yoğundu",
+   "l": "A2"
+  },
+  {
+   "s": "先生は 私たちに 宿題を 出しました",
+   "t": "Öğretmen bize ödev verdi",
+   "l": "A2"
+  },
+  {
+   "s": "私は 試合に 勝って とても うれしかったです",
+   "t": "Maçı kazandım ve çok mutlu oldum",
+   "l": "A2"
+  },
+  {
+   "s": "来年 大学を 卒業する 予定です",
+   "t": "Gelecek yıl üniversiteden mezun olmayı planlıyorum",
+   "l": "A2"
+  },
+  {
+   "s": "健康の ために 毎朝 走っています",
+   "t": "Sağlığım için her sabah koşuyorum",
+   "l": "A2"
+  },
+  {
+   "s": "私は 彼の 意見に 賛成です",
+   "t": "Onun fikrine katılıyorum",
+   "l": "A2"
+  },
+  {
+   "s": "電車の 中で 若い 人が 席を 譲りました",
+   "t": "Trende genç biri yerini verdi",
+   "l": "A2"
+  },
+  {
+   "s": "昨日は 熱が あって 学校を 休みました",
+   "t": "Dün ateşim vardı, bu yüzden okula gitmedim",
+   "l": "A2"
+  },
+  {
+   "s": "私は 将来 先生に なりたいです",
+   "t": "Gelecekte öğretmen olmak istiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "会議は 三時に 始まる 予定です",
+   "t": "Toplantının saat üçte başlaması planlanıyor",
+   "l": "A2"
+  },
+  {
+   "s": "日本では 毎年 たくさんの 人が 旅行します",
+   "t": "Japonya'da her yıl birçok kişi seyahat eder",
+   "l": "A2"
+  },
+  {
+   "s": "私は 毎晩 日本語の 宿題を します",
+   "t": "Her akşam Japonca ödevimi yaparım",
+   "l": "A2"
+  },
+  {
+   "s": "医者は 薬を 飲んで 早く 寝ると 言いました",
+   "t": "Doktor ilaç içip erken yatmamı söyledi",
+   "l": "A2"
+  },
+  {
+   "s": "お年寄りに 親切に する ことは 大切です",
+   "t": "Yaşlılara karşı nazik olmak önemlidir",
+   "l": "A2"
+  },
+  {
+   "s": "最近 忙しくて 友達と 会う 時間が ありません",
+   "t": "Son zamanlarda o kadar meşgulüm ki arkadaşlarımla buluşacak vaktim yok",
+   "l": "B1"
+  },
+  {
+   "s": "今日は 雨が 降りそうだから 傘を 持って 行きます",
+   "t": "Bugün yağmur yağacak gibi olduğu için şemsiye alıp gideceğim",
+   "l": "B1"
+  },
+  {
+   "s": "この 店の パンは 安くて とても おいしいと 思います",
+   "t": "Bence bu dükkânın ekmeği hem ucuz hem de çok lezzetli",
+   "l": "B1"
+  },
+  {
+   "s": "週末は 家で ゆっくり 映画を 見るのが 好きです",
+   "t": "Hafta sonları evde rahatça film izlemeyi severim",
+   "l": "B1"
+  },
+  {
+   "s": "新しい 靴を 買う 前に 値段を 比べました",
+   "t": "Yeni ayakkabı almadan önce fiyatları karşılaştırdım",
+   "l": "B1"
+  },
+  {
+   "s": "京都への 旅行は 私に とって 忘れられない 経験でした",
+   "t": "Kyoto gezisi benim için unutulmaz bir deneyimdi",
+   "l": "B1"
+  },
+  {
+   "s": "毎朝 早く 起きて 近くの 公園を 散歩します",
+   "t": "Her sabah erken kalkıp yakındaki parkta yürüyüş yaparım",
+   "l": "B1"
+  },
+  {
+   "s": "日本語を 上手に 話せるように 毎日 練習しています",
+   "t": "Japoncayı iyi konuşabilmek için her gün pratik yapıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "台所が 狭いので 新しい 冷蔵庫を 置く 場所が ありません",
+   "t": "Mutfak dar olduğu için yeni bir buzdolabı koyacak yer yok",
+   "l": "B1"
+  },
+  {
+   "s": "駅から 家まで 歩いて 二十分ぐらい かかります",
+   "t": "İstasyondan eve yürüyerek yaklaşık yirmi dakika sürer",
+   "l": "B1"
+  },
+  {
+   "s": "夏休みに 家族と 一緒に 海へ 行く 予定です",
+   "t": "Yaz tatilinde ailemle birlikte denize gitmeyi planlıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "今夜は 寒くなると 聞いたので 暖かい 服を 着ました",
+   "t": "Bu gece havanın soğuyacağını duyduğum için sıcak giysiler giydim",
+   "l": "B1"
+  },
+  {
+   "s": "スーパーで 野菜が 安かったので たくさん 買ってしまいました",
+   "t": "Süpermarkette sebzeler ucuz olduğu için bir sürü alıp bitirdim",
+   "l": "B1"
+  },
+  {
+   "s": "料理は あまり 得意では ありませんが 作るのは 楽しいです",
+   "t": "Yemek yapmakta pek iyi değilim ama yapmak eğlenceli",
+   "l": "B1"
+  },
+  {
+   "s": "来月 友達の 結婚式に 出席するために 東京へ 行きます",
+   "t": "Gelecek ay arkadaşımın düğününe katılmak için Tokyo'ya gideceğim",
+   "l": "B1"
+  },
+  {
+   "s": "部屋を もっと 広く 使うために 家具を 減らしました",
+   "t": "Odayı daha geniş kullanmak için mobilyalarımı azalttım",
+   "l": "B1"
+  },
+  {
+   "s": "仕事が 終わった あとで 友達と 食事に 行くことにしました",
+   "t": "İş bittikten sonra arkadaşlarımla yemeğe gitmeye karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "天気が いい 日は 自転車で 買い物に 行くのが 好きです",
+   "t": "Hava güzel olan günlerde bisikletle alışverişe gitmeyi severim",
+   "l": "B1"
+  },
+  {
+   "s": "私は 来年 海外で 働きたいと 思っています",
+   "t": "Gelecek yıl yurt dışında çalışmak istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "健康の ために 毎朝 三十分 歩くように しています",
+   "t": "Sağlığım için her sabah otuz dakika yürümeye çalışıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "この 問題について あなたは どう 思いますか",
+   "t": "Bu sorun hakkında ne düşünüyorsunuz",
+   "l": "B1"
+  },
+  {
+   "s": "試験に 合格できて 本当に ほっとしました",
+   "t": "Sınavı geçebildiğim için gerçekten rahatladım",
+   "l": "B1"
+  },
+  {
+   "s": "最近 仕事が 忙しくて 趣味の 時間が ありません",
+   "t": "Son zamanlarda işlerim yoğun olduğu için hobilerime vaktim yok",
+   "l": "B1"
+  },
+  {
+   "s": "将来の ために 今から 英語を 勉強するつもりです",
+   "t": "Gelecek için şimdiden İngilizce çalışmayı planlıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "若い 人たちの 意見を もっと 聞くべきだと 思います",
+   "t": "Gençlerin fikirlerini daha çok dinlememiz gerektiğini düşünüyorum",
+   "l": "B1"
+  },
+  {
+   "s": "彼は 経験が 豊富なので 会社で とても 頼られています",
+   "t": "Tecrübesi çok olduğu için şirkette çok güveniliyor",
+   "l": "B1"
+  },
+  {
+   "s": "風邪を ひいたので 今日は 早く 家に 帰ります",
+   "t": "Üşüttüğüm için bugün eve erken gideceğim",
+   "l": "B1"
+  },
+  {
+   "s": "大切な 決定を する前に よく 考えた ほうがいいです",
+   "t": "Önemli bir karar vermeden önce iyice düşünmek daha iyi olur",
+   "l": "B1"
+  },
+  {
+   "s": "日本語を 話せるように なって 世界が 広がりました",
+   "t": "Japonca konuşabilir hale gelince dünyam genişledi",
+   "l": "B1"
+  },
+  {
+   "s": "将来の 仕事について 両親と 真剣に 話し合いました",
+   "t": "Gelecekteki mesleğim hakkında ailemle ciddi şekilde konuştum",
+   "l": "B1"
+  },
+  {
+   "s": "最近 ストレスが たまって よく 眠れません",
+   "t": "Son zamanlarda stres birikti ve iyi uyuyamıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "環境を 守るために 私たちが できることを 考えましょう",
+   "t": "Çevreyi korumak için yapabileceklerimizi düşünelim",
+   "l": "B1"
+  },
+  {
+   "s": "この 計画が うまく いくか どうか 少し 不安です",
+   "t": "Bu planın iyi gidip gitmeyeceği konusunda biraz endişeliyim",
+   "l": "B1"
+  },
+  {
+   "s": "新しい 技術を 学ぶことは 仕事に とても 役に立ちます",
+   "t": "Yeni teknolojiler öğrenmek iş için çok faydalıdır",
+   "l": "B1"
+  },
+  {
+   "s": "社会の 高齢化は 日本の 大きな 課題だと 言われています",
+   "t": "Toplumun yaşlanmasının Japonya'nın büyük bir sorunu olduğu söylenir",
+   "l": "B1"
+  },
+  {
+   "s": "友達に 励まされて もう 一度 挑戦する 決心を しました",
+   "t": "Arkadaşım beni cesaretlendirdi ve bir kez daha denemeye karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "試験の 結果を 見て 自分の 努力が 足りないと 気づきました",
+   "t": "Sınav sonucunu görünce kendi çabamın yetersiz olduğunu fark ettim",
+   "l": "B1"
+  },
+  {
+   "s": "たくさんの 人が 週末に 家族と 公園で 過ごしています",
+   "t": "Birçok insan hafta sonunu ailesiyle parkta geçiriyor",
+   "l": "B1"
+  },
+  {
+   "s": "雨が 降りそうなので 傘を 持って 出かけた ほうが いいと 思います",
+   "t": "Yağmur yağacak gibi olduğu için şemsiye alıp çıkmanın daha iyi olacağını düşünüyorum",
+   "l": "B2"
+  },
+  {
+   "s": "週末は 家で 映画を 見ながら ゆっくり 過ごすのが 好きです",
+   "t": "Hafta sonları evde film izleyerek rahatça vakit geçirmeyi severim",
+   "l": "B2"
+  },
+  {
+   "s": "新しい 冷蔵庫を 買う前に 値段を 比べてみる つもりです",
+   "t": "Yeni bir buzdolabı almadan önce fiyatları karşılaştırmayı düşünüyorum",
+   "l": "B2"
+  },
+  {
+   "s": "電車が 遅れたせいで 大事な 会議に 間に合いませんでした",
+   "t": "Tren geciktiği için önemli toplantıya yetişemedim",
+   "l": "B2"
+  },
+  {
+   "s": "この 店の カレーは 辛すぎて 私には 食べられませんでした",
+   "t": "Bu restoranın köriyi çok acıydı, ben yiyemedim",
+   "l": "B2"
+  },
+  {
+   "s": "旅行の 計画を 立てる 時は 天気予報を 必ず 確認します",
+   "t": "Seyahat planı yaparken hava durumunu mutlaka kontrol ederim",
+   "l": "B2"
+  },
+  {
+   "s": "予約を 変更したいのですが 来週の 土曜日は 空いていますか",
+   "t": "Rezervasyonumu değiştirmek istiyorum, gelecek hafta cumartesi müsait misiniz",
+   "l": "B2"
+  },
+  {
+   "s": "スーパーで 野菜が 安く 売られていたので たくさん 買ってしまいました",
+   "t": "Süpermarkette sebzeler ucuza satıldığı için fazlaca alıp bitirdim",
+   "l": "B2"
+  },
+  {
+   "s": "引っ越したばかりなので 家具を もう少し 買い足す 必要が あります",
+   "t": "Yeni taşındığım için biraz daha mobilya almam gerekiyor",
+   "l": "B2"
+  },
+  {
+   "s": "天気が 良ければ 明日は 公園で 友達と バーベキューを する 予定です",
+   "t": "Hava güzel olursa yarın parkta arkadaşlarımla mangal yapmayı planlıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "最近 忙しくて 趣味の 時間が ほとんど 取れなくなってしまいました",
+   "t": "Son zamanlarda o kadar meşgulüm ki hobilerime neredeyse hiç vakit ayıramaz oldum",
+   "l": "B2"
+  },
+  {
+   "s": "お客様が 来る 前に 部屋を きれいに 片付けておかなければなりません",
+   "t": "Misafirler gelmeden önce odayı güzelce toplamam gerekiyor",
+   "l": "B2"
+  },
+  {
+   "s": "台風の 影響で 飛行機が 欠航になり 旅行を 延期せざるを 得ませんでした",
+   "t": "Tayfun nedeniyle uçuşlar iptal oldu ve seyahati ertelemek zorunda kaldım",
+   "l": "B2"
+  },
+  {
+   "s": "母が 作ってくれる 味噌汁の 味が 忘れられなくて 時々 恋しくなります",
+   "t": "Annemin yaptığı miso çorbasının tadını unutamıyorum, ara sıra özlüyorum",
+   "l": "B2"
+  },
+  {
+   "s": "安い 店を 探すより 品質の 良い 商品を 選ぶほうが 結局は 得です",
+   "t": "Ucuz mağaza aramaktansa kaliteli ürün seçmek sonuçta daha kârlıdır",
+   "l": "B2"
+  },
+  {
+   "s": "一人暮らしを 始めてから 自分で 料理を する 機会が 増えました",
+   "t": "Yalnız yaşamaya başladığımdan beri kendi yemeğimi yapma fırsatım arttı",
+   "l": "B2"
+  },
+  {
+   "s": "ホテルの 部屋から 見える 夜景が 想像以上に 美しくて 感動しました",
+   "t": "Otel odasından görünen gece manzarası hayal ettiğimden daha güzeldi ve çok etkilendim",
+   "l": "B2"
+  },
+  {
+   "s": "夏休みの 間に 少しでも 日本語が 上手になるように 毎日 勉強するつもりです",
+   "t": "Yaz tatili boyunca Japoncamı en azından biraz geliştirmek için her gün çalışmayı düşünüyorum",
+   "l": "B2"
+  },
+  {
+   "s": "彼は 上司との 交渉に 失敗した 結果 会社を 辞める ことに 決めた",
+   "t": "Patronuyla yaptığı müzakerede başarısız olması sonucunda şirketten ayrılmaya karar verdi",
+   "l": "B2"
+  },
+  {
+   "s": "試験に 合格 するためには 毎日 少しずつ 勉強を 続ける 必要が あります",
+   "t": "Sınavı geçmek için her gün azar azar çalışmaya devam etmek gerekir",
+   "l": "B2"
+  },
+  {
+   "s": "医者に 運動不足が 原因で 腰痛に なったと 言われて 驚いた",
+   "t": "Doktor bel ağrımın hareketsizlikten kaynaklandığını söyleyince şaşırdım",
+   "l": "B2"
+  },
+  {
+   "s": "将来の ことを 考えると 不安で 夜も 眠れなく なってしまう",
+   "t": "Gelecek hakkında düşününce kaygıdan geceleri uyuyamaz hale geliyorum",
+   "l": "B2"
+  },
+  {
+   "s": "私は 若者の 投票率が 低い 問題を もっと 真剣に 考える べきだと 思います",
+   "t": "Bence gençlerin oy verme oranının düşük olması sorununu daha ciddiye almalıyız",
+   "l": "B2"
+  },
+  {
+   "s": "今回の 出張は 取引先との 関係を 深める 良い 機会に なるだろう",
+   "t": "Bu iş seyahati, iş ortağıyla ilişkileri geliştirmek için iyi bir fırsat olacak gibi",
+   "l": "B2"
+  },
+  {
+   "s": "締め切りに 間に合わせる ために 昨日は 夜遅くまで 残業 しました",
+   "t": "Teslim tarihine yetiştirmek için dün gece geç saatlere kadar fazla mesai yaptım",
+   "l": "B2"
+  },
+  {
+   "s": "長年 住み慣れた 町を 離れる ことに 少し ためらいを 感じている",
+   "t": "Uzun yıllardır alıştığım şehirden ayrılma konusunda biraz tereddüt ediyorum",
+   "l": "B2"
+  },
+  {
+   "s": "高齢化が 進む 日本では 介護の 人手不足が 深刻な 問題に なっている",
+   "t": "Nüfusun yaşlandığı Japonya'da bakım personeli eksikliği ciddi bir sorun haline geldi",
+   "l": "B2"
+  },
+  {
+   "s": "彼女は 自分の 意見を はっきり 主張する 一方で 他人の 話も よく 聞く",
+   "t": "O, kendi fikrini açıkça savunurken başkalarını da iyi dinler",
+   "l": "B2"
+  },
+  {
+   "s": "環境問題に 関心が ある 学生が 増えている のは 喜ばしい 傾向だ",
+   "t": "Çevre sorunlarıyla ilgilenen öğrencilerin sayısının artması sevindirici bir eğilim",
+   "l": "B2"
+  },
+  {
+   "s": "病気を 予防する ためには 規則正しい 生活を 心がける ことが 大切です",
+   "t": "Hastalıkları önlemek için düzenli bir yaşam sürmeye özen göstermek önemlidir",
+   "l": "B2"
+  },
+  {
+   "s": "新しい プロジェクトを 成功させる ために チーム全体で 協力する 必要が ある",
+   "t": "Yeni projeyi başarılı kılmak için tüm ekibin iş birliği yapması gerekiyor",
+   "l": "B2"
+  },
+  {
+   "s": "友人の 無責任な 態度に 腹が 立ったが 我慢して 何も 言わなかった",
+   "t": "Arkadaşımın sorumsuz tavrına sinirlendim ama kendimi tutup hiçbir şey söylemedim",
+   "l": "B2"
+  },
+  {
+   "s": "最近 インターネットで 情報を 簡単に 手に入れられる 反面 誤った 情報も 多い",
+   "t": "Son zamanlarda internetten bilgiye kolayca ulaşılabilse de yanlış bilgi de çok fazla",
+   "l": "B2"
+  },
+  {
+   "s": "上司に 新しい 企画を 提案した ところ 予算が 足りないと 断られて しまった",
+   "t": "Patronuma yeni bir proje önerdiğimde bütçe yetersiz diye reddedildi",
+   "l": "B2"
+  },
+  {
+   "s": "留学を 経験した ことで 自分の 考え方が 大きく 変わった と 感じる",
+   "t": "Yurt dışında eğitim görme deneyiminin düşünce tarzımı büyük ölçüde değiştirdiğini hissediyorum",
+   "l": "B2"
+  },
+  {
+   "s": "人口が 都市部に 集中 する 傾向は 地方の 衰退を 招く 恐れが ある",
+   "t": "Nüfusun kentlerde yoğunlaşma eğilimi taşranın gerilemesine yol açabilir",
+   "l": "B2"
+  },
+  {
+   "s": "私は 来年 までに 資格を 取って 転職 する つもりで 準備を 進めて いる",
+   "t": "Seneye kadar bir sertifika alıp iş değiştirmeyi planlıyorum ve hazırlıklarımı sürdürüyorum",
+   "l": "B2"
+  },
+  {
+   "s": "長年 住み慣れた 古い家を 手放すのは 思った以上に つらい決断だった",
+   "t": "Uzun yıllardır alıştığım eski evden vazgeçmek, düşündüğümden çok daha zor bir karar oldu",
+   "l": "C1"
+  },
+  {
+   "s": "スーパーで 値段を 慎重に 比べてから 一番お得な 商品を 選ぶのが 私の習慣だ",
+   "t": "Süpermarkette fiyatları dikkatle karşılaştırıp en avantajlı ürünü seçmek benim alışkanlığımdır",
+   "l": "C1"
+  },
+  {
+   "s": "台風の 影響で 予定していた 旅行を 急遽 取りやめざるを 得なかった",
+   "t": "Tayfun yüzünden planladığımız seyahati aniden iptal etmek zorunda kaldık",
+   "l": "C1"
+  },
+  {
+   "s": "この地方の 郷土料理は 素材の 味を 最大限に 生かした 素朴な 味わいが 魅力だ",
+   "t": "Bu bölgenin yöresel yemeklerinin çekiciliği, malzemenin tadını en üst düzeyde ortaya çıkaran yalın lezzetidir",
+   "l": "C1"
+  },
+  {
+   "s": "休日は 携帯電話を 手の届かない所に 置いて 読書に 没頭するようにしている",
+   "t": "Tatil günlerinde telefonumu ulaşamayacağım bir yere koyup kendimi kitap okumaya vermeye çalışıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "梅雨の時期は 湿気が 多く 洗濯物が なかなか 乾かないのが 悩みの種だ",
+   "t": "Yağmur mevsiminde nem yüksek olur ve çamaşırların bir türlü kurumaması baş belasıdır",
+   "l": "C1"
+  },
+  {
+   "s": "彼女は 細部に 至るまで 綿密に 旅行の 計画を 立てる 性格だ",
+   "t": "O, seyahat planını en ince ayrıntısına kadar titizlikle yapan bir yapıdadır",
+   "l": "C1"
+  },
+  {
+   "s": "最近 野菜の 価格が 前例のない 水準まで 高騰して 家計を 圧迫している",
+   "t": "Son zamanlarda sebze fiyatları eşi görülmemiş seviyelere çıkarak ev bütçelerini zorluyor",
+   "l": "C1"
+  },
+  {
+   "s": "引っ越し先の 部屋は 日当たりが 良く 風通しも 申し分なかった",
+   "t": "Taşındığımız odanın güneşi bol ve havalandırması da mükemmeldi",
+   "l": "C1"
+  },
+  {
+   "s": "長時間の 移動で 疲れ切っていたので ホテルに 着くなり ベッドに 倒れ込んだ",
+   "t": "Uzun yolculuktan bitkin düştüğüm için otele varır varmaz kendimi yatağa attım",
+   "l": "C1"
+  },
+  {
+   "s": "料理の 腕を 上げるために 毎週末 新しい レシピに 挑戦することにしている",
+   "t": "Yemek yapma becerimi geliştirmek için her hafta sonu yeni bir tarif denemeye karar verdim",
+   "l": "C1"
+  },
+  {
+   "s": "天気予報によると 明日は 午後から 急激に 気温が 下がり 雪になる 見込みだ",
+   "t": "Hava durumuna göre yarın öğleden sonra sıcaklık keskin biçimde düşecek ve kar yağması bekleniyor",
+   "l": "C1"
+  },
+  {
+   "s": "骨董市場で 見つけた 古い 茶碗は 値段の割に 驚くほど 品質が 良かった",
+   "t": "Antika pazarında bulduğum eski çay kasesi fiyatına göre şaşırtıcı derecede kaliteliydi",
+   "l": "C1"
+  },
+  {
+   "s": "隣の 住人との 付き合いは 適度な 距離を 保つのが 円満の 秘訣だと 思う",
+   "t": "Komşularla ilişkide ölçülü bir mesafe korumanın huzurun sırrı olduğunu düşünüyorum",
+   "l": "C1"
+  },
+  {
+   "s": "この 温泉旅館は 老舗ならではの きめ細やかな おもてなしで 評判を 呼んでいる",
+   "t": "Bu kaplıca oteli, ancak köklü bir işletmeye özgü ince misafirperverliğiyle ün kazanmıştır",
+   "l": "C1"
+  },
+  {
+   "s": "締め切りが 迫っていたにもかかわらず 友人の 誘いを 断りきれず 映画を 観に行った",
+   "t": "Son teslim tarihi yaklaşmasına rağmen arkadaşımın davetini geri çeviremeyip sinemaya gittim",
+   "l": "C1"
+  },
+  {
+   "s": "冷蔵庫に 残っていた 食材を 無駄なく 使い切るのも 立派な 節約術の 一つだ",
+   "t": "Buzdolabında kalan malzemeleri israf etmeden tüketmek de güzel bir tasarruf yöntemidir",
+   "l": "C1"
+  },
+  {
+   "s": "山登りの 魅力は 頂上からの 絶景だけでなく そこへ 至る 過程にも ある",
+   "t": "Dağa tırmanmanın cazibesi yalnızca zirveden görünen muhteşem manzarada değil, oraya varma sürecinde de yatar",
+   "l": "C1"
+  },
+  {
+   "s": "長引く 不況の 影響で 外食を 控え 自炊する 家庭が 着実に 増えている",
+   "t": "Uzayan durgunluğun etkisiyle dışarıda yemeği azaltıp evde yemek yapan hanelerin sayısı istikrarlı biçimde artıyor",
+   "l": "C1"
+  },
+  {
+   "s": "彼の 緻密な 計画は 会社の 将来を 大きく 左右する 可能性が ある",
+   "t": "Onun titiz planı şirketin geleceğini büyük ölçüde etkileyebilir",
+   "l": "C1"
+  },
+  {
+   "s": "前例のない 経済危機が 多くの 家庭の 生活を 脅かして いる",
+   "t": "Eşi benzeri görülmemiş bir ekonomik kriz birçok ailenin yaşamını tehdit ediyor",
+   "l": "C1"
+  },
+  {
+   "s": "過度な 残業は 社員の 健康を 著しく 損なう 恐れが ある",
+   "t": "Aşırı fazla mesai çalışanların sağlığına ciddi zarar verebilir",
+   "l": "C1"
+  },
+  {
+   "s": "彼女は 周囲の 反対を 押し切って 留学する 決意を 固めた",
+   "t": "Çevresindekilerin karşı çıkmasına rağmen yurt dışında okumaya kesin karar verdi",
+   "l": "C1"
+  },
+  {
+   "s": "この 新しい 制度は 若者の 就職難を 解消する 一助に なる だろう",
+   "t": "Bu yeni sistem gençlerin iş bulma zorluğunu çözmeye yardımcı olacaktır",
+   "l": "C1"
+  },
+  {
+   "s": "私は 彼の 発言が 議論の 本質を 見失って いると 感じた",
+   "t": "Onun sözlerinin tartışmanın özünü kaçırdığını hissettim",
+   "l": "C1"
+  },
+  {
+   "s": "長年の 研究の 成果が ようやく 学会で 高く 評価される ように なった",
+   "t": "Uzun yıllara dayanan araştırmanın sonuçları sonunda akademik toplantılarda yüksek takdir görmeye başladı",
+   "l": "C1"
+  },
+  {
+   "s": "不確かな 情報に 惑わされず 冷静に 状況を 判断する ことが 重要だ",
+   "t": "Belirsiz bilgilere kapılmadan durumu soğukkanlılıkla değerlendirmek önemlidir",
+   "l": "C1"
+  },
+  {
+   "s": "上司は 私の 提案を 現実離れして いると 一蹴した",
+   "t": "Müdürüm teklifimi gerçeklikten uzak diyerek reddetti",
+   "l": "C1"
+  },
+  {
+   "s": "高齢化が 進む 社会では 医療制度の 見直しが 避けて 通れない 課題だ",
+   "t": "Yaşlanmanın hızlandığı bir toplumda sağlık sisteminin gözden geçirilmesi kaçınılmaz bir sorundur",
+   "l": "C1"
+  },
+  {
+   "s": "彼は 失敗を 恐れずに 新しい 分野に 果敢に 挑戦して いる",
+   "t": "O, başarısızlıktan korkmadan yeni bir alanda cesurca kendini deniyor",
+   "l": "C1"
+  },
+  {
+   "s": "ストレスが 長期間 続くと 心身に 深刻な 影響を 及ぼす 恐れが ある",
+   "t": "Stres uzun süre devam ederse beden ve ruh sağlığı üzerinde ciddi etkiler yaratabilir",
+   "l": "C1"
+  },
+  {
+   "s": "環境問題に 対する 企業の 責任が 以前にも 増して 問われて いる",
+   "t": "Çevre sorunları konusunda şirketlerin sorumluluğu eskisinden daha fazla sorgulanıyor",
+   "l": "C1"
+  },
+  {
+   "s": "彼女の 繊細な 気遣いに 私は 何度も 救われて きた",
+   "t": "Onun ince düşüncesi beni defalarca kurtardı",
+   "l": "C1"
+  },
+  {
+   "s": "この 論文は 従来の 学説を 根底から 覆す 可能性を 秘めて いる",
+   "t": "Bu makale geleneksel teorileri kökünden altüst etme potansiyeli taşıyor",
+   "l": "C1"
+  },
+  {
+   "s": "私たちは 互いの 価値観の 違いを 尊重しながら 協力する 必要が ある",
+   "t": "Birbirimizin değer yargılarındaki farklılıklara saygı göstererek iş birliği yapmamız gerekiyor",
+   "l": "C1"
+  },
+  {
+   "s": "締め切りが 迫って いるにも かかわらず 作業は 一向に 進んで いない",
+   "t": "Son teslim tarihi yaklaşmasına rağmen iş hiç ilerlemiyor",
+   "l": "C1"
+  },
+  {
+   "s": "彼の 巧みな 話術に 聴衆は すっかり 引き込まれて しまった",
+   "t": "Dinleyiciler onun ustaca konuşma sanatına tamamen kapıldı",
+   "l": "C1"
+  },
+  {
+   "s": "将来の 不安を 抱えつつも 彼は 一歩ずつ 着実に 前へ 進んで いる",
+   "t": "Gelecek kaygısı taşımasına rağmen adım adım sağlam bir şekilde ilerliyor",
+   "l": "C1"
+  },
+  {
+   "s": "その 政策は 格差の 拡大を 助長する として 厳しく 批判された",
+   "t": "Bu politika eşitsizliğin artmasını körüklediği gerekçesiyle sert biçimde eleştirildi",
+   "l": "C1"
+  }
+ ],
+ "bosliqsiz": true
+}

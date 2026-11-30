@@ -1,0 +1,4251 @@
+{
+ "lang": "it",
+ "ui": "en",
+ "words": [
+  {
+   "w": "la madre",
+   "t": "mother",
+   "e": "👩",
+   "l": "A1",
+   "p": "la MA-dre"
+  },
+  {
+   "w": "il padre",
+   "t": "father",
+   "e": "👨",
+   "l": "A1",
+   "p": "il PA-dre"
+  },
+  {
+   "w": "il fratello",
+   "t": "brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "il fra-TEL-lo"
+  },
+  {
+   "w": "la sorella",
+   "t": "sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "la so-REL-la"
+  },
+  {
+   "w": "il nonno",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A1",
+   "p": "il NON-no"
+  },
+  {
+   "w": "la nonna",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A1",
+   "p": "la NON-na"
+  },
+  {
+   "w": "il figlio",
+   "t": "son",
+   "e": "👦",
+   "l": "A1",
+   "p": "il FIL-yo"
+  },
+  {
+   "w": "la figlia",
+   "t": "daughter",
+   "e": "👧",
+   "l": "A1",
+   "p": "la FIL-ya"
+  },
+  {
+   "w": "il marito",
+   "t": "husband",
+   "e": "🤵",
+   "l": "A1",
+   "p": "il ma-RI-to"
+  },
+  {
+   "w": "la moglie",
+   "t": "wife",
+   "e": "👰",
+   "l": "A1",
+   "p": "la MOL-lye"
+  },
+  {
+   "w": "il bambino",
+   "t": "child (boy)",
+   "e": "👶",
+   "l": "A1",
+   "p": "il bam-BI-no"
+  },
+  {
+   "w": "l'amico",
+   "t": "friend",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "la-MI-ko"
+  },
+  {
+   "w": "la famiglia",
+   "t": "family",
+   "e": "👪",
+   "l": "A1",
+   "p": "la fa-MIL-ya"
+  },
+  {
+   "w": "la testa",
+   "t": "head",
+   "e": "🗣️",
+   "l": "A1",
+   "p": "la TES-ta"
+  },
+  {
+   "w": "gli occhi",
+   "t": "eyes",
+   "e": "👀",
+   "l": "A1",
+   "p": "lyi OK-ki"
+  },
+  {
+   "w": "la bocca",
+   "t": "mouth",
+   "e": "👄",
+   "l": "A1",
+   "p": "la BOK-ka"
+  },
+  {
+   "w": "il naso",
+   "t": "nose",
+   "e": "👃",
+   "l": "A1",
+   "p": "il NA-zo"
+  },
+  {
+   "w": "la mano",
+   "t": "hand",
+   "e": "✋",
+   "l": "A1",
+   "p": "la MA-no"
+  },
+  {
+   "w": "il piede",
+   "t": "foot",
+   "e": "🦶",
+   "l": "A1",
+   "p": "il PYE-de"
+  },
+  {
+   "w": "il braccio",
+   "t": "arm",
+   "e": "💪",
+   "l": "A1",
+   "p": "il BRAT-cho"
+  },
+  {
+   "w": "la gamba",
+   "t": "leg",
+   "e": "🦵",
+   "l": "A1",
+   "p": "la GAM-ba"
+  },
+  {
+   "w": "il cuore",
+   "t": "heart",
+   "e": "❤️",
+   "l": "A1",
+   "p": "il KWO-re"
+  },
+  {
+   "w": "il dente",
+   "t": "tooth",
+   "e": "🦷",
+   "l": "A1",
+   "p": "il DEN-te"
+  },
+  {
+   "w": "il dottore",
+   "t": "doctor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "il dot-TO-re"
+  },
+  {
+   "w": "la medicina",
+   "t": "medicine",
+   "e": "💊",
+   "l": "A1",
+   "p": "la me-di-CHI-na"
+  },
+  {
+   "w": "il mal di testa",
+   "t": "headache",
+   "e": "🤕",
+   "l": "A1",
+   "p": "il mal di TES-ta"
+  },
+  {
+   "w": "la febbre",
+   "t": "fever",
+   "e": "🤒",
+   "l": "A1",
+   "p": "la FEB-bre"
+  },
+  {
+   "w": "malato",
+   "t": "sick",
+   "e": "🤒",
+   "l": "A1",
+   "p": "ma-LA-to"
+  },
+  {
+   "w": "stanco",
+   "t": "tired",
+   "e": "😴",
+   "l": "A1",
+   "p": "STAN-ko"
+  },
+  {
+   "w": "felice",
+   "t": "happy",
+   "e": "😊",
+   "l": "A1",
+   "p": "fe-LI-che"
+  },
+  {
+   "w": "triste",
+   "t": "sad",
+   "e": "😢",
+   "l": "A1",
+   "p": "TRI-ste"
+  },
+  {
+   "w": "arrabbiato",
+   "t": "angry",
+   "e": "😠",
+   "l": "A1",
+   "p": "ar-rab-BYA-to"
+  },
+  {
+   "w": "la paura",
+   "t": "fear",
+   "e": "😨",
+   "l": "A1",
+   "p": "la PAU-ra"
+  },
+  {
+   "w": "l'amore",
+   "t": "love",
+   "e": "💕",
+   "l": "A1",
+   "p": "la-MO-re"
+  },
+  {
+   "w": "gentile",
+   "t": "kind",
+   "e": "",
+   "l": "A1",
+   "p": "jen-TI-le"
+  },
+  {
+   "w": "simpatico",
+   "t": "nice",
+   "e": "",
+   "l": "A1",
+   "p": "sim-PA-ti-ko"
+  },
+  {
+   "w": "intelligente",
+   "t": "intelligent",
+   "e": "🧠",
+   "l": "A1",
+   "p": "in-tel-li-JEN-te"
+  },
+  {
+   "w": "timido",
+   "t": "shy",
+   "e": "",
+   "l": "A1",
+   "p": "TI-mi-do"
+  },
+  {
+   "w": "il vicino",
+   "t": "neighbor",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "il vi-CHI-no"
+  },
+  {
+   "w": "la casa",
+   "t": "house",
+   "e": "🏠",
+   "l": "A1",
+   "p": "la KA-za"
+  },
+  {
+   "w": "la cucina",
+   "t": "kitchen",
+   "e": "🍳",
+   "l": "A1",
+   "p": "la ku-CHEE-na"
+  },
+  {
+   "w": "la camera",
+   "t": "bedroom",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "la KA-me-ra"
+  },
+  {
+   "w": "la finestra",
+   "t": "window",
+   "e": "🪟",
+   "l": "A1",
+   "p": "la fi-NE-stra"
+  },
+  {
+   "w": "la porta",
+   "t": "door",
+   "e": "🚪",
+   "l": "A1",
+   "p": "la POR-ta"
+  },
+  {
+   "w": "il tavolo",
+   "t": "table",
+   "e": "",
+   "l": "A1",
+   "p": "il TA-vo-lo"
+  },
+  {
+   "w": "il pane",
+   "t": "bread",
+   "e": "🍞",
+   "l": "A1",
+   "p": "il PA-ne"
+  },
+  {
+   "w": "il latte",
+   "t": "milk",
+   "e": "🥛",
+   "l": "A1",
+   "p": "il LAT-te"
+  },
+  {
+   "w": "l'acqua",
+   "t": "water",
+   "e": "💧",
+   "l": "A1",
+   "p": "LAK-kua"
+  },
+  {
+   "w": "la mela",
+   "t": "apple",
+   "e": "🍎",
+   "l": "A1",
+   "p": "la ME-la"
+  },
+  {
+   "w": "il formaggio",
+   "t": "cheese",
+   "e": "🧀",
+   "l": "A1",
+   "p": "il for-MAD-djo"
+  },
+  {
+   "w": "il caffè",
+   "t": "coffee",
+   "e": "☕",
+   "l": "A1",
+   "p": "il kaf-FE"
+  },
+  {
+   "w": "la pasta",
+   "t": "pasta",
+   "e": "🍝",
+   "l": "A1",
+   "p": "la PA-sta"
+  },
+  {
+   "w": "la camicia",
+   "t": "shirt",
+   "e": "👔",
+   "l": "A1",
+   "p": "la ka-MEE-cha"
+  },
+  {
+   "w": "le scarpe",
+   "t": "shoes",
+   "e": "👟",
+   "l": "A1",
+   "p": "le SKAR-pe"
+  },
+  {
+   "w": "il cappello",
+   "t": "hat",
+   "e": "🎩",
+   "l": "A1",
+   "p": "il kap-PEL-lo"
+  },
+  {
+   "w": "la giacca",
+   "t": "jacket",
+   "e": "🧥",
+   "l": "A1",
+   "p": "la DJAK-ka"
+  },
+  {
+   "w": "il negozio",
+   "t": "shop",
+   "e": "🏪",
+   "l": "A1",
+   "p": "il ne-GO-tsyo"
+  },
+  {
+   "w": "il prezzo",
+   "t": "price",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "il PRET-tso"
+  },
+  {
+   "w": "il mercato",
+   "t": "market",
+   "e": "🛒",
+   "l": "A1",
+   "p": "il mer-KA-to"
+  },
+  {
+   "w": "la città",
+   "t": "city",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "la chit-TA"
+  },
+  {
+   "w": "la strada",
+   "t": "street",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "la STRA-da"
+  },
+  {
+   "w": "la scuola",
+   "t": "school",
+   "e": "🏫",
+   "l": "A1",
+   "p": "la SKUO-la"
+  },
+  {
+   "w": "l'ospedale",
+   "t": "hospital",
+   "e": "🏥",
+   "l": "A1",
+   "p": "os-pe-DA-le"
+  },
+  {
+   "w": "l'autobus",
+   "t": "bus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "AU-to-bus"
+  },
+  {
+   "w": "il treno",
+   "t": "train",
+   "e": "🚆",
+   "l": "A1",
+   "p": "il TRE-no"
+  },
+  {
+   "w": "la macchina",
+   "t": "car",
+   "e": "🚗",
+   "l": "A1",
+   "p": "la MAK-ki-na"
+  },
+  {
+   "w": "la bicicletta",
+   "t": "bicycle",
+   "e": "🚲",
+   "l": "A1",
+   "p": "la bi-chi-KLET-ta"
+  },
+  {
+   "w": "l'aereo",
+   "t": "airplane",
+   "e": "✈️",
+   "l": "A1",
+   "p": "a-E-re-o"
+  },
+  {
+   "w": "la valigia",
+   "t": "suitcase",
+   "e": "🧳",
+   "l": "A1",
+   "p": "la va-LEE-dja"
+  },
+  {
+   "w": "il biglietto",
+   "t": "ticket",
+   "e": "🎫",
+   "l": "A1",
+   "p": "il bil-YET-to"
+  },
+  {
+   "w": "l'albergo",
+   "t": "hotel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "al-BER-go"
+  },
+  {
+   "w": "il mare",
+   "t": "sea",
+   "e": "🌊",
+   "l": "A1",
+   "p": "il MA-re"
+  },
+  {
+   "w": "la montagna",
+   "t": "mountain",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "la mon-TAN-ya"
+  },
+  {
+   "w": "l'albero",
+   "t": "tree",
+   "e": "🌳",
+   "l": "A1",
+   "p": "AL-be-ro"
+  },
+  {
+   "w": "il fiore",
+   "t": "flower",
+   "e": "🌸",
+   "l": "A1",
+   "p": "il FYO-re"
+  },
+  {
+   "w": "il cane",
+   "t": "dog",
+   "e": "🐕",
+   "l": "A1",
+   "p": "il KA-ne"
+  },
+  {
+   "w": "il gatto",
+   "t": "cat",
+   "e": "🐈",
+   "l": "A1",
+   "p": "il GAT-to"
+  },
+  {
+   "w": "il sole",
+   "t": "sun",
+   "e": "☀️",
+   "l": "A1",
+   "p": "il SO-le"
+  },
+  {
+   "w": "la pioggia",
+   "t": "rain",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "la PYOD-dja"
+  },
+  {
+   "w": "il lavoro",
+   "t": "work",
+   "e": "",
+   "l": "A1",
+   "p": "il lavoro"
+  },
+  {
+   "w": "l'ufficio",
+   "t": "office",
+   "e": "🏢",
+   "l": "A1",
+   "p": "luffichо"
+  },
+  {
+   "w": "lo studente",
+   "t": "student",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "lo studente"
+  },
+  {
+   "w": "l'insegnante",
+   "t": "teacher",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "linsenyante"
+  },
+  {
+   "w": "il libro",
+   "t": "book",
+   "e": "📖",
+   "l": "A1",
+   "p": "il libro"
+  },
+  {
+   "w": "il computer",
+   "t": "computer",
+   "e": "💻",
+   "l": "A1",
+   "p": "il kompiuter"
+  },
+  {
+   "w": "il telefono",
+   "t": "phone",
+   "e": "📱",
+   "l": "A1",
+   "p": "il telefono"
+  },
+  {
+   "w": "il tempo",
+   "t": "time",
+   "e": "",
+   "l": "A1",
+   "p": "il tempo"
+  },
+  {
+   "w": "l'ora",
+   "t": "hour",
+   "e": "🕐",
+   "l": "A1",
+   "p": "lora"
+  },
+  {
+   "w": "oggi",
+   "t": "today",
+   "e": "📅",
+   "l": "A1",
+   "p": "oddji"
+  },
+  {
+   "w": "domani",
+   "t": "tomorrow",
+   "e": "",
+   "l": "A1",
+   "p": "domani"
+  },
+  {
+   "w": "la settimana",
+   "t": "week",
+   "e": "",
+   "l": "A1",
+   "p": "la settimana"
+  },
+  {
+   "w": "il giorno",
+   "t": "day",
+   "e": "",
+   "l": "A1",
+   "p": "il dzhorno"
+  },
+  {
+   "w": "i soldi",
+   "t": "money",
+   "e": "💰",
+   "l": "A1",
+   "p": "i soldi"
+  },
+  {
+   "w": "la banca",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A1",
+   "p": "la banka"
+  },
+  {
+   "w": "la musica",
+   "t": "music",
+   "e": "🎵",
+   "l": "A1",
+   "p": "la muzika"
+  },
+  {
+   "w": "il film",
+   "t": "movie",
+   "e": "🎬",
+   "l": "A1",
+   "p": "il film"
+  },
+  {
+   "w": "lo sport",
+   "t": "sport",
+   "e": "🏅",
+   "l": "A1",
+   "p": "lo sport"
+  },
+  {
+   "w": "il calcio",
+   "t": "football",
+   "e": "⚽",
+   "l": "A1",
+   "p": "il kaltcho"
+  },
+  {
+   "w": "lavorare",
+   "t": "to work",
+   "e": "",
+   "l": "A1",
+   "p": "lavorare"
+  },
+  {
+   "w": "studiare",
+   "t": "to study",
+   "e": "📚",
+   "l": "A1",
+   "p": "studiare"
+  },
+  {
+   "w": "parlare",
+   "t": "to speak",
+   "e": "🗣️",
+   "l": "A1",
+   "p": "parlare"
+  },
+  {
+   "w": "comprare",
+   "t": "to buy",
+   "e": "🛍️",
+   "l": "A1",
+   "p": "komprare"
+  },
+  {
+   "w": "giocare",
+   "t": "to play",
+   "e": "🎮",
+   "l": "A1",
+   "p": "dzhokare"
+  },
+  {
+   "w": "leggere",
+   "t": "to read",
+   "e": "📖",
+   "l": "A1",
+   "p": "leddzhere"
+  },
+  {
+   "w": "scrivere",
+   "t": "to write",
+   "e": "✍️",
+   "l": "A1",
+   "p": "skrivere"
+  },
+  {
+   "w": "nuovo",
+   "t": "new",
+   "e": "🆕",
+   "l": "A1",
+   "p": "nuovo"
+  },
+  {
+   "w": "facile",
+   "t": "easy",
+   "e": "",
+   "l": "A1",
+   "p": "fachile"
+  },
+  {
+   "w": "difficile",
+   "t": "difficult",
+   "e": "",
+   "l": "A1",
+   "p": "diffichile"
+  },
+  {
+   "w": "veloce",
+   "t": "fast",
+   "e": "⚡",
+   "l": "A1",
+   "p": "velotche"
+  },
+  {
+   "w": "importante",
+   "t": "important",
+   "e": "❗",
+   "l": "A1",
+   "p": "importante"
+  },
+  {
+   "w": "sempre",
+   "t": "always",
+   "e": "",
+   "l": "A1",
+   "p": "sempre"
+  },
+  {
+   "w": "molto",
+   "t": "very",
+   "e": "",
+   "l": "A1",
+   "p": "molto"
+  },
+  {
+   "w": "adesso",
+   "t": "now",
+   "e": "",
+   "l": "A1",
+   "p": "adesso"
+  },
+  {
+   "w": "lo zio",
+   "t": "uncle",
+   "e": "",
+   "l": "A2",
+   "p": "lo dzio"
+  },
+  {
+   "w": "la zia",
+   "t": "aunt",
+   "e": "",
+   "l": "A2",
+   "p": "la dzia"
+  },
+  {
+   "w": "il cugino",
+   "t": "cousin (male)",
+   "e": "",
+   "l": "A2",
+   "p": "il kudjino"
+  },
+  {
+   "w": "il nipote",
+   "t": "grandchild, nephew",
+   "e": "",
+   "l": "A2",
+   "p": "il nipote"
+  },
+  {
+   "w": "il ragazzo",
+   "t": "boy, boyfriend",
+   "e": "👦",
+   "l": "A2",
+   "p": "il ragatstso"
+  },
+  {
+   "w": "la ragazza",
+   "t": "girl, girlfriend",
+   "e": "👧",
+   "l": "A2",
+   "p": "la ragatstsa"
+  },
+  {
+   "w": "il corpo",
+   "t": "body",
+   "e": "🧍",
+   "l": "A2",
+   "p": "il korpo"
+  },
+  {
+   "w": "la faccia",
+   "t": "face",
+   "e": "",
+   "l": "A2",
+   "p": "la fatcha"
+  },
+  {
+   "w": "l'orecchio",
+   "t": "ear",
+   "e": "👂",
+   "l": "A2",
+   "p": "lorekkyo"
+  },
+  {
+   "w": "la schiena",
+   "t": "back",
+   "e": "",
+   "l": "A2",
+   "p": "la skyena"
+  },
+  {
+   "w": "la pancia",
+   "t": "belly",
+   "e": "",
+   "l": "A2",
+   "p": "la pancha"
+  },
+  {
+   "w": "il dolore",
+   "t": "pain",
+   "e": "",
+   "l": "A2",
+   "p": "il dolore"
+  },
+  {
+   "w": "il medico",
+   "t": "doctor",
+   "e": "👨‍⚕️",
+   "l": "A2",
+   "p": "il mediko"
+  },
+  {
+   "w": "il raffreddore",
+   "t": "cold",
+   "e": "🤧",
+   "l": "A2",
+   "p": "il raffreddore"
+  },
+  {
+   "w": "il divano",
+   "t": "sofa",
+   "e": "🛋️",
+   "l": "A2",
+   "p": "il divano"
+  },
+  {
+   "w": "il frigorifero",
+   "t": "fridge",
+   "e": "",
+   "l": "A2",
+   "p": "il frigorifero"
+  },
+  {
+   "w": "l'affitto",
+   "t": "rent",
+   "e": "",
+   "l": "A2",
+   "p": "laffitto"
+  },
+  {
+   "w": "la colazione",
+   "t": "breakfast",
+   "e": "🥐",
+   "l": "A2",
+   "p": "la kolatsione"
+  },
+  {
+   "w": "il pesce",
+   "t": "fish",
+   "e": "🐟",
+   "l": "A2",
+   "p": "il pesshe"
+  },
+  {
+   "w": "la bibita",
+   "t": "drink",
+   "e": "🥤",
+   "l": "A2",
+   "p": "la bibita"
+  },
+  {
+   "w": "il conto",
+   "t": "bill",
+   "e": "🧾",
+   "l": "A2",
+   "p": "il konto"
+  },
+  {
+   "w": "la gonna",
+   "t": "skirt",
+   "e": "",
+   "l": "A2",
+   "p": "la gonna"
+  },
+  {
+   "w": "il saldo",
+   "t": "sale",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "il saldo"
+  },
+  {
+   "w": "lo scontrino",
+   "t": "receipt",
+   "e": "🧾",
+   "l": "A2",
+   "p": "lo skontrino"
+  },
+  {
+   "w": "il camerino",
+   "t": "fitting room",
+   "e": "",
+   "l": "A2",
+   "p": "il kamerino"
+  },
+  {
+   "w": "il marciapiede",
+   "t": "sidewalk",
+   "e": "",
+   "l": "A2",
+   "p": "il marchapiede"
+  },
+  {
+   "w": "l'incrocio",
+   "t": "intersection",
+   "e": "",
+   "l": "A2",
+   "p": "inkrocho"
+  },
+  {
+   "w": "il semaforo",
+   "t": "traffic light",
+   "e": "🚦",
+   "l": "A2",
+   "p": "il semaforo"
+  },
+  {
+   "w": "il ponte",
+   "t": "bridge",
+   "e": "🌉",
+   "l": "A2",
+   "p": "il ponte"
+  },
+  {
+   "w": "la fermata",
+   "t": "stop",
+   "e": "🚏",
+   "l": "A2",
+   "p": "la fermata"
+  },
+  {
+   "w": "il binario",
+   "t": "platform",
+   "e": "🛤️",
+   "l": "A2",
+   "p": "il binario"
+  },
+  {
+   "w": "il ritardo",
+   "t": "delay",
+   "e": "",
+   "l": "A2",
+   "p": "il ritardo"
+  },
+  {
+   "w": "il passaporto",
+   "t": "passport",
+   "e": "🛂",
+   "l": "A2",
+   "p": "il passaporto"
+  },
+  {
+   "w": "la prenotazione",
+   "t": "reservation",
+   "e": "📅",
+   "l": "A2",
+   "p": "la prenotatsione"
+  },
+  {
+   "w": "la spiaggia",
+   "t": "beach",
+   "e": "🏖️",
+   "l": "A2",
+   "p": "la spiaddzha"
+  },
+  {
+   "w": "il lago",
+   "t": "lake",
+   "e": "",
+   "l": "A2",
+   "p": "il lago"
+  },
+  {
+   "w": "il fiume",
+   "t": "river",
+   "e": "",
+   "l": "A2",
+   "p": "il fiume"
+  },
+  {
+   "w": "il bosco",
+   "t": "woods",
+   "e": "🌲",
+   "l": "A2",
+   "p": "il bosko"
+  },
+  {
+   "w": "il coniglio",
+   "t": "rabbit",
+   "e": "🐇",
+   "l": "A2",
+   "p": "il konilyo"
+  },
+  {
+   "w": "la mucca",
+   "t": "cow",
+   "e": "🐄",
+   "l": "A2",
+   "p": "la mukka"
+  },
+  {
+   "w": "l'uccello",
+   "t": "bird",
+   "e": "🐦",
+   "l": "A2",
+   "p": "uchello"
+  },
+  {
+   "w": "la nebbia",
+   "t": "fog",
+   "e": "🌫️",
+   "l": "A2",
+   "p": "la nebbia"
+  },
+  {
+   "w": "il temporale",
+   "t": "thunderstorm",
+   "e": "⛈️",
+   "l": "A2",
+   "p": "il temporale"
+  },
+  {
+   "w": "il colleghi",
+   "t": "colleagues",
+   "e": "",
+   "l": "A2",
+   "p": "il kollegi"
+  },
+  {
+   "w": "lo stipendio",
+   "t": "salary",
+   "e": "",
+   "l": "A2",
+   "p": "lo stipendio"
+  },
+  {
+   "w": "la riunione",
+   "t": "meeting",
+   "e": "",
+   "l": "A2",
+   "p": "la riunione"
+  },
+  {
+   "w": "l'esame",
+   "t": "exam",
+   "e": "",
+   "l": "A2",
+   "p": "lezame"
+  },
+  {
+   "w": "la lezione",
+   "t": "lesson",
+   "e": "",
+   "l": "A2",
+   "p": "la letsione"
+  },
+  {
+   "w": "la password",
+   "t": "password",
+   "e": "",
+   "l": "A2",
+   "p": "la password"
+  },
+  {
+   "w": "il sito web",
+   "t": "website",
+   "e": "🌐",
+   "l": "A2",
+   "p": "il sito web"
+  },
+  {
+   "w": "scaricare",
+   "t": "to download",
+   "e": "⏬",
+   "l": "A2",
+   "p": "skarikare"
+  },
+  {
+   "w": "l'orologio",
+   "t": "clock",
+   "e": "🕰️",
+   "l": "A2",
+   "p": "lorolodzho"
+  },
+  {
+   "w": "il mese",
+   "t": "month",
+   "e": "",
+   "l": "A2",
+   "p": "il mese"
+  },
+  {
+   "w": "la carta di credito",
+   "t": "credit card",
+   "e": "💳",
+   "l": "A2",
+   "p": "la karta di kredito"
+  },
+  {
+   "w": "risparmiare",
+   "t": "to save",
+   "e": "",
+   "l": "A2",
+   "p": "rispar'miare"
+  },
+  {
+   "w": "costoso",
+   "t": "expensive",
+   "e": "",
+   "l": "A2",
+   "p": "kostozo"
+  },
+  {
+   "w": "il cittadino",
+   "t": "citizen",
+   "e": "",
+   "l": "A2",
+   "p": "il chittadino"
+  },
+  {
+   "w": "il giornale",
+   "t": "newspaper",
+   "e": "📰",
+   "l": "A2",
+   "p": "il dzhornale"
+  },
+  {
+   "w": "il volontario",
+   "t": "volunteer",
+   "e": "",
+   "l": "A2",
+   "p": "il volontario"
+  },
+  {
+   "w": "il hobby",
+   "t": "hobby",
+   "e": "",
+   "l": "A2",
+   "p": "il obbi"
+  },
+  {
+   "w": "la chitarra",
+   "t": "guitar",
+   "e": "🎸",
+   "l": "A2",
+   "p": "la kitarra"
+  },
+  {
+   "w": "la pittura",
+   "t": "painting",
+   "e": "🎨",
+   "l": "A2",
+   "p": "la pittura"
+  },
+  {
+   "w": "nuotare",
+   "t": "to swim",
+   "e": "🏊",
+   "l": "A2",
+   "p": "nuotare"
+  },
+  {
+   "w": "viaggiare",
+   "t": "to travel",
+   "e": "✈️",
+   "l": "A2",
+   "p": "viadzhare"
+  },
+  {
+   "w": "incontrare",
+   "t": "to meet",
+   "e": "🤝",
+   "l": "A2",
+   "p": "inkontrare"
+  },
+  {
+   "w": "cercare",
+   "t": "to look for",
+   "e": "🔍",
+   "l": "A2",
+   "p": "cherkare"
+  },
+  {
+   "w": "decidere",
+   "t": "to decide",
+   "e": "",
+   "l": "A2",
+   "p": "dechidere"
+  },
+  {
+   "w": "spesso",
+   "t": "often",
+   "e": "",
+   "l": "A2",
+   "p": "spesso"
+  },
+  {
+   "w": "di solito",
+   "t": "usually",
+   "e": "",
+   "l": "A2",
+   "p": "di solito"
+  },
+  {
+   "w": "la fiducia",
+   "t": "trust",
+   "e": "",
+   "l": "B1",
+   "p": "la fidu-cha"
+  },
+  {
+   "w": "la parentela",
+   "t": "relatives",
+   "e": "",
+   "l": "B1",
+   "p": "la paren-tela"
+  },
+  {
+   "w": "il fratellastro",
+   "t": "stepbrother",
+   "e": "",
+   "l": "B1",
+   "p": "il fratel-lastro"
+  },
+  {
+   "w": "la vecchiaia",
+   "t": "old age",
+   "e": "",
+   "l": "B1",
+   "p": "la vekkia-ia"
+  },
+  {
+   "w": "l'infanzia",
+   "t": "childhood",
+   "e": "",
+   "l": "B1",
+   "p": "lin-fan-tsia"
+  },
+  {
+   "w": "l'adolescenza",
+   "t": "adolescence",
+   "e": "",
+   "l": "B1",
+   "p": "la-do-le-shen-tsa"
+  },
+  {
+   "w": "il carattere",
+   "t": "character",
+   "e": "",
+   "l": "B1",
+   "p": "il ka-rat-te-re"
+  },
+  {
+   "w": "la pazienza",
+   "t": "patience",
+   "e": "",
+   "l": "B1",
+   "p": "la pa-tsien-tsa"
+  },
+  {
+   "w": "l'orgoglio",
+   "t": "pride",
+   "e": "",
+   "l": "B1",
+   "p": "lor-go-lio"
+  },
+  {
+   "w": "la vergogna",
+   "t": "shame",
+   "e": "",
+   "l": "B1",
+   "p": "la ver-go-nya"
+  },
+  {
+   "w": "la gelosia",
+   "t": "jealousy",
+   "e": "",
+   "l": "B1",
+   "p": "la dzhe-lo-zia"
+  },
+  {
+   "w": "la delusione",
+   "t": "disappointment",
+   "e": "",
+   "l": "B1",
+   "p": "la de-lu-zio-ne"
+  },
+  {
+   "w": "la preoccupazione",
+   "t": "worry",
+   "e": "",
+   "l": "B1",
+   "p": "la pre-ok-ku-pa-tsio-ne"
+  },
+  {
+   "w": "la tristezza",
+   "t": "sadness",
+   "e": "",
+   "l": "B1",
+   "p": "la tris-tet-tsa"
+  },
+  {
+   "w": "la rabbia",
+   "t": "anger",
+   "e": "",
+   "l": "B1",
+   "p": "la rab-bia"
+  },
+  {
+   "w": "la sorpresa",
+   "t": "surprise",
+   "e": "",
+   "l": "B1",
+   "p": "la sor-pre-za"
+  },
+  {
+   "w": "generoso",
+   "t": "generous",
+   "e": "",
+   "l": "B1",
+   "p": "dzhe-ne-ro-zo"
+  },
+  {
+   "w": "testardo",
+   "t": "stubborn",
+   "e": "",
+   "l": "B1",
+   "p": "tes-tar-do"
+  },
+  {
+   "w": "affidabile",
+   "t": "reliable",
+   "e": "",
+   "l": "B1",
+   "p": "af-fi-da-bi-le"
+  },
+  {
+   "w": "sensibile",
+   "t": "sensitive",
+   "e": "",
+   "l": "B1",
+   "p": "sen-si-bi-le"
+  },
+  {
+   "w": "il litigio",
+   "t": "quarrel",
+   "e": "",
+   "l": "B1",
+   "p": "il li-ti-dzho"
+  },
+  {
+   "w": "la riconciliazione",
+   "t": "reconciliation",
+   "e": "",
+   "l": "B1",
+   "p": "la ri-kon-chi-lia-tsio-ne"
+  },
+  {
+   "w": "la separazione",
+   "t": "separation",
+   "e": "",
+   "l": "B1",
+   "p": "la se-pa-ra-tsio-ne"
+  },
+  {
+   "w": "il matrimonio",
+   "t": "marriage",
+   "e": "",
+   "l": "B1",
+   "p": "il ma-tri-mo-nio"
+  },
+  {
+   "w": "il divorzio",
+   "t": "divorce",
+   "e": "",
+   "l": "B1",
+   "p": "il di-vor-tsio"
+  },
+  {
+   "w": "il coetaneo",
+   "t": "peer",
+   "e": "",
+   "l": "B1",
+   "p": "il ko-e-ta-ne-o"
+  },
+  {
+   "w": "il conoscente",
+   "t": "acquaintance",
+   "e": "",
+   "l": "B1",
+   "p": "il ko-no-shen-te"
+  },
+  {
+   "w": "la gola",
+   "t": "throat",
+   "e": "",
+   "l": "B1",
+   "p": "la go-la"
+  },
+  {
+   "w": "il polmone",
+   "t": "lung",
+   "e": "",
+   "l": "B1",
+   "p": "il pol-mo-ne"
+  },
+  {
+   "w": "il sangue",
+   "t": "blood",
+   "e": "",
+   "l": "B1",
+   "p": "il san-gue"
+  },
+  {
+   "w": "la ferita",
+   "t": "wound",
+   "e": "",
+   "l": "B1",
+   "p": "la fe-ri-ta"
+  },
+  {
+   "w": "la guarigione",
+   "t": "recovery",
+   "e": "",
+   "l": "B1",
+   "p": "la gua-ri-dzho-ne"
+  },
+  {
+   "w": "la cura",
+   "t": "treatment",
+   "e": "",
+   "l": "B1",
+   "p": "la ku-ra"
+  },
+  {
+   "w": "lo stress",
+   "t": "stress",
+   "e": "",
+   "l": "B1",
+   "p": "lo stres"
+  },
+  {
+   "w": "il quartiere",
+   "t": "neighborhood",
+   "e": "",
+   "l": "B1",
+   "p": "kwar-TYE-re"
+  },
+  {
+   "w": "il pavimento",
+   "t": "floor",
+   "e": "",
+   "l": "B1",
+   "p": "pa-vee-MEN-to"
+  },
+  {
+   "w": "il soffitto",
+   "t": "ceiling",
+   "e": "",
+   "l": "B1",
+   "p": "sof-FEET-to"
+  },
+  {
+   "w": "la lavatrice",
+   "t": "washing machine",
+   "e": "",
+   "l": "B1",
+   "p": "la-va-TREE-che"
+  },
+  {
+   "w": "la ricetta",
+   "t": "recipe",
+   "e": "",
+   "l": "B1",
+   "p": "ree-CHET-ta"
+  },
+  {
+   "w": "gli ingredienti",
+   "t": "ingredients",
+   "e": "",
+   "l": "B1",
+   "p": "lyee een-gre-DYEN-tee"
+  },
+  {
+   "w": "il sapore",
+   "t": "flavor",
+   "e": "",
+   "l": "B1",
+   "p": "sa-PO-re"
+  },
+  {
+   "w": "la bevanda",
+   "t": "beverage",
+   "e": "",
+   "l": "B1",
+   "p": "be-VAN-da"
+  },
+  {
+   "w": "la mancia",
+   "t": "tip",
+   "e": "",
+   "l": "B1",
+   "p": "MAN-cha"
+  },
+  {
+   "w": "il maglione",
+   "t": "sweater",
+   "e": "",
+   "l": "B1",
+   "p": "ma-LYO-ne"
+  },
+  {
+   "w": "la taglia",
+   "t": "size",
+   "e": "",
+   "l": "B1",
+   "p": "TA-lya"
+  },
+  {
+   "w": "gli occhiali",
+   "t": "glasses",
+   "e": "",
+   "l": "B1",
+   "p": "lyee ok-KYA-lee"
+  },
+  {
+   "w": "lo sconto",
+   "t": "discount",
+   "e": "",
+   "l": "B1",
+   "p": "SKON-to"
+  },
+  {
+   "w": "il traffico",
+   "t": "traffic",
+   "e": "",
+   "l": "B1",
+   "p": "TRAF-fee-ko"
+  },
+  {
+   "w": "la dogana",
+   "t": "customs",
+   "e": "",
+   "l": "B1",
+   "p": "do-GA-na"
+  },
+  {
+   "w": "il paesaggio",
+   "t": "landscape",
+   "e": "",
+   "l": "B1",
+   "p": "pa-e-ZAJ-jo"
+  },
+  {
+   "w": "il ruscello",
+   "t": "stream",
+   "e": "",
+   "l": "B1",
+   "p": "roo-SHEL-lo"
+  },
+  {
+   "w": "la tartaruga",
+   "t": "turtle",
+   "e": "",
+   "l": "B1",
+   "p": "tar-ta-ROO-ga"
+  },
+  {
+   "w": "lo scoiattolo",
+   "t": "squirrel",
+   "e": "",
+   "l": "B1",
+   "p": "sko-YAT-to-lo"
+  },
+  {
+   "w": "l'ombrello",
+   "t": "umbrella",
+   "e": "",
+   "l": "B1",
+   "p": "om-BREL-lo"
+  },
+  {
+   "w": "il colloquio",
+   "t": "interview",
+   "e": "",
+   "l": "B1",
+   "p": "il kol-lo-kvio"
+  },
+  {
+   "w": "l'esperienza",
+   "t": "experience",
+   "e": "",
+   "l": "B1",
+   "p": "le-spe-rien-tsa"
+  },
+  {
+   "w": "la decisione",
+   "t": "decision",
+   "e": "",
+   "l": "B1",
+   "p": "la de-chi-zio-ne"
+  },
+  {
+   "w": "migliorare",
+   "t": "to improve",
+   "e": "",
+   "l": "B1",
+   "p": "mil-lio-ra-re"
+  },
+  {
+   "w": "la scadenza",
+   "t": "deadline",
+   "e": "",
+   "l": "B1",
+   "p": "la ska-den-tsa"
+  },
+  {
+   "w": "il risparmio",
+   "t": "saving",
+   "e": "",
+   "l": "B1",
+   "p": "il ri-spar-mio"
+  },
+  {
+   "w": "il debito",
+   "t": "debt",
+   "e": "",
+   "l": "B1",
+   "p": "il de-bi-to"
+  },
+  {
+   "w": "la bolletta",
+   "t": "utility bill",
+   "e": "",
+   "l": "B1",
+   "p": "la bol-let-ta"
+  },
+  {
+   "w": "la borsa di studio",
+   "t": "scholarship",
+   "e": "",
+   "l": "B1",
+   "p": "la bor-sa di stu-dio"
+  },
+  {
+   "w": "la laurea",
+   "t": "university degree",
+   "e": "",
+   "l": "B1",
+   "p": "la lau-re-a"
+  },
+  {
+   "w": "il corso",
+   "t": "course",
+   "e": "",
+   "l": "B1",
+   "p": "il kor-so"
+  },
+  {
+   "w": "l'applicazione",
+   "t": "app",
+   "e": "",
+   "l": "B1",
+   "p": "lap-pli-ka-tsio-ne"
+  },
+  {
+   "w": "la connessione",
+   "t": "connection",
+   "e": "",
+   "l": "B1",
+   "p": "la kon-nes-sio-ne"
+  },
+  {
+   "w": "il tempo libero",
+   "t": "free time",
+   "e": "",
+   "l": "B1",
+   "p": "il tem-po li-be-ro"
+  },
+  {
+   "w": "ormai",
+   "t": "by now",
+   "e": "",
+   "l": "B1",
+   "p": "or-mai"
+  },
+  {
+   "w": "la società",
+   "t": "society",
+   "e": "",
+   "l": "B1",
+   "p": "la so-chie-ta"
+  },
+  {
+   "w": "il diritto",
+   "t": "right",
+   "e": "",
+   "l": "B1",
+   "p": "il di-rit-to"
+  },
+  {
+   "w": "il volontariato",
+   "t": "volunteering",
+   "e": "",
+   "l": "B1",
+   "p": "il vo-lon-ta-ria-to"
+  },
+  {
+   "w": "la disoccupazione",
+   "t": "unemployment",
+   "e": "",
+   "l": "B1",
+   "p": "la di-zok-ku-pa-tsio-ne"
+  },
+  {
+   "w": "la giardinaggio",
+   "t": "gardening",
+   "e": "",
+   "l": "B1",
+   "p": "il jar-di-nad-jo"
+  },
+  {
+   "w": "la passeggiata",
+   "t": "walk",
+   "e": "",
+   "l": "B1",
+   "p": "la pas-sed-jia-ta"
+  },
+  {
+   "w": "suonare",
+   "t": "to play (an instrument)",
+   "e": "",
+   "l": "B1",
+   "p": "suo-na-re"
+  },
+  {
+   "w": "raggiungere",
+   "t": "to reach",
+   "e": "",
+   "l": "B1",
+   "p": "rad-jun-je-re"
+  },
+  {
+   "w": "scegliere",
+   "t": "to choose",
+   "e": "",
+   "l": "B1",
+   "p": "shel-lie-re"
+  },
+  {
+   "w": "dimenticare",
+   "t": "to forget",
+   "e": "",
+   "l": "B1",
+   "p": "di-men-ti-ka-re"
+  },
+  {
+   "w": "stressante",
+   "t": "stressful",
+   "e": "",
+   "l": "B1",
+   "p": "stres-san-te"
+  },
+  {
+   "w": "soddisfatto",
+   "t": "satisfied",
+   "e": "",
+   "l": "B1",
+   "p": "sod-dis-fat-to"
+  },
+  {
+   "w": "prezioso",
+   "t": "precious",
+   "e": "",
+   "l": "B1",
+   "p": "pre-tsio-zo"
+  },
+  {
+   "w": "purtroppo",
+   "t": "unfortunately",
+   "e": "",
+   "l": "B1",
+   "p": "pur-trop-po"
+  },
+  {
+   "w": "soprattutto",
+   "t": "especially",
+   "e": "",
+   "l": "B1",
+   "p": "sop-rat-tut-to"
+  },
+  {
+   "w": "nonostante",
+   "t": "despite",
+   "e": "",
+   "l": "B1",
+   "p": "no-no-stan-te"
+  },
+  {
+   "w": "l'antenato",
+   "t": "ancestor",
+   "e": "",
+   "l": "B2",
+   "p": "antenato"
+  },
+  {
+   "w": "il parente",
+   "t": "relative",
+   "e": "",
+   "l": "B2",
+   "p": "parente"
+  },
+  {
+   "w": "il vedovo",
+   "t": "widower",
+   "e": "",
+   "l": "B2",
+   "p": "vedovo"
+  },
+  {
+   "w": "il gemello",
+   "t": "twin",
+   "e": "",
+   "l": "B2",
+   "p": "dzhemello"
+  },
+  {
+   "w": "il suocero",
+   "t": "father-in-law",
+   "e": "",
+   "l": "B2",
+   "p": "suochero"
+  },
+  {
+   "w": "la cognata",
+   "t": "sister-in-law",
+   "e": "",
+   "l": "B2",
+   "p": "koniata"
+  },
+  {
+   "w": "il patrigno",
+   "t": "stepfather",
+   "e": "",
+   "l": "B2",
+   "p": "patrinio"
+  },
+  {
+   "w": "la fronte",
+   "t": "forehead",
+   "e": "",
+   "l": "B2",
+   "p": "fronte"
+  },
+  {
+   "w": "il sopracciglio",
+   "t": "eyebrow",
+   "e": "",
+   "l": "B2",
+   "p": "soprachillio"
+  },
+  {
+   "w": "la caviglia",
+   "t": "ankle",
+   "e": "",
+   "l": "B2",
+   "p": "kavilia"
+  },
+  {
+   "w": "il fegato",
+   "t": "liver",
+   "e": "",
+   "l": "B2",
+   "p": "fegato"
+  },
+  {
+   "w": "il malessere",
+   "t": "malaise, unwell feeling",
+   "e": "",
+   "l": "B2",
+   "p": "malessere"
+  },
+  {
+   "w": "il sintomo",
+   "t": "symptom",
+   "e": "",
+   "l": "B2",
+   "p": "sintomo"
+  },
+  {
+   "w": "il ricovero",
+   "t": "hospitalization",
+   "e": "",
+   "l": "B2",
+   "p": "rikovero"
+  },
+  {
+   "w": "affaticato",
+   "t": "exhausted, tired out",
+   "e": "",
+   "l": "B2",
+   "p": "affatikato"
+  },
+  {
+   "w": "il rimorso",
+   "t": "remorse",
+   "e": "",
+   "l": "B2",
+   "p": "rimorso"
+  },
+  {
+   "w": "l'invidia",
+   "t": "envy",
+   "e": "",
+   "l": "B2",
+   "p": "invidia"
+  },
+  {
+   "w": "la nostalgia",
+   "t": "nostalgia",
+   "e": "",
+   "l": "B2",
+   "p": "nostaljia"
+  },
+  {
+   "w": "sollevato",
+   "t": "relieved",
+   "e": "",
+   "l": "B2",
+   "p": "sollevato"
+  },
+  {
+   "w": "imbarazzato",
+   "t": "embarrassed",
+   "e": "",
+   "l": "B2",
+   "p": "imbarattsato"
+  },
+  {
+   "w": "scontroso",
+   "t": "grumpy, surly",
+   "e": "",
+   "l": "B2",
+   "p": "skontroso"
+  },
+  {
+   "w": "scrupoloso",
+   "t": "meticulous",
+   "e": "",
+   "l": "B2",
+   "p": "skrupoloso"
+  },
+  {
+   "w": "la rottura",
+   "t": "break-up",
+   "e": "",
+   "l": "B2",
+   "p": "rottura"
+  },
+  {
+   "w": "il corteggiamento",
+   "t": "courtship",
+   "e": "",
+   "l": "B2",
+   "p": "korteddzhamento"
+  },
+  {
+   "w": "il confidente",
+   "t": "confidant",
+   "e": "",
+   "l": "B2",
+   "p": "konfidente"
+  },
+  {
+   "w": "il condominio",
+   "t": "apartment building",
+   "e": "",
+   "l": "B2",
+   "p": "kon-do-MEE-nyo"
+  },
+  {
+   "w": "la ristrutturazione",
+   "t": "renovation",
+   "e": "",
+   "l": "B2",
+   "p": "ree-stroot-too-rat-SYO-ne"
+  },
+  {
+   "w": "il riscaldamento",
+   "t": "heating",
+   "e": "",
+   "l": "B2",
+   "p": "ree-skal-da-MEN-to"
+  },
+  {
+   "w": "la lavastoviglie",
+   "t": "dishwasher",
+   "e": "",
+   "l": "B2",
+   "p": "la-va-sto-VEE-lye"
+  },
+  {
+   "w": "la ringhiera",
+   "t": "railing",
+   "e": "",
+   "l": "B2",
+   "p": "reen-GYE-ra"
+  },
+  {
+   "w": "la mensola",
+   "t": "shelf",
+   "e": "",
+   "l": "B2",
+   "p": "MEN-so-la"
+  },
+  {
+   "w": "il ripostiglio",
+   "t": "storage closet",
+   "e": "",
+   "l": "B2",
+   "p": "ree-po-STEE-lyo"
+  },
+  {
+   "w": "il sugo",
+   "t": "sauce",
+   "e": "",
+   "l": "B2",
+   "p": "SOO-go"
+  },
+  {
+   "w": "l'impasto",
+   "t": "dough",
+   "e": "",
+   "l": "B2",
+   "p": "eem-PA-sto"
+  },
+  {
+   "w": "l'etichetta",
+   "t": "label, tag",
+   "e": "",
+   "l": "B2",
+   "p": "le-tee-KET-ta"
+  },
+  {
+   "w": "la sciarpa",
+   "t": "scarf",
+   "e": "",
+   "l": "B2",
+   "p": "SHAR-pa"
+  },
+  {
+   "w": "la cintura",
+   "t": "belt",
+   "e": "",
+   "l": "B2",
+   "p": "cheen-TOO-ra"
+  },
+  {
+   "w": "gli stivali",
+   "t": "boots",
+   "e": "",
+   "l": "B2",
+   "p": "stee-VA-lee"
+  },
+  {
+   "w": "il rimborso",
+   "t": "refund",
+   "e": "",
+   "l": "B2",
+   "p": "reem-BOR-so"
+  },
+  {
+   "w": "il carrello",
+   "t": "shopping cart",
+   "e": "",
+   "l": "B2",
+   "p": "kar-REL-lo"
+  },
+  {
+   "w": "la tangenziale",
+   "t": "ring road, bypass",
+   "e": "",
+   "l": "B2",
+   "p": "tan-jen-TSYA-le"
+  },
+  {
+   "w": "il sentiero",
+   "t": "trail, path",
+   "e": "",
+   "l": "B2",
+   "p": "sen-TYE-ro"
+  },
+  {
+   "w": "la cascata",
+   "t": "waterfall",
+   "e": "",
+   "l": "B2",
+   "p": "ka-SKA-ta"
+  },
+  {
+   "w": "il gregge",
+   "t": "flock",
+   "e": "",
+   "l": "B2",
+   "p": "GRED-je"
+  },
+  {
+   "w": "il dipendente",
+   "t": "employee",
+   "e": "",
+   "l": "B2",
+   "p": "il di-pen-den-te"
+  },
+  {
+   "w": "il datore di lavoro",
+   "t": "employer",
+   "e": "",
+   "l": "B2",
+   "p": "il da-to-re di la-vo-ro"
+  },
+  {
+   "w": "la ricerca",
+   "t": "research",
+   "e": "",
+   "l": "B2",
+   "p": "la ri-cher-ka"
+  },
+  {
+   "w": "il aggiornamento",
+   "t": "update",
+   "e": "",
+   "l": "B2",
+   "p": "il ad-jor-na-men-to"
+  },
+  {
+   "w": "la rete",
+   "t": "network",
+   "e": "",
+   "l": "B2",
+   "p": "la re-te"
+  },
+  {
+   "w": "il guasto",
+   "t": "breakdown, fault",
+   "e": "",
+   "l": "B2",
+   "p": "il gua-sto"
+  },
+  {
+   "w": "rimandare",
+   "t": "to postpone",
+   "e": "",
+   "l": "B2",
+   "p": "ri-man-da-re"
+  },
+  {
+   "w": "l'orario",
+   "t": "schedule",
+   "e": "",
+   "l": "B2",
+   "p": "lo-ra-rio"
+  },
+  {
+   "w": "il mutuo",
+   "t": "mortgage",
+   "e": "",
+   "l": "B2",
+   "p": "il mu-tu-o"
+  },
+  {
+   "w": "la tassa",
+   "t": "tax",
+   "e": "",
+   "l": "B2",
+   "p": "la tas-sa"
+  },
+  {
+   "w": "l'ambiente",
+   "t": "environment",
+   "e": "",
+   "l": "B2",
+   "p": "lam-bien-te"
+  },
+  {
+   "w": "la disuguaglianza",
+   "t": "inequality",
+   "e": "",
+   "l": "B2",
+   "p": "la di-su-gua-lyan-tsa"
+  },
+  {
+   "w": "la cittadinanza",
+   "t": "citizenship",
+   "e": "",
+   "l": "B2",
+   "p": "la chit-ta-di-nan-tsa"
+  },
+  {
+   "w": "l'uncinetto",
+   "t": "crochet",
+   "e": "",
+   "l": "B2",
+   "p": "lun-chi-net-to"
+  },
+  {
+   "w": "la collezione",
+   "t": "collection",
+   "e": "",
+   "l": "B2",
+   "p": "la kol-le-tsio-ne"
+  },
+  {
+   "w": "il passatempo",
+   "t": "pastime, hobby",
+   "e": "",
+   "l": "B2",
+   "p": "il pas-sa-tem-po"
+  },
+  {
+   "w": "trattare",
+   "t": "to treat, deal with",
+   "e": "",
+   "l": "B2",
+   "p": "trat-ta-re"
+  },
+  {
+   "w": "affrontare",
+   "t": "to face, tackle",
+   "e": "",
+   "l": "B2",
+   "p": "af-fron-ta-re"
+  },
+  {
+   "w": "sfruttare",
+   "t": "to exploit, make the most of",
+   "e": "",
+   "l": "B2",
+   "p": "sfrut-ta-re"
+  },
+  {
+   "w": "restio",
+   "t": "reluctant",
+   "e": "",
+   "l": "B2",
+   "p": "re-stiv-o"
+  },
+  {
+   "w": "vantaggioso",
+   "t": "advantageous",
+   "e": "",
+   "l": "B2",
+   "p": "van-tad-jo-zo"
+  },
+  {
+   "w": "gradualmente",
+   "t": "gradually",
+   "e": "",
+   "l": "B2",
+   "p": "gra-dual-men-te"
+  },
+  {
+   "w": "la premura",
+   "t": "solicitude, concern",
+   "e": "",
+   "l": "C1",
+   "p": "la premura"
+  },
+  {
+   "w": "l'indole",
+   "t": "nature, temperament",
+   "e": "",
+   "l": "C1",
+   "p": "lindole"
+  },
+  {
+   "w": "la tenacia",
+   "t": "tenacity",
+   "e": "",
+   "l": "C1",
+   "p": "la tenacha"
+  },
+  {
+   "w": "la diffidenza",
+   "t": "distrust",
+   "e": "",
+   "l": "C1",
+   "p": "la diffidentsa"
+  },
+  {
+   "w": "l'imbarazzo",
+   "t": "embarrassment",
+   "e": "",
+   "l": "C1",
+   "p": "limbarattso"
+  },
+  {
+   "w": "la rassegnazione",
+   "t": "resignation",
+   "e": "",
+   "l": "C1",
+   "p": "la rassenyatsione"
+  },
+  {
+   "w": "il rancore",
+   "t": "grudge, resentment",
+   "e": "",
+   "l": "C1",
+   "p": "il rankore"
+  },
+  {
+   "w": "l'ostinazione",
+   "t": "stubbornness",
+   "e": "",
+   "l": "C1",
+   "p": "lostinatsione"
+  },
+  {
+   "w": "la suocera",
+   "t": "mother-in-law",
+   "e": "",
+   "l": "C1",
+   "p": "la suochera"
+  },
+  {
+   "w": "il cognato",
+   "t": "brother-in-law",
+   "e": "",
+   "l": "C1",
+   "p": "il konyato"
+  },
+  {
+   "w": "gli antenati",
+   "t": "ancestors",
+   "e": "",
+   "l": "C1",
+   "p": "lyi antenati"
+  },
+  {
+   "w": "la discendenza",
+   "t": "descent, offspring",
+   "e": "",
+   "l": "C1",
+   "p": "la dishendentsa"
+  },
+  {
+   "w": "la tutela",
+   "t": "protection, guardianship",
+   "e": "",
+   "l": "C1",
+   "p": "la tutela"
+  },
+  {
+   "w": "il battesimo",
+   "t": "baptism",
+   "e": "",
+   "l": "C1",
+   "p": "il battezimo"
+  },
+  {
+   "w": "la convivenza",
+   "t": "cohabitation",
+   "e": "",
+   "l": "C1",
+   "p": "la konvivendsa"
+  },
+  {
+   "w": "la complicità",
+   "t": "complicity, rapport",
+   "e": "",
+   "l": "C1",
+   "p": "la komplichita"
+  },
+  {
+   "w": "la ruga",
+   "t": "wrinkle",
+   "e": "",
+   "l": "C1",
+   "p": "la ruga"
+  },
+  {
+   "w": "il polso",
+   "t": "wrist, pulse",
+   "e": "",
+   "l": "C1",
+   "p": "il polso"
+  },
+  {
+   "w": "la mascella",
+   "t": "jaw",
+   "e": "",
+   "l": "C1",
+   "p": "la mashella"
+  },
+  {
+   "w": "la cicatrice",
+   "t": "scar",
+   "e": "",
+   "l": "C1",
+   "p": "la chikatriche"
+  },
+  {
+   "w": "l'affaticamento",
+   "t": "fatigue",
+   "e": "",
+   "l": "C1",
+   "p": "laffatikamento"
+  },
+  {
+   "w": "la ricaduta",
+   "t": "relapse",
+   "e": "",
+   "l": "C1",
+   "p": "la rikaduta"
+  },
+  {
+   "w": "l'ambulatorio",
+   "t": "clinic, outpatient office",
+   "e": "",
+   "l": "C1",
+   "p": "lambulatorio"
+  },
+  {
+   "w": "il disagio",
+   "t": "discomfort, unease",
+   "e": "",
+   "l": "C1",
+   "p": "il dizadzho"
+  },
+  {
+   "w": "l'angoscia",
+   "t": "anguish",
+   "e": "",
+   "l": "C1",
+   "p": "langoshcha"
+  },
+  {
+   "w": "l'euforia",
+   "t": "euphoria",
+   "e": "",
+   "l": "C1",
+   "p": "leuforia"
+  },
+  {
+   "w": "l'altruismo",
+   "t": "altruism",
+   "e": "",
+   "l": "C1",
+   "p": "laltruizmo"
+  },
+  {
+   "w": "la schiettezza",
+   "t": "frankness",
+   "e": "",
+   "l": "C1",
+   "p": "la skyettettsa"
+  },
+  {
+   "w": "il battiscopa",
+   "t": "skirting board",
+   "e": "",
+   "l": "C1",
+   "p": "il bat-tis-ko-pa"
+  },
+  {
+   "w": "il sottotetto",
+   "t": "attic",
+   "e": "",
+   "l": "C1",
+   "p": "il sot-to-tet-to"
+  },
+  {
+   "w": "l'intonaco",
+   "t": "plaster",
+   "e": "",
+   "l": "C1",
+   "p": "lin-to-na-ko"
+  },
+  {
+   "w": "la dispensa",
+   "t": "pantry",
+   "e": "",
+   "l": "C1",
+   "p": "la dis-pen-sa"
+  },
+  {
+   "w": "la pietanza",
+   "t": "dish",
+   "e": "",
+   "l": "C1",
+   "p": "la pie-tan-tsa"
+  },
+  {
+   "w": "il condimento",
+   "t": "dressing",
+   "e": "",
+   "l": "C1",
+   "p": "il kon-di-men-to"
+  },
+  {
+   "w": "l'aperitivo",
+   "t": "aperitif",
+   "e": "",
+   "l": "C1",
+   "p": "la-pe-ri-ti-vo"
+  },
+  {
+   "w": "lo spuntino",
+   "t": "snack",
+   "e": "",
+   "l": "C1",
+   "p": "lo spun-ti-no"
+  },
+  {
+   "w": "il sommelier",
+   "t": "sommelier",
+   "e": "",
+   "l": "C1",
+   "p": "il som-me-lie"
+  },
+  {
+   "w": "la sartoria",
+   "t": "tailor's shop",
+   "e": "",
+   "l": "C1",
+   "p": "la sar-to-ri-a"
+  },
+  {
+   "w": "il cappotto",
+   "t": "overcoat",
+   "e": "",
+   "l": "C1",
+   "p": "il kap-pot-to"
+  },
+  {
+   "w": "il tessuto",
+   "t": "fabric",
+   "e": "",
+   "l": "C1",
+   "p": "il tes-su-to"
+  },
+  {
+   "w": "i saldi",
+   "t": "sales",
+   "e": "",
+   "l": "C1",
+   "p": "i sal-di"
+  },
+  {
+   "w": "l'ingorgo",
+   "t": "traffic jam",
+   "e": "",
+   "l": "C1",
+   "p": "lin-gor-go"
+  },
+  {
+   "w": "la coincidenza",
+   "t": "connection",
+   "e": "",
+   "l": "C1",
+   "p": "la ko-in-chi-den-tsa"
+  },
+  {
+   "w": "il bagaglio",
+   "t": "luggage",
+   "e": "",
+   "l": "C1",
+   "p": "il ba-ga-lyo"
+  },
+  {
+   "w": "il traghetto",
+   "t": "ferry",
+   "e": "",
+   "l": "C1",
+   "p": "il tra-get-to"
+  },
+  {
+   "w": "il soggiorno",
+   "t": "stay",
+   "e": "",
+   "l": "C1",
+   "p": "il sod-jor-no"
+  },
+  {
+   "w": "la sorgente",
+   "t": "spring",
+   "e": "",
+   "l": "C1",
+   "p": "la sor-jen-te"
+  },
+  {
+   "w": "la scogliera",
+   "t": "cliff",
+   "e": "",
+   "l": "C1",
+   "p": "la sko-lie-ra"
+  },
+  {
+   "w": "il sottobosco",
+   "t": "undergrowth",
+   "e": "",
+   "l": "C1",
+   "p": "il sot-to-bos-ko"
+  },
+  {
+   "w": "il cinghiale",
+   "t": "wild boar",
+   "e": "",
+   "l": "C1",
+   "p": "il chin-gia-le"
+  },
+  {
+   "w": "la volpe",
+   "t": "fox",
+   "e": "",
+   "l": "C1",
+   "p": "la vol-pe"
+  },
+  {
+   "w": "la grandinata",
+   "t": "hailstorm",
+   "e": "",
+   "l": "C1",
+   "p": "la gran-di-na-ta"
+  },
+  {
+   "w": "l'incombenza",
+   "t": "task, chore",
+   "e": "",
+   "l": "C1",
+   "p": "inkombenTsa"
+  },
+  {
+   "w": "il licenziamento",
+   "t": "dismissal, layoff",
+   "e": "",
+   "l": "C1",
+   "p": "lichentsiamento"
+  },
+  {
+   "w": "la mansione",
+   "t": "duty, job role",
+   "e": "",
+   "l": "C1",
+   "p": "mansione"
+  },
+  {
+   "w": "il tirocinio",
+   "t": "internship",
+   "e": "",
+   "l": "C1",
+   "p": "tirochinio"
+  },
+  {
+   "w": "la tesi di laurea",
+   "t": "thesis",
+   "e": "",
+   "l": "C1",
+   "p": "tezi di lauréa"
+  },
+  {
+   "w": "approfondire",
+   "t": "to delve into",
+   "e": "",
+   "l": "C1",
+   "p": "approfondire"
+  },
+  {
+   "w": "il dispositivo",
+   "t": "device",
+   "e": "",
+   "l": "C1",
+   "p": "dispozitivo"
+  },
+  {
+   "w": "l'aggiornamento",
+   "t": "update",
+   "e": "",
+   "l": "C1",
+   "p": "addjornamento"
+  },
+  {
+   "w": "la piattaforma",
+   "t": "platform",
+   "e": "",
+   "l": "C1",
+   "p": "piattaforma"
+  },
+  {
+   "w": "la violazione dei dati",
+   "t": "data breach",
+   "e": "",
+   "l": "C1",
+   "p": "violatsione dei dati"
+  },
+  {
+   "w": "il tempismo",
+   "t": "timing",
+   "e": "",
+   "l": "C1",
+   "p": "tempismo"
+  },
+  {
+   "w": "il lasso di tempo",
+   "t": "time span",
+   "e": "",
+   "l": "C1",
+   "p": "lasso di tempo"
+  },
+  {
+   "w": "rinviare",
+   "t": "to postpone",
+   "e": "",
+   "l": "C1",
+   "p": "rinviare"
+  },
+  {
+   "w": "tempestivamente",
+   "t": "promptly, in a timely manner",
+   "e": "",
+   "l": "C1",
+   "p": "tempestivamente"
+  },
+  {
+   "w": "gli oneri",
+   "t": "charges, burdens",
+   "e": "",
+   "l": "C1",
+   "p": "oneri"
+  },
+  {
+   "w": "l'evasione fiscale",
+   "t": "tax evasion",
+   "e": "",
+   "l": "C1",
+   "p": "evazione fiskale"
+  },
+  {
+   "w": "il disavanzo",
+   "t": "deficit",
+   "e": "",
+   "l": "C1",
+   "p": "dizavantso"
+  },
+  {
+   "w": "il divario",
+   "t": "gap, divide",
+   "e": "",
+   "l": "C1",
+   "p": "divario"
+  },
+  {
+   "w": "l'emarginazione",
+   "t": "marginalization",
+   "e": "",
+   "l": "C1",
+   "p": "emarginatsione"
+  },
+  {
+   "w": "l'escursionismo",
+   "t": "hiking",
+   "e": "",
+   "l": "C1",
+   "p": "eskursionismo"
+  },
+  {
+   "w": "il cruciverba",
+   "t": "crossword",
+   "e": "",
+   "l": "C1",
+   "p": "kruchiverba"
+  },
+  {
+   "w": "intraprendere",
+   "t": "to undertake",
+   "e": "",
+   "l": "C1",
+   "p": "intraprendere"
+  },
+  {
+   "w": "ostacolare",
+   "t": "to hinder",
+   "e": "",
+   "l": "C1",
+   "p": "ostakolare"
+  },
+  {
+   "w": "conseguire",
+   "t": "to achieve",
+   "e": "",
+   "l": "C1",
+   "p": "konsegvire"
+  },
+  {
+   "w": "fronteggiare",
+   "t": "to face, to cope with",
+   "e": "",
+   "l": "C1",
+   "p": "frontedjare"
+  },
+  {
+   "w": "minare",
+   "t": "to undermine",
+   "e": "",
+   "l": "C1",
+   "p": "minare"
+  },
+  {
+   "w": "meticoloso",
+   "t": "meticulous",
+   "e": "",
+   "l": "C1",
+   "p": "metikoloso"
+  },
+  {
+   "w": "inedito",
+   "t": "unprecedented",
+   "e": "",
+   "l": "C1",
+   "p": "inedito"
+  },
+  {
+   "w": "imprescindibile",
+   "t": "indispensable",
+   "e": "",
+   "l": "C1",
+   "p": "impreshindibile"
+  },
+  {
+   "w": "lungimirante",
+   "t": "far-sighted",
+   "e": "",
+   "l": "C1",
+   "p": "lundjimirante"
+  },
+  {
+   "w": "verosimilmente",
+   "t": "plausibly, probably",
+   "e": "",
+   "l": "C1",
+   "p": "verosimilmente"
+  },
+  {
+   "w": "a malapena",
+   "t": "barely",
+   "e": "",
+   "l": "C1",
+   "p": "a malapena"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Mi alzo alle sette",
+   "t": "I get up at seven",
+   "l": "A1"
+  },
+  {
+   "s": "Io bevo il caffè",
+   "t": "I drink coffee",
+   "l": "A1"
+  },
+  {
+   "s": "La casa è grande",
+   "t": "The house is big",
+   "l": "A1"
+  },
+  {
+   "s": "Mia madre cucina la pasta",
+   "t": "My mother cooks pasta",
+   "l": "A1"
+  },
+  {
+   "s": "Il gatto dorme sul divano",
+   "t": "The cat sleeps on the sofa",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi fa molto caldo",
+   "t": "Today it is very hot",
+   "l": "A1"
+  },
+  {
+   "s": "Compro il pane al mercato",
+   "t": "I buy bread at the market",
+   "l": "A1"
+  },
+  {
+   "s": "Noi mangiamo una mela",
+   "t": "We eat an apple",
+   "l": "A1"
+  },
+  {
+   "s": "Il treno parte alle otto",
+   "t": "The train leaves at eight",
+   "l": "A1"
+  },
+  {
+   "s": "Mio padre legge il giornale",
+   "t": "My father reads the newspaper",
+   "l": "A1"
+  },
+  {
+   "s": "La mela è rossa",
+   "t": "The apple is red",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi piove molto",
+   "t": "Today it rains a lot",
+   "l": "A1"
+  },
+  {
+   "s": "Vado al supermercato con Anna",
+   "t": "I go to the supermarket with Anna",
+   "l": "A1"
+  },
+  {
+   "s": "I bambini giocano in giardino",
+   "t": "The children play in the garden",
+   "l": "A1"
+  },
+  {
+   "s": "Lui ascolta la musica",
+   "t": "He listens to music",
+   "l": "A1"
+  },
+  {
+   "s": "Il latte è nel frigorifero",
+   "t": "The milk is in the fridge",
+   "l": "A1"
+  },
+  {
+   "s": "La mia stanza è piccola",
+   "t": "My room is small",
+   "l": "A1"
+  },
+  {
+   "s": "Il sabato guardo un film",
+   "t": "On Saturday I watch a movie",
+   "l": "A1"
+  },
+  {
+   "s": "Abbiamo una macchina nera",
+   "t": "We have a black car",
+   "l": "A1"
+  },
+  {
+   "s": "Domani andiamo al mare",
+   "t": "Tomorrow we go to the sea",
+   "l": "A1"
+  },
+  {
+   "s": "Io lavoro in un ufficio",
+   "t": "I work in an office",
+   "l": "A1"
+  },
+  {
+   "s": "Mio padre lavora in banca",
+   "t": "My father works in a bank",
+   "l": "A1"
+  },
+  {
+   "s": "Noi studiamo l'italiano a scuola",
+   "t": "We study Italian at school",
+   "l": "A1"
+  },
+  {
+   "s": "Lei studia all'università",
+   "t": "She studies at university",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi sto molto bene",
+   "t": "Today I feel very well",
+   "l": "A1"
+  },
+  {
+   "s": "Ho mal di testa",
+   "t": "I have a headache",
+   "l": "A1"
+  },
+  {
+   "s": "Il bambino ha la febbre",
+   "t": "The child has a fever",
+   "l": "A1"
+  },
+  {
+   "s": "Oggi sono molto felice",
+   "t": "Today I am very happy",
+   "l": "A1"
+  },
+  {
+   "s": "Mia madre è un po' stanca",
+   "t": "My mother is a bit tired",
+   "l": "A1"
+  },
+  {
+   "s": "Io ho paura del cane",
+   "t": "I am afraid of the dog",
+   "l": "A1"
+  },
+  {
+   "s": "Per me la pizza è buona",
+   "t": "For me the pizza is good",
+   "l": "A1"
+  },
+  {
+   "s": "Secondo me il film è bello",
+   "t": "In my opinion the film is good",
+   "l": "A1"
+  },
+  {
+   "s": "Domani vado al lavoro presto",
+   "t": "Tomorrow I go to work early",
+   "l": "A1"
+  },
+  {
+   "s": "Sabato incontro i miei amici",
+   "t": "On Saturday I meet my friends",
+   "l": "A1"
+  },
+  {
+   "s": "Questa sera guardiamo un film",
+   "t": "This evening we watch a film",
+   "l": "A1"
+  },
+  {
+   "s": "La città è molto grande",
+   "t": "The city is very big",
+   "l": "A1"
+  },
+  {
+   "s": "Il medico lavora all'ospedale",
+   "t": "The doctor works at the hospital",
+   "l": "A1"
+  },
+  {
+   "s": "Gli studenti ascoltano la maestra",
+   "t": "The students listen to the teacher",
+   "l": "A1"
+  },
+  {
+   "s": "Mio fratello cerca un lavoro",
+   "t": "My brother is looking for a job",
+   "l": "A1"
+  },
+  {
+   "s": "Ieri sera ho cucinato la pasta",
+   "t": "Last night I cooked pasta",
+   "l": "A2"
+  },
+  {
+   "s": "Domani andiamo al mercato con Maria",
+   "t": "Tomorrow we are going to the market with Maria",
+   "l": "A2"
+  },
+  {
+   "s": "Questa mattina ho comprato il pane",
+   "t": "This morning I bought bread",
+   "l": "A2"
+  },
+  {
+   "s": "Domani farà molto caldo in città",
+   "t": "Tomorrow it will be very hot in the city",
+   "l": "A2"
+  },
+  {
+   "s": "Il treno per Roma parte alle otto",
+   "t": "The train to Rome leaves at eight",
+   "l": "A2"
+  },
+  {
+   "s": "Sabato scorso abbiamo visitato il museo",
+   "t": "Last Saturday we visited the museum",
+   "l": "A2"
+  },
+  {
+   "s": "Mia sorella ha lavato i piatti",
+   "t": "My sister washed the dishes",
+   "l": "A2"
+  },
+  {
+   "s": "Stasera vado al cinema con gli amici",
+   "t": "Tonight I am going to the cinema with friends",
+   "l": "A2"
+  },
+  {
+   "s": "Ieri ha piovuto tutto il giorno",
+   "t": "Yesterday it rained all day",
+   "l": "A2"
+  },
+  {
+   "s": "Nel weekend faremo una gita al mare",
+   "t": "At the weekend we will take a trip to the sea",
+   "l": "A2"
+  },
+  {
+   "s": "Mio padre ha preparato la colazione",
+   "t": "My father prepared breakfast",
+   "l": "A2"
+  },
+  {
+   "s": "Ho perso le chiavi di casa",
+   "t": "I lost my house keys",
+   "l": "A2"
+  },
+  {
+   "s": "Domani prendo l'autobus per il lavoro",
+   "t": "Tomorrow I will take the bus to work",
+   "l": "A2"
+  },
+  {
+   "s": "Al supermercato ho comprato latte e uova",
+   "t": "At the supermarket I bought milk and eggs",
+   "l": "A2"
+  },
+  {
+   "s": "Il fine settimana scorso ho guardato un film",
+   "t": "Last weekend I watched a film",
+   "l": "A2"
+  },
+  {
+   "s": "Questo pomeriggio pulisco la mia camera",
+   "t": "This afternoon I am cleaning my room",
+   "l": "A2"
+  },
+  {
+   "s": "Domani mattina ci sarà il sole",
+   "t": "Tomorrow morning it will be sunny",
+   "l": "A2"
+  },
+  {
+   "s": "Siamo arrivati in albergo alle sette",
+   "t": "We arrived at the hotel at seven",
+   "l": "A2"
+  },
+  {
+   "s": "Dopo cena giochiamo a carte insieme",
+   "t": "After dinner we play cards together",
+   "l": "A2"
+  },
+  {
+   "s": "Ieri ho lavorato fino a tardi",
+   "t": "Yesterday I worked until late",
+   "l": "A2"
+  },
+  {
+   "s": "Domani devo andare dal medico",
+   "t": "Tomorrow I have to go to the doctor",
+   "l": "A2"
+  },
+  {
+   "s": "Questa settimana ho studiato molto",
+   "t": "This week I studied a lot",
+   "l": "A2"
+  },
+  {
+   "s": "Oggi mi sento molto stanco",
+   "t": "Today I feel very tired",
+   "l": "A2"
+  },
+  {
+   "s": "Penso che questo libro sia interessante",
+   "t": "I think this book is interesting",
+   "l": "A2"
+  },
+  {
+   "s": "Il prossimo anno voglio cambiare lavoro",
+   "t": "Next year I want to change jobs",
+   "l": "A2"
+  },
+  {
+   "s": "Sabato prossimo andremo al mare insieme",
+   "t": "Next Saturday we will go to the sea together",
+   "l": "A2"
+  },
+  {
+   "s": "Mia sorella lavora in un ospedale",
+   "t": "My sister works in a hospital",
+   "l": "A2"
+  },
+  {
+   "s": "Ieri sera ho avuto mal di testa",
+   "t": "Last night I had a headache",
+   "l": "A2"
+  },
+  {
+   "s": "Non sono d'accordo con te",
+   "t": "I do not agree with you",
+   "l": "A2"
+  },
+  {
+   "s": "Il nostro insegnante è molto gentile",
+   "t": "Our teacher is very kind",
+   "l": "A2"
+  },
+  {
+   "s": "Questa sera vado in palestra con Marco",
+   "t": "This evening I am going to the gym with Marco",
+   "l": "A2"
+  },
+  {
+   "s": "Ho finito il lavoro molto presto",
+   "t": "I finished work very early",
+   "l": "A2"
+  },
+  {
+   "s": "Domani avrò un esame di inglese",
+   "t": "Tomorrow I will have an English exam",
+   "l": "A2"
+  },
+  {
+   "s": "Sono molto felice del mio nuovo lavoro",
+   "t": "I am very happy with my new job",
+   "l": "A2"
+  },
+  {
+   "s": "Secondo me la città è troppo rumorosa",
+   "t": "In my opinion the city is too noisy",
+   "l": "A2"
+  },
+  {
+   "s": "Il medico mi ha dato una medicina",
+   "t": "The doctor gave me a medicine",
+   "l": "A2"
+  },
+  {
+   "s": "Nel fine settimana voglio riposare un po'",
+   "t": "At the weekend I want to rest a bit",
+   "l": "A2"
+  },
+  {
+   "s": "Molte persone non hanno un lavoro",
+   "t": "Many people do not have a job",
+   "l": "A2"
+  },
+  {
+   "s": "Penso che questa decisione sia stata molto difficile da prendere",
+   "t": "I think this decision was very difficult to make",
+   "l": "B1"
+  },
+  {
+   "s": "Ieri sera abbiamo cucinato una cena deliziosa per tutti gli amici",
+   "t": "Last night we cooked a delicious dinner for all our friends",
+   "l": "B1"
+  },
+  {
+   "s": "Se domani fa bel tempo, andremo a fare una passeggiata",
+   "t": "If the weather is nice tomorrow, we will go for a walk",
+   "l": "B1"
+  },
+  {
+   "s": "Ho comprato un nuovo divano perché quello vecchio era troppo scomodo",
+   "t": "I bought a new sofa because the old one was too uncomfortable",
+   "l": "B1"
+  },
+  {
+   "s": "Questo viaggio è stato un'esperienza che non dimenticherò mai",
+   "t": "This trip was an experience I will never forget",
+   "l": "B1"
+  },
+  {
+   "s": "Vorrei migliorare il mio italiano per lavorare in Italia",
+   "t": "I would like to improve my Italian in order to work in Italy",
+   "l": "B1"
+  },
+  {
+   "s": "Al supermercato c'è sempre molta gente il sabato mattina",
+   "t": "At the supermarket there are always lots of people on Saturday morning",
+   "l": "B1"
+  },
+  {
+   "s": "Mi piace passare il tempo libero a leggere libri interessanti",
+   "t": "I like spending my free time reading interesting books",
+   "l": "B1"
+  },
+  {
+   "s": "Purtroppo il treno per Roma è partito con mezz'ora di ritardo",
+   "t": "Unfortunately the train to Rome left half an hour late",
+   "l": "B1"
+  },
+  {
+   "s": "Quando piove preferisco restare a casa e guardare un film",
+   "t": "When it rains I prefer to stay home and watch a movie",
+   "l": "B1"
+  },
+  {
+   "s": "Mia sorella ha deciso di trasferirsi in una città più grande",
+   "t": "My sister has decided to move to a bigger city",
+   "l": "B1"
+  },
+  {
+   "s": "Il ristorante dove siamo stati ieri era davvero ottimo",
+   "t": "The restaurant where we went yesterday was really excellent",
+   "l": "B1"
+  },
+  {
+   "s": "Dovresti dormire di più se vuoi sentirti meno stanco",
+   "t": "You should sleep more if you want to feel less tired",
+   "l": "B1"
+  },
+  {
+   "s": "Domenica scorsa abbiamo fatto un picnic nel parco vicino casa",
+   "t": "Last Sunday we had a picnic in the park near our house",
+   "l": "B1"
+  },
+  {
+   "s": "Non sono sicuro di aver capito bene le tue istruzioni",
+   "t": "I am not sure I understood your instructions correctly",
+   "l": "B1"
+  },
+  {
+   "s": "Fa molto caldo oggi, quindi prendiamo un gelato in centro",
+   "t": "It is very hot today, so let's have an ice cream downtown",
+   "l": "B1"
+  },
+  {
+   "s": "Ho dovuto cambiare il biglietto perché il volo era stato cancellato",
+   "t": "I had to change my ticket because the flight had been cancelled",
+   "l": "B1"
+  },
+  {
+   "s": "La cucina della nonna ha sempre un profumo davvero speciale",
+   "t": "Grandma's kitchen always has a really special smell",
+   "l": "B1"
+  },
+  {
+   "s": "Secondo me, vivere in campagna è meglio che vivere in città",
+   "t": "In my opinion, living in the countryside is better than living in the city",
+   "l": "B1"
+  },
+  {
+   "s": "Penso che questa decisione sia molto importante per il nostro futuro",
+   "t": "I think this decision is very important for our future",
+   "l": "B1"
+  },
+  {
+   "s": "Ho finalmente trovato un lavoro che mi piace davvero",
+   "t": "I have finally found a job that I really like",
+   "l": "B1"
+  },
+  {
+   "s": "Domani devo andare dal medico per fare un controllo",
+   "t": "Tomorrow I have to go to the doctor for a check-up",
+   "l": "B1"
+  },
+  {
+   "s": "Dopo questa esperienza ho capito molte cose su me stesso",
+   "t": "After this experience I understood many things about myself",
+   "l": "B1"
+  },
+  {
+   "s": "Vorrei migliorare il mio inglese prima di partire per l'estero",
+   "t": "I would like to improve my English before leaving for abroad",
+   "l": "B1"
+  },
+  {
+   "s": "Oggi mi sento molto stanco perché ho dormito troppo poco",
+   "t": "Today I feel very tired because I slept too little",
+   "l": "B1"
+  },
+  {
+   "s": "Secondo me il governo dovrebbe investire di più nella scuola",
+   "t": "In my opinion the government should invest more in schools",
+   "l": "B1"
+  },
+  {
+   "s": "Il mio capo mi ha chiesto di finire il progetto entro venerdì",
+   "t": "My boss asked me to finish the project by Friday",
+   "l": "B1"
+  },
+  {
+   "s": "Quest'anno ho deciso di iscrivermi a un corso di cucina",
+   "t": "This year I decided to sign up for a cooking course",
+   "l": "B1"
+  },
+  {
+   "s": "Non sono d'accordo con te, ma rispetto la tua opinione",
+   "t": "I don't agree with you, but I respect your opinion",
+   "l": "B1"
+  },
+  {
+   "s": "Molti giovani oggi hanno difficoltà a trovare un lavoro stabile",
+   "t": "Many young people today have difficulty finding a stable job",
+   "l": "B1"
+  },
+  {
+   "s": "Quando ero piccolo, passavo le estati dai miei nonni",
+   "t": "When I was little, I used to spend the summers at my grandparents' house",
+   "l": "B1"
+  },
+  {
+   "s": "Dobbiamo proteggere l'ambiente per lasciare un mondo migliore ai nostri figli",
+   "t": "We must protect the environment to leave a better world to our children",
+   "l": "B1"
+  },
+  {
+   "s": "Sono molto contento di avere superato l'esame di ieri",
+   "t": "I am very happy to have passed yesterday's exam",
+   "l": "B1"
+  },
+  {
+   "s": "Il prossimo mese vorrei cambiare lavoro e trasferirmi in un'altra città",
+   "t": "Next month I would like to change jobs and move to another city",
+   "l": "B1"
+  },
+  {
+   "s": "Per stare bene bisogna mangiare sano e fare attività fisica",
+   "t": "To stay well you need to eat healthily and do physical activity",
+   "l": "B1"
+  },
+  {
+   "s": "Mi dispiace molto di non essere venuto alla tua festa",
+   "t": "I am very sorry that I did not come to your party",
+   "l": "B1"
+  },
+  {
+   "s": "I professori ci hanno consigliato di studiare un po' ogni giorno",
+   "t": "The teachers advised us to study a little every day",
+   "l": "B1"
+  },
+  {
+   "s": "La vita in città è più comoda, ma anche più stressante",
+   "t": "Life in the city is more comfortable, but also more stressful",
+   "l": "B1"
+  },
+  {
+   "s": "Nonostante la pioggia incessante abbiamo deciso di fare comunque una passeggiata lungo il fiume",
+   "t": "Despite the incessant rain we decided to go for a walk along the river anyway",
+   "l": "B2"
+  },
+  {
+   "s": "Il proprietario dell'appartamento si è mostrato riluttante a ridurre l'affitto nonostante i nostri argomenti",
+   "t": "The owner of the apartment was reluctant to reduce the rent despite our arguments",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo aver confrontato i prezzi di diversi negozi ho scelto l'offerta più vantaggiosa",
+   "t": "After comparing the prices of several shops I chose the most advantageous offer",
+   "l": "B2"
+  },
+  {
+   "s": "Se avessimo prenotato il volo con più anticipo avremmo speso molto meno denaro",
+   "t": "If we had booked the flight earlier we would have spent much less money",
+   "l": "B2"
+  },
+  {
+   "s": "La cena che ha preparato mia nonna era così deliziosa che ne ho mangiato due porzioni",
+   "t": "The dinner my grandmother prepared was so delicious that I ate two portions",
+   "l": "B2"
+  },
+  {
+   "s": "Quando il tempo migliorerà faremo un picnic nel parco insieme ai nostri vicini di casa",
+   "t": "When the weather improves we will have a picnic in the park together with our neighbours",
+   "l": "B2"
+  },
+  {
+   "s": "Il treno è arrivato con quaranta minuti di ritardo a causa di un guasto tecnico",
+   "t": "The train arrived forty minutes late because of a technical fault",
+   "l": "B2"
+  },
+  {
+   "s": "Mio fratello preferisce cucinare a casa piuttosto che mangiare fuori ogni sera",
+   "t": "My brother prefers to cook at home rather than eat out every evening",
+   "l": "B2"
+  },
+  {
+   "s": "Ho dovuto negoziare a lungo con il tassista per ottenere un prezzo ragionevole",
+   "t": "I had to negotiate for a long time with the taxi driver to get a reasonable price",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo una settimana di lavoro intenso il fine settimana mi dedico completamente al mio hobby preferito",
+   "t": "After a week of intense work at the weekend I devote myself completely to my favourite hobby",
+   "l": "B2"
+  },
+  {
+   "s": "Le conseguenze della tempesta sono state gravi e molte strade sono rimaste bloccate per giorni",
+   "t": "The consequences of the storm were serious and many roads remained blocked for days",
+   "l": "B2"
+  },
+  {
+   "s": "Prima di acquistare il divano nuovo abbiamo misurato attentamente lo spazio disponibile nel soggiorno",
+   "t": "Before buying the new sofa we carefully measured the space available in the living room",
+   "l": "B2"
+  },
+  {
+   "s": "Quest'estate vorrei visitare un paese remoto dove la gente vive ancora secondo le tradizioni antiche",
+   "t": "This summer I would like to visit a remote country where people still live according to ancient traditions",
+   "l": "B2"
+  },
+  {
+   "s": "Il cameriere ci ha consigliato un vino locale che si abbina perfettamente al pesce",
+   "t": "The waiter recommended a local wine to us that pairs perfectly with fish",
+   "l": "B2"
+  },
+  {
+   "s": "Siccome fa un caldo insopportabile in città molte famiglie partono per il mare già a giugno",
+   "t": "Since it is unbearably hot in the city many families leave for the seaside already in June",
+   "l": "B2"
+  },
+  {
+   "s": "Mi sono reso conto troppo tardi di aver dimenticato il portafoglio sul tavolo della cucina",
+   "t": "I realised too late that I had forgotten my wallet on the kitchen table",
+   "l": "B2"
+  },
+  {
+   "s": "Per risparmiare energia abbiamo sostituito tutte le vecchie lampadine con modelli moderni a basso consumo",
+   "t": "To save energy we replaced all the old light bulbs with modern low-consumption models",
+   "l": "B2"
+  },
+  {
+   "s": "La mia vicina, che adora il giardinaggio, mi ha regalato delle piantine di basilico appena nate",
+   "t": "My neighbour, who loves gardening, gave me some newly sprouted basil seedlings",
+   "l": "B2"
+  },
+  {
+   "s": "Dato che il supermercato chiude presto la domenica faccio sempre la spesa il sabato pomeriggio",
+   "t": "Since the supermarket closes early on Sundays I always do the shopping on Saturday afternoon",
+   "l": "B2"
+  },
+  {
+   "s": "Nonostante la stanchezza accumulata durante la settimana, ho deciso di partecipare comunque alla riunione",
+   "t": "Despite the tiredness built up during the week, I decided to attend the meeting anyway",
+   "l": "B2"
+  },
+  {
+   "s": "Il direttore si è mostrato riluttante ad accettare le condizioni proposte dai sindacati",
+   "t": "The director seemed reluctant to accept the conditions proposed by the unions",
+   "l": "B2"
+  },
+  {
+   "s": "Se avessi saputo le conseguenze, avrei pensato più attentamente prima di firmare il contratto",
+   "t": "If I had known the consequences, I would have thought more carefully before signing the contract",
+   "l": "B2"
+  },
+  {
+   "s": "Il medico mi ha consigliato di ridurre lo stress e di dormire di più",
+   "t": "The doctor advised me to reduce stress and to sleep more",
+   "l": "B2"
+  },
+  {
+   "s": "Gli studenti hanno protestato contro l'aumento delle tasse universitarie annunciato dal governo",
+   "t": "The students protested against the increase in university fees announced by the government",
+   "l": "B2"
+  },
+  {
+   "s": "Mi sento sempre più frustrato quando i miei sforzi non vengono riconosciuti dai colleghi",
+   "t": "I feel increasingly frustrated when my efforts are not recognized by my colleagues",
+   "l": "B2"
+  },
+  {
+   "s": "Secondo me, il governo dovrebbe investire molto di più nell'istruzione e nella ricerca",
+   "t": "In my opinion, the government should invest much more in education and research",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo aver terminato il master, vorrei trasferirmi all'estero per fare esperienza lavorativa",
+   "t": "After finishing my master's degree, I would like to move abroad to gain work experience",
+   "l": "B2"
+  },
+  {
+   "s": "La disoccupazione giovanile rappresenta una delle sfide più gravi per la società contemporanea",
+   "t": "Youth unemployment represents one of the most serious challenges for contemporary society",
+   "l": "B2"
+  },
+  {
+   "s": "Dovremmo negoziare un accordo che soddisfi le esigenze di entrambe le parti coinvolte",
+   "t": "We should negotiate an agreement that satisfies the needs of both parties involved",
+   "l": "B2"
+  },
+  {
+   "s": "Ho dovuto rinunciare al corso di specializzazione perché non riuscivo a conciliarlo con il lavoro",
+   "t": "I had to give up the specialization course because I couldn't reconcile it with work",
+   "l": "B2"
+  },
+  {
+   "s": "Per mantenersi in forma, è importante seguire un'alimentazione equilibrata e fare attività fisica regolarmente",
+   "t": "To stay in shape, it is important to follow a balanced diet and exercise regularly",
+   "l": "B2"
+  },
+  {
+   "s": "Il progetto è stato rimandato a causa delle difficoltà economiche che l'azienda sta attraversando",
+   "t": "The project was postponed because of the economic difficulties the company is going through",
+   "l": "B2"
+  },
+  {
+   "s": "Sono convinto che la tecnologia cambierà profondamente il modo in cui lavoriamo e impariamo",
+   "t": "I am convinced that technology will profoundly change the way we work and learn",
+   "l": "B2"
+  },
+  {
+   "s": "La professoressa ci ha invitato a riflettere criticamente sulle fonti utilizzate nella nostra ricerca",
+   "t": "The professor invited us to reflect critically on the sources used in our research",
+   "l": "B2"
+  },
+  {
+   "s": "Ci siamo accorti troppo tardi che il preventivo non includeva le spese di spedizione",
+   "t": "We realized too late that the estimate did not include the shipping costs",
+   "l": "B2"
+  },
+  {
+   "s": "L'inquinamento atmosferico nelle grandi città è diventato un problema che non possiamo più ignorare",
+   "t": "Air pollution in big cities has become a problem we can no longer ignore",
+   "l": "B2"
+  },
+  {
+   "s": "Dopo mesi di incertezza, finalmente ho ottenuto il lavoro che desideravo da tanto tempo",
+   "t": "After months of uncertainty, I finally got the job I had wanted for a long time",
+   "l": "B2"
+  },
+  {
+   "s": "Nonostante il maltempo persistente abbiamo deciso di partire comunque per la montagna",
+   "t": "Despite the persistent bad weather, we decided to leave for the mountains anyway",
+   "l": "C1"
+  },
+  {
+   "s": "Ho cucinato con meticolosa cura un risotto che ha stupito tutti gli ospiti",
+   "t": "I cooked with meticulous care a risotto that amazed all the guests",
+   "l": "C1"
+  },
+  {
+   "s": "Il prezzo degli affitti ha raggiunto livelli senza precedenti nel centro della città",
+   "t": "Rental prices have reached unprecedented levels in the city center",
+   "l": "C1"
+  },
+  {
+   "s": "Questa discussione continua rischia di minare la serenità della nostra famiglia",
+   "t": "This ongoing argument risks undermining the serenity of our family",
+   "l": "C1"
+  },
+  {
+   "s": "Ogni sabato mattina vado al mercato per comprare verdure fresche di stagione",
+   "t": "Every Saturday morning I go to the market to buy fresh seasonal vegetables",
+   "l": "C1"
+  },
+  {
+   "s": "Dopo un viaggio estenuante finalmente siamo arrivati in albergo a tarda notte",
+   "t": "After an exhausting journey we finally arrived at the hotel late at night",
+   "l": "C1"
+  },
+  {
+   "s": "Il nostro appartamento è piccolo ma sfruttiamo ogni centimetro con soluzioni davvero ingegnose",
+   "t": "Our apartment is small but we use every centimeter with truly ingenious solutions",
+   "l": "C1"
+  },
+  {
+   "s": "La commessa mi ha consigliato un cappotto elegante che purtroppo supera il mio budget",
+   "t": "The shop assistant recommended an elegant coat to me that unfortunately exceeds my budget",
+   "l": "C1"
+  },
+  {
+   "s": "Quando piove a dirotto preferisco restare a casa con un buon libro",
+   "t": "When it pours with rain I prefer to stay at home with a good book",
+   "l": "C1"
+  },
+  {
+   "s": "Abbiamo prenotato in anticipo un tavolo in quel ristorante rinomato per il suo pesce",
+   "t": "We booked a table in advance at that restaurant renowned for its fish",
+   "l": "C1"
+  },
+  {
+   "s": "Per rilassarmi dopo una giornata stressante mi dedico al giardinaggio con grande passione",
+   "t": "To relax after a stressful day I devote myself to gardening with great passion",
+   "l": "C1"
+  },
+  {
+   "s": "Il treno ha subito un ritardo considerevole a causa di un guasto improvviso",
+   "t": "The train suffered a considerable delay because of a sudden breakdown",
+   "l": "C1"
+  },
+  {
+   "s": "Mia nonna conserva gelosamente la ricetta tramandata da generazioni nella nostra famiglia",
+   "t": "My grandmother jealously guards the recipe handed down through generations in our family",
+   "l": "C1"
+  },
+  {
+   "s": "Sarebbe opportuno confrontare diverse offerte prima di acquistare un elettrodomestico così costoso",
+   "t": "It would be advisable to compare different offers before buying such an expensive appliance",
+   "l": "C1"
+  },
+  {
+   "s": "L'afa estiva è diventata insopportabile e nessuno riesce più a dormire bene",
+   "t": "The summer mugginess has become unbearable and nobody can sleep well anymore",
+   "l": "C1"
+  },
+  {
+   "s": "Durante il fine settimana abbiamo esplorato un borgo medievale quasi dimenticato dai turisti",
+   "t": "During the weekend we explored a medieval village almost forgotten by tourists",
+   "l": "C1"
+  },
+  {
+   "s": "Ho dovuto riparare il rubinetto perché perdeva acqua da diversi giorni ormai",
+   "t": "I had to repair the faucet because it had been leaking water for several days by now",
+   "l": "C1"
+  },
+  {
+   "s": "Gli amici ci hanno invitati a una cena informale che si è protratta fino all'alba",
+   "t": "Our friends invited us to an informal dinner that dragged on until dawn",
+   "l": "C1"
+  },
+  {
+   "s": "Nonostante le difficoltà iniziali, il team ha portato a termine il progetto con risultati straordinari",
+   "t": "Despite the initial difficulties, the team completed the project with extraordinary results",
+   "l": "C1"
+  },
+  {
+   "s": "Il nuovo regolamento rischia di compromettere la libertà di espressione all'interno delle università italiane",
+   "t": "The new regulation risks compromising freedom of expression within Italian universities",
+   "l": "C1"
+  },
+  {
+   "s": "Dopo mesi di stress, il medico mi ha consigliato di prendermi una lunga pausa",
+   "t": "After months of stress, the doctor advised me to take a long break",
+   "l": "C1"
+  },
+  {
+   "s": "Sono profondamente convinto che l'istruzione sia lo strumento più efficace contro le disuguaglianze sociali",
+   "t": "I am deeply convinced that education is the most effective tool against social inequalities",
+   "l": "C1"
+  },
+  {
+   "s": "Ho deciso di rimandare la decisione finché non avrò valutato attentamente tutte le alternative",
+   "t": "I decided to postpone the decision until I have carefully evaluated all the alternatives",
+   "l": "C1"
+  },
+  {
+   "s": "La crescente precarietà del lavoro mina la fiducia dei giovani nel futuro",
+   "t": "The growing precariousness of work undermines young people's confidence in the future",
+   "l": "C1"
+  },
+  {
+   "s": "Nonostante la stanchezza, ha continuato a lavorare con un impegno davvero meticoloso",
+   "t": "Despite the tiredness, he continued to work with truly meticulous dedication",
+   "l": "C1"
+  },
+  {
+   "s": "Molti esperti ritengono che il cambiamento climatico rappresenti una sfida senza precedenti per l'umanità",
+   "t": "Many experts believe that climate change represents an unprecedented challenge for humanity",
+   "l": "C1"
+  },
+  {
+   "s": "Quando ho ricevuto la notizia, ho provato un misto di sollievo e di inquietudine",
+   "t": "When I received the news, I felt a mixture of relief and unease",
+   "l": "C1"
+  },
+  {
+   "s": "Il governo ha promesso di investire maggiormente nella ricerca scientifica nei prossimi cinque anni",
+   "t": "The government promised to invest more in scientific research over the next five years",
+   "l": "C1"
+  },
+  {
+   "s": "Il suo atteggiamento arrogante ha finito per compromettere definitivamente i rapporti con i colleghi",
+   "t": "His arrogant attitude ended up definitively compromising his relationships with his colleagues",
+   "l": "C1"
+  },
+  {
+   "s": "Per ottenere la borsa di studio bisogna dimostrare una motivazione solida e risultati eccellenti",
+   "t": "To obtain the scholarship you must demonstrate solid motivation and excellent results",
+   "l": "C1"
+  },
+  {
+   "s": "Non posso fare a meno di chiedermi se abbiamo scelto davvero la strada giusta",
+   "t": "I cannot help wondering whether we really chose the right path",
+   "l": "C1"
+  },
+  {
+   "s": "La riunione si è protratta fino a tarda sera senza che si raggiungesse alcun accordo",
+   "t": "The meeting dragged on until late evening without any agreement being reached",
+   "l": "C1"
+  },
+  {
+   "s": "Il medico ha sottolineato l'importanza di adottare uno stile di vita più equilibrato e sano",
+   "t": "The doctor stressed the importance of adopting a more balanced and healthy lifestyle",
+   "l": "C1"
+  },
+  {
+   "s": "Alcuni sostengono che la tecnologia isoli le persone, altri che le avvicini enormemente",
+   "t": "Some argue that technology isolates people, others that it brings them enormously closer",
+   "l": "C1"
+  },
+  {
+   "s": "Dopo anni di sacrifici, finalmente sono riuscito a realizzare il sogno di aprire un'attività",
+   "t": "After years of sacrifices, I finally managed to realize my dream of opening a business",
+   "l": "C1"
+  },
+  {
+   "s": "Le disparità economiche tra le regioni minacciano la coesione sociale dell'intero paese",
+   "t": "The economic disparities between regions threaten the social cohesion of the entire country",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "QWERTYUIOP|ASDFGHJKL|ZXCVBNM",
+ "daily": [
+  "CARTA",
+  "BOCCA",
+  "LETTO",
+  "MADRE",
+  "NONNA",
+  "TORTA",
+  "PIEDE",
+  "MAGRO",
+  "POSTO",
+  "FORNO",
+  "CUORE",
+  "BELLO",
+  "TESTA",
+  "GAMBA",
+  "DENTE",
+  "AMARE",
+  "AVERE",
+  "PRIMO",
+  "NONNO",
+  "LATTE",
+  "PESCE",
+  "DOLCE",
+  "CIELO",
+  "FIORE",
+  "CANTO",
+  "SEDIA",
+  "PIZZA",
+  "STATO",
+  "BALLO",
+  "PADRE",
+  "NUOVO",
+  "MANGO",
+  "PARTE",
+  "LUNGO",
+  "VOLTA",
+  "TEMPO",
+  "GIOCO",
+  "AMICO",
+  "CORTO",
+  "BIRRA",
+  "SOGNO",
+  "ROSSO",
+  "PAESE",
+  "CARNE",
+  "LIBRO",
+  "NOTTE",
+  "BRAVO",
+  "ACQUA",
+  "CALDO",
+  "PORTA",
+  "AMORE",
+  "MEDIO",
+  "VERDE",
+  "FORTE",
+  "AMARO",
+  "MONDO",
+  "TERRA",
+  "PASTA",
+  "BASSO",
+  "PIANO"
+ ],
+ "levels": [
+  {
+   "letters": "AMORE",
+   "rows": 6,
+   "cols": 5,
+   "bonus": [
+    "REMO"
+   ],
+   "words": [
+    {
+     "w": "AMORE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "love",
+     "p": "amore"
+    },
+    {
+     "w": "MARE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "sea",
+     "p": "mare"
+    },
+    {
+     "w": "ORA",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "hour",
+     "p": "ora"
+    }
+   ]
+  },
+  {
+   "letters": "CASAL",
+   "rows": 4,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CASA",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "house",
+     "p": "kaza"
+    },
+    {
+     "w": "SALA",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "room",
+     "p": "sala"
+    },
+    {
+     "w": "ALA",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "wing",
+     "p": "ala"
+    }
+   ]
+  },
+  {
+   "letters": "MARET",
+   "rows": 4,
+   "cols": 8,
+   "bonus": [
+    "ARTE",
+    "TEMA"
+   ],
+   "words": [
+    {
+     "w": "TRAME",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "plot",
+     "p": "trame"
+    },
+    {
+     "w": "MARE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "sea",
+     "p": "mare"
+    },
+    {
+     "w": "META",
+     "r": 0,
+     "c": 4,
+     "d": "h",
+     "t": "destination",
+     "p": "meta"
+    }
+   ]
+  },
+  {
+   "letters": "TERRA",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "TERRA",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "earth",
+     "p": "terra"
+    },
+    {
+     "w": "ARTE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "art",
+     "p": "arte"
+    },
+    {
+     "w": "ERA",
+     "r": 3,
+     "c": 4,
+     "d": "h",
+     "t": "era",
+     "p": "era"
+    }
+   ]
+  },
+  {
+   "letters": "CANTOR",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CANTO",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "song",
+     "p": "kanto"
+    },
+    {
+     "w": "ARCO",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "bow",
+     "p": "arko"
+    },
+    {
+     "w": "ORCA",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "orca",
+     "p": "orka"
+    }
+   ]
+  },
+  {
+   "letters": "CASATO",
+   "rows": 8,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "TASCA",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "pocket",
+     "p": "taska"
+    },
+    {
+     "w": "COSTA",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "coast",
+     "p": "kosta"
+    },
+    {
+     "w": "CASA",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "house",
+     "p": "kaza"
+    },
+    {
+     "w": "COSA",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "thing",
+     "p": "koza"
+    }
+   ]
+  },
+  {
+   "letters": "CAMERA",
+   "rows": 8,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CAMERA",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "room",
+     "p": "kamera"
+    },
+    {
+     "w": "MARCA",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "brand",
+     "p": "marka"
+    },
+    {
+     "w": "ACRE",
+     "r": 4,
+     "c": 1,
+     "d": "v",
+     "t": "acrid",
+     "p": "akre"
+    },
+    {
+     "w": "RAME",
+     "r": 4,
+     "c": 4,
+     "d": "v",
+     "t": "copper",
+     "p": "rame"
+    },
+    {
+     "w": "ARCA",
+     "r": 2,
+     "c": 4,
+     "d": "h",
+     "t": "ark",
+     "p": "arka"
+    }
+   ]
+  },
+  {
+   "letters": "CANTORE",
+   "rows": 6,
+   "cols": 7,
+   "bonus": [
+    "NERO"
+   ],
+   "words": [
+    {
+     "w": "CANTORE",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "singer",
+     "p": "kantore"
+    },
+    {
+     "w": "CANTO",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "song",
+     "p": "kanto"
+    },
+    {
+     "w": "CARNE",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "meat",
+     "p": "karne"
+    }
+   ]
+  },
+  {
+   "letters": "CANTARE",
+   "rows": 7,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "CANTARE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "to sing",
+     "p": "kantare"
+    },
+    {
+     "w": "CENA",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "dinner",
+     "p": "chena"
+    },
+    {
+     "w": "RENA",
+     "r": 3,
+     "c": 5,
+     "d": "v",
+     "t": "sand",
+     "p": "rena"
+    }
+   ]
+  }
+ ]
+}
