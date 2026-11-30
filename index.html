@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Bilig o'yinlari</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root {
+    --navy: #0E1630; --navy2: #16213F; --navy3: #1F2C52; --gold: #E2B246; --gold2: #F3CD72;
+    --text: #F4F1E8; --muted: #9AA3BC; --green: #3DBE7A; --yellow: #E8B53A; --gray: #3A4466; --red: #E5534B;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--navy); color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; user-select: none; }
+  .ekran { display: none; min-height: 100%; padding: 16px 16px 28px; max-width: 480px; margin: 0 auto; }
+  .ekran.faol { display: block; animation: kir .25s ease; }
+  @keyframes kir { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  /* --- Sarlavha (brend) --- */
+  .brend { display: flex; align-items: center; gap: 12px; margin: 4px 0 18px; }
+  .brend img { width: 48px; height: 48px; border-radius: 50%; box-shadow: 0 0 0 2px var(--gold), 0 0 18px rgba(226,178,70,.35); }
+  .brend h1 { margin: 0; font-size: 21px; letter-spacing: .3px; }
+  .brend small { color: var(--muted); font-size: 13px; }
+  .seriya { margin-left: auto; background: var(--navy3); border: 1px solid rgba(226,178,70,.35); color: var(--gold2);
+    padding: 6px 10px; border-radius: 20px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+
+  .ovoz-tugmalar { display: flex; gap: 6px; margin-left: auto; }
+  .ovoz-tugma { width: 38px; height: 38px; border-radius: 12px; border: 1px solid rgba(226,178,70,.3); background: var(--navy3);
+    color: var(--text); font-size: 17px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .ovoz-tugma { position: relative; }
+  .ovoz-tugma.ochiq { opacity: .55; }
+  .ovoz-tugma.ochiq::after { content: ""; position: absolute; left: 7px; right: 7px; top: 50%; height: 2.5px; background: var(--red);
+    transform: rotate(-35deg); border-radius: 2px; }
+  .brend h1 { white-space: nowrap; font-size: 19px; }
+  .brend > div:nth-child(2) { min-width: 0; }
+  .brend .seriya { margin-left: 0; }
+
+  /* --- O'yinlar ro'yxati --- */
+  .karta-royxat { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .oyin { position: relative; background: linear-gradient(160deg, var(--navy3), var(--navy2)); border: 1px solid rgba(255,255,255,.06);
+    border-radius: 18px; padding: 16px 14px 14px; min-height: 132px; cursor: pointer; transition: transform .12s; overflow: hidden; }
+  .oyin:active { transform: scale(.97); }
+  .oyin .belgi { font-size: 34px; }
+  .oyin h3 { margin: 8px 0 4px; font-size: 16px; }
+  .oyin p { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.35; }
+  .oyin .qolgan { position: absolute; top: 10px; right: 10px; font-size: 11px; color: var(--gold2); background: rgba(226,178,70,.12);
+    padding: 3px 7px; border-radius: 10px; }
+  .oyin.asosiy { grid-column: span 2; min-height: 0; display: flex; align-items: center; gap: 14px;
+    background: linear-gradient(135deg, #2A2A10 0%, #3B3214 40%, var(--navy3) 100%); border-color: rgba(226,178,70,.45); }
+  .oyin.asosiy .belgi { font-size: 42px; }
+  .pastki { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 22px; }
+  .pastki b { color: var(--gold2); }
+
+  /* --- Umumiy o'yin elementlari --- */
+  .tepa { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .orqaga { background: var(--navy3); border: 0; color: var(--text); width: 38px; height: 38px; border-radius: 12px; font-size: 18px; cursor: pointer; }
+  .tepa h2 { margin: 0; font-size: 18px; flex: 1; }
+  .hisob { background: var(--navy3); padding: 6px 11px; border-radius: 12px; font-weight: 700; color: var(--gold2); font-size: 15px; }
+  .tugma { display: block; width: 100%; border: 0; border-radius: 14px; padding: 15px; font-size: 16px; font-weight: 700; cursor: pointer;
+    background: linear-gradient(180deg, var(--gold2), var(--gold)); color: #1A1A12; margin-top: 14px; }
+  .tugma.ikkinchi { background: var(--navy3); color: var(--text); }
+  .tugma:active { transform: scale(.98); }
+  .izoh { color: var(--muted); text-align: center; font-size: 14px; margin: 8px 0; }
+
+  /* --- 🧩 Kunlik so'z --- */
+  .panjara { display: grid; grid-template-rows: repeat(6, 1fr); gap: 6px; width: 100%; max-width: 330px; margin: 6px auto 14px; }
+  .qator { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .qator.silkin, .h-joriy.silkin { animation: silkin .35s; }
+  @keyframes silkin { 20%,60% { transform: translateX(-6px); } 40%,80% { transform: translateX(6px); } }
+  .katak { aspect-ratio: 1; border: 2px solid var(--gray); border-radius: 10px; display: flex; align-items: center; justify-content: center;
+    font-size: 26px; font-weight: 800; text-transform: uppercase; }
+  .katak.tolgan { border-color: #6B7699; animation: pop .1s; }
+  @keyframes pop { 50% { transform: scale(1.08); } }
+  .katak.y { background: var(--green); border-color: var(--green); }
+  .katak.s { background: var(--yellow); border-color: var(--yellow); color: #1A1A12; }
+  .katak.k { background: var(--gray); border-color: var(--gray); }
+  .klaviatura { display: grid; gap: 6px; }
+  .kqator { display: flex; gap: 5px; justify-content: center; }
+  .kalit { flex: 1; max-width: 40px; height: 50px; border: 0; border-radius: 8px; background: #3A456B; color: var(--text);
+    font-size: 15px; font-weight: 700; cursor: pointer; }
+  .kalit.keng { max-width: 64px; flex: 1.6; font-size: 13px; }
+  .kalit.y { background: var(--green); } .kalit.s { background: var(--yellow); color: #1A1A12; } .kalit.k { background: #262E48; color: #6A7392; }
+
+  /* --- ⚡ Tez tarjima --- */
+  .vaqt-chiziq { height: 8px; background: var(--navy3); border-radius: 8px; overflow: hidden; margin-bottom: 18px; }
+  .vaqt-chiziq div { height: 100%; background: linear-gradient(90deg, var(--gold), var(--gold2)); width: 100%; transition: width 1s linear; }
+  .savol-soz { text-align: center; margin: 22px 0 26px; }
+  .savol-soz .emoji { font-size: 54px; }
+  .savol-soz .soz { font-size: 34px; font-weight: 800; margin-top: 6px; }
+  .variantlar { display: grid; gap: 10px; }
+  .variant { border: 2px solid var(--navy3); background: var(--navy2); color: var(--text); border-radius: 14px; padding: 15px; font-size: 17px;
+    font-weight: 600; cursor: pointer; text-align: center; }
+  .variant.togri { border-color: var(--green); background: rgba(61,190,122,.18); }
+  .variant.xato { border-color: var(--red); background: rgba(229,83,75,.15); }
+  .kombo { text-align: center; color: var(--gold2); font-weight: 800; height: 22px; margin-top: 10px; }
+
+  /* --- 🧱 Gap tuz --- */
+  .tarjima-izoh { background: var(--navy2); border-left: 3px solid var(--gold); padding: 12px 14px; border-radius: 10px; margin: 8px 0 16px; font-size: 15px; }
+  .gap-joyi { min-height: 64px; border: 2px dashed var(--gray); border-radius: 14px; padding: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; }
+  .gap-joyi.togri { border-color: var(--green); border-style: solid; background: rgba(61,190,122,.1); }
+  .gap-joyi.xato { border-color: var(--red); border-style: solid; }
+  .bolaklar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; justify-content: center; }
+  .bolak { background: var(--navy3); border: 1px solid rgba(255,255,255,.08); color: var(--text); border-radius: 11px; padding: 10px 13px;
+    font-size: 16px; font-weight: 600; cursor: pointer; }
+  .bolak.ishlatilgan { display: none; }
+
+  /* --- 🃏 Juftini top --- */
+  .kartalar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+  .k-karta { aspect-ratio: 3/3.4; perspective: 600px; cursor: pointer; }
+  .k-ichi { position: relative; width: 100%; height: 100%; transition: transform .35s; transform-style: preserve-3d; }
+  .k-karta.ochiq .k-ichi, .k-karta.topildi .k-ichi { transform: rotateY(180deg); }
+  .k-yuz { position: absolute; inset: 0; border-radius: 13px; display: flex; align-items: center; justify-content: center; backface-visibility: hidden;
+    padding: 6px; text-align: center; font-weight: 700; font-size: 15px; }
+  .k-old { background: linear-gradient(160deg, var(--navy3), var(--navy2)); border: 1px solid rgba(226,178,70,.25); }
+  .k-old img { width: 42%; opacity: .55; border-radius: 50%; }
+  .k-orqa { background: #F4F1E8; color: var(--navy); transform: rotateY(180deg); flex-direction: column; gap: 4px; }
+  .k-orqa .e { font-size: 24px; }
+  .k-karta.topildi .k-orqa { background: #CDEFD9; }
+
+  /* --- 🔤 Harf halqasi --- */
+  .h-panjara { display: grid; gap: 4px; margin: 4px auto 10px; justify-content: center; }
+  .h-katak { width: var(--k); height: var(--k); border-radius: 8px; background: transparent; display: flex; align-items: center;
+    justify-content: center; font-weight: 800; font-size: calc(var(--k) * .55); }
+  .h-katak.bor { background: var(--navy3); border: 1px solid rgba(255,255,255,.06); }
+  .h-katak.ochiq { background: linear-gradient(180deg, var(--gold2), var(--gold)); color: #1A1A12; animation: pop .25s; }
+  .h-katak.yordam { background: rgba(226,178,70,.25); color: var(--gold2); }
+  .h-joriy { height: 38px; text-align: center; font-size: 24px; font-weight: 800; letter-spacing: 3px; color: var(--gold2); }
+  .h-tarjima { height: 22px; text-align: center; color: var(--muted); font-size: 14px; }
+  .h-tarjima b { color: var(--green); }
+  .halqa-qobiq { position: relative; width: 250px; height: 250px; margin: 6px auto 0; touch-action: none; }
+  .halqa { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle, var(--navy2) 55%, var(--navy3) 100%);
+    border: 3px solid rgba(226,178,70,.55); box-shadow: 0 0 24px rgba(226,178,70,.15); }
+  .halqa svg { position: absolute; inset: 0; pointer-events: none; }
+  .h-harf { position: absolute; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; font-size: 26px; font-weight: 800; color: var(--text); transition: background .1s, transform .1s; }
+  .h-harf.tanlandi { background: var(--gold); color: #1A1A12; transform: scale(1.08); }
+  .h-asboblar { display: flex; justify-content: space-between; align-items: center; max-width: 320px; margin: 10px auto 0; }
+  .h-asbob { background: var(--navy3); border: 0; color: var(--text); border-radius: 14px; padding: 10px 14px; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .h-bonus { color: var(--gold2); font-weight: 700; }
+
+  /* --- Natija oynasi --- */
+  .parda { position: fixed; inset: 0; background: rgba(5,9,22,.78); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 9; }
+  .parda.faol { display: flex; animation: kir .2s; }
+  .natija { background: var(--navy2); border: 1px solid rgba(226,178,70,.4); border-radius: 22px; padding: 24px 20px; width: 100%; max-width: 360px; text-align: center; }
+  .natija .katta { font-size: 52px; }
+  .natija h2 { margin: 6px 0 4px; }
+  .natija .ball { font-size: 40px; font-weight: 900; color: var(--gold2); margin: 6px 0; }
+  .natija .ulash-matn { font-family: monospace; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.15; margin: 10px 0; font-size: 16px; }
+  .yangi-rekord { color: var(--green); font-weight: 800; }
+</style>
+</head>
+<body>
+
+<!-- ===================== 🎮 O'YINLAR RO'YXATI ===================== -->
+<section class="ekran faol" id="bosh">
+  <div class="brend">
+    <img src="logo.png" alt="Bilig">
+    <div><h1 data-t="nom"></h1><small id="tilBelgi"></small></div>
+    <div class="ovoz-tugmalar">
+      <button class="ovoz-tugma" id="musiqaTugma" title="Music">🎵</button>
+      <button class="ovoz-tugma" id="ovozTugma" title="Sound">🔊</button>
+      <div class="seriya" id="seriya">🔥 0</div>
+    </div>
+  </div>
+  <div class="karta-royxat">
+    <div class="oyin asosiy" data-oyin="kunlik">
+      <div class="belgi">🧩</div>
+      <div><h3 data-t="kunlik"></h3><p data-t="kunlik_i"></p></div>
+      <span class="qolgan" id="q-kunlik"></span>
+    </div>
+    <div class="oyin asosiy" data-oyin="halqa">
+      <div class="belgi">🔤</div>
+      <div><h3 data-t="halqa"></h3><p data-t="halqa_i"></p></div>
+      <span class="qolgan" id="q-halqa"></span>
+    </div>
+    <div class="oyin" data-oyin="tez"><div class="belgi">⚡</div><h3 data-t="tez"></h3><p data-t="tez_i"></p><span class="qolgan" id="q-tez"></span></div>
+    <div class="oyin" data-oyin="gap"><div class="belgi">🧱</div><h3 data-t="gap"></h3><p data-t="gap_i"></p><span class="qolgan" id="q-gap"></span></div>
+    <div class="oyin" data-oyin="juft"><div class="belgi">🃏</div><h3 data-t="juft"></h3><p data-t="juft_i"></p><span class="qolgan" id="q-juft"></span></div>
+    <div class="oyin" style="opacity:.55"><div class="belgi">🎧</div><h3 data-t="tez_orada"></h3><p data-t="tez_orada_i"></p></div>
+  </div>
+  <div class="pastki"><b>Bilig</b> · @BiligAIbot</div>
+</section>
+
+<!-- ===================== 🧩 KUNLIK SO'Z ===================== -->
+<section class="ekran" id="kunlik">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="kunlik"></h2><span class="hisob" id="kunlikRaqam"></span></div>
+  <div class="panjara" id="panjara"></div>
+  <div class="klaviatura" id="klaviatura"></div>
+</section>
+
+<!-- ===================== ⚡ TEZ TARJIMA ===================== -->
+<section class="ekran" id="tez">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="tez"></h2><span class="hisob" id="tezBall">0</span></div>
+  <div class="vaqt-chiziq"><div id="tezVaqt"></div></div>
+  <div class="savol-soz"><div class="emoji" id="tezEmoji"></div><div class="soz" id="tezSoz"></div></div>
+  <div class="variantlar" id="tezVariant"></div>
+  <div class="kombo" id="tezKombo"></div>
+</section>
+
+<!-- ===================== 🧱 GAP TUZ ===================== -->
+<section class="ekran" id="gap">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="gap"></h2><span class="hisob" id="gapRaqam"></span></div>
+  <div class="izoh" data-t="gap_vazifa"></div>
+  <div class="tarjima-izoh" id="gapTarjima"></div>
+  <div class="gap-joyi" id="gapJoyi"></div>
+  <div class="bolaklar" id="gapBolak"></div>
+  <button class="tugma" id="gapTekshir" data-t="tekshir"></button>
+</section>
+
+<!-- ===================== 🃏 JUFTINI TOP ===================== -->
+<section class="ekran" id="juft">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="juft"></h2><span class="hisob" id="juftVaqt">0:00</span></div>
+  <div class="izoh" data-t="juft_vazifa"></div>
+  <div class="kartalar" id="kartalar"></div>
+</section>
+
+<!-- ===================== 🔤 HARF HALQASI ===================== -->
+<section class="ekran" id="halqa">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="halqa"></h2><span class="hisob" id="halqaDaraja"></span></div>
+  <div class="h-panjara" id="hPanjara"></div>
+  <div class="h-joriy" id="hJoriy"></div>
+  <div class="h-tarjima" id="hTarjima"></div>
+  <div class="halqa-qobiq" id="hQobiq"><div class="halqa"><svg id="hChiziq" width="250" height="250"></svg></div></div>
+  <div class="h-asboblar">
+    <button class="h-asbob" id="hAralash">🔀</button>
+    <span class="h-bonus" id="hBonus">⭐ 0</span>
+    <button class="h-asbob" id="hYordam">💡 <span id="hYordamSoni">3</span></button>
+  </div>
+</section>
+
+<!-- ===================== NATIJA ===================== -->
+<div class="parda" id="parda"><div class="natija" id="natija"></div></div>
+
+<script>
+"use strict";
+/* ============================================================
+   Bilig o'yinlari - Telegram Mini App. AI ishlatmaydi (xarajat $0).
+   URL: index.html?t=en&ui=uz&lv=A2&p=0   (t - o'rganilayotgan til, ui - interfeys, lv - daraja, p - premium)
+   So'zlar: data/{t}-{ui}.json (har bir til juftligi uchun bir marta tayyorlanadi)
+   ============================================================ */
+const tg = window.Telegram ? Telegram.WebApp : null;
+const P = new URLSearchParams(location.search);
+const TIL = P.get("t") || "en", UI = P.get("ui") || "uz", DARAJA = P.get("lv") || "A2", PREMIUM = P.get("p") === "1";
+const BEPUL_LIMIT = { kunlik: 1, tez: 3, gap: 3, juft: 3, halqa: 3 };
+
+const MATN = {
+  uz: { nom: "Bilig o'yinlari", kunlik: "Kunlik so'z", kunlik_i: "Bugungi yashirin so'zni 6 urinishda toping — hammaga bitta so'z!",
+        tez: "Tez tarjima", tez_i: "60 soniyada iloji boricha ko'p so'z", gap: "Gap tuz", gap_i: "So'zlardan to'g'ri gap yig'ing",
+        juft: "Juftini top", juft_i: "So'z va tarjimasini toping", tez_orada: "Tez orada", tez_orada_i: "Yangi o'yinlar qo'shiladi",
+        tekshir: "Tekshirish", gap_vazifa: "So'zlarni to'g'ri tartibda bosing", juft_vazifa: "Kartalarni ochib, so'zni tarjimasi bilan juftlang",
+        qayta: "Yana o'ynash", menyu: "O'yinlar", ulash: "Natijani ulashish", ball: "ball", rekord: "Yangi rekord!", eng_yaxshi: "Eng yaxshi",
+        topdingiz: "Topdingiz!", topilmadi: "Bugungi so'z", ertaga: "Yangi so'z ertaga", qisqa: "So'z 5 harfli bo'lishi kerak",
+        limit: "Bugungi bepul o'yinlar tugadi", limit_i: "Ertaga yana o'ynaysiz yoki Premium bilan cheksiz o'ynang ⭐", qoldi: "qoldi",
+        togri: "To'g'ri!", xato: "To'g'ri javob", vaqt: "vaqt", urinish: "urinish", ajoyib: "Ajoyib!", tugadi: "O'yin tugadi", kombo: "ketma-ket",
+        oyin_tugadi: "Barakalla!", gaplar: "gap", halqa: "Harf halqasi", halqa_i: "Harflarni ulab so'z yasang — krossvordni to'ldiring!",
+        daraja: "daraja", keyingi: "Keyingi daraja", bonus_soz: "Bonus so'z", topilgan: "allaqachon topilgan",
+        tillar: { en: "🇬🇧 Ingliz", ko: "🇰🇷 Koreys", ru: "🇷🇺 Rus", de: "🇩🇪 Nemis", tr: "🇹🇷 Turk", ar: "🇸🇦 Arab", zh: "🇨🇳 Xitoy", uz: "🇺🇿 O'zbek" } },
+  en: { nom: "Bilig Games", kunlik: "Daily Word", kunlik_i: "Find today's hidden word in 6 tries — the same word for everyone!",
+        tez: "Speed Translate", tez_i: "As many words as you can in 60 seconds", gap: "Build a Sentence", gap_i: "Put the words in the right order",
+        juft: "Find the Pair", juft_i: "Match words with translations", tez_orada: "Coming soon", tez_orada_i: "New games are on the way",
+        tekshir: "Check", gap_vazifa: "Tap the words in the right order", juft_vazifa: "Flip cards and match each word with its translation",
+        qayta: "Play again", menyu: "Games", ulash: "Share result", ball: "points", rekord: "New record!", eng_yaxshi: "Best",
+        topdingiz: "You got it!", topilmadi: "Today's word", ertaga: "New word tomorrow", qisqa: "The word must have 5 letters",
+        limit: "Today's free games are used up", limit_i: "Come back tomorrow or play unlimited with Premium ⭐", qoldi: "left",
+        togri: "Correct!", xato: "Correct answer", vaqt: "time", urinish: "tries", ajoyib: "Great!", tugadi: "Game over", kombo: "in a row",
+        oyin_tugadi: "Well done!", gaplar: "sentences", halqa: "Letter Ring", halqa_i: "Connect letters into words — fill the crossword!",
+        daraja: "level", keyingi: "Next level", bonus_soz: "Bonus word", topilgan: "already found",
+        tillar: { en: "🇬🇧 English", ko: "🇰🇷 Korean", ru: "🇷🇺 Russian", de: "🇩🇪 German", tr: "🇹🇷 Turkish", ar: "🇸🇦 Arabic", zh: "🇨🇳 Chinese", uz: "🇺🇿 Uzbek" } },
+  ru: { nom: "Игры Bilig", kunlik: "Слово дня", kunlik_i: "Найдите скрытое слово дня за 6 попыток — одно слово для всех!",
+        tez: "Быстрый перевод", tez_i: "Как можно больше слов за 60 секунд", gap: "Собери фразу", gap_i: "Соберите правильное предложение",
+        juft: "Найди пару", juft_i: "Соедините слово и перевод", tez_orada: "Скоро", tez_orada_i: "Новые игры уже в пути",
+        tekshir: "Проверить", gap_vazifa: "Нажимайте слова в правильном порядке", juft_vazifa: "Открывайте карточки и соединяйте слово с переводом",
+        qayta: "Ещё раз", menyu: "Игры", ulash: "Поделиться", ball: "очков", rekord: "Новый рекорд!", eng_yaxshi: "Рекорд",
+        topdingiz: "Угадали!", topilmadi: "Слово дня", ertaga: "Новое слово завтра", qisqa: "В слове должно быть 5 букв",
+        limit: "Бесплатные игры на сегодня закончились", limit_i: "Возвращайтесь завтра или играйте без лимита с Премиум ⭐", qoldi: "осталось",
+        togri: "Верно!", xato: "Правильный ответ", vaqt: "время", urinish: "попыток", ajoyib: "Отлично!", tugadi: "Игра окончена", kombo: "подряд",
+        oyin_tugadi: "Молодец!", gaplar: "фраз", halqa: "Кольцо букв", halqa_i: "Соединяйте буквы в слова — заполните кроссворд!",
+        daraja: "уровень", keyingi: "Следующий уровень", bonus_soz: "Бонусное слово", topilgan: "уже найдено",
+        tillar: { en: "🇬🇧 Английский", ko: "🇰🇷 Корейский", ru: "🇷🇺 Русский", de: "🇩🇪 Немецкий", tr: "🇹🇷 Турецкий", ar: "🇸🇦 Арабский", zh: "🇨🇳 Китайский", uz: "🇺🇿 Узбекский" } },
+};
+const M = MATN[UI] || MATN.en;
+let D = null;                                   // so'zlar to'plami
+
+const saqla = (k, v) => { try { localStorage.setItem("bilig_" + k, JSON.stringify(v)); } catch (e) {} };
+const ol = (k, d) => { try { const v = localStorage.getItem("bilig_" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } };
+/* ============================================================
+   🔊 OVOZ VA MUSIQA - Web Audio API bilan "sintez" qilinadi: hech qanday audio fayl yo'q,
+   shuning uchun ilova tez ochiladi va mualliflik huquqi muammosi yo'q.
+   Brauzer qoidasi: ovoz foydalanuvchi birinchi marta ekranga tekkandan keyin yoqiladi.
+   ============================================================ */
+const Ovoz = (() => {
+  let ctx = null, asosiy = null, musiqaUzel = null, musiqaTaymer = null, qadam = 0;
+  const holat = { ovoz: ol("ovoz", true), musiqa: ol("musiqa", true) };
+
+  function tayyorla() {
+    if (ctx) { if (ctx.state === "suspended") ctx.resume(); return true; }
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return false;
+    ctx = new AC();
+    asosiy = ctx.createGain(); asosiy.gain.value = 0.9; asosiy.connect(ctx.destination);
+    return true;
+  }
+  // Bitta yumshoq nota: chastota, boshlanish (s), davomiylik (s), balandlik, to'lqin turi, qayerga ulanadi
+  function nota(f, t0, dav, bal = 0.18, tur = "sine", chiqish = asosiy) {
+    const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + t0;
+    o.type = tur; o.frequency.setValueAtTime(f, t);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(bal, t + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dav);
+    o.connect(g); g.connect(chiqish); o.start(t); o.stop(t + dav + 0.05);
+  }
+  const effektlar = {
+    tap:   () => nota(880, 0, 0.07, 0.06, "triangle"),
+    togri: () => { nota(660, 0, 0.18, 0.16); nota(990, 0.09, 0.28, 0.14); },
+    xato:  () => { nota(196, 0, 0.22, 0.12, "triangle"); nota(147, 0.08, 0.26, 0.10, "triangle"); },
+    yutuq: () => [523, 659, 784, 1047].forEach((f, i) => nota(f, i * 0.11, 0.45, 0.14)),
+    bonus: () => { nota(1175, 0, 0.15, 0.10); nota(1568, 0.07, 0.25, 0.09); },
+    harf:  (n) => nota(440 * Math.pow(2, (n * 2) / 12), 0, 0.12, 0.08, "sine"),   // har keyingi harf baland
+  };
+  function eff(nom, n) {
+    if (!holat.ovoz || !tayyorla()) return;
+    try { effektlar[nom](n); } catch (e) {}
+  }
+
+  // 🎵 Mayin fon musiqasi: sekin akkordlar + pentatonik "tomchi" notalar (har safar biroz boshqacha, cheksiz)
+  const AKKORDLAR = [[220, 277.2, 329.6], [196, 246.9, 293.7], [174.6, 220, 261.6], [196, 246.9, 329.6]];
+  const PENTATONIK = [523.3, 587.3, 659.3, 784, 880, 1046.5];
+  function musiqaQadami() {
+    if (!ctx || !musiqaUzel) return;
+    const akkord = AKKORDLAR[Math.floor(qadam / 4) % AKKORDLAR.length];
+    if (qadam % 4 === 0) akkord.forEach((f) => nota(f, 0, 3.8, 0.035, "sine", musiqaUzel));
+    if (Math.random() < 0.55) nota(PENTATONIK[Math.floor(Math.random() * PENTATONIK.length)], Math.random() * 0.3, 1.6, 0.025, "triangle", musiqaUzel);
+    qadam++;
+  }
+  function musiqaBoshla() {
+    if (!holat.musiqa || !tayyorla() || musiqaUzel) return;
+    musiqaUzel = ctx.createGain(); musiqaUzel.gain.value = 0.0001; musiqaUzel.connect(asosiy);
+    musiqaUzel.gain.exponentialRampToValueAtTime(0.9, ctx.currentTime + 2);   // asta-sekin kuchayadi
+    musiqaQadami(); musiqaTaymer = setInterval(musiqaQadami, 1000);
+  }
+  function musiqaToxtat() {
+    clearInterval(musiqaTaymer);
+    if (musiqaUzel) { const u = musiqaUzel; musiqaUzel = null; u.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.6); setTimeout(() => u.disconnect(), 800); }
+  }
+  // Telegram yopilganda yoki boshqa ilovaga o'tilganda musiqa to'xtaydi
+  document.addEventListener("visibilitychange", () => { if (document.hidden) musiqaToxtat(); else if (holat.musiqa && ctx) musiqaBoshla(); });
+
+  return {
+    eff, holat,
+    birinchiTegish() { tayyorla(); musiqaBoshla(); },
+    ovozAlmashtir() { holat.ovoz = !holat.ovoz; saqla("ovoz", holat.ovoz); if (holat.ovoz) eff("tap"); },
+    musiqaAlmashtir() { holat.musiqa = !holat.musiqa; saqla("musiqa", holat.musiqa); holat.musiqa ? musiqaBoshla() : musiqaToxtat(); },
+  };
+})();
+
+/* ---------- yordamchilar ---------- */
+const $ = (s) => document.querySelector(s);
+const aralash = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const bugun = () => new Date().toISOString().slice(0, 10);
+const titra = (t) => { Ovoz.eff(t === "xato" ? "xato" : t === "ok" ? "togri" : "tap"); try { tg && tg.HapticFeedback && (t === "xato" ? tg.HapticFeedback.notificationOccurred("error")
+  : t === "ok" ? tg.HapticFeedback.notificationOccurred("success") : tg.HapticFeedback.impactOccurred("light")); } catch (e) {} };
+
+function ekran(id) {
+  document.querySelectorAll(".ekran").forEach((e) => e.classList.toggle("faol", e.id === id));
+  $("#parda").classList.remove("faol");
+  window.scrollTo(0, 0);
+  if (tg) id === "bosh" ? tg.BackButton.hide() : tg.BackButton.show();
+}
+function sozlar() {                             // darajaga mos so'zlar (pastroq darajalar ham kiradi)
+  const tartib = ["A1", "A2", "B1", "B2", "C1"], max = Math.max(tartib.indexOf(DARAJA), 1);
+  return D.words.filter((w) => tartib.indexOf(w.l) <= max);
+}
+
+/* ---------- kunlik limit (bepul foydalanuvchi) ---------- */
+function qolgani(oyin) {
+  if (PREMIUM) return Infinity;
+  const h = ol("limit", {});
+  return BEPUL_LIMIT[oyin] - ((h.kun === bugun() && h[oyin]) || 0);
+}
+function sarfla(oyin) {
+  if (PREMIUM) return;
+  const h = ol("limit", {});
+  if (h.kun !== bugun()) { Object.keys(h).forEach((k) => delete h[k]); h.kun = bugun(); }
+  h[oyin] = (h[oyin] || 0) + 1;
+  saqla("limit", h);
+}
+function limitlarniYangila() {
+  ["kunlik", "tez", "gap", "juft", "halqa"].forEach((o) => {
+    const n = qolgani(o);
+    $("#q-" + o).textContent = n === Infinity ? "⭐" : n > 0 ? `${n} ${M.qoldi}` : "🔒";
+  });
+}
+
+/* ---------- seriya (ketma-ket o'ynagan kunlar) ---------- */
+function seriyaniBelgila() {
+  const s = ol("seriya", { kun: "", n: 0 }), b = bugun();
+  if (s.kun === b) return;
+  const kecha = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  saqla("seriya", { kun: b, n: s.kun === kecha ? s.n + 1 : 1 });
+  $("#seriya").textContent = "🔥 " + ol("seriya", {}).n;
+}
+
+/* ---------- natija oynasi ---------- */
+function natijaKorsat({ belgi, sarlavha, ball, qoshimcha = "", ulash = "", oyin }) {
+  $("#natija").innerHTML =
+    `<div class="katta">${belgi}</div><h2>${sarlavha}</h2>` + (ball !== undefined ? `<div class="ball">${ball}</div>` : "") + qoshimcha +
+    (ulash ? `<div class="ulash-matn">${ulash}</div><button class="tugma" id="ulashTugma">📤 ${M.ulash}</button>` : "") +
+    (oyin && oyin !== "kunlik" ? `<button class="tugma ${ulash ? "ikkinchi" : ""}" id="qaytaTugma">🔁 ${M.qayta}</button>` : "") +
+    `<button class="tugma ikkinchi" id="menyuTugma">🎮 ${M.menyu}</button>`;
+  $("#parda").classList.add("faol");
+  Ovoz.eff(belgi === "🔒" ? "xato" : "yutuq");
+  $("#menyuTugma").onclick = () => { limitlarniYangila(); ekran("bosh"); };
+  if ($("#qaytaTugma")) $("#qaytaTugma").onclick = () => boshlash(oyin);
+  if ($("#ulashTugma")) $("#ulashTugma").onclick = () => {
+    const matn = ulash + "\n\n🧩 Bilig — @BiligAIbot";
+    const url = "https://t.me/share/url?url=" + encodeURIComponent("https://t.me/BiligAIbot") + "&text=" + encodeURIComponent(matn);
+    tg ? tg.openTelegramLink(url) : window.open(url);
+  };
+}
+
+function boshlash(oyin) {
+  if (qolgani(oyin) <= 0 && !(oyin === "kunlik" && ol("kunlik_" + bugun(), null))) {
+    natijaKorsat({ belgi: "🔒", sarlavha: M.limit, qoshimcha: `<p class="izoh">${M.limit_i}</p>` });
+    return;
+  }
+  titra();
+  ({ kunlik: kunlikBoshla, tez: tezBoshla, gap: gapBoshla, juft: juftBoshla, halqa: halqaBoshla })[oyin]();
+}
+
+/* ============================ 🧩 KUNLIK SO'Z ============================ */
+let K = null;
+function kunlikBoshla() {
+  const kunRaqami = Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 864e5);
+  const soz = D.daily[kunRaqami % D.daily.length].toUpperCase();
+  const saqlangan = ol("kunlik_" + bugun(), null);
+  K = saqlangan || { soz, urinish: [], tugadi: false, yutdi: false };
+  if (!saqlangan) sarfla("kunlik");
+  $("#kunlikRaqam").textContent = "#" + (kunRaqami + 1);
+  K.joriy = "";
+  // panjara
+  $("#panjara").innerHTML = Array.from({ length: 6 }, () => `<div class="qator">${'<div class="katak"></div>'.repeat(5)}</div>`).join("");
+  // klaviatura (tilga qarab)
+  const qatorlar = D.alphabet.split("|");
+  $("#klaviatura").innerHTML = qatorlar.map((q, i) => `<div class="kqator">` +
+    (i === qatorlar.length - 1 ? `<button class="kalit keng" data-k="ENTER">✓</button>` : "") +
+    [...q].map((h) => `<button class="kalit" data-k="${h}">${h}</button>`).join("") +
+    (i === qatorlar.length - 1 ? `<button class="kalit keng" data-k="DEL">⌫</button>` : "") + `</div>`).join("");
+  $("#klaviatura").onclick = (e) => { const k = e.target.closest(".kalit"); if (k) kunlikTugma(k.dataset.k); };
+  K.urinish.forEach((u, i) => kunlikQatorniBoya(i, u, false));
+  ekran("kunlik");
+  if (K.tugadi) setTimeout(kunlikYakun, 400);
+}
+function kunlikBaho(urinish, soz) {               // y - joyida, s - bor lekin joyi boshqa, k - yo'q
+  const natija = Array(5).fill("k"), qoldiq = [...soz];
+  [...urinish].forEach((h, i) => { if (h === soz[i]) { natija[i] = "y"; qoldiq[i] = null; } });
+  [...urinish].forEach((h, i) => { if (natija[i] === "y") return; const j = qoldiq.indexOf(h); if (j >= 0) { natija[i] = "s"; qoldiq[j] = null; } });
+  return natija;
+}
+function kunlikQatorniBoya(i, urinish, animatsiya = true) {
+  const baho = kunlikBaho(urinish, K.soz), kataklar = $("#panjara").children[i].children;
+  [...urinish].forEach((h, j) => {
+    const yoz = () => {
+      kataklar[j].textContent = h; kataklar[j].className = "katak " + baho[j];
+      const kalit = document.querySelector(`.kalit[data-k="${h}"]`);
+      if (kalit && !kalit.classList.contains("y")) kalit.className = "kalit " + (baho[j] === "y" ? "y" : kalit.classList.contains("s") ? "s" : baho[j]);
+    };
+    animatsiya ? setTimeout(yoz, j * 160) : yoz();
+  });
+}
+function kunlikTugma(k) {
+  if (K.tugadi) return;
+  const qator = $("#panjara").children[K.urinish.length];
+  if (k === "DEL") K.joriy = K.joriy.slice(0, -1);
+  else if (k === "ENTER") {
+    if (K.joriy.length < 5) { qator.classList.remove("silkin"); void qator.offsetWidth; qator.classList.add("silkin"); titra("xato"); return; }
+    K.urinish.push(K.joriy);
+    kunlikQatorniBoya(K.urinish.length - 1, K.joriy);
+    K.yutdi = K.joriy === K.soz; K.tugadi = K.yutdi || K.urinish.length >= 6; K.joriy = "";
+    saqla("kunlik_" + bugun(), { soz: K.soz, urinish: K.urinish, tugadi: K.tugadi, yutdi: K.yutdi });
+    titra(K.yutdi ? "ok" : "");
+    if (K.tugadi) { seriyaniBelgila(); setTimeout(kunlikYakun, 1100); }
+    return;
+  } else if (K.joriy.length < 5) { K.joriy += k; titra(); }
+  [...qator.children].forEach((c, i) => { c.textContent = K.joriy[i] || ""; c.classList.toggle("tolgan", !!K.joriy[i]); });
+}
+function kunlikYakun() {
+  const katak = { y: "🟩", s: "🟨", k: "⬜" };
+  const panjara = K.urinish.map((u) => kunlikBaho(u, K.soz).map((b) => katak[b]).join("")).join("\n");
+  const w = D.words.find((x) => x.w.toUpperCase() === K.soz);
+  natijaKorsat({
+    belgi: K.yutdi ? "🎉" : "📘", sarlavha: K.yutdi ? M.topdingiz : M.topilmadi,
+    qoshimcha: `<div class="ball">${K.soz}</div>` + (w ? `<p class="izoh">${w.e} ${w.t}</p>` : "") + `<p class="izoh">⏰ ${M.ertaga}</p>`,
+    ulash: `${M.kunlik} ${$("#kunlikRaqam").textContent} · ${K.yutdi ? K.urinish.length : "X"}/6\n${panjara}`, oyin: "kunlik",
+  });
+}
+
+/* ============================ ⚡ TEZ TARJIMA ============================ */
+let T = null;
+function tezBoshla() {
+  sarfla("tez");
+  T = { ball: 0, kombo: 0, qoldi: 60, navbat: aralash(sozlar()), i: 0 };
+  $("#tezBall").textContent = "0"; $("#tezKombo").textContent = "";
+  $("#tezVaqt").style.transition = "none"; $("#tezVaqt").style.width = "100%";
+  ekran("tez"); tezSavol();
+  requestAnimationFrame(() => { $("#tezVaqt").style.transition = "width 1s linear"; });
+  clearInterval(T.taymer);
+  T.taymer = setInterval(() => {
+    T.qoldi--; $("#tezVaqt").style.width = (T.qoldi / 60 * 100) + "%";
+    if (T.qoldi <= 0) { clearInterval(T.taymer); tezYakun(); }
+  }, 1000);
+}
+function tezSavol() {
+  if (T.i >= T.navbat.length) { T.navbat = aralash(sozlar()); T.i = 0; }
+  const s = T.navbat[T.i++];
+  const variantlar = aralash([s, ...aralash(sozlar().filter((x) => x.t !== s.t)).slice(0, 3)]);
+  $("#tezEmoji").textContent = DARAJA === "A1" ? s.e : "🤔";     // A1 da rasm yordam beradi, yuqorida - o'zi topsin
+  $("#tezSoz").textContent = s.w;
+  $("#tezVariant").innerHTML = variantlar.map((v) => `<button class="variant" data-t="${v.t === s.t ? 1 : 0}">${v.t}</button>`).join("");
+  $("#tezVariant").onclick = (e) => {
+    const b = e.target.closest(".variant"); if (!b || T.qoldi <= 0 || T.band) return;
+    T.band = true;
+    const togri = b.dataset.t === "1";
+    b.classList.add(togri ? "togri" : "xato");
+    if (!togri) $('#tezVariant [data-t="1"]').classList.add("togri");
+    T.kombo = togri ? T.kombo + 1 : 0;
+    T.ball += togri ? 10 + Math.min(T.kombo - 1, 5) * 2 : 0;
+    $("#tezBall").textContent = T.ball;
+    $("#tezKombo").textContent = T.kombo >= 3 ? `🔥 ${T.kombo} ${M.kombo}` : "";
+    titra(togri ? "ok" : "xato");
+    setTimeout(() => { T.band = false; if (T.qoldi > 0) tezSavol(); }, togri ? 350 : 900);
+  };
+}
+function tezYakun() {
+  const eng = ol("tez_rekord", 0), rekord = T.ball > eng;
+  if (rekord) saqla("tez_rekord", T.ball);
+  seriyaniBelgila();
+  natijaKorsat({ belgi: "⚡", sarlavha: M.tugadi, ball: `${T.ball} ${M.ball}`,
+    qoshimcha: rekord ? `<p class="yangi-rekord">🏆 ${M.rekord}</p>` : `<p class="izoh">${M.eng_yaxshi}: ${eng}</p>`,
+    ulash: `⚡ ${M.tez}: ${T.ball} ${M.ball}${rekord ? " 🏆" : ""}`, oyin: "tez" });
+}
+
+/* ============================ 🧱 GAP TUZ ============================ */
+let G = null;
+function gapBoshla() {
+  sarfla("gap");
+  G = { navbat: aralash(D.sentences).slice(0, 5), i: 0, togri: 0 };
+  ekran("gap"); gapSavol();
+}
+function gapSavol() {
+  const s = G.navbat[G.i];
+  G.tanlangan = [];
+  $("#gapRaqam").textContent = `${G.i + 1}/${G.navbat.length}`;
+  $("#gapTarjima").textContent = "💬 " + s.t;
+  $("#gapJoyi").className = "gap-joyi"; $("#gapJoyi").innerHTML = "";
+  // Birinchi so'z bosh harfi javobni oshkor qilmasin ("Can" -> "can"), lekin "I" va atoqli otlar qoladi
+  const bolaklar = aralash(s.s.split(" ").map((w, i) => ({ w: i === 0 && w !== "I" && w.slice(1) === w.slice(1).toLowerCase() ? w.toLowerCase() : w, i })));
+  $("#gapBolak").innerHTML = bolaklar.map((b) => `<button class="bolak" data-i="${b.i}">${b.w}</button>`).join("");
+  $("#gapBolak").onclick = (e) => {
+    const b = e.target.closest(".bolak"); if (!b || b.classList.contains("ishlatilgan")) return;
+    b.classList.add("ishlatilgan"); titra();
+    const nusxa = document.createElement("button"); nusxa.className = "bolak"; nusxa.textContent = b.textContent; nusxa.dataset.i = b.dataset.i;
+    nusxa.onclick = () => { nusxa.remove(); b.classList.remove("ishlatilgan"); $("#gapJoyi").className = "gap-joyi"; };
+    $("#gapJoyi").appendChild(nusxa);
+  };
+  $("#gapTekshir").textContent = M.tekshir;
+  $("#gapTekshir").onclick = gapTekshir;
+}
+function gapTekshir() {
+  const s = G.navbat[G.i];
+  const yigilgan = [...$("#gapJoyi").children].map((b) => b.textContent).join(" ");
+  if (!yigilgan) return;
+  const togri = yigilgan.toLowerCase() === s.s.toLowerCase();
+  $("#gapJoyi").className = "gap-joyi " + (togri ? "togri" : "xato");
+  titra(togri ? "ok" : "xato");
+  if (togri) G.togri++;
+  else $("#gapTarjima").innerHTML = `✅ ${M.xato}: <b>${s.s}</b>`;
+  $("#gapTekshir").onclick = null;
+  setTimeout(() => {
+    G.i++;
+    if (G.i < G.navbat.length) gapSavol();
+    else { seriyaniBelgila(); natijaKorsat({ belgi: G.togri === G.navbat.length ? "🏆" : "🧱", sarlavha: M.oyin_tugadi,
+      ball: `${G.togri}/${G.navbat.length}`, ulash: `🧱 ${M.gap}: ${G.togri}/${G.navbat.length} ${"⭐".repeat(Math.ceil(G.togri / 2))}`, oyin: "gap" }); }
+  }, togri ? 800 : 2200);
+}
+
+/* ============================ 🃏 JUFTINI TOP ============================ */
+let J = null;
+function juftBoshla() {
+  sarfla("juft");
+  const tanlov = aralash(sozlar()).slice(0, 6);
+  const kartalar = aralash(tanlov.flatMap((s, i) => [{ id: i, matn: s.w, e: s.e }, { id: i, matn: s.t, e: "" }]));
+  J = { ochiq: [], topildi: 0, urinish: 0, boshi: Date.now() };
+  $("#kartalar").innerHTML = kartalar.map((k, n) => `<div class="k-karta" data-id="${k.id}" data-n="${n}"><div class="k-ichi">` +
+    `<div class="k-yuz k-old"><img src="logo.png" alt=""></div><div class="k-yuz k-orqa">${k.e ? `<span class="e">${k.e}</span>` : ""}${k.matn}</div></div></div>`).join("");
+  clearInterval(J.taymer);
+  J.taymer = setInterval(() => { const s = Math.floor((Date.now() - J.boshi) / 1000); $("#juftVaqt").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }, 500);
+  $("#kartalar").onclick = (e) => {
+    const k = e.target.closest(".k-karta");
+    if (!k || k.classList.contains("ochiq") || k.classList.contains("topildi") || J.ochiq.length >= 2) return;
+    k.classList.add("ochiq"); J.ochiq.push(k); titra();
+    if (J.ochiq.length === 2) {
+      J.urinish++;
+      const [a, b] = J.ochiq;
+      if (a.dataset.id === b.dataset.id) {
+        setTimeout(() => { a.classList.add("topildi"); b.classList.add("topildi"); J.ochiq = []; J.topildi++; titra("ok");
+          if (J.topildi === 6) juftYakun(); }, 350);
+      } else setTimeout(() => { a.classList.remove("ochiq"); b.classList.remove("ochiq"); J.ochiq = []; }, 800);
+    }
+  };
+  ekran("juft");
+}
+function juftYakun() {
+  clearInterval(J.taymer);
+  const s = Math.floor((Date.now() - J.boshi) / 1000), eng = ol("juft_rekord", 9999), rekord = s < eng;
+  if (rekord) saqla("juft_rekord", s);
+  seriyaniBelgila();
+  natijaKorsat({ belgi: "🃏", sarlavha: M.ajoyib, ball: `${s} s`,
+    qoshimcha: `<p class="izoh">${J.urinish} ${M.urinish}</p>` + (rekord ? `<p class="yangi-rekord">🏆 ${M.rekord}</p>` : `<p class="izoh">${M.eng_yaxshi}: ${eng} s</p>`),
+    ulash: `🃏 ${M.juft}: ${s} s · ${J.urinish} ${M.urinish}${rekord ? " 🏆" : ""}`, oyin: "juft" });
+}
+
+/* ============================ 🔤 HARF HALQASI ============================ */
+let H = null;
+function halqaBoshla() {
+  if (!D.levels || !D.levels.length) return;
+  sarfla("halqa");
+  const n = ol("halqa_daraja_" + TIL, 0) % D.levels.length, lv = D.levels[n];
+  H = { lv, n, topildi: new Set(), bonus: new Set(), yordamlar: new Set(), tanlov: [], harflar: aralash([...lv.letters]) };
+  $("#halqaDaraja").textContent = `${n + 1}`;
+  $("#hBonus").textContent = "⭐ " + ol("halqa_bonus", 0);
+  $("#hYordamSoni").textContent = ol("halqa_yordam", 3);
+  // krossvord panjarasi
+  const k = Math.min(40, Math.floor((Math.min(window.innerWidth, 480) - 40) / Math.max(lv.cols, 5)) - 4);
+  const p = $("#hPanjara");
+  p.style.setProperty("--k", k + "px");
+  p.style.gridTemplateColumns = `repeat(${lv.cols}, ${k}px)`;
+  H.kataklar = {};
+  let html = "";
+  for (let r = 0; r < lv.rows; r++) for (let c = 0; c < lv.cols; c++) html += `<div class="h-katak" data-rc="${r}-${c}"></div>`;
+  p.innerHTML = html;
+  lv.words.forEach((w) => [...w.w].forEach((_, i) => {
+    const r = w.r + (w.d === "v" ? i : 0), c = w.c + (w.d === "h" ? i : 0);
+    p.querySelector(`[data-rc="${r}-${c}"]`).classList.add("bor");
+  }));
+  $("#hJoriy").textContent = ""; $("#hTarjima").textContent = "";
+  halqaChiz();
+  ekran("halqa");
+}
+function halqaChiz() {
+  const q = $("#hQobiq"), n = H.harflar.length, R = 88;
+  q.querySelectorAll(".h-harf").forEach((e) => e.remove());
+  H.harflar.forEach((h, i) => {
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / n, x = 125 + R * Math.cos(a), y = 125 + R * Math.sin(a);
+    const d = document.createElement("div");
+    d.className = "h-harf"; d.textContent = h; d.dataset.i = i; d.style.left = x + "px"; d.style.top = y + "px";
+    q.appendChild(d);
+  });
+}
+function halqaChiziq(barmoq) {
+  const nuqta = (i) => { const e = $(`#hQobiq .h-harf[data-i="${i}"]`); return [parseFloat(e.style.left), parseFloat(e.style.top)]; };
+  const pts = H.tanlov.map(nuqta);
+  if (barmoq) pts.push(barmoq);
+  $("#hChiziq").innerHTML = pts.length > 1 ? `<polyline points="${pts.map((p) => p.join(",")).join(" ")}" fill="none" stroke="#E2B246" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>` : "";
+}
+function halqaHarfOstida(x, y) {
+  const e = document.elementFromPoint(x, y);
+  return e && e.classList.contains("h-harf") ? +e.dataset.i : null;
+}
+function halqaBoshqaruv() {
+  const q = $("#hQobiq");
+  const joy = (ev) => { const r = q.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
+  const qosh = (i) => {
+    if (i === null) return;
+    const oxirgi = H.tanlov[H.tanlov.length - 1], oldingi = H.tanlov[H.tanlov.length - 2];
+    if (i === oldingi) { H.tanlov.pop(); }                          // orqaga surilsa - oxirgi harf bekor
+    else if (!H.tanlov.includes(i)) { H.tanlov.push(i); Ovoz.eff("harf", H.tanlov.length - 1); try { tg && tg.HapticFeedback.impactOccurred("light"); } catch (e) {} }
+    else if (i === oxirgi) return;
+    q.querySelectorAll(".h-harf").forEach((e) => e.classList.toggle("tanlandi", H.tanlov.includes(+e.dataset.i)));
+    $("#hJoriy").textContent = H.tanlov.map((j) => H.harflar[j]).join("");
+  };
+  q.addEventListener("pointerdown", (ev) => { if (!H) return; ev.preventDefault(); H.tanlov = []; H.surish = true; qosh(halqaHarfOstida(ev.clientX, ev.clientY)); halqaChiziq(joy(ev)); });
+  window.addEventListener("pointermove", (ev) => { if (!H || !H.surish) return; qosh(halqaHarfOstida(ev.clientX, ev.clientY)); halqaChiziq(joy(ev)); });
+  window.addEventListener("pointerup", () => { if (!H || !H.surish) return; H.surish = false; halqaTekshir(); });
+}
+function halqaOch(w, yordamdan) {
+  [...w.w].forEach((h, i) => {
+    const r = w.r + (w.d === "v" ? i : 0), c = w.c + (w.d === "h" ? i : 0);
+    const e = $("#hPanjara").querySelector(`[data-rc="${r}-${c}"]`);
+    setTimeout(() => { e.textContent = h; e.classList.remove("yordam"); e.classList.add("ochiq"); }, yordamdan ? 0 : i * 70);
+  });
+}
+function halqaTekshir() {
+  const soz = H.tanlov.map((j) => H.harflar[j]).join("");
+  H.tanlov = []; halqaChiziq();
+  $("#hQobiq").querySelectorAll(".h-harf").forEach((e) => e.classList.remove("tanlandi"));
+  setTimeout(() => { if (!H.surish) $("#hJoriy").textContent = ""; }, 500);
+  if (soz.length < 3) return;
+  const w = H.lv.words.find((x) => x.w === soz);
+  if (w && !H.topildi.has(soz)) {
+    H.topildi.add(soz); halqaOch(w); titra("ok");
+    $("#hTarjima").innerHTML = `✅ ${soz} — <b>${w.t}</b> <span>(${w.p})</span>`;
+    if (H.topildi.size === H.lv.words.length) setTimeout(halqaYakun, 900);
+  } else if (w || H.bonus.has(soz)) {
+    $("#hTarjima").textContent = `${soz} — ${M.topilgan}`; titra();
+  } else if (H.lv.bonus.includes(soz)) {
+    H.bonus.add(soz); saqla("halqa_bonus", ol("halqa_bonus", 0) + 1);
+    $("#hBonus").textContent = "⭐ " + ol("halqa_bonus", 0);
+    if (ol("halqa_bonus", 0) % 5 === 0) saqla("halqa_yordam", ol("halqa_yordam", 3) + 1);     // har 5 bonus so'zga +1 yordam
+    $("#hYordamSoni").textContent = ol("halqa_yordam", 3);
+    $("#hTarjima").textContent = `⭐ ${M.bonus_soz}: ${soz}`; Ovoz.eff("bonus");
+  } else {
+    const q = $("#hJoriy"); q.classList.remove("silkin"); void q.offsetWidth; q.classList.add("silkin"); titra("xato");
+    $("#hTarjima").textContent = "";
+  }
+}
+function halqaYordam() {
+  const yordam = ol("halqa_yordam", 3);
+  if (yordam <= 0 || !H) return;
+  const qolgan = H.lv.words.filter((w) => !H.topildi.has(w.w));
+  if (!qolgan.length) return;
+  const w = qolgan[0];
+  // shu so'zning hali ochilmagan birinchi harfini ko'rsatamiz
+  for (let i = 0; i < w.w.length; i++) {
+    const r = w.r + (w.d === "v" ? i : 0), c = w.c + (w.d === "h" ? i : 0);
+    const e = $("#hPanjara").querySelector(`[data-rc="${r}-${c}"]`);
+    if (!e.textContent) { e.textContent = w.w[i]; e.classList.add("yordam"); saqla("halqa_yordam", yordam - 1); $("#hYordamSoni").textContent = yordam - 1; titra(); return; }
+  }
+}
+function halqaYakun() {
+  saqla("halqa_daraja_" + TIL, H.n + 1);
+  seriyaniBelgila();
+  const royxat = H.lv.words.map((w) => `<div class="izoh" style="text-align:left">✅ <b style="color:var(--text)">${w.w}</b> — ${w.t} <i>(${w.p})</i></div>`).join("");
+  natijaKorsat({ belgi: "🔤", sarlavha: `${H.n + 1}-${M.daraja} ✓`, qoshimcha: royxat + (H.bonus.size ? `<p class="izoh">⭐ +${H.bonus.size}</p>` : ""),
+    ulash: `🔤 ${M.halqa}: ${H.n + 1}-${M.daraja} ✅ ${H.lv.words.length} so'z${H.bonus.size ? " +" + H.bonus.size + "⭐" : ""}`, oyin: "halqa" });
+  $("#qaytaTugma") && ($("#qaytaTugma").textContent = "➡️ " + M.keyingi);
+}
+
+/* ============================ ISHGA TUSHIRISH ============================ */
+async function ishgaTushir() {
+  if (tg) {
+    tg.ready(); tg.expand();
+    try { tg.setHeaderColor("#0E1630"); tg.setBackgroundColor("#0E1630"); } catch (e) {}
+    tg.BackButton.onClick(() => { [T, J].forEach((o) => o && clearInterval(o.taymer)); limitlarniYangila(); ekran("bosh"); });
+  }
+  document.querySelectorAll("[data-t]").forEach((el) => { if (M[el.dataset.t]) el.textContent = M[el.dataset.t]; });
+  $("#tilBelgi").textContent = `${(M.tillar && M.tillar[TIL]) || TIL} · ${DARAJA}`;
+  $("#seriya").textContent = "🔥 " + (ol("seriya", { n: 0 }).n || 0);
+  document.querySelectorAll(".orqaga").forEach((b) => b.onclick = () => { [T, J].forEach((o) => o && clearInterval(o.taymer)); limitlarniYangila(); ekran("bosh"); });
+  document.querySelectorAll("[data-oyin]").forEach((k) => k.onclick = () => boshlash(k.dataset.oyin));
+  halqaBoshqaruv();
+  const tugmaKorinish = () => {
+    $("#ovozTugma").textContent = Ovoz.holat.ovoz ? "🔊" : "🔇"; $("#ovozTugma").classList.toggle("ochiq", !Ovoz.holat.ovoz);
+    $("#musiqaTugma").classList.toggle("ochiq", !Ovoz.holat.musiqa);
+  };
+  tugmaKorinish();
+  $("#ovozTugma").onclick = (e) => { e.stopPropagation(); Ovoz.ovozAlmashtir(); tugmaKorinish(); };
+  $("#musiqaTugma").onclick = (e) => { e.stopPropagation(); Ovoz.musiqaAlmashtir(); tugmaKorinish(); };
+  // Brauzer qoidasi: ovoz faqat foydalanuvchi ekranga tekkandan keyin yoqiladi
+  window.addEventListener("pointerdown", () => Ovoz.birinchiTegish(), { once: true });
+  $("#hAralash").onclick = () => { if (H) { H.harflar = aralash(H.harflar); halqaChiz(); titra(); } };
+  $("#hYordam").onclick = halqaYordam;
+  try {
+    D = await (await fetch(`data/${TIL}-${UI}.json`)).json();
+  } catch (e) {
+    D = await (await fetch(`data/en-uz.json`)).json();
+  }
+  limitlarniYangila();
+}
+ishgaTushir();
+</script>
+</body>
+</html>

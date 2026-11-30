@@ -1,0 +1,2037 @@
+{
+ "lang": "en",
+ "ui": "uz",
+ "alphabet": "QWERTYUIOP|ASDFGHJKL|ZXCVBNM",
+ "words": [
+  {
+   "w": "apple",
+   "t": "olma",
+   "e": "🍎",
+   "l": "A1"
+  },
+  {
+   "w": "water",
+   "t": "suv",
+   "e": "💧",
+   "l": "A1"
+  },
+  {
+   "w": "house",
+   "t": "uy",
+   "e": "🏠",
+   "l": "A1"
+  },
+  {
+   "w": "book",
+   "t": "kitob",
+   "e": "📖",
+   "l": "A1"
+  },
+  {
+   "w": "dog",
+   "t": "it",
+   "e": "🐶",
+   "l": "A1"
+  },
+  {
+   "w": "cat",
+   "t": "mushuk",
+   "e": "🐱",
+   "l": "A1"
+  },
+  {
+   "w": "bread",
+   "t": "non",
+   "e": "🍞",
+   "l": "A1"
+  },
+  {
+   "w": "car",
+   "t": "mashina",
+   "e": "🚗",
+   "l": "A1"
+  },
+  {
+   "w": "sun",
+   "t": "quyosh",
+   "e": "☀️",
+   "l": "A1"
+  },
+  {
+   "w": "moon",
+   "t": "oy",
+   "e": "🌙",
+   "l": "A1"
+  },
+  {
+   "w": "friend",
+   "t": "do'st",
+   "e": "🤝",
+   "l": "A1"
+  },
+  {
+   "w": "school",
+   "t": "maktab",
+   "e": "🏫",
+   "l": "A1"
+  },
+  {
+   "w": "money",
+   "t": "pul",
+   "e": "💵",
+   "l": "A1"
+  },
+  {
+   "w": "phone",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1"
+  },
+  {
+   "w": "tea",
+   "t": "choy",
+   "e": "🍵",
+   "l": "A1"
+  },
+  {
+   "w": "flower",
+   "t": "gul",
+   "e": "🌸",
+   "l": "A1"
+  },
+  {
+   "w": "road",
+   "t": "yo'l",
+   "e": "🛣️",
+   "l": "A2"
+  },
+  {
+   "w": "truck",
+   "t": "yuk mashinasi",
+   "e": "🚚",
+   "l": "A2"
+  },
+  {
+   "w": "weather",
+   "t": "ob-havo",
+   "e": "🌤️",
+   "l": "A2"
+  },
+  {
+   "w": "kitchen",
+   "t": "oshxona",
+   "e": "🍳",
+   "l": "A2"
+  },
+  {
+   "w": "doctor",
+   "t": "shifokor",
+   "e": "🩺",
+   "l": "A2"
+  },
+  {
+   "w": "ticket",
+   "t": "chipta",
+   "e": "🎫",
+   "l": "A2"
+  },
+  {
+   "w": "market",
+   "t": "bozor",
+   "e": "🛒",
+   "l": "A2"
+  },
+  {
+   "w": "mountain",
+   "t": "tog'",
+   "e": "⛰️",
+   "l": "A2"
+  },
+  {
+   "w": "river",
+   "t": "daryo",
+   "e": "🏞️",
+   "l": "A2"
+  },
+  {
+   "w": "key",
+   "t": "kalit",
+   "e": "🔑",
+   "l": "A2"
+  },
+  {
+   "w": "clock",
+   "t": "soat",
+   "e": "⏰",
+   "l": "A2"
+  },
+  {
+   "w": "airport",
+   "t": "aeroport",
+   "e": "✈️",
+   "l": "A2"
+  },
+  {
+   "w": "brave",
+   "t": "jasur",
+   "e": "🦁",
+   "l": "B1"
+  },
+  {
+   "w": "journey",
+   "t": "sayohat",
+   "e": "🧭",
+   "l": "B1"
+  },
+  {
+   "w": "salary",
+   "t": "maosh",
+   "e": "💰",
+   "l": "B1"
+  },
+  {
+   "w": "neighbour",
+   "t": "qo'shni",
+   "e": "🏘️",
+   "l": "B1"
+  },
+  {
+   "w": "kind",
+   "t": "mehribon",
+   "e": "💛",
+   "l": "A2"
+  },
+  {
+   "w": "happy",
+   "t": "baxtli",
+   "e": "😊",
+   "l": "A1"
+  },
+  {
+   "w": "tired",
+   "t": "charchagan",
+   "e": "😴",
+   "l": "A2"
+  },
+  {
+   "w": "hungry",
+   "t": "och",
+   "e": "🍽️",
+   "l": "A2"
+  }
+ ],
+ "daily": [
+  "APPLE",
+  "HOUSE",
+  "WATER",
+  "BREAD",
+  "PHONE",
+  "HAPPY",
+  "TRUCK",
+  "CLOCK",
+  "RIVER",
+  "BRAVE",
+  "MONEY",
+  "SHEEP",
+  "SMILE",
+  "LEARN",
+  "WORLD",
+  "PLANT",
+  "TABLE",
+  "CHAIR",
+  "LIGHT",
+  "MUSIC",
+  "NIGHT",
+  "HEART",
+  "TRAIN",
+  "SUGAR",
+  "LEMON",
+  "TIGER",
+  "OCEAN",
+  "STONE",
+  "GREEN",
+  "SPEAK"
+ ],
+ "sentences": [
+  {
+   "s": "I go to school every day",
+   "t": "Men har kuni maktabga boraman"
+  },
+  {
+   "s": "She drinks tea in the morning",
+   "t": "U ertalab choy ichadi"
+  },
+  {
+   "s": "We are from Uzbekistan",
+   "t": "Biz O'zbekistondanmiz"
+  },
+  {
+   "s": "My brother drives a big truck",
+   "t": "Akam katta yuk mashinasi haydaydi"
+  },
+  {
+   "s": "Where is the airport",
+   "t": "Aeroport qayerda"
+  },
+  {
+   "s": "I was tired yesterday",
+   "t": "Kecha men charchagan edim"
+  },
+  {
+   "s": "They are playing football now",
+   "t": "Ular hozir futbol o'ynashyapti"
+  },
+  {
+   "s": "Can you help me please",
+   "t": "Iltimos, menga yordam bera olasizmi"
+  },
+  {
+   "s": "The weather is very nice today",
+   "t": "Bugun ob-havo juda yaxshi"
+  },
+  {
+   "s": "He has two cats and a dog",
+   "t": "Uning ikkita mushugi va bitta iti bor"
+  },
+  {
+   "s": "I want to learn English",
+   "t": "Men ingliz tilini o'rganmoqchiman"
+  },
+  {
+   "s": "My friend lives near the river",
+   "t": "Do'stim daryo yaqinida yashaydi"
+  }
+ ],
+ "levels": [
+  {
+   "letters": "CATS",
+   "rows": 5,
+   "cols": 5,
+   "words": [
+    {
+     "w": "CATS",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "mushuklar",
+     "p": "kats"
+    },
+    {
+     "w": "CAST",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "tashlamoq",
+     "p": "kast"
+    },
+    {
+     "w": "CAT",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "mushuk",
+     "p": "kat"
+    },
+    {
+     "w": "ACT",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "harakat qilmoq",
+     "p": "ekt"
+    }
+   ],
+   "bonus": [
+    "SAT"
+   ]
+  },
+  {
+   "letters": "STAR",
+   "rows": 4,
+   "cols": 4,
+   "words": [
+    {
+     "w": "STAR",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "yulduz",
+     "p": "star"
+    },
+    {
+     "w": "ART",
+     "r": 1,
+     "c": 3,
+     "d": "v",
+     "t": "san'at",
+     "p": "art"
+    },
+    {
+     "w": "RAT",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "kalamush",
+     "p": "rat"
+    }
+   ],
+   "bonus": [
+    "ARTS",
+    "RATS",
+    "TAR"
+   ]
+  },
+  {
+   "letters": "LAKE",
+   "rows": 4,
+   "cols": 4,
+   "words": [
+    {
+     "w": "LAKE",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "ko'l",
+     "p": "leyk"
+    },
+    {
+     "w": "LEAK",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "oqib chiqmoq",
+     "p": "lik"
+    },
+    {
+     "w": "ALE",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "pivo",
+     "p": "eyl"
+    }
+   ],
+   "bonus": [
+    "KALE"
+   ]
+  },
+  {
+   "letters": "PLANE",
+   "rows": 7,
+   "cols": 8,
+   "words": [
+    {
+     "w": "PLANE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "samolyot",
+     "p": "pleyn"
+    },
+    {
+     "w": "LANE",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "yo'lak",
+     "p": "leyn"
+    },
+    {
+     "w": "PALE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "rangpar",
+     "p": "peyl"
+    },
+    {
+     "w": "PLAN",
+     "r": 0,
+     "c": 4,
+     "d": "h",
+     "t": "reja",
+     "p": "plen"
+    },
+    {
+     "w": "LEAP",
+     "r": 6,
+     "c": 0,
+     "d": "h",
+     "t": "sakramoq",
+     "p": "lip"
+    }
+   ],
+   "bonus": [
+    "APE",
+    "LAP",
+    "NAP",
+    "PAN",
+    "PANE",
+    "PEAL",
+    "PEN"
+   ]
+  },
+  {
+   "letters": "WATER",
+   "rows": 5,
+   "cols": 7,
+   "words": [
+    {
+     "w": "WATER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "suv",
+     "p": "voter"
+    },
+    {
+     "w": "WEAR",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "kiymoq",
+     "p": "ver"
+    },
+    {
+     "w": "RATE",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "daraja",
+     "p": "reyt"
+    },
+    {
+     "w": "EAT",
+     "r": 1,
+     "c": 4,
+     "d": "h",
+     "t": "yemoq",
+     "p": "it"
+    },
+    {
+     "w": "TEA",
+     "r": 1,
+     "c": 6,
+     "d": "v",
+     "t": "choy",
+     "p": "ti"
+    }
+   ],
+   "bonus": [
+    "ARE",
+    "ART",
+    "ATE",
+    "EAR",
+    "RAT",
+    "RAW",
+    "TAR",
+    "WAR",
+    "WET"
+   ]
+  },
+  {
+   "letters": "HOUSE",
+   "rows": 6,
+   "cols": 7,
+   "words": [
+    {
+     "w": "HOUSE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "uy",
+     "p": "xaus"
+    },
+    {
+     "w": "HOSE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "shlang",
+     "p": "xouz"
+    },
+    {
+     "w": "SHOE",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "poyabzal",
+     "p": "shu"
+    },
+    {
+     "w": "USE",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "foydalanmoq",
+     "p": "yuz"
+    },
+    {
+     "w": "HUE",
+     "r": 0,
+     "c": 4,
+     "d": "h",
+     "t": "rang tusi",
+     "p": "xyu"
+    }
+   ],
+   "bonus": [
+    "OHS"
+   ]
+  },
+  {
+   "letters": "DREAM",
+   "rows": 6,
+   "cols": 8,
+   "words": [
+    {
+     "w": "DREAM",
+     "r": 2,
+     "c": 3,
+     "d": "h",
+     "t": "tush",
+     "p": "drim"
+    },
+    {
+     "w": "READ",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "o'qimoq",
+     "p": "rid"
+    },
+    {
+     "w": "DEAR",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "aziz",
+     "p": "dir"
+    },
+    {
+     "w": "MADE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "qildi",
+     "p": "meyd"
+    },
+    {
+     "w": "MAD",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "jinni",
+     "p": "med"
+    }
+   ],
+   "bonus": [
+    "ARE",
+    "ARM",
+    "DAM",
+    "EAR",
+    "MARE",
+    "RAM",
+    "RED"
+   ]
+  },
+  {
+   "letters": "PLANET",
+   "rows": 8,
+   "cols": 8,
+   "words": [
+    {
+     "w": "PLANET",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "sayyora",
+     "p": "planit"
+    },
+    {
+     "w": "PLANT",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "o'simlik",
+     "p": "plant"
+    },
+    {
+     "w": "PLATE",
+     "r": 1,
+     "c": 4,
+     "d": "v",
+     "t": "likopcha",
+     "p": "pleyt"
+    },
+    {
+     "w": "PANEL",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "panel",
+     "p": "penel"
+    },
+    {
+     "w": "LATE",
+     "r": 5,
+     "c": 1,
+     "d": "h",
+     "t": "kech",
+     "p": "leyt"
+    },
+    {
+     "w": "NET",
+     "r": 7,
+     "c": 0,
+     "d": "h",
+     "t": "to'r",
+     "p": "net"
+    }
+   ],
+   "bonus": [
+    "ANT",
+    "EAT",
+    "LANE",
+    "LAP",
+    "LEAP",
+    "LENT",
+    "NEAT",
+    "PALE",
+    "PAN",
+    "PANT",
+    "PAT",
+    "PEAT",
+    "PELT",
+    "PEN",
+    "PET",
+    "PETAL",
+    "PLAN",
+    "TAN",
+    "TEA"
+   ]
+  },
+  {
+   "letters": "MOTHER",
+   "rows": 7,
+   "cols": 7,
+   "words": [
+    {
+     "w": "MOTHER",
+     "r": 3,
+     "c": 1,
+     "d": "h",
+     "t": "ona",
+     "p": "mazer"
+    },
+    {
+     "w": "OTHER",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "boshqa",
+     "p": "azer"
+    },
+    {
+     "w": "HOME",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "uy",
+     "p": "xoum"
+    },
+    {
+     "w": "THEM",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "ularni",
+     "p": "zem"
+    },
+    {
+     "w": "MORE",
+     "r": 1,
+     "c": 6,
+     "d": "v",
+     "t": "ko'proq",
+     "p": "mor"
+    }
+   ],
+   "bonus": [
+    "HER",
+    "HOT",
+    "MOTH",
+    "ORE",
+    "ROT",
+    "THE",
+    "TOE",
+    "TOM"
+   ]
+  },
+  {
+   "letters": "GARDEN",
+   "rows": 6,
+   "cols": 9,
+   "words": [
+    {
+     "w": "GARDEN",
+     "r": 3,
+     "c": 3,
+     "d": "h",
+     "t": "bog'",
+     "p": "gardn"
+    },
+    {
+     "w": "DANGER",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "xavf",
+     "p": "deynjer"
+    },
+    {
+     "w": "ANGER",
+     "r": 0,
+     "c": 7,
+     "d": "v",
+     "t": "g'azab",
+     "p": "engger"
+    },
+    {
+     "w": "GEAR",
+     "r": 0,
+     "c": 5,
+     "d": "h",
+     "t": "jihoz",
+     "p": "gir"
+    },
+    {
+     "w": "READ",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "o'qimoq",
+     "p": "rid"
+    },
+    {
+     "w": "DARE",
+     "r": 5,
+     "c": 1,
+     "d": "h",
+     "t": "jur'at qilmoq",
+     "p": "der"
+    }
+   ],
+   "bonus": [
+    "DANE",
+    "DANG",
+    "DEAR",
+    "EARN",
+    "NEAR",
+    "RAGE",
+    "RANG",
+    "RANGE"
+   ]
+  },
+  {
+   "letters": "SIMPLE",
+   "rows": 8,
+   "cols": 8,
+   "words": [
+    {
+     "w": "SIMPLE",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "oddiy",
+     "p": "simpl"
+    },
+    {
+     "w": "SMILE",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "tabassum",
+     "p": "smayl"
+    },
+    {
+     "w": "LIMES",
+     "r": 3,
+     "c": 6,
+     "d": "v",
+     "t": "laymlar",
+     "p": "laymz"
+    },
+    {
+     "w": "MILES",
+     "r": 6,
+     "c": 0,
+     "d": "h",
+     "t": "millar",
+     "p": "maylz"
+    },
+    {
+     "w": "SLIM",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "ingichka",
+     "p": "slim"
+    },
+    {
+     "w": "LIPS",
+     "r": 1,
+     "c": 4,
+     "d": "h",
+     "t": "lablar",
+     "p": "lips"
+    }
+   ],
+   "bonus": [
+    "IMP",
+    "ISM",
+    "LIME",
+    "LIMP",
+    "LIP",
+    "LISP",
+    "MILE",
+    "PIES",
+    "PILE",
+    "SIP",
+    "SLIP",
+    "SPILE"
+   ]
+  },
+  {
+   "letters": "WINTER",
+   "rows": 9,
+   "cols": 6,
+   "words": [
+    {
+     "w": "WINTER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "qish",
+     "p": "vinter"
+    },
+    {
+     "w": "WRITE",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "yozmoq",
+     "p": "rayt"
+    },
+    {
+     "w": "WENT",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "bordi",
+     "p": "vent"
+    },
+    {
+     "w": "WINE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "vino",
+     "p": "vayn"
+    },
+    {
+     "w": "TIRE",
+     "r": 5,
+     "c": 3,
+     "d": "v",
+     "t": "charchamoq",
+     "p": "tayer"
+    }
+   ],
+   "bonus": [
+    "NET",
+    "RENT",
+    "TEN",
+    "TERN",
+    "TIE",
+    "TIER",
+    "TIN",
+    "WET",
+    "WIN",
+    "WIRE",
+    "WIT"
+   ]
+  },
+  {
+   "letters": "SUMMER",
+   "rows": 7,
+   "cols": 9,
+   "words": [
+    {
+     "w": "SUMMER",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "yoz",
+     "p": "samer"
+    },
+    {
+     "w": "RUMES",
+     "r": 2,
+     "c": 5,
+     "d": "v",
+     "t": "xonalar",
+     "p": "rumz"
+    },
+    {
+     "w": "USER",
+     "r": 3,
+     "c": 5,
+     "d": "h",
+     "t": "foydalanuvchi",
+     "p": "yuzer"
+    },
+    {
+     "w": "SUM",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "yig'indi",
+     "p": "sam"
+    },
+    {
+     "w": "MUM",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "oyi",
+     "p": "mam"
+    },
+    {
+     "w": "EMU",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "emu qushi",
+     "p": "imyu"
+    }
+   ],
+   "bonus": [
+    "EMS",
+    "MUR",
+    "RUM",
+    "SUE",
+    "USE"
+   ]
+  },
+  {
+   "letters": "FRIEND",
+   "rows": 8,
+   "cols": 8,
+   "words": [
+    {
+     "w": "FRIEND",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "do'st",
+     "p": "frend"
+    },
+    {
+     "w": "FRIED",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "qovurilgan",
+     "p": "frayd"
+    },
+    {
+     "w": "FIND",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "topmoq",
+     "p": "faynd"
+    },
+    {
+     "w": "FIRE",
+     "r": 4,
+     "c": 0,
+     "d": "v",
+     "t": "olov",
+     "p": "fayer"
+    },
+    {
+     "w": "FINE",
+     "r": 2,
+     "c": 4,
+     "d": "h",
+     "t": "yaxshi",
+     "p": "fayn"
+    },
+    {
+     "w": "RED",
+     "r": 1,
+     "c": 7,
+     "d": "v",
+     "t": "qizil",
+     "p": "red"
+    }
+   ],
+   "bonus": [
+    "DIE",
+    "DIN",
+    "DINE",
+    "END",
+    "FED",
+    "FERN",
+    "FIN",
+    "FIR",
+    "NERD",
+    "REF",
+    "RID",
+    "RIDE",
+    "RIND"
+   ]
+  },
+  {
+   "letters": "BRIGHT",
+   "rows": 7,
+   "cols": 8,
+   "words": [
+    {
+     "w": "BRIGHT",
+     "r": 2,
+     "c": 2,
+     "d": "h",
+     "t": "yorqin",
+     "p": "brayt"
+    },
+    {
+     "w": "RIGHT",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "to'g'ri",
+     "p": "rayt"
+    },
+    {
+     "w": "GIRTH",
+     "r": 6,
+     "c": 0,
+     "d": "h",
+     "t": "aylana",
+     "p": "gert"
+    },
+    {
+     "w": "BIT",
+     "r": 0,
+     "c": 7,
+     "d": "v",
+     "t": "bir oz",
+     "p": "bit"
+    },
+    {
+     "w": "RIB",
+     "r": 0,
+     "c": 5,
+     "d": "h",
+     "t": "qovurg'a",
+     "p": "rib"
+    }
+   ],
+   "bonus": [
+    "BIG",
+    "BRIG",
+    "GIT",
+    "GRIT",
+    "HIT",
+    "RIG",
+    "THIG"
+   ]
+  },
+  {
+   "letters": "PLAN",
+   "rows": 4,
+   "cols": 6,
+   "words": [
+    {
+     "w": "PLAN",
+     "r": 2,
+     "c": 2,
+     "d": "h",
+     "t": "reja",
+     "p": "plen"
+    },
+    {
+     "w": "NAP",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "mizg'ish",
+     "p": "nep"
+    },
+    {
+     "w": "LAP",
+     "r": 1,
+     "c": 4,
+     "d": "v",
+     "t": "quchoq",
+     "p": "lep"
+    },
+    {
+     "w": "PAN",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "tova",
+     "p": "pen"
+    }
+   ],
+   "bonus": []
+  },
+  {
+   "letters": "FISH",
+   "rows": 3,
+   "cols": 6,
+   "words": [
+    {
+     "w": "FISH",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "baliq",
+     "p": "fish"
+    },
+    {
+     "w": "HIS",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "uning",
+     "p": "hiz"
+    },
+    {
+     "w": "SIF",
+     "r": 2,
+     "c": 3,
+     "d": "h",
+     "t": "elak",
+     "p": "sif"
+    }
+   ],
+   "bonus": []
+  },
+  {
+   "letters": "TREAT",
+   "rows": 4,
+   "cols": 7,
+   "words": [
+    {
+     "w": "TREAT",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "davolamoq",
+     "p": "trit"
+    },
+    {
+     "w": "EAT",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "yemoq",
+     "p": "it"
+    },
+    {
+     "w": "TEA",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "choy",
+     "p": "ti"
+    },
+    {
+     "w": "ART",
+     "r": 1,
+     "c": 4,
+     "d": "h",
+     "t": "san'at",
+     "p": "art"
+    },
+    {
+     "w": "RAT",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "kalamush",
+     "p": "ret"
+    },
+    {
+     "w": "TAR",
+     "r": 1,
+     "c": 6,
+     "d": "v",
+     "t": "qatron",
+     "p": "tar"
+    }
+   ],
+   "bonus": [
+    "ATE",
+    "TAT"
+   ]
+  },
+  {
+   "letters": "HOUSE",
+   "rows": 6,
+   "cols": 7,
+   "words": [
+    {
+     "w": "HOUSE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "uy",
+     "p": "haus"
+    },
+    {
+     "w": "HOSE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "shlang",
+     "p": "houz"
+    },
+    {
+     "w": "USE",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "foydalanmoq",
+     "p": "yuz"
+    },
+    {
+     "w": "SHE",
+     "r": 2,
+     "c": 4,
+     "d": "h",
+     "t": "u (ayol)",
+     "p": "shi"
+    },
+    {
+     "w": "HUE",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "rang tusi",
+     "p": "hyu"
+    }
+   ],
+   "bonus": [
+    "SHOE"
+   ]
+  },
+  {
+   "letters": "WATER",
+   "rows": 7,
+   "cols": 6,
+   "words": [
+    {
+     "w": "WATER",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "suv",
+     "p": "voter"
+    },
+    {
+     "w": "WEAR",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "kiymoq",
+     "p": "ver"
+    },
+    {
+     "w": "EAT",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "yemoq",
+     "p": "it"
+    },
+    {
+     "w": "TEA",
+     "r": 4,
+     "c": 3,
+     "d": "h",
+     "t": "choy",
+     "p": "ti"
+    },
+    {
+     "w": "ART",
+     "r": 4,
+     "c": 5,
+     "d": "v",
+     "t": "san'at",
+     "p": "art"
+    },
+    {
+     "w": "WAR",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "urush",
+     "p": "vor"
+    }
+   ],
+   "bonus": [
+    "ATE",
+    "RAT",
+    "RAW",
+    "TAR",
+    "WET"
+   ]
+  },
+  {
+   "letters": "PLANET",
+   "rows": 8,
+   "cols": 8,
+   "words": [
+    {
+     "w": "PLANET",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "sayyora",
+     "p": "planit"
+    },
+    {
+     "w": "PLANE",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "samolyot",
+     "p": "plein"
+    },
+    {
+     "w": "PLANT",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "o'simlik",
+     "p": "plent"
+    },
+    {
+     "w": "PEN",
+     "r": 6,
+     "c": 0,
+     "d": "h",
+     "t": "ruchka",
+     "p": "pen"
+    },
+    {
+     "w": "TEN",
+     "r": 7,
+     "c": 2,
+     "d": "h",
+     "t": "o'n",
+     "p": "ten"
+    },
+    {
+     "w": "PET",
+     "r": 1,
+     "c": 7,
+     "d": "v",
+     "t": "uy hayvoni",
+     "p": "pet"
+    }
+   ],
+   "bonus": [
+    "LANE",
+    "LATE",
+    "LEAP",
+    "NEAT",
+    "PALE",
+    "PANT",
+    "PEAL",
+    "PELT",
+    "TAPE",
+    "TEAL"
+   ]
+  },
+  {
+   "letters": "SMILE",
+   "rows": 7,
+   "cols": 5,
+   "words": [
+    {
+     "w": "SMILE",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "tabassum",
+     "p": "smayl"
+    },
+    {
+     "w": "SLIM",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "ozg'in",
+     "p": "slim"
+    },
+    {
+     "w": "LIME",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "laym",
+     "p": "layn"
+    },
+    {
+     "w": "MILE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "mil",
+     "p": "mayl"
+    },
+    {
+     "w": "ISLE",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "orol",
+     "p": "ayl"
+    }
+   ],
+   "bonus": [
+    "LIMES",
+    "MILES"
+   ]
+  },
+  {
+   "letters": "FRIEND",
+   "rows": 7,
+   "cols": 9,
+   "words": [
+    {
+     "w": "FRIEND",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "do'st",
+     "p": "frend"
+    },
+    {
+     "w": "FRIED",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "qovurilgan",
+     "p": "frayd"
+    },
+    {
+     "w": "FIND",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "topmoq",
+     "p": "faynd"
+    },
+    {
+     "w": "FINE",
+     "r": 0,
+     "c": 5,
+     "d": "h",
+     "t": "yaxshi",
+     "p": "fayn"
+    },
+    {
+     "w": "FIRE",
+     "r": 3,
+     "c": 0,
+     "d": "v",
+     "t": "olov",
+     "p": "fayer"
+    },
+    {
+     "w": "RED",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "qizil",
+     "p": "red"
+    }
+   ],
+   "bonus": [
+    "DINE",
+    "FERN",
+    "RIDE",
+    "RIND"
+   ]
+  },
+  {
+   "letters": "MARKET",
+   "rows": 7,
+   "cols": 8,
+   "words": [
+    {
+     "w": "MARKET",
+     "r": 5,
+     "c": 2,
+     "d": "h",
+     "t": "bozor",
+     "p": "market"
+    },
+    {
+     "w": "MAKE",
+     "r": 3,
+     "c": 5,
+     "d": "v",
+     "t": "qilmoq",
+     "p": "meyk"
+    },
+    {
+     "w": "TEAM",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "jamoa",
+     "p": "tim"
+    },
+    {
+     "w": "RATE",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "daraja",
+     "p": "reyt"
+    },
+    {
+     "w": "MAT",
+     "r": 3,
+     "c": 7,
+     "d": "v",
+     "t": "gilam",
+     "p": "met"
+    },
+    {
+     "w": "EAR",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "quloq",
+     "p": "ir"
+    }
+   ],
+   "bonus": [
+    "ARK",
+    "ARM",
+    "ART",
+    "KART",
+    "MARE",
+    "MARK",
+    "MEAT",
+    "RAKE",
+    "TAKE",
+    "TAME",
+    "TEAR",
+    "TRAM"
+   ]
+  },
+  {
+   "letters": "STREAM",
+   "rows": 8,
+   "cols": 9,
+   "words": [
+    {
+     "w": "STREAM",
+     "r": 6,
+     "c": 3,
+     "d": "h",
+     "t": "oqim",
+     "p": "strim"
+    },
+    {
+     "w": "MASTER",
+     "r": 2,
+     "c": 6,
+     "d": "v",
+     "t": "usta",
+     "p": "master"
+    },
+    {
+     "w": "TEAM",
+     "r": 3,
+     "c": 4,
+     "d": "h",
+     "t": "jamoa",
+     "p": "tim"
+    },
+    {
+     "w": "SEAT",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "o'rindiq",
+     "p": "sit"
+    },
+    {
+     "w": "REST",
+     "r": 4,
+     "c": 3,
+     "d": "v",
+     "t": "dam olish",
+     "p": "rest"
+    },
+    {
+     "w": "MEAT",
+     "r": 7,
+     "c": 0,
+     "d": "h",
+     "t": "go'sht",
+     "p": "mit"
+    }
+   ],
+   "bonus": [
+    "ARMS",
+    "EAST",
+    "EATS",
+    "MARES",
+    "MAST",
+    "MATE",
+    "RATES",
+    "SAME",
+    "SEAM",
+    "STAR",
+    "STEAM",
+    "TAMES",
+    "TEARS",
+    "TRAM"
+   ]
+  },
+  {
+   "letters": "WINTER",
+   "rows": 7,
+   "cols": 9,
+   "words": [
+    {
+     "w": "WINTER",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "qish",
+     "p": "vinter"
+    },
+    {
+     "w": "WRITE",
+     "r": 1,
+     "c": 3,
+     "d": "v",
+     "t": "yozmoq",
+     "p": "rayt"
+    },
+    {
+     "w": "WINE",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "sharob",
+     "p": "vayn"
+    },
+    {
+     "w": "WIRE",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "sim",
+     "p": "vayer"
+    },
+    {
+     "w": "WENT",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "bordi",
+     "p": "vent"
+    },
+    {
+     "w": "TIN",
+     "r": 3,
+     "c": 6,
+     "d": "h",
+     "t": "qalay",
+     "p": "tin"
+    }
+   ],
+   "bonus": [
+    "NET",
+    "RENT",
+    "RITE",
+    "TIE",
+    "TIRE",
+    "TWIN",
+    "WET",
+    "WIT"
+   ]
+  },
+  {
+   "letters": "GARDEN",
+   "rows": 8,
+   "cols": 9,
+   "words": [
+    {
+     "w": "GARDEN",
+     "r": 4,
+     "c": 3,
+     "d": "h",
+     "t": "bog'",
+     "p": "garden"
+    },
+    {
+     "w": "DANGER",
+     "r": 0,
+     "c": 7,
+     "d": "v",
+     "t": "xavf",
+     "p": "deynjer"
+    },
+    {
+     "w": "READ",
+     "r": 4,
+     "c": 5,
+     "d": "v",
+     "t": "o'qimoq",
+     "p": "rid"
+    },
+    {
+     "w": "GEAR",
+     "r": 4,
+     "c": 3,
+     "d": "v",
+     "t": "uskuna",
+     "p": "gir"
+    },
+    {
+     "w": "DEAR",
+     "r": 7,
+     "c": 0,
+     "d": "h",
+     "t": "aziz",
+     "p": "dir"
+    },
+    {
+     "w": "NEAR",
+     "r": 1,
+     "c": 5,
+     "d": "h",
+     "t": "yaqin",
+     "p": "nir"
+    }
+   ],
+   "bonus": [
+    "AGE",
+    "AGED",
+    "ANGER",
+    "DARN",
+    "DEAN",
+    "EARN",
+    "END",
+    "GANDER",
+    "GRADE",
+    "GRAND",
+    "RAGE",
+    "RANGE"
+   ]
+  },
+  {
+   "letters": "BRIGHT",
+   "rows": 6,
+   "cols": 8,
+   "words": [
+    {
+     "w": "BRIGHT",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "yorqin",
+     "p": "brayt"
+    },
+    {
+     "w": "RIGHT",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "to'g'ri",
+     "p": "rayt"
+    },
+    {
+     "w": "BIT",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "parcha",
+     "p": "bit"
+    },
+    {
+     "w": "HIT",
+     "r": 3,
+     "c": 5,
+     "d": "h",
+     "t": "urmoq",
+     "p": "hit"
+    },
+    {
+     "w": "RIB",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "qovurg'a",
+     "p": "rib"
+    }
+   ],
+   "bonus": [
+    "BIG",
+    "BIRTH",
+    "BRIG",
+    "GIRT",
+    "GIRTH",
+    "GRIT"
+   ]
+  },
+  {
+   "letters": "CHANGE",
+   "rows": 6,
+   "cols": 6,
+   "words": [
+    {
+     "w": "CHANGE",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "o'zgarish",
+     "p": "cheynj"
+    },
+    {
+     "w": "EACH",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "har bir",
+     "p": "ich"
+    },
+    {
+     "w": "ACHE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "og'riq",
+     "p": "eyk"
+    },
+    {
+     "w": "HEN",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "tovuq",
+     "p": "hen"
+    },
+    {
+     "w": "CAN",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "qila olmoq",
+     "p": "ken"
+    }
+   ],
+   "bonus": [
+    "ACE",
+    "AGE",
+    "CAGE",
+    "CANE",
+    "CHANG",
+    "HANG"
+   ]
+  },
+  {
+   "letters": "MONSTER",
+   "rows": 7,
+   "cols": 9,
+   "words": [
+    {
+     "w": "MONSTER",
+     "r": 2,
+     "c": 2,
+     "d": "h",
+     "t": "maxluq",
+     "p": "monster"
+    },
+    {
+     "w": "STONE",
+     "r": 2,
+     "c": 5,
+     "d": "v",
+     "t": "tosh",
+     "p": "stoun"
+    },
+    {
+     "w": "STORE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "do'kon",
+     "p": "stor"
+    },
+    {
+     "w": "NOTE",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "yozuv",
+     "p": "nout"
+    },
+    {
+     "w": "TONE",
+     "r": 6,
+     "c": 2,
+     "d": "h",
+     "t": "ohang",
+     "p": "toun"
+    },
+    {
+     "w": "MORE",
+     "r": 0,
+     "c": 8,
+     "d": "v",
+     "t": "ko'proq",
+     "p": "mor"
+    },
+    {
+     "w": "REST",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "dam olish",
+     "p": "rest"
+    }
+   ],
+   "bonus": [
+    "METRO",
+    "NEST",
+    "NORM",
+    "ONSET",
+    "SNORE",
+    "SORT",
+    "STERN",
+    "TERM",
+    "TERMS",
+    "TOMES",
+    "TONS",
+    "TORS"
+   ]
+  }
+ ]
+}
