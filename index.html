@@ -149,6 +149,26 @@
   .sizniki-hub { margin: 0 0 14px; font-size: 13.5px; color: var(--gold2); background: rgba(226,178,70,.08);
     border: 1px solid rgba(226,178,70,.25); border-radius: 12px; padding: 10px 12px; }
 
+  /* --- 🏆 Reyting --- */
+  .reyting-karta { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; padding: 12px 14px; border-radius: 16px; cursor: pointer;
+    background: linear-gradient(135deg, rgba(226,178,70,.22), rgba(226,178,70,.06)); border: 1px solid rgba(226,178,70,.45); }
+  .reyting-karta .belgi { font-size: 30px; }
+  .reyting-karta h3 { margin: 0; font-size: 16px; }
+  .reyting-karta p { margin: 2px 0 0; font-size: 13px; color: var(--gold2); }
+  .reyting-karta .strelka { margin-left: auto; font-size: 22px; color: var(--gold2); }
+  .r-tablar { display: flex; gap: 6px; margin-bottom: 12px; }
+  .r-tab { flex: 1; padding: 8px 0; border-radius: 12px; border: 0; background: var(--navy3); color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer; }
+  .r-tab.faol { background: var(--gold); color: #1A1A12; }
+  .r-qator { display: flex; align-items: center; gap: 10px; padding: 10px 12px; margin-bottom: 6px; border-radius: 12px; background: var(--navy2); font-size: 15px; }
+  .r-qator.men { border: 1px solid var(--gold); background: rgba(226,178,70,.12); }
+  .r-qator .o { width: 26px; text-align: center; font-weight: 800; color: var(--muted); }
+  .r-qator .ism { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .r-qator .b { margin-left: auto; font-weight: 800; color: var(--gold2); white-space: nowrap; }
+  .r-nuqta { text-align: center; color: var(--muted); margin: 2px 0 6px; }
+  .ball-qosh { color: var(--gold2); font-weight: 800; margin: 8px 0 0; font-size: 16px; }
+  .xato-sozlar { text-align: left; background: var(--navy3); border-radius: 14px; padding: 10px 12px; margin: 12px 0 4px; font-size: 14px; }
+  .xato-sozlar div { margin: 3px 0; }
+
   /* --- Natija oynasi --- */
   .parda { position: fixed; inset: 0; background: rgba(5,9,22,.78); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 9; }
   .parda.faol { display: flex; animation: kir .2s; }
@@ -173,6 +193,8 @@
       <div class="seriya" id="seriya">🔥 0</div>
     </div>
   </div>
+  <div class="reyting-karta" id="reytingKarta" style="display:none"><div class="belgi">🏆</div>
+    <div><h3 data-t="reyting"></h3><p id="reytingHolat"></p></div><span class="strelka">›</span></div>
   <div class="sizniki-hub" id="siznikiHub" style="display:none"></div>
   <div class="karta-royxat">
     <div class="oyin asosiy" data-oyin="kunlik">
@@ -240,6 +262,15 @@
   </div>
 </section>
 
+<!-- ===================== 🏆 REYTING ===================== -->
+<section class="ekran" id="reyting">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="reyting"></h2><span class="hisob" id="rQoldi"></span></div>
+  <div class="r-tablar" id="rTablar"></div>
+  <div id="rRoyxat"></div>
+  <p class="izoh" id="rOtgan"></p>
+  <p class="izoh" data-t="r_izoh"></p>
+</section>
+
 <!-- ===================== NATIJA ===================== -->
 <div class="parda" id="parda"><div class="natija" id="natija"></div></div>
 
@@ -254,7 +285,7 @@ const tg = window.Telegram ? Telegram.WebApp : null;
 const P = new URLSearchParams(location.search);
 const TIL = P.get("t") || "en", UI = P.get("ui") || "uz", DARAJA = P.get("lv") || "A2", PREMIUM = P.get("p") === "1";
 // 📚 Bot yuborgan, foydalanuvchi qiynalayotgan so'zlar: h = base64url(JSON [[so'z, tarjima], ...])
-const MENING = (() => {
+let MENING = (() => {
   try {
     const h = P.get("h"); if (!h) return [];
     const b = atob(h.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((h.length + 3) % 4));
@@ -262,6 +293,20 @@ const MENING = (() => {
     return JSON.parse(matn).filter((x) => x[0] && x[1]).map(([w, t]) => ({ w, t, e: "", l: DARAJA, mine: true }));
   } catch (e) { return []; }
 })();
+/* ---------- 🌐 Server (reyting, so'zlar). Telegram'dan tashqarida ochilsa - o'yinlar oflayn ishlayveradi ---------- */
+const API = "https://api.biligai.app/api";
+const INIT = (tg && tg.initData) || "";
+let MEN = null;                                                 // {liga, ball, orin, sozlar, ...}
+const esc = (x) => String(x).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+async function serverga(yol, body) {
+  if (!INIT) return null;
+  try {
+    const r = await fetch(API + yol, { method: body ? "POST" : "GET",
+      headers: Object.assign({ "X-Init-Data": INIT }, body ? { "Content-Type": "application/json" } : {}),
+      body: body ? JSON.stringify(body) : undefined });
+    return r.ok ? await r.json() : null;
+  } catch (e) { return null; }
+}
 const BEPUL_LIMIT = { kunlik: 1, tez: 3, gap: 3, juft: 3, halqa: 3 };
 
 const MATN = {
@@ -276,6 +321,7 @@ const MATN = {
         oyin_tugadi: "Barakalla!", gaplar: "gap", halqa: "Harf halqasi", halqa_i: "Harflarni ulab so'z yasang — krossvordni to'ldiring!",
         daraja: "daraja", keyingi: "Keyingi daraja", bonus_soz: "Bonus so'z", topilgan: "allaqachon topilgan",
         sizniki: "📚 Sizning so'zingiz", sizniki_hub: "📚 Yodlashda qiynalayotgan {n} ta so'zingiz o'yinlarga qo'shildi",
+        reyting: "Haftalik reyting", r_izoh: "Ismingizni reytingda ko'rsatish yoki yashirish: botda ⚙️ Sozlamalar → 🏆", orin_ball: "Siz: {o}-o'rin · {b} ball", r_bosh: "O'ynang va reytingga kiring — g'olibga 👑 va 3 kun Premium!", r_bosh_liga: "Bu ligada hali hech kim o'ynamadi — birinchi bo'ling!", kun_qoldi: "{n} kun qoldi", soat_qoldi: "{n} soat qoldi", otgan_golib: "O'tgan hafta g'olibi", foydalanuvchi: "Foydalanuvchi", haftada: "haftada", xato_sozlar: "Xato qilingan so'zlar:", sozga_qosh: "So'zlarimga qo'shish", qoshildi: "✅ {n} ta so'z qo'shildi", soz_limit: "So'zlar limiti to'lgan — Premium bilan cheksiz ⭐", r_xato: "Reytingni yuklab bo'lmadi. Keyinroq urinib ko'ring.", siz: "Siz", siz_yoq: "Siz bu hafta hali o'ynamadingiz",
         tillar: { en: "🇬🇧 Ingliz", ko: "🇰🇷 Koreys", ru: "🇷🇺 Rus", de: "🇩🇪 Nemis", tr: "🇹🇷 Turk", ar: "🇸🇦 Arab", zh: "🇨🇳 Xitoy", uz: "🇺🇿 O'zbek", fr: "🇫🇷 Fransuz", es: "🇪🇸 Ispan", it: "🇮🇹 Italyan", ja: "🇯🇵 Yapon" } },
   en: { nom: "Bilig Games", kunlik: "Daily Word", kunlik_i: "Find today's hidden word in 6 tries — the same word for everyone!",
         tez: "Speed Translate", tez_i: "As many words as you can in 60 seconds", gap: "Build a Sentence", gap_i: "Put the words in the right order",
@@ -288,6 +334,7 @@ const MATN = {
         oyin_tugadi: "Well done!", gaplar: "sentences", halqa: "Letter Ring", halqa_i: "Connect letters into words — fill the crossword!",
         daraja: "level", keyingi: "Next level", bonus_soz: "Bonus word", topilgan: "already found",
         sizniki: "📚 Your word", sizniki_hub: "📚 {n} words you find hard are added to the games",
+        reyting: "Weekly ranking", r_izoh: "Show or hide your name: in the bot ⚙️ Settings → 🏆", orin_ball: "You: #{o} · {b} points", r_bosh: "Play to enter the ranking — the winner gets 👑 and 3 days of Premium!", r_bosh_liga: "No one has played in this league yet — be the first!", kun_qoldi: "{n} days left", soat_qoldi: "{n} hours left", otgan_golib: "Last week's winner", foydalanuvchi: "User", haftada: "this week", xato_sozlar: "Words you missed:", sozga_qosh: "Add to My words", qoshildi: "✅ {n} words added", soz_limit: "Word limit reached — unlimited with Premium ⭐", r_xato: "Couldn't load the ranking. Try again later.", siz: "You", siz_yoq: "You haven't played this week yet",
         tillar: { en: "🇬🇧 English", ko: "🇰🇷 Korean", ru: "🇷🇺 Russian", de: "🇩🇪 German", tr: "🇹🇷 Turkish", ar: "🇸🇦 Arabic", zh: "🇨🇳 Chinese", uz: "🇺🇿 Uzbek", fr: "🇫🇷 French", es: "🇪🇸 Spanish", it: "🇮🇹 Italian", ja: "🇯🇵 Japanese" } },
   ru: { nom: "Игры Bilig", kunlik: "Слово дня", kunlik_i: "Найдите скрытое слово дня за 6 попыток — одно слово для всех!",
         tez: "Быстрый перевод", tez_i: "Как можно больше слов за 60 секунд", gap: "Собери фразу", gap_i: "Соберите правильное предложение",
@@ -300,6 +347,7 @@ const MATN = {
         oyin_tugadi: "Молодец!", gaplar: "фраз", halqa: "Кольцо букв", halqa_i: "Соединяйте буквы в слова — заполните кроссворд!",
         daraja: "уровень", keyingi: "Следующий уровень", bonus_soz: "Бонусное слово", topilgan: "уже найдено",
         sizniki: "📚 Ваше слово", sizniki_hub: "📚 {n} трудных для вас слов добавлено в игры",
+        reyting: "Недельный рейтинг", r_izoh: "Показать или скрыть имя: в боте ⚙️ Настройки → 🏆", orin_ball: "Вы: {o}-е место · {b} очков", r_bosh: "Играйте и попадите в рейтинг — победителю 👑 и 3 дня Премиум!", r_bosh_liga: "В этой лиге ещё никто не играл — будьте первым!", kun_qoldi: "осталось дней: {n}", soat_qoldi: "осталось часов: {n}", otgan_golib: "Победитель прошлой недели", foydalanuvchi: "Пользователь", haftada: "за неделю", xato_sozlar: "Слова с ошибками:", sozga_qosh: "Добавить в Мои слова", qoshildi: "✅ Добавлено слов: {n}", soz_limit: "Лимит слов исчерпан — с Премиум без ограничений ⭐", r_xato: "Не удалось загрузить рейтинг. Попробуйте позже.", siz: "Вы", siz_yoq: "Вы ещё не играли на этой неделе",
         tillar: { en: "🇬🇧 Английский", ko: "🇰🇷 Корейский", ru: "🇷🇺 Русский", de: "🇩🇪 Немецкий", tr: "🇹🇷 Турецкий", ar: "🇸🇦 Арабский", zh: "🇨🇳 Китайский", uz: "🇺🇿 Узбекский", fr: "🇫🇷 Французский", es: "🇪🇸 Испанский", it: "🇮🇹 Итальянский", ja: "🇯🇵 Японский" } },
   tr: { nom: "Bilig Oyunları", kunlik: "Günün Kelimesi", kunlik_i: "Bugünün gizli kelimesini 6 denemede bulun — herkes için aynı kelime!",
         tez: "Hızlı Çeviri", tez_i: "60 saniyede olabildiğince çok kelime", gap: "Cümle Kur", gap_i: "Kelimelerden doğru cümleyi kurun",
@@ -312,6 +360,7 @@ const MATN = {
         oyin_tugadi: "Aferin!", gaplar: "cümle", halqa: "Harf Çemberi", halqa_i: "Harfleri birleştirip kelimeler oluşturun — bulmacayı doldurun!",
         daraja: "seviye", keyingi: "Sonraki seviye", bonus_soz: "Bonus kelime", topilgan: "zaten bulundu",
         sizniki: "📚 Sizin kelimeniz", sizniki_hub: "📚 Zorlandığınız {n} kelime oyunlara eklendi",
+        reyting: "Haftalık sıralama", r_izoh: "Adınızı göstermek veya gizlemek için: botta ⚙️ Ayarlar → 🏆", orin_ball: "Siz: {o}. sıra · {b} puan", r_bosh: "Oynayın ve sıralamaya girin — kazanana 👑 ve 3 gün Premium!", r_bosh_liga: "Bu ligde henüz kimse oynamadı — ilk siz olun!", kun_qoldi: "{n} gün kaldı", soat_qoldi: "{n} saat kaldı", otgan_golib: "Geçen haftanın kazananı", foydalanuvchi: "Kullanıcı", haftada: "bu hafta", xato_sozlar: "Hata yaptığınız kelimeler:", sozga_qosh: "Kelimelerime ekle", qoshildi: "✅ {n} kelime eklendi", soz_limit: "Kelime sınırı doldu — Premium ile sınırsız ⭐", r_xato: "Sıralama yüklenemedi. Daha sonra tekrar deneyin.", siz: "Siz", siz_yoq: "Bu hafta henüz oynamadınız",
         tillar: { en: "🇬🇧 İngilizce", ko: "🇰🇷 Korece", ru: "🇷🇺 Rusça", de: "🇩🇪 Almanca", tr: "🇹🇷 Türkçe", ar: "🇸🇦 Arapça", zh: "🇨🇳 Çince", uz: "🇺🇿 Özbekçe", fr: "🇫🇷 Fransızca", es: "🇪🇸 İspanyolca", it: "🇮🇹 İtalyanca", ja: "🇯🇵 Japonca" } },
   kk: { nom: "Bilig ойындары", kunlik: "Күн сөзі", kunlik_i: "Бүгінгі жасырын сөзді 6 әрекетте табыңыз — бәріне бір сөз!",
         tez: "Жылдам аударма", tez_i: "60 секундта мүмкіндігінше көп сөз", gap: "Сөйлем құра", gap_i: "Сөздерден дұрыс сөйлем құраңыз",
@@ -324,6 +373,7 @@ const MATN = {
         oyin_tugadi: "Жарайсыз!", gaplar: "сөйлем", halqa: "Әріп шеңбері", halqa_i: "Әріптерді қосып сөз құраңыз — сөзжұмбақты толтырыңыз!",
         daraja: "деңгей", keyingi: "Келесі деңгей", bonus_soz: "Бонус сөз", topilgan: "бұрын табылған",
         sizniki: "📚 Сіздің сөзіңіз", sizniki_hub: "📚 Жаттауы қиын {n} сөзіңіз ойындарға қосылды",
+        reyting: "Апталық рейтинг", r_izoh: "Атыңызды көрсету не жасыру: ботта ⚙️ Баптаулар → 🏆", orin_ball: "Сіз: {o}-орын · {b} ұпай", r_bosh: "Ойнап, рейтингке кіріңіз — жеңімпазға 👑 және 3 күн Premium!", r_bosh_liga: "Бұл лигада әлі ешкім ойнаған жоқ — бірінші болыңыз!", kun_qoldi: "{n} күн қалды", soat_qoldi: "{n} сағат қалды", otgan_golib: "Өткен апта жеңімпазы", foydalanuvchi: "Қолданушы", haftada: "аптада", xato_sozlar: "Қате жіберілген сөздер:", sozga_qosh: "Сөздеріме қосу", qoshildi: "✅ {n} сөз қосылды", soz_limit: "Сөз шегі толды — Premium арқылы шексіз ⭐", r_xato: "Рейтинг жүктелмеді. Кейінірек көріңіз.", siz: "Сіз", siz_yoq: "Сіз бұл аптада әлі ойнаған жоқсыз",
         tillar: { en: "🇬🇧 Ағылшын", ko: "🇰🇷 Корей", ru: "🇷🇺 Орыс", de: "🇩🇪 Неміс", tr: "🇹🇷 Түрік", ar: "🇸🇦 Араб", zh: "🇨🇳 Қытай", uz: "🇺🇿 Өзбек", fr: "🇫🇷 Француз", es: "🇪🇸 Испан", it: "🇮🇹 Итальян", ja: "🇯🇵 Жапон" } },
   ky: { nom: "Bilig оюндары", kunlik: "Күндүн сөзү", kunlik_i: "Бүгүнкү жашыруун сөздү 6 аракетте табыңыз — баарына бир сөз!",
         tez: "Тез котормо", tez_i: "60 секундда мүмкүн болушунча көп сөз", gap: "Сүйлөм түз", gap_i: "Сөздөрдөн туура сүйлөм түзүңүз",
@@ -336,6 +386,7 @@ const MATN = {
         oyin_tugadi: "Азамат!", gaplar: "сүйлөм", halqa: "Тамга шакеги", halqa_i: "Тамгаларды бириктирип сөз түзүңүз — кроссвордду толтуруңуз!",
         daraja: "деңгээл", keyingi: "Кийинки деңгээл", bonus_soz: "Бонус сөз", topilgan: "мурун табылган",
         sizniki: "📚 Сиздин сөзүңүз", sizniki_hub: "📚 Жаттоо кыйын болгон {n} сөзүңүз оюндарга кошулду",
+        reyting: "Жумалык рейтинг", r_izoh: "Атыңызды көрсөтүү же жашыруу: ботто ⚙️ Жөндөөлөр → 🏆", orin_ball: "Сиз: {o}-орун · {b} упай", r_bosh: "Ойноп, рейтингге кириңиз — жеңүүчүгө 👑 жана 3 күн Premium!", r_bosh_liga: "Бул лигада азырынча эч ким ойногон жок — биринчи болуңуз!", kun_qoldi: "{n} күн калды", soat_qoldi: "{n} саат калды", otgan_golib: "Өткөн жуманын жеңүүчүсү", foydalanuvchi: "Колдонуучу", haftada: "жумада", xato_sozlar: "Ката кетирилген сөздөр:", sozga_qosh: "Сөздөрүмө кошуу", qoshildi: "✅ {n} сөз кошулду", soz_limit: "Сөз чеги толду — Premium менен чексиз ⭐", r_xato: "Рейтинг жүктөлгөн жок. Кийинчерээк аракет кылыңыз.", siz: "Сиз", siz_yoq: "Сиз бул жумада азырынча ойногон жоксуз",
         tillar: { en: "🇬🇧 Англис", ko: "🇰🇷 Корей", ru: "🇷🇺 Орус", de: "🇩🇪 Немис", tr: "🇹🇷 Түрк", ar: "🇸🇦 Араб", zh: "🇨🇳 Кытай", uz: "🇺🇿 Өзбек", fr: "🇫🇷 Француз", es: "🇪🇸 Испан", it: "🇮🇹 Италия", ja: "🇯🇵 Жапон" } },
   tg: { nom: "Бозиҳои Bilig", kunlik: "Калимаи рӯз", kunlik_i: "Калимаи пинҳонии имрӯзро дар 6 кӯшиш ёбед — барои ҳама як калима!",
         tez: "Тарҷумаи тез", tez_i: "Дар 60 сония ҳарчи бештар калима", gap: "Ҷумла соз", gap_i: "Аз калимаҳо ҷумлаи дуруст созед",
@@ -348,6 +399,7 @@ const MATN = {
         oyin_tugadi: "Офарин!", gaplar: "ҷумла", halqa: "Ҳалқаи ҳарфҳо", halqa_i: "Ҳарфҳоро пайваст карда калима созед — кроссвордро пур кунед!",
         daraja: "сатҳ", keyingi: "Сатҳи навбатӣ", bonus_soz: "Калимаи бонусӣ", topilgan: "аллакай ёфт шудааст",
         sizniki: "📚 Калимаи шумо", sizniki_hub: "📚 {n} калимае, ки ёд гирифтанаш барои шумо душвор аст, ба бозиҳо илова шуд",
+        reyting: "Рейтинги ҳафтаина", r_izoh: "Нишон додан ё пинҳон кардани ном: дар бот ⚙️ Танзимот → 🏆", orin_ball: "Шумо: ҷои {o} · {b} хол", r_bosh: "Бозӣ кунед ва ба рейтинг дароед — ғолиб 👑 ва 3 рӯз Premium мегирад!", r_bosh_liga: "Дар ин лига ҳоло касе бозӣ накардааст — аввалин шавед!", kun_qoldi: "{n} рӯз монд", soat_qoldi: "{n} соат монд", otgan_golib: "Ғолиби ҳафтаи гузашта", foydalanuvchi: "Корбар", haftada: "дар ҳафта", xato_sozlar: "Калимаҳое, ки хато кардед:", sozga_qosh: "Ба калимаҳои ман илова кардан", qoshildi: "✅ {n} калима илова шуд", soz_limit: "Ҳадди калимаҳо пур шуд — бо Premium беҳад ⭐", r_xato: "Рейтинг бор нашуд. Баъдтар кӯшиш кунед.", siz: "Шумо", siz_yoq: "Шумо ин ҳафта ҳоло бозӣ накардаед",
         tillar: { en: "🇬🇧 Англисӣ", ko: "🇰🇷 Кореягӣ", ru: "🇷🇺 Русӣ", de: "🇩🇪 Олмонӣ", tr: "🇹🇷 Туркӣ", ar: "🇸🇦 Арабӣ", zh: "🇨🇳 Чинӣ", uz: "🇺🇿 Ӯзбекӣ", fr: "🇫🇷 Фаронсавӣ", es: "🇪🇸 Испанӣ", it: "🇮🇹 Италиявӣ", ja: "🇯🇵 Японӣ" } },
 };
 const M = MATN[UI] || MATN.en;
@@ -507,10 +559,61 @@ function seriyaniBelgila() {
   $("#seriya").textContent = "🔥 " + ol("seriya", {}).n;
 }
 
+/* ---------- 🏆 reyting ---------- */
+const LIGA_NOMI = { 1: "🌱 A1–A2", 2: "🌿 B1–B2", 3: "🌳 C1" };
+const rNom = (x) => x.nom ? esc(x.nom) : `${M.foydalanuvchi} #${x.kod}`;
+const qolganMatn = (s) => s >= 86400 ? M.kun_qoldi.replace("{n}", Math.floor(s / 86400)) : M.soat_qoldi.replace("{n}", Math.max(1, Math.ceil(s / 3600)));
+function reytingKartasi() {
+  if (!MEN) return;
+  $("#reytingKarta").style.display = "flex";
+  $("#reytingHolat").textContent = MEN.orin ? M.orin_ball.replace("{o}", MEN.orin).replace("{b}", MEN.ball) : M.r_bosh;
+}
+async function reytingOch(lg) {
+  lg = lg || (MEN && MEN.liga) || 1;
+  ekran("reyting");
+  $("#rTablar").innerHTML = [1, 2, 3].map((n) => `<button class="r-tab ${n === lg ? "faol" : ""}" data-l="${n}">${LIGA_NOMI[n]}</button>`).join("");
+  $("#rTablar").onclick = (e) => { const b = e.target.closest(".r-tab"); if (b) { titra(); reytingOch(+b.dataset.l); } };
+  $("#rRoyxat").innerHTML = `<p class="izoh">⏳</p>`; $("#rOtgan").textContent = "";
+  const r = await serverga("/reyting?liga=" + lg);
+  if (!r) { $("#rRoyxat").innerHTML = `<p class="izoh">${M.r_xato}</p>`; return; }
+  $("#rQoldi").textContent = "⏳ " + qolganMatn(r.qolgan);
+  const medal = { 1: "🥇", 2: "🥈", 3: "🥉" };
+  const qator = (x, men) => `<div class="r-qator ${men ? "men" : ""}"><span class="o">${medal[x.orin] || x.orin}</span>` +
+    `<span class="ism">${men ? M.siz : rNom(x)}${x.toj ? " 👑" : ""} <small style="color:var(--muted)">${x.til || ""}</small></span><span class="b">${x.ball}</span></div>`;
+  let html = r.top.length ? r.top.map((x) => qator(x, x.men)).join("") : `<p class="izoh">${M.r_bosh_liga}</p>`;
+  if (r.men.orin && r.men.orin > r.top.length) html += `<div class="r-nuqta">· · ·</div>` + qator({ orin: r.men.orin, ball: r.men.ball }, true);
+  else if (!r.men.orin && MEN && MEN.liga === lg) html += `<p class="izoh">${M.siz_yoq}</p>`;
+  $("#rRoyxat").innerHTML = html;
+  if (r.otgan_golib) $("#rOtgan").innerHTML = `${M.otgan_golib}: 👑 ${rNom(r.otgan_golib)}`;
+}
+async function natijaYubor(oyin, d) {
+  const r = await serverga("/natija", Object.assign({ oyin }, d));
+  if (!r) return;
+  const el = $("#ballQosh");
+  if (el && r.ball > 0) { el.textContent = `🏆 +${r.ball} ${M.ball} · ${M.haftada}: ${r.hafta}`; el.style.display = "block"; Ovoz.eff("bonus"); }
+  const m = await serverga("/men");
+  if (m) { MEN = m; reytingKartasi(); }
+}
+function xatoSozlarBloki(royxat) {
+  if (!INIT || !royxat.length) return "";
+  return `<div class="xato-sozlar"><p class="izoh" style="margin:0 0 4px">${M.xato_sozlar}</p>` +
+    royxat.slice(0, 6).map(([w, t]) => `<div>• <b>${esc(w)}</b> — ${esc(t)}</div>`).join("") +
+    `<button class="tugma ikkinchi" id="sozQoshTugma" style="margin-top:8px">📚 ${M.sozga_qosh}</button></div>`;
+}
+function xatoSozlarTugmasi(royxat) {
+  const b = $("#sozQoshTugma"); if (!b) return;
+  b.onclick = async () => {
+    b.onclick = null; b.textContent = "⏳"; titra();
+    const r = await serverga("/soz_qosh", { sozlar: royxat.slice(0, 10) });
+    b.textContent = !r ? M.r_xato : r.limit && !r.qoshildi ? M.soz_limit : M.qoshildi.replace("{n}", r.qoshildi);
+  };
+}
+
 /* ---------- natija oynasi ---------- */
 function natijaKorsat({ belgi, sarlavha, ball, qoshimcha = "", ulash = "", oyin }) {
   $("#natija").innerHTML =
-    `<div class="katta">${belgi}</div><h2>${sarlavha}</h2>` + (ball !== undefined ? `<div class="ball">${ball}</div>` : "") + qoshimcha +
+    `<div class="katta">${belgi}</div><h2>${sarlavha}</h2>` + (ball !== undefined ? `<div class="ball">${ball}</div>` : "") +
+    `<p class="ball-qosh" id="ballQosh" style="display:none"></p>` + qoshimcha +
     (ulash ? `<div class="ulash-matn">${ulash}</div><button class="tugma" id="ulashTugma">📤 ${M.ulash}</button>` : "") +
     (oyin && oyin !== "kunlik" ? `<button class="tugma ${ulash ? "ikkinchi" : ""}" id="qaytaTugma">🔁 ${M.qayta}</button>` : "") +
     `<button class="tugma ikkinchi" id="menyuTugma">🎮 ${M.menyu}</button>`;
@@ -585,7 +688,7 @@ function kunlikTugma(k) {
     K.yutdi = K.joriy === K.soz; K.tugadi = K.yutdi || K.urinish.length >= 6; K.joriy = "";
     saqla("kunlik_" + TIL + "_" + bugun(), { soz: K.soz, urinish: K.urinish, tugadi: K.tugadi, yutdi: K.yutdi });
     titra(K.yutdi ? "ok" : "");
-    if (K.tugadi) { seriyaniBelgila(); setTimeout(kunlikYakun, 1100); }
+    if (K.tugadi) { seriyaniBelgila(); setTimeout(() => { kunlikYakun(); natijaYubor("kunlik", { yechildi: K.yutdi }); }, 1100); }
     return;
   } else if (K.joriy.length < 5) { K.joriy += k; titra(); }
   [...qator.children].forEach((c, i) => { c.textContent = K.joriy[i] || ""; c.classList.toggle("tolgan", !!K.joriy[i]); });
@@ -606,7 +709,8 @@ let T = null;
 function tezBoshla() {
   sarfla("tez");
   oyinSana();
-  T = { ball: 0, kombo: 0, qoldi: 60, navbat: tartibla(sozlar(), sKalit), i: 0, k: Math.floor(Math.random() * 20) * 2 };
+  T = { ball: 0, kombo: 0, qoldi: 60, navbat: tartibla(sozlar(), sKalit), i: 0, k: Math.floor(Math.random() * 20) * 2,
+        togri: 0, mening: 0, sozlarim: [], xatolar: [] };
   $("#tezBall").textContent = "0"; $("#tezKombo").textContent = "";
   $("#tezVaqt").style.transition = "none"; $("#tezVaqt").style.width = "100%";
   ekran("tez"); tezSavol();
@@ -632,6 +736,9 @@ function tezSavol() {
     T.band = true;
     const togri = b.dataset.t === "1";
     if (!s.mine) natijaYoz(sKalit(s), togri);
+    if (togri) T.togri++;
+    if (s.mine) { T.sozlarim.push({ w: s.w, togri }); if (togri) T.mening++; }
+    else if (!togri && !T.xatolar.some((x) => x[0] === s.w)) T.xatolar.push([s.w, s.t]);
     b.classList.add(togri ? "togri" : "xato");
     if (!togri) $('#tezVariant [data-t="1"]').classList.add("togri");
     T.kombo = togri ? T.kombo + 1 : 0;
@@ -647,8 +754,10 @@ function tezYakun() {
   if (rekord) saqla("tez_rekord", T.ball);
   seriyaniBelgila();
   natijaKorsat({ belgi: "⚡", sarlavha: M.tugadi, ball: `${T.ball} ${M.ball}`,
-    qoshimcha: rekord ? `<p class="yangi-rekord">🏆 ${M.rekord}</p>` : `<p class="izoh">${M.eng_yaxshi}: ${eng}</p>`,
+    qoshimcha: (rekord ? `<p class="yangi-rekord">🏆 ${M.rekord}</p>` : `<p class="izoh">${M.eng_yaxshi}: ${eng}</p>`) + xatoSozlarBloki(T.xatolar),
     ulash: `⚡ ${M.tez}: ${T.ball} ${M.ball}${rekord ? " 🏆" : ""}`, oyin: "tez" });
+  xatoSozlarTugmasi(T.xatolar);
+  natijaYubor("tez", { togri: T.togri, mening: T.mening, sozlar: T.sozlarim });
 }
 
 /* ============================ 🧱 GAP TUZ ============================ */
@@ -695,7 +804,8 @@ function gapTekshir() {
     G.i++;
     if (G.i < G.navbat.length) gapSavol();
     else { seriyaniBelgila(); natijaKorsat({ belgi: G.togri === G.navbat.length ? "🏆" : "🧱", sarlavha: M.oyin_tugadi,
-      ball: `${G.togri}/${G.navbat.length}`, ulash: `🧱 ${M.gap}: ${G.togri}/${G.navbat.length} ${"⭐".repeat(Math.ceil(G.togri / 2))}`, oyin: "gap" }); }
+      ball: `${G.togri}/${G.navbat.length}`, ulash: `🧱 ${M.gap}: ${G.togri}/${G.navbat.length} ${"⭐".repeat(Math.ceil(G.togri / 2))}`, oyin: "gap" });
+      natijaYubor("gap", { togri: G.togri }); }
   }, togri ? 800 : 2200);
 }
 
@@ -737,6 +847,8 @@ function juftYakun() {
   natijaKorsat({ belgi: "🃏", sarlavha: M.ajoyib, ball: `${s} s`,
     qoshimcha: `<p class="izoh">${J.urinish} ${M.urinish}</p>` + (rekord ? `<p class="yangi-rekord">🏆 ${M.rekord}</p>` : `<p class="izoh">${M.eng_yaxshi}: ${eng} s</p>`),
     ulash: `🃏 ${M.juft}: ${s} s · ${J.urinish} ${M.urinish}${rekord ? " 🏆" : ""}`, oyin: "juft" });
+  const meniki = J_TANLOV.filter((w) => w.mine);
+  natijaYubor("juft", { togri: 6, mening: meniki.length, sozlar: meniki.map((w) => ({ w: w.w, togri: true })) });
 }
 
 /* ============================ 🔤 HARF HALQASI ============================ */
@@ -884,6 +996,7 @@ function halqaYakun() {
   natijaKorsat({ belgi: "🔤", sarlavha: `${H.n + 1}-${M.daraja} ✓`, qoshimcha: royxat + (H.bonus.size ? `<p class="izoh">⭐ +${H.bonus.size}</p>` : ""),
     ulash: `🔤 ${M.halqa}: ${H.n + 1}-${M.daraja} ✅ ${H.lv.words.length} so'z${H.bonus.size ? " +" + H.bonus.size + "⭐" : ""}`, oyin: "halqa" });
   $("#qaytaTugma") && ($("#qaytaTugma").textContent = "➡️ " + M.keyingi);
+  natijaYubor("halqa", { yechildi: true, bonus: H.bonus.size });
 }
 
 /* ============================ ISHGA TUSHIRISH ============================ */
@@ -921,6 +1034,12 @@ async function ishgaTushir() {
   if (!(D.daily && D.daily.length)) document.querySelector('[data-oyin="kunlik"]').style.display = "none";
   if (!(D.levels && D.levels.length)) document.querySelector('[data-oyin="halqa"]').style.display = "none";
   if (D.rtl) $("#tezSoz").classList.add("rtl");
+  $("#reytingKarta").onclick = () => { titra(); reytingOch(); };
+  MEN = await serverga("/men");
+  if (MEN) {
+    if (MEN.sozlar && MEN.sozlar.length) MENING = MEN.sozlar.map(([w, t]) => ({ w, t, e: "", l: DARAJA, mine: true }));
+    reytingKartasi();
+  }
   if (MENING.length) { $("#siznikiHub").textContent = M.sizniki_hub.replace("{n}", MENING.length); $("#siznikiHub").style.display = "block"; }
 }
 ishgaTushir();
