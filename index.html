@@ -88,6 +88,9 @@
   .savol-soz { text-align: center; margin: 22px 0 26px; }
   .savol-soz .emoji { font-size: 54px; }
   .savol-soz .soz { font-size: 34px; font-weight: 800; margin-top: 6px; }
+  .oqilish { color: var(--muted); font-size: 15px; margin-top: 4px; min-height: 18px; }
+  .k-orqa .kp { font-size: 11px; color: #6A7390; font-weight: 600; }
+  .rtl { direction: rtl; }
   .variantlar { display: grid; gap: 10px; }
   .variant { border: 2px solid var(--navy3); background: var(--navy2); color: var(--text); border-radius: 14px; padding: 15px; font-size: 17px;
     font-weight: 600; cursor: pointer; text-align: center; }
@@ -201,7 +204,7 @@
 <section class="ekran" id="tez">
   <div class="tepa"><button class="orqaga">←</button><h2 data-t="tez"></h2><span class="hisob" id="tezBall">0</span></div>
   <div class="vaqt-chiziq"><div id="tezVaqt"></div></div>
-  <div class="savol-soz"><div class="emoji" id="tezEmoji"></div><div class="soz" id="tezSoz"></div><span class="sizniki" id="tezSizniki" style="display:none"></span></div>
+  <div class="savol-soz"><div class="emoji" id="tezEmoji"></div><div class="soz" id="tezSoz"></div><div class="oqilish" id="tezOqilish"></div><span class="sizniki" id="tezSizniki" style="display:none"></span></div>
   <div class="variantlar" id="tezVariant"></div>
   <div class="kombo" id="tezKombo"></div>
 </section>
@@ -298,6 +301,54 @@ const MATN = {
         daraja: "уровень", keyingi: "Следующий уровень", bonus_soz: "Бонусное слово", topilgan: "уже найдено",
         sizniki: "📚 Ваше слово", sizniki_hub: "📚 {n} трудных для вас слов добавлено в игры",
         tillar: { en: "🇬🇧 Английский", ko: "🇰🇷 Корейский", ru: "🇷🇺 Русский", de: "🇩🇪 Немецкий", tr: "🇹🇷 Турецкий", ar: "🇸🇦 Арабский", zh: "🇨🇳 Китайский", uz: "🇺🇿 Узбекский" } },
+  tr: { nom: "Bilig Oyunları", kunlik: "Günün Kelimesi", kunlik_i: "Bugünün gizli kelimesini 6 denemede bulun — herkes için aynı kelime!",
+        tez: "Hızlı Çeviri", tez_i: "60 saniyede olabildiğince çok kelime", gap: "Cümle Kur", gap_i: "Kelimelerden doğru cümleyi kurun",
+        juft: "Eşini Bul", juft_i: "Kelimeyi ve çevirisini eşleştirin", tez_orada: "Yakında", tez_orada_i: "Yeni oyunlar geliyor",
+        tekshir: "Kontrol et", gap_vazifa: "Kelimelere doğru sırayla dokunun", juft_vazifa: "Kartları açın ve kelimeyi çevirisiyle eşleştirin",
+        qayta: "Tekrar oyna", menyu: "Oyunlar", ulash: "Sonucu paylaş", ball: "puan", rekord: "Yeni rekor!", eng_yaxshi: "En iyi",
+        topdingiz: "Buldunuz!", topilmadi: "Günün kelimesi", ertaga: "Yeni kelime yarın", qisqa: "Kelime 5 harfli olmalı",
+        limit: "Bugünkü ücretsiz oyunlar bitti", limit_i: "Yarın tekrar gelin ya da Premium ile sınırsız oynayın ⭐", qoldi: "kaldı",
+        togri: "Doğru!", xato: "Doğru cevap", vaqt: "süre", urinish: "deneme", ajoyib: "Harika!", tugadi: "Oyun bitti", kombo: "üst üste",
+        oyin_tugadi: "Aferin!", gaplar: "cümle", halqa: "Harf Çemberi", halqa_i: "Harfleri birleştirip kelimeler oluşturun — bulmacayı doldurun!",
+        daraja: "seviye", keyingi: "Sonraki seviye", bonus_soz: "Bonus kelime", topilgan: "zaten bulundu",
+        sizniki: "📚 Sizin kelimeniz", sizniki_hub: "📚 Zorlandığınız {n} kelime oyunlara eklendi",
+        tillar: { en: "🇬🇧 İngilizce", ko: "🇰🇷 Korece", ru: "🇷🇺 Rusça", de: "🇩🇪 Almanca", tr: "🇹🇷 Türkçe", ar: "🇸🇦 Arapça", zh: "🇨🇳 Çince", uz: "🇺🇿 Özbekçe" } },
+  kk: { nom: "Bilig ойындары", kunlik: "Күн сөзі", kunlik_i: "Бүгінгі жасырын сөзді 6 әрекетте табыңыз — бәріне бір сөз!",
+        tez: "Жылдам аударма", tez_i: "60 секундта мүмкіндігінше көп сөз", gap: "Сөйлем құра", gap_i: "Сөздерден дұрыс сөйлем құраңыз",
+        juft: "Жұбын тап", juft_i: "Сөз бен аудармасын табыңыз", tez_orada: "Жақында", tez_orada_i: "Жаңа ойындар қосылады",
+        tekshir: "Тексеру", gap_vazifa: "Сөздерді дұрыс ретпен басыңыз", juft_vazifa: "Карталарды ашып, сөзді аудармасымен жұптаңыз",
+        qayta: "Қайта ойнау", menyu: "Ойындар", ulash: "Нәтижемен бөлісу", ball: "ұпай", rekord: "Жаңа рекорд!", eng_yaxshi: "Ең жақсы",
+        topdingiz: "Таптыңыз!", topilmadi: "Бүгінгі сөз", ertaga: "Жаңа сөз — ертең", qisqa: "Сөз 5 әріптен тұруы керек",
+        limit: "Бүгінгі тегін ойындар бітті", limit_i: "Ертең қайта ойнаңыз немесе Premium арқылы шексіз ойнаңыз ⭐", qoldi: "қалды",
+        togri: "Дұрыс!", xato: "Дұрыс жауап", vaqt: "уақыт", urinish: "әрекет", ajoyib: "Керемет!", tugadi: "Ойын бітті", kombo: "қатарынан",
+        oyin_tugadi: "Жарайсыз!", gaplar: "сөйлем", halqa: "Әріп шеңбері", halqa_i: "Әріптерді қосып сөз құраңыз — сөзжұмбақты толтырыңыз!",
+        daraja: "деңгей", keyingi: "Келесі деңгей", bonus_soz: "Бонус сөз", topilgan: "бұрын табылған",
+        sizniki: "📚 Сіздің сөзіңіз", sizniki_hub: "📚 Жаттауы қиын {n} сөзіңіз ойындарға қосылды",
+        tillar: { en: "🇬🇧 Ағылшын", ko: "🇰🇷 Корей", ru: "🇷🇺 Орыс", de: "🇩🇪 Неміс", tr: "🇹🇷 Түрік", ar: "🇸🇦 Араб", zh: "🇨🇳 Қытай", uz: "🇺🇿 Өзбек" } },
+  ky: { nom: "Bilig оюндары", kunlik: "Күндүн сөзү", kunlik_i: "Бүгүнкү жашыруун сөздү 6 аракетте табыңыз — баарына бир сөз!",
+        tez: "Тез котормо", tez_i: "60 секундда мүмкүн болушунча көп сөз", gap: "Сүйлөм түз", gap_i: "Сөздөрдөн туура сүйлөм түзүңүз",
+        juft: "Жубун тап", juft_i: "Сөз менен котормосун табыңыз", tez_orada: "Жакында", tez_orada_i: "Жаңы оюндар кошулат",
+        tekshir: "Текшерүү", gap_vazifa: "Сөздөрдү туура тартипте басыңыз", juft_vazifa: "Карталарды ачып, сөздү котормосу менен жуптаңыз",
+        qayta: "Кайра ойноо", menyu: "Оюндар", ulash: "Жыйынтык менен бөлүшүү", ball: "упай", rekord: "Жаңы рекорд!", eng_yaxshi: "Эң жакшы",
+        topdingiz: "Таптыңыз!", topilmadi: "Бүгүнкү сөз", ertaga: "Жаңы сөз — эртең", qisqa: "Сөз 5 тамгадан турушу керек",
+        limit: "Бүгүнкү акысыз оюндар бүттү", limit_i: "Эртең кайра ойноңуз же Premium менен чексиз ойноңуз ⭐", qoldi: "калды",
+        togri: "Туура!", xato: "Туура жооп", vaqt: "убакыт", urinish: "аракет", ajoyib: "Сонун!", tugadi: "Оюн бүттү", kombo: "катары менен",
+        oyin_tugadi: "Азамат!", gaplar: "сүйлөм", halqa: "Тамга шакеги", halqa_i: "Тамгаларды бириктирип сөз түзүңүз — кроссвордду толтуруңуз!",
+        daraja: "деңгээл", keyingi: "Кийинки деңгээл", bonus_soz: "Бонус сөз", topilgan: "мурун табылган",
+        sizniki: "📚 Сиздин сөзүңүз", sizniki_hub: "📚 Жаттоо кыйын болгон {n} сөзүңүз оюндарга кошулду",
+        tillar: { en: "🇬🇧 Англис", ko: "🇰🇷 Корей", ru: "🇷🇺 Орус", de: "🇩🇪 Немис", tr: "🇹🇷 Түрк", ar: "🇸🇦 Араб", zh: "🇨🇳 Кытай", uz: "🇺🇿 Өзбек" } },
+  tg: { nom: "Бозиҳои Bilig", kunlik: "Калимаи рӯз", kunlik_i: "Калимаи пинҳонии имрӯзро дар 6 кӯшиш ёбед — барои ҳама як калима!",
+        tez: "Тарҷумаи тез", tez_i: "Дар 60 сония ҳарчи бештар калима", gap: "Ҷумла соз", gap_i: "Аз калимаҳо ҷумлаи дуруст созед",
+        juft: "Ҷуфтро ёб", juft_i: "Калима ва тарҷумаашро ёбед", tez_orada: "Ба зудӣ", tez_orada_i: "Бозиҳои нав илова мешаванд",
+        tekshir: "Санҷидан", gap_vazifa: "Калимаҳоро бо тартиби дуруст пахш кунед", juft_vazifa: "Кортҳоро кушоед ва калимаро бо тарҷумааш ҷуфт кунед",
+        qayta: "Боз бозӣ", menyu: "Бозиҳо", ulash: "Мубодилаи натиҷа", ball: "хол", rekord: "Рекорди нав!", eng_yaxshi: "Беҳтарин",
+        topdingiz: "Ёфтед!", topilmadi: "Калимаи имрӯз", ertaga: "Калимаи нав — фардо", qisqa: "Калима бояд 5 ҳарф дошта бошад",
+        limit: "Бозиҳои ройгони имрӯз тамом шуданд", limit_i: "Фардо боз бозӣ кунед ё бо Premium беҳад бозӣ кунед ⭐", qoldi: "монд",
+        togri: "Дуруст!", xato: "Ҷавоби дуруст", vaqt: "вақт", urinish: "кӯшиш", ajoyib: "Аъло!", tugadi: "Бозӣ тамом шуд", kombo: "пай дар пай",
+        oyin_tugadi: "Офарин!", gaplar: "ҷумла", halqa: "Ҳалқаи ҳарфҳо", halqa_i: "Ҳарфҳоро пайваст карда калима созед — кроссвордро пур кунед!",
+        daraja: "сатҳ", keyingi: "Сатҳи навбатӣ", bonus_soz: "Калимаи бонусӣ", topilgan: "аллакай ёфт шудааст",
+        sizniki: "📚 Калимаи шумо", sizniki_hub: "📚 {n} калимае, ки ёд гирифтанаш барои шумо душвор аст, ба бозиҳо илова шуд",
+        tillar: { en: "🇬🇧 Англисӣ", ko: "🇰🇷 Кореягӣ", ru: "🇷🇺 Русӣ", de: "🇩🇪 Олмонӣ", tr: "🇹🇷 Туркӣ", ar: "🇸🇦 Арабӣ", zh: "🇨🇳 Чинӣ", uz: "🇺🇿 Ӯзбекӣ" } },
 };
 const M = MATN[UI] || MATN.en;
 let D = null;                                   // so'zlar to'plami
@@ -389,6 +440,13 @@ function ekran(id) {
 }
 const TARTIB = ["A1", "A2", "B1", "B2", "C1"];
 const BOSHLANGICH = DARAJA === "A1" || DARAJA === "A2";     // rasm-emoji yordami faqat boshlang'ichlarga
+// Yozuv turi: o'qilish (transkripsiya) kerakmi? Xitoy/koreys/arab - har doim; ingliz (imlosi murakkab) yoki
+// boshqa alifbo (masalan rus tili o'zbekcha interfeysda) - boshlang'ich darajada.
+const YOZUV = (t) => ({ ru: "kir", kk: "kir", ky: "kir", tg: "kir", ko: "boshqa", zh: "boshqa", ar: "boshqa" })[t] || "lot";
+const BOSHQA_YOZUV = YOZUV(TIL) === "boshqa";
+const OQILISH_KERAK = BOSHQA_YOZUV || TIL === "en" || YOZUV(TIL) !== YOZUV(UI);
+const oqilishi = (w, har_doim) => (w && w.p && OQILISH_KERAK && (har_doim || BOSHQA_YOZUV || BOSHLANGICH) && w.p.toLowerCase() !== String(w.w).toLowerCase()) ? w.p : "";
+const KATTA = (s) => String(s).toLocaleUpperCase(TIL === "tr" ? "tr-TR" : undefined);
 function darajadagi(royxat, kam) {                 // aynan foydalanuvchi darajasidagilar; kam bo'lsa - qo'shni daraja qo'shiladi
   const i = Math.max(0, TARTIB.indexOf(DARAJA === "C2" ? "C1" : DARAJA));
   let n = royxat.filter((x) => x.l === TARTIB[i]);
@@ -397,6 +455,28 @@ function darajadagi(royxat, kam) {                 // aynan foydalanuvchi daraja
 }
 function sozlar() { return darajadagi(D.words, 12); }
 function gaplar() { return darajadagi(D.sentences, 5); }
+
+/* ---------- 🧠 AQLLI NAVBAT (telefonda saqlanadi, har til uchun alohida) ----------
+   Avval vaqti kelgan (ayniqsa xato qilingan) so'zlar, keyin hali ko'rilmaganlar, oxirida yaqinda to'g'ri topilganlar.
+   To'g'ri javob - so'z keyinroq qaytadi (1, 3, 6, 12, 25 o'yindan keyin); xato - 2 o'yindan keyin yana chiqadi. */
+const XOT_KALIT = "xotira_" + TIL;
+const XOT = ol(XOT_KALIT, { o: 0, s: {} });          // o - o'ynalgan o'yinlar soni, s - har bir so'z/gap holati {b: quti, k: keyingi o'yin}
+const ORALIQ = [1, 3, 6, 12, 25];
+function oyinSana() { XOT.o++; saqla(XOT_KALIT, XOT); }
+function tartibla(royxat, kalit) {
+  const vaqti = [], yangi = [], keyin = [];
+  royxat.forEach((x) => { const h = XOT.s[kalit(x)]; (!h ? yangi : h.k <= XOT.o ? vaqti : keyin).push(x); });
+  const q = (x) => XOT.s[kalit(x)];
+  return aralash(vaqti).sort((a, b) => q(a).b - q(b).b)                 // eng qiyinlari (quti 0) birinchi
+    .concat(aralash(yangi), keyin.sort((a, b) => q(a).k - q(b).k));
+}
+function natijaYoz(kalit, togri) {
+  const h = XOT.s[kalit] || { b: 0, k: 0 };
+  if (togri) { h.b = Math.min(h.b + 1, ORALIQ.length - 1); h.k = XOT.o + ORALIQ[h.b]; }
+  else { h.b = 0; h.k = XOT.o + 2; }
+  XOT.s[kalit] = h; saqla(XOT_KALIT, XOT);
+}
+const sKalit = (w) => "w:" + w.w, gKalit = (g) => "s:" + g.s;
 
 /* ---------- kunlik limit (bepul foydalanuvchi) ---------- */
 function qolgani(oyin) {
@@ -446,7 +526,7 @@ function natijaKorsat({ belgi, sarlavha, ball, qoshimcha = "", ulash = "", oyin 
 }
 
 function boshlash(oyin) {
-  if (qolgani(oyin) <= 0 && !(oyin === "kunlik" && ol("kunlik_" + bugun(), null))) {
+  if (qolgani(oyin) <= 0 && !(oyin === "kunlik" && ol("kunlik_" + TIL + "_" + bugun(), null))) {
     natijaKorsat({ belgi: "🔒", sarlavha: M.limit, qoshimcha: `<p class="izoh">${M.limit_i}</p>` });
     return;
   }
@@ -458,8 +538,8 @@ function boshlash(oyin) {
 let K = null;
 function kunlikBoshla() {
   const kunRaqami = Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 864e5);
-  const soz = D.daily[kunRaqami % D.daily.length].toUpperCase();
-  const saqlangan = ol("kunlik_" + bugun(), null);
+  const soz = KATTA(D.daily[kunRaqami % D.daily.length]);
+  const saqlangan = ol("kunlik_" + TIL + "_" + bugun(), null);
   K = saqlangan || { soz, urinish: [], tugadi: false, yutdi: false };
   if (!saqlangan) sarfla("kunlik");
   $("#kunlikRaqam").textContent = "#" + (kunRaqami + 1);
@@ -503,7 +583,7 @@ function kunlikTugma(k) {
     K.urinish.push(K.joriy);
     kunlikQatorniBoya(K.urinish.length - 1, K.joriy);
     K.yutdi = K.joriy === K.soz; K.tugadi = K.yutdi || K.urinish.length >= 6; K.joriy = "";
-    saqla("kunlik_" + bugun(), { soz: K.soz, urinish: K.urinish, tugadi: K.tugadi, yutdi: K.yutdi });
+    saqla("kunlik_" + TIL + "_" + bugun(), { soz: K.soz, urinish: K.urinish, tugadi: K.tugadi, yutdi: K.yutdi });
     titra(K.yutdi ? "ok" : "");
     if (K.tugadi) { seriyaniBelgila(); setTimeout(kunlikYakun, 1100); }
     return;
@@ -513,7 +593,7 @@ function kunlikTugma(k) {
 function kunlikYakun() {
   const katak = { y: "🟩", s: "🟨", k: "⬜" };
   const panjara = K.urinish.map((u) => kunlikBaho(u, K.soz).map((b) => katak[b]).join("")).join("\n");
-  const w = D.words.find((x) => x.w.toUpperCase() === K.soz);
+  const w = D.words.find((x) => KATTA(x.w) === K.soz);
   natijaKorsat({
     belgi: K.yutdi ? "🎉" : "📘", sarlavha: K.yutdi ? M.topdingiz : M.topilmadi,
     qoshimcha: `<div class="ball">${K.soz}</div>` + (w ? `<p class="izoh">${w.e} ${w.t}</p>` : "") + `<p class="izoh">⏰ ${M.ertaga}</p>`,
@@ -525,7 +605,8 @@ function kunlikYakun() {
 let T = null;
 function tezBoshla() {
   sarfla("tez");
-  T = { ball: 0, kombo: 0, qoldi: 60, navbat: aralash(sozlar()), i: 0, k: Math.floor(Math.random() * 20) * 2 };
+  oyinSana();
+  T = { ball: 0, kombo: 0, qoldi: 60, navbat: tartibla(sozlar(), sKalit), i: 0, k: Math.floor(Math.random() * 20) * 2 };
   $("#tezBall").textContent = "0"; $("#tezKombo").textContent = "";
   $("#tezVaqt").style.transition = "none"; $("#tezVaqt").style.width = "100%";
   ekran("tez"); tezSavol();
@@ -537,18 +618,20 @@ function tezBoshla() {
   }, 1000);
 }
 function tezSavol() {
-  if (T.i >= T.navbat.length) { T.navbat = aralash(sozlar()); T.i = 0; }
+  if (T.i >= T.navbat.length) { T.navbat = tartibla(sozlar(), sKalit); T.i = 0; }
   T.k = (T.k || 0) + 1;
   const s = MENING.length && T.k % 2 === 1 ? MENING[Math.floor(T.k / 2) % MENING.length] : T.navbat[T.i++];   // har ikkinchi savol - "sizning so'zingiz"
   $("#tezSizniki").style.display = s.mine ? "inline-block" : "none"; $("#tezSizniki").textContent = M.sizniki;
   const variantlar = aralash([s, ...aralash(sozlar().filter((x) => x.t !== s.t)).slice(0, 3)]);
   $("#tezEmoji").textContent = DARAJA === "A1" && s.e ? s.e : "🤔";     // A1 da rasm yordam beradi, yuqorida - o'zi topsin
   $("#tezSoz").textContent = s.w;
+  $("#tezOqilish").textContent = oqilishi(s) ? `[ ${oqilishi(s)} ]` : "";
   $("#tezVariant").innerHTML = variantlar.map((v) => `<button class="variant" data-t="${v.t === s.t ? 1 : 0}">${v.t}</button>`).join("");
   $("#tezVariant").onclick = (e) => {
     const b = e.target.closest(".variant"); if (!b || T.qoldi <= 0 || T.band) return;
     T.band = true;
     const togri = b.dataset.t === "1";
+    if (!s.mine) natijaYoz(sKalit(s), togri);
     b.classList.add(togri ? "togri" : "xato");
     if (!togri) $('#tezVariant [data-t="1"]').classList.add("togri");
     T.kombo = togri ? T.kombo + 1 : 0;
@@ -572,7 +655,8 @@ function tezYakun() {
 let G = null;
 function gapBoshla() {
   sarfla("gap");
-  G = { navbat: aralash(gaplar()).slice(0, 5), i: 0, togri: 0 };
+  oyinSana();
+  G = { navbat: tartibla(gaplar(), gKalit).slice(0, 5), i: 0, togri: 0 };
   ekran("gap"); gapSavol();
 }
 function gapSavol() {
@@ -581,6 +665,7 @@ function gapSavol() {
   $("#gapRaqam").textContent = `${G.i + 1}/${G.navbat.length}`;
   $("#gapTarjima").textContent = "💬 " + s.t;
   $("#gapJoyi").className = "gap-joyi"; $("#gapJoyi").innerHTML = "";
+  $("#gapJoyi").dir = $("#gapBolak").dir = D.rtl ? "rtl" : "ltr";
   // Birinchi so'z bosh harfi javobni oshkor qilmasin ("Can" -> "can"), lekin "I" va atoqli otlar qoladi
   const bolaklar = aralash(s.s.split(" ").map((w, i) => ({ w: i === 0 && w !== "I" && w.slice(1) === w.slice(1).toLowerCase() ? w.toLowerCase() : w, i })));
   $("#gapBolak").innerHTML = bolaklar.map((b) => `<button class="bolak" data-i="${b.i}">${b.w}</button>`).join("");
@@ -597,12 +682,14 @@ function gapSavol() {
 function gapTekshir() {
   const s = G.navbat[G.i];
   const yigilgan = [...$("#gapJoyi").children].map((b) => b.textContent).join(" ");
+  const korinish = (g) => D.bosliqsiz ? g.replace(/ /g, "") : g;
   if (!yigilgan) return;
   const togri = yigilgan.toLowerCase() === s.s.toLowerCase();
   $("#gapJoyi").className = "gap-joyi " + (togri ? "togri" : "xato");
   titra(togri ? "ok" : "xato");
+  natijaYoz(gKalit(s), togri);
   if (togri) G.togri++;
-  else $("#gapTarjima").innerHTML = `✅ ${M.xato}: <b>${s.s}</b>`;
+  else $("#gapTarjima").innerHTML = `✅ ${M.xato}: <b${D.rtl ? ' class="rtl"' : ""}>${korinish(s.s)}</b>`;
   $("#gapTekshir").onclick = null;
   setTimeout(() => {
     G.i++;
@@ -613,15 +700,17 @@ function gapTekshir() {
 }
 
 /* ============================ 🃏 JUFTINI TOP ============================ */
-let J = null;
+let J = null, J_TANLOV = [];
 function juftBoshla() {
   sarfla("juft");
-  const meniki = aralash(MENING).slice(0, 3), boshqa = aralash(sozlar()).filter((x) => !meniki.some((m) => m.w === x.w));
+  oyinSana();
+  const meniki = aralash(MENING).slice(0, 3), boshqa = tartibla(sozlar(), sKalit).filter((x) => !meniki.some((m) => m.w === x.w));
   const tanlov = meniki.concat(boshqa).slice(0, 6);
-  const kartalar = aralash(tanlov.flatMap((s, i) => [{ id: i, matn: s.w, e: BOSHLANGICH ? s.e : "" }, { id: i, matn: s.t, e: "" }]));
+  J_TANLOV = tanlov;
+  const kartalar = aralash(tanlov.flatMap((s, i) => [{ id: i, matn: s.w, e: BOSHLANGICH ? s.e : "", p: oqilishi(s), rtl: !!D.rtl }, { id: i, matn: s.t, e: "" }]));
   J = { ochiq: [], topildi: 0, urinish: 0, boshi: Date.now() };
   $("#kartalar").innerHTML = kartalar.map((k, n) => `<div class="k-karta" data-id="${k.id}" data-n="${n}"><div class="k-ichi">` +
-    `<div class="k-yuz k-old"><img src="logo.png" alt=""></div><div class="k-yuz k-orqa">${k.e ? `<span class="e">${k.e}</span>` : ""}${k.matn}</div></div></div>`).join("");
+    `<div class="k-yuz k-old"><img src="logo.png" alt=""></div><div class="k-yuz k-orqa">${k.e ? `<span class="e">${k.e}</span>` : ""}<span${k.rtl ? ' class="rtl"' : ""}>${k.matn}</span>${k.p ? `<span class="kp">${k.p}</span>` : ""}</div></div></div>`).join("");
   clearInterval(J.taymer);
   J.taymer = setInterval(() => { const s = Math.floor((Date.now() - J.boshi) / 1000); $("#juftVaqt").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }, 500);
   $("#kartalar").onclick = (e) => {
@@ -632,6 +721,7 @@ function juftBoshla() {
       J.urinish++;
       const [a, b] = J.ochiq;
       if (a.dataset.id === b.dataset.id) {
+        const w = J_TANLOV[+a.dataset.id]; if (w && !w.mine) natijaYoz(sKalit(w), true);
         setTimeout(() => { a.classList.add("topildi"); b.classList.add("topildi"); J.ochiq = []; J.topildi++; titra("ok");
           if (J.topildi === 6) juftYakun(); }, 350);
       } else setTimeout(() => { a.classList.remove("ochiq"); b.classList.remove("ochiq"); J.ochiq = []; }, 800);
@@ -759,7 +849,7 @@ function halqaTekshir() {
   const w = H.lv.words.find((x) => x.w === soz);
   if (w && !H.topildi.has(soz)) {
     H.topildi.add(soz); halqaOch(w); titra("ok");
-    $("#hTarjima").innerHTML = `✅ ${soz} — <b>${w.t}</b> <span>(${w.p})</span>`;
+    $("#hTarjima").innerHTML = `✅ ${soz} — <b>${w.t}</b>` + (oqilishi(w, true) ? ` <span>(${oqilishi(w, true)})</span>` : "");
     if (H.topildi.size === H.lv.words.length) setTimeout(halqaYakun, 900);
   } else if (w || H.bonus.has(soz)) {
     $("#hTarjima").textContent = `${soz} — ${M.topilgan}`; titra();
@@ -790,7 +880,7 @@ function halqaYordam() {
 function halqaYakun() {
   saqla("halqa_daraja_" + TIL, H.n + 1);
   seriyaniBelgila();
-  const royxat = H.lv.words.map((w) => `<div class="izoh" style="text-align:left">✅ <b style="color:var(--text)">${w.w}</b> — ${w.t} <i>(${w.p})</i></div>`).join("");
+  const royxat = H.lv.words.map((w) => `<div class="izoh" style="text-align:left">✅ <b style="color:var(--text)">${w.w}</b> — ${w.t}${oqilishi(w, true) ? ` <i>(${oqilishi(w, true)})</i>` : ""}</div>`).join("");
   natijaKorsat({ belgi: "🔤", sarlavha: `${H.n + 1}-${M.daraja} ✓`, qoshimcha: royxat + (H.bonus.size ? `<p class="izoh">⭐ +${H.bonus.size}</p>` : ""),
     ulash: `🔤 ${M.halqa}: ${H.n + 1}-${M.daraja} ✅ ${H.lv.words.length} so'z${H.bonus.size ? " +" + H.bonus.size + "⭐" : ""}`, oyin: "halqa" });
   $("#qaytaTugma") && ($("#qaytaTugma").textContent = "➡️ " + M.keyingi);
@@ -828,6 +918,9 @@ async function ishgaTushir() {
     D = await (await fetch(`data/en-uz.json`)).json();
   }
   limitlarniYangila();
+  if (!(D.daily && D.daily.length)) document.querySelector('[data-oyin="kunlik"]').style.display = "none";
+  if (!(D.levels && D.levels.length)) document.querySelector('[data-oyin="halqa"]').style.display = "none";
+  if (D.rtl) $("#tezSoz").classList.add("rtl");
   if (MENING.length) { $("#siznikiHub").textContent = M.sizniki_hub.replace("{n}", MENING.length); $("#siznikiHub").style.display = "block"; }
 }
 ishgaTushir();

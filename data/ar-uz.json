@@ -1,0 +1,3886 @@
+{
+ "lang": "ar",
+ "ui": "uz",
+ "words": [
+  {
+   "w": "أب",
+   "t": "ota",
+   "e": "👨",
+   "l": "A1",
+   "p": "ab"
+  },
+  {
+   "w": "أم",
+   "t": "ona",
+   "e": "👩",
+   "l": "A1",
+   "p": "umm"
+  },
+  {
+   "w": "أخ",
+   "t": "aka/uka",
+   "e": "👦",
+   "l": "A1",
+   "p": "akh"
+  },
+  {
+   "w": "أخت",
+   "t": "opa/singil",
+   "e": "👧",
+   "l": "A1",
+   "p": "ukht"
+  },
+  {
+   "w": "جد",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A1",
+   "p": "jadd"
+  },
+  {
+   "w": "جدة",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A1",
+   "p": "jadda"
+  },
+  {
+   "w": "ابن",
+   "t": "o'g'il",
+   "e": "👦",
+   "l": "A1",
+   "p": "ibn"
+  },
+  {
+   "w": "بنت",
+   "t": "qiz",
+   "e": "👧",
+   "l": "A1",
+   "p": "bint"
+  },
+  {
+   "w": "طفل",
+   "t": "bola",
+   "e": "🧒",
+   "l": "A1",
+   "p": "tifl"
+  },
+  {
+   "w": "رجل",
+   "t": "erkak",
+   "e": "👨",
+   "l": "A1",
+   "p": "rajul"
+  },
+  {
+   "w": "امرأة",
+   "t": "ayol",
+   "e": "👩",
+   "l": "A1",
+   "p": "imra'a"
+  },
+  {
+   "w": "صديق",
+   "t": "do'st",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "sadiq"
+  },
+  {
+   "w": "عائلة",
+   "t": "oila",
+   "e": "👪",
+   "l": "A1",
+   "p": "a'ila"
+  },
+  {
+   "w": "زوج",
+   "t": "er",
+   "e": "🤵",
+   "l": "A1",
+   "p": "zawj"
+  },
+  {
+   "w": "زوجة",
+   "t": "xotin",
+   "e": "👰",
+   "l": "A1",
+   "p": "zawja"
+  },
+  {
+   "w": "رأس",
+   "t": "bosh",
+   "e": "",
+   "l": "A1",
+   "p": "ra's"
+  },
+  {
+   "w": "عين",
+   "t": "ko'z",
+   "e": "👁️",
+   "l": "A1",
+   "p": "ayn"
+  },
+  {
+   "w": "أذن",
+   "t": "quloq",
+   "e": "👂",
+   "l": "A1",
+   "p": "udhun"
+  },
+  {
+   "w": "أنف",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "anf"
+  },
+  {
+   "w": "فم",
+   "t": "og'iz",
+   "e": "👄",
+   "l": "A1",
+   "p": "fam"
+  },
+  {
+   "w": "يد",
+   "t": "qo'l",
+   "e": "✋",
+   "l": "A1",
+   "p": "yad"
+  },
+  {
+   "w": "رجل (قدم)",
+   "t": "oyoq",
+   "e": "🦶",
+   "l": "A1",
+   "p": "rijl"
+  },
+  {
+   "w": "قلب",
+   "t": "yurak",
+   "e": "❤️",
+   "l": "A1",
+   "p": "qalb"
+  },
+  {
+   "w": "شعر",
+   "t": "soch",
+   "e": "💇",
+   "l": "A1",
+   "p": "sha'r"
+  },
+  {
+   "w": "سن",
+   "t": "tish",
+   "e": "🦷",
+   "l": "A1",
+   "p": "sinn"
+  },
+  {
+   "w": "مريض",
+   "t": "kasal",
+   "e": "🤒",
+   "l": "A1",
+   "p": "marid"
+  },
+  {
+   "w": "طبيب",
+   "t": "shifokor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "tabib"
+  },
+  {
+   "w": "دواء",
+   "t": "dori",
+   "e": "💊",
+   "l": "A1",
+   "p": "dawa'"
+  },
+  {
+   "w": "ألم",
+   "t": "og'riq",
+   "e": "",
+   "l": "A1",
+   "p": "alam"
+  },
+  {
+   "w": "سعيد",
+   "t": "xursand",
+   "e": "😊",
+   "l": "A1",
+   "p": "sa'id"
+  },
+  {
+   "w": "حزين",
+   "t": "g'amgin",
+   "e": "😢",
+   "l": "A1",
+   "p": "hazin"
+  },
+  {
+   "w": "غاضب",
+   "t": "jahldor",
+   "e": "😠",
+   "l": "A1",
+   "p": "ghadib"
+  },
+  {
+   "w": "خائف",
+   "t": "qo'rqqan",
+   "e": "😨",
+   "l": "A1",
+   "p": "kha'if"
+  },
+  {
+   "w": "متعب",
+   "t": "charchagan",
+   "e": "😩",
+   "l": "A1",
+   "p": "muta'ab"
+  },
+  {
+   "w": "جائع",
+   "t": "och",
+   "e": "🍽️",
+   "l": "A1",
+   "p": "ja'i'"
+  },
+  {
+   "w": "لطيف",
+   "t": "mehribon",
+   "e": "",
+   "l": "A1",
+   "p": "latif"
+  },
+  {
+   "w": "كريم",
+   "t": "saxiy",
+   "e": "",
+   "l": "A1",
+   "p": "karim"
+  },
+  {
+   "w": "ذكي",
+   "t": "aqlli",
+   "e": "🧠",
+   "l": "A1",
+   "p": "dhaki"
+  },
+  {
+   "w": "جار",
+   "t": "qo'shni",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "jar"
+  },
+  {
+   "w": "بيت",
+   "t": "uy",
+   "e": "🏠",
+   "l": "A1",
+   "p": "bayt"
+  },
+  {
+   "w": "باب",
+   "t": "eshik",
+   "e": "🚪",
+   "l": "A1",
+   "p": "bab"
+  },
+  {
+   "w": "نافذة",
+   "t": "deraza",
+   "e": "🪟",
+   "l": "A1",
+   "p": "nafidha"
+  },
+  {
+   "w": "طاولة",
+   "t": "stol",
+   "e": "",
+   "l": "A1",
+   "p": "tawila"
+  },
+  {
+   "w": "كرسي",
+   "t": "stul",
+   "e": "🪑",
+   "l": "A1",
+   "p": "kursi"
+  },
+  {
+   "w": "سرير",
+   "t": "karavot",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "sarir"
+  },
+  {
+   "w": "ماء",
+   "t": "suv",
+   "e": "💧",
+   "l": "A1",
+   "p": "ma'"
+  },
+  {
+   "w": "خبز",
+   "t": "non",
+   "e": "🍞",
+   "l": "A1",
+   "p": "khubz"
+  },
+  {
+   "w": "حليب",
+   "t": "sut",
+   "e": "🥛",
+   "l": "A1",
+   "p": "halib"
+  },
+  {
+   "w": "تفاحة",
+   "t": "olma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "tuffaha"
+  },
+  {
+   "w": "لحم",
+   "t": "go'sht",
+   "e": "🥩",
+   "l": "A1",
+   "p": "lahm"
+  },
+  {
+   "w": "سمك",
+   "t": "baliq",
+   "e": "🐟",
+   "l": "A1",
+   "p": "samak"
+  },
+  {
+   "w": "بيضة",
+   "t": "tuxum",
+   "e": "🥚",
+   "l": "A1",
+   "p": "bayda"
+  },
+  {
+   "w": "شاي",
+   "t": "choy",
+   "e": "🍵",
+   "l": "A1",
+   "p": "shay"
+  },
+  {
+   "w": "قهوة",
+   "t": "qahva",
+   "e": "☕",
+   "l": "A1",
+   "p": "qahwa"
+  },
+  {
+   "w": "قميص",
+   "t": "ko'ylak",
+   "e": "👕",
+   "l": "A1",
+   "p": "qamis"
+  },
+  {
+   "w": "حذاء",
+   "t": "poyabzal",
+   "e": "👞",
+   "l": "A1",
+   "p": "hidha'"
+  },
+  {
+   "w": "قبعة",
+   "t": "shlyapa",
+   "e": "🧢",
+   "l": "A1",
+   "p": "qubba'a"
+  },
+  {
+   "w": "سوق",
+   "t": "bozor",
+   "e": "🛒",
+   "l": "A1",
+   "p": "suq"
+  },
+  {
+   "w": "محل",
+   "t": "do'kon",
+   "e": "🏪",
+   "l": "A1",
+   "p": "mahall"
+  },
+  {
+   "w": "مال",
+   "t": "pul",
+   "e": "💰",
+   "l": "A1",
+   "p": "mal"
+  },
+  {
+   "w": "غالٍ",
+   "t": "qimmat",
+   "e": "",
+   "l": "A1",
+   "p": "ghali"
+  },
+  {
+   "w": "رخيص",
+   "t": "arzon",
+   "e": "",
+   "l": "A1",
+   "p": "rakhis"
+  },
+  {
+   "w": "مدينة",
+   "t": "shahar",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "madina"
+  },
+  {
+   "w": "شارع",
+   "t": "ko'cha",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "shari'"
+  },
+  {
+   "w": "مدرسة",
+   "t": "maktab",
+   "e": "🏫",
+   "l": "A1",
+   "p": "madrasa"
+  },
+  {
+   "w": "مستشفى",
+   "t": "kasalxona",
+   "e": "🏥",
+   "l": "A1",
+   "p": "mustashfa"
+  },
+  {
+   "w": "سيارة",
+   "t": "mashina",
+   "e": "🚗",
+   "l": "A1",
+   "p": "sayyara"
+  },
+  {
+   "w": "حافلة",
+   "t": "avtobus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "hafila"
+  },
+  {
+   "w": "قطار",
+   "t": "poyezd",
+   "e": "🚆",
+   "l": "A1",
+   "p": "qitar"
+  },
+  {
+   "w": "طائرة",
+   "t": "samolyot",
+   "e": "✈️",
+   "l": "A1",
+   "p": "ta'ira"
+  },
+  {
+   "w": "تذكرة",
+   "t": "chipta",
+   "e": "🎫",
+   "l": "A1",
+   "p": "tadhkira"
+  },
+  {
+   "w": "فندق",
+   "t": "mehmonxona",
+   "e": "🏨",
+   "l": "A1",
+   "p": "funduq"
+  },
+  {
+   "w": "شجرة",
+   "t": "daraxt",
+   "e": "🌳",
+   "l": "A1",
+   "p": "shajara"
+  },
+  {
+   "w": "زهرة",
+   "t": "gul",
+   "e": "🌸",
+   "l": "A1",
+   "p": "zahra"
+  },
+  {
+   "w": "جبل",
+   "t": "tog'",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "jabal"
+  },
+  {
+   "w": "قطة",
+   "t": "mushuk",
+   "e": "🐱",
+   "l": "A1",
+   "p": "qitta"
+  },
+  {
+   "w": "كلب",
+   "t": "it",
+   "e": "🐶",
+   "l": "A1",
+   "p": "kalb"
+  },
+  {
+   "w": "مطر",
+   "t": "yomg'ir",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "matar"
+  },
+  {
+   "w": "شمس",
+   "t": "quyosh",
+   "e": "☀️",
+   "l": "A1",
+   "p": "shams"
+  },
+  {
+   "w": "عمل",
+   "t": "ish",
+   "e": "💼",
+   "l": "A1",
+   "p": "amal"
+  },
+  {
+   "w": "مكتب",
+   "t": "ofis",
+   "e": "🏢",
+   "l": "A1",
+   "p": "maktab"
+  },
+  {
+   "w": "مدير",
+   "t": "direktor",
+   "e": "👔",
+   "l": "A1",
+   "p": "mudir"
+  },
+  {
+   "w": "موظف",
+   "t": "xodim",
+   "e": "🧑‍💼",
+   "l": "A1",
+   "p": "muwazzaf"
+  },
+  {
+   "w": "معلم",
+   "t": "o'qituvchi",
+   "e": "👨‍🏫",
+   "l": "A1",
+   "p": "muallim"
+  },
+  {
+   "w": "طالب",
+   "t": "talaba",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "talib"
+  },
+  {
+   "w": "جامعة",
+   "t": "universitet",
+   "e": "🎓",
+   "l": "A1",
+   "p": "jami'a"
+  },
+  {
+   "w": "كتاب",
+   "t": "kitob",
+   "e": "📖",
+   "l": "A1",
+   "p": "kitab"
+  },
+  {
+   "w": "درس",
+   "t": "dars",
+   "e": "📚",
+   "l": "A1",
+   "p": "dars"
+  },
+  {
+   "w": "قلم",
+   "t": "qalam",
+   "e": "🖊️",
+   "l": "A1",
+   "p": "qalam"
+  },
+  {
+   "w": "حاسوب",
+   "t": "kompyuter",
+   "e": "💻",
+   "l": "A1",
+   "p": "hasub"
+  },
+  {
+   "w": "هاتف",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "hatif"
+  },
+  {
+   "w": "انترنت",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "internet"
+  },
+  {
+   "w": "وقت",
+   "t": "vaqt",
+   "e": "⏰",
+   "l": "A1",
+   "p": "waqt"
+  },
+  {
+   "w": "ساعة",
+   "t": "soat",
+   "e": "🕒",
+   "l": "A1",
+   "p": "sa'a"
+  },
+  {
+   "w": "يوم",
+   "t": "kun",
+   "e": "📅",
+   "l": "A1",
+   "p": "yawm"
+  },
+  {
+   "w": "أسبوع",
+   "t": "hafta",
+   "e": "🗓️",
+   "l": "A1",
+   "p": "usbu'"
+  },
+  {
+   "w": "اليوم",
+   "t": "bugun",
+   "e": "",
+   "l": "A1",
+   "p": "al-yawm"
+  },
+  {
+   "w": "غدا",
+   "t": "ertaga",
+   "e": "",
+   "l": "A1",
+   "p": "ghadan"
+  },
+  {
+   "w": "سعر",
+   "t": "narx",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "si'r"
+  },
+  {
+   "w": "غالي",
+   "t": "qimmat",
+   "e": "",
+   "l": "A1",
+   "p": "ghali"
+  },
+  {
+   "w": "بنك",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A1",
+   "p": "bank"
+  },
+  {
+   "w": "كرة القدم",
+   "t": "futbol",
+   "e": "⚽",
+   "l": "A1",
+   "p": "kurat al-qadam"
+  },
+  {
+   "w": "موسيقى",
+   "t": "musiqa",
+   "e": "🎵",
+   "l": "A1",
+   "p": "musiqa"
+  },
+  {
+   "w": "يعمل",
+   "t": "ishlaydi",
+   "e": "",
+   "l": "A1",
+   "p": "ya'mal"
+  },
+  {
+   "w": "يدرس",
+   "t": "o'qiydi",
+   "e": "",
+   "l": "A1",
+   "p": "yadrus"
+  },
+  {
+   "w": "يلعب",
+   "t": "o'ynaydi",
+   "e": "",
+   "l": "A1",
+   "p": "yal'ab"
+  },
+  {
+   "w": "يقرأ",
+   "t": "o'qiydi",
+   "e": "",
+   "l": "A1",
+   "p": "yaqra'"
+  },
+  {
+   "w": "يشتري",
+   "t": "sotib oladi",
+   "e": "",
+   "l": "A1",
+   "p": "yashtari"
+  },
+  {
+   "w": "جديد",
+   "t": "yangi",
+   "e": "",
+   "l": "A1",
+   "p": "jadid"
+  },
+  {
+   "w": "سهل",
+   "t": "oson",
+   "e": "",
+   "l": "A1",
+   "p": "sahl"
+  },
+  {
+   "w": "دائما",
+   "t": "doim",
+   "e": "",
+   "l": "A1",
+   "p": "da'iman"
+  },
+  {
+   "w": "جدّ",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A2",
+   "p": "jadd"
+  },
+  {
+   "w": "جدّة",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A2",
+   "p": "jadda"
+  },
+  {
+   "w": "عمّ",
+   "t": "amaki",
+   "e": "",
+   "l": "A2",
+   "p": "amm"
+  },
+  {
+   "w": "خال",
+   "t": "tog'a",
+   "e": "",
+   "l": "A2",
+   "p": "khaal"
+  },
+  {
+   "w": "عمّة",
+   "t": "amma",
+   "e": "",
+   "l": "A2",
+   "p": "amma"
+  },
+  {
+   "w": "خالة",
+   "t": "xola",
+   "e": "",
+   "l": "A2",
+   "p": "khaala"
+  },
+  {
+   "w": "ابن عمّ",
+   "t": "amakivachcha",
+   "e": "",
+   "l": "A2",
+   "p": "ibn amm"
+  },
+  {
+   "w": "وجه",
+   "t": "yuz",
+   "e": "🙂",
+   "l": "A2",
+   "p": "wajh"
+  },
+  {
+   "w": "ظهر",
+   "t": "bel",
+   "e": "",
+   "l": "A2",
+   "p": "zahr"
+  },
+  {
+   "w": "بطن",
+   "t": "qorin",
+   "e": "",
+   "l": "A2",
+   "p": "batn"
+  },
+  {
+   "w": "حرارة",
+   "t": "isitma",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "haraara"
+  },
+  {
+   "w": "زكام",
+   "t": "shamollash",
+   "e": "🤧",
+   "l": "A2",
+   "p": "zukaam"
+  },
+  {
+   "w": "كسول",
+   "t": "dangasa",
+   "e": "😴",
+   "l": "A2",
+   "p": "kasuul"
+  },
+  {
+   "w": "شجاع",
+   "t": "jasur",
+   "e": "",
+   "l": "A2",
+   "p": "shujaa'"
+  },
+  {
+   "w": "يحبّ",
+   "t": "yaxshi ko'rmoq",
+   "e": "❤️",
+   "l": "A2",
+   "p": "yuhibb"
+  },
+  {
+   "w": "مطبخ",
+   "t": "oshxona",
+   "e": "🍳",
+   "l": "A2",
+   "p": "matbakh"
+  },
+  {
+   "w": "غرفة النوم",
+   "t": "yotoqxona",
+   "e": "🛏️",
+   "l": "A2",
+   "p": "ghurfat an-nawm"
+  },
+  {
+   "w": "سلالم",
+   "t": "zina",
+   "e": "",
+   "l": "A2",
+   "p": "salalim"
+  },
+  {
+   "w": "عشاء",
+   "t": "kechki ovqat",
+   "e": "🍽️",
+   "l": "A2",
+   "p": "ashaa"
+  },
+  {
+   "w": "فطور",
+   "t": "nonushta",
+   "e": "🥞",
+   "l": "A2",
+   "p": "futur"
+  },
+  {
+   "w": "عصير",
+   "t": "sharbat",
+   "e": "🧃",
+   "l": "A2",
+   "p": "asir"
+  },
+  {
+   "w": "جبن",
+   "t": "pishloq",
+   "e": "🧀",
+   "l": "A2",
+   "p": "jubn"
+  },
+  {
+   "w": "معطف",
+   "t": "palto",
+   "e": "🧥",
+   "l": "A2",
+   "p": "mi'taf"
+  },
+  {
+   "w": "صيدلية",
+   "t": "dorixona",
+   "e": "💊",
+   "l": "A2",
+   "p": "saydaliyya"
+  },
+  {
+   "w": "جسر",
+   "t": "ko'prik",
+   "e": "🌉",
+   "l": "A2",
+   "p": "jisr"
+  },
+  {
+   "w": "مطار",
+   "t": "aeroport",
+   "e": "🛫",
+   "l": "A2",
+   "p": "matar"
+  },
+  {
+   "w": "حقيبة",
+   "t": "chemodan",
+   "e": "🧳",
+   "l": "A2",
+   "p": "haqiba"
+  },
+  {
+   "w": "جواز سفر",
+   "t": "pasport",
+   "e": "🛂",
+   "l": "A2",
+   "p": "jawaz safar"
+  },
+  {
+   "w": "رحلة",
+   "t": "sayohat",
+   "e": "✈️",
+   "l": "A2",
+   "p": "rihla"
+  },
+  {
+   "w": "نهر",
+   "t": "daryo",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "nahr"
+  },
+  {
+   "w": "غابة",
+   "t": "o'rmon",
+   "e": "🌲",
+   "l": "A2",
+   "p": "ghaba"
+  },
+  {
+   "w": "حصان",
+   "t": "ot",
+   "e": "🐎",
+   "l": "A2",
+   "p": "hisan"
+  },
+  {
+   "w": "بقرة",
+   "t": "sigir",
+   "e": "🐄",
+   "l": "A2",
+   "p": "baqara"
+  },
+  {
+   "w": "عصفور",
+   "t": "qush",
+   "e": "🐦",
+   "l": "A2",
+   "p": "usfur"
+  },
+  {
+   "w": "ثلج",
+   "t": "qor",
+   "e": "❄️",
+   "l": "A2",
+   "p": "thalj"
+  },
+  {
+   "w": "شركة",
+   "t": "kompaniya",
+   "e": "🏢",
+   "l": "A2",
+   "p": "sharika"
+  },
+  {
+   "w": "راتب",
+   "t": "maosh",
+   "e": "💵",
+   "l": "A2",
+   "p": "ratib"
+  },
+  {
+   "w": "اجتماع",
+   "t": "yig'ilish",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A2",
+   "p": "ijtima"
+  },
+  {
+   "w": "وظيفة",
+   "t": "lavozim",
+   "e": "📋",
+   "l": "A2",
+   "p": "wazifa"
+  },
+  {
+   "w": "امتحان",
+   "t": "imtihon",
+   "e": "📝",
+   "l": "A2",
+   "p": "imtihan"
+  },
+  {
+   "w": "إنترنت",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A2",
+   "p": "internet"
+  },
+  {
+   "w": "رسالة",
+   "t": "xabar",
+   "e": "✉️",
+   "l": "A2",
+   "p": "risala"
+  },
+  {
+   "w": "مجتمع",
+   "t": "jamiyat",
+   "e": "",
+   "l": "A2",
+   "p": "mujtama'"
+  },
+  {
+   "w": "هواية",
+   "t": "sevimli mashg'ulot",
+   "e": "🎨",
+   "l": "A2",
+   "p": "hiwaya"
+  },
+  {
+   "w": "رياضة",
+   "t": "sport",
+   "e": "⚽",
+   "l": "A2",
+   "p": "riyada"
+  },
+  {
+   "w": "سافر",
+   "t": "safar qildi",
+   "e": "✈️",
+   "l": "A2",
+   "p": "safara"
+  },
+  {
+   "w": "اشترى",
+   "t": "sotib oldi",
+   "e": "🛍️",
+   "l": "A2",
+   "p": "ishtara"
+  },
+  {
+   "w": "تعلم",
+   "t": "o'rgandi",
+   "e": "",
+   "l": "A2",
+   "p": "ta'allama"
+  },
+  {
+   "w": "ساعد",
+   "t": "yordam berdi",
+   "e": "🤝",
+   "l": "A2",
+   "p": "sa'ada"
+  },
+  {
+   "w": "مهم",
+   "t": "muhim",
+   "e": "❗",
+   "l": "A2",
+   "p": "muhim"
+  },
+  {
+   "w": "صعب",
+   "t": "qiyin",
+   "e": "",
+   "l": "A2",
+   "p": "sa'b"
+  },
+  {
+   "w": "سريعا",
+   "t": "tez",
+   "e": "⚡",
+   "l": "A2",
+   "p": "sari'an"
+  },
+  {
+   "w": "علاقة",
+   "t": "munosabat",
+   "e": "",
+   "l": "B1",
+   "p": "ilaqa"
+  },
+  {
+   "w": "صداقة",
+   "t": "do'stlik",
+   "e": "",
+   "l": "B1",
+   "p": "sadaqa"
+  },
+  {
+   "w": "ثقة",
+   "t": "ishonch",
+   "e": "",
+   "l": "B1",
+   "p": "thiqa"
+  },
+  {
+   "w": "احترام",
+   "t": "hurmat",
+   "e": "",
+   "l": "B1",
+   "p": "ihtiram"
+  },
+  {
+   "w": "قريب",
+   "t": "qarindosh",
+   "e": "",
+   "l": "B1",
+   "p": "qarib"
+  },
+  {
+   "w": "زميل",
+   "t": "hamkasb",
+   "e": "",
+   "l": "B1",
+   "p": "zamil"
+  },
+  {
+   "w": "عاطفة",
+   "t": "his-tuyg'u",
+   "e": "",
+   "l": "B1",
+   "p": "atifa"
+  },
+  {
+   "w": "شعور",
+   "t": "tuyg'u",
+   "e": "",
+   "l": "B1",
+   "p": "shu'ur"
+  },
+  {
+   "w": "قلق",
+   "t": "xavotir",
+   "e": "",
+   "l": "B1",
+   "p": "qalaq"
+  },
+  {
+   "w": "غضب",
+   "t": "g'azab",
+   "e": "",
+   "l": "B1",
+   "p": "ghadab"
+  },
+  {
+   "w": "حزن",
+   "t": "qayg'u",
+   "e": "",
+   "l": "B1",
+   "p": "huzn"
+  },
+  {
+   "w": "فرح",
+   "t": "quvonch",
+   "e": "",
+   "l": "B1",
+   "p": "farah"
+  },
+  {
+   "w": "خجول",
+   "t": "uyatchan",
+   "e": "",
+   "l": "B1",
+   "p": "khajul"
+  },
+  {
+   "w": "صبور",
+   "t": "sabrli",
+   "e": "",
+   "l": "B1",
+   "p": "sabur"
+  },
+  {
+   "w": "عنيد",
+   "t": "o'jar",
+   "e": "",
+   "l": "B1",
+   "p": "anid"
+  },
+  {
+   "w": "مسؤول",
+   "t": "mas'uliyatli",
+   "e": "",
+   "l": "B1",
+   "p": "mas'ul"
+  },
+  {
+   "w": "صحة",
+   "t": "salomatlik",
+   "e": "",
+   "l": "B1",
+   "p": "sihha"
+  },
+  {
+   "w": "مرض",
+   "t": "kasallik",
+   "e": "",
+   "l": "B1",
+   "p": "maraD"
+  },
+  {
+   "w": "علاج",
+   "t": "davolash",
+   "e": "",
+   "l": "B1",
+   "p": "ilaj"
+  },
+  {
+   "w": "صداع",
+   "t": "bosh og'rig'i",
+   "e": "",
+   "l": "B1",
+   "p": "suda'"
+  },
+  {
+   "w": "عضلة",
+   "t": "mushak",
+   "e": "",
+   "l": "B1",
+   "p": "adala"
+  },
+  {
+   "w": "عظم",
+   "t": "suyak",
+   "e": "",
+   "l": "B1",
+   "p": "azm"
+  },
+  {
+   "w": "رقبة",
+   "t": "bo'yin",
+   "e": "",
+   "l": "B1",
+   "p": "raqaba"
+  },
+  {
+   "w": "تعب",
+   "t": "charchoq",
+   "e": "",
+   "l": "B1",
+   "p": "ta'ab"
+  },
+  {
+   "w": "طفولة",
+   "t": "bolalik",
+   "e": "",
+   "l": "B1",
+   "p": "tufula"
+  },
+  {
+   "w": "مراهق",
+   "t": "o'smir",
+   "e": "",
+   "l": "B1",
+   "p": "murahiq"
+  },
+  {
+   "w": "زواج",
+   "t": "nikoh",
+   "e": "",
+   "l": "B1",
+   "p": "zawaj"
+  },
+  {
+   "w": "طلاق",
+   "t": "ajrashish",
+   "e": "",
+   "l": "B1",
+   "p": "talaq"
+  },
+  {
+   "w": "خلاف",
+   "t": "kelishmovchilik",
+   "e": "",
+   "l": "B1",
+   "p": "khilaf"
+  },
+  {
+   "w": "تفاهم",
+   "t": "o'zaro tushunish",
+   "e": "",
+   "l": "B1",
+   "p": "tafahum"
+  },
+  {
+   "w": "غيرة",
+   "t": "rashk",
+   "e": "",
+   "l": "B1",
+   "p": "ghayra"
+  },
+  {
+   "w": "إيجار",
+   "t": "ijara haqi",
+   "e": "",
+   "l": "B1",
+   "p": "iyjar"
+  },
+  {
+   "w": "جيران",
+   "t": "qo'shnilar",
+   "e": "",
+   "l": "B1",
+   "p": "jiran"
+  },
+  {
+   "w": "أثاث",
+   "t": "mebel",
+   "e": "",
+   "l": "B1",
+   "p": "athath"
+  },
+  {
+   "w": "تجديد",
+   "t": "ta'mirlash",
+   "e": "",
+   "l": "B1",
+   "p": "tajdid"
+  },
+  {
+   "w": "مكونات",
+   "t": "tarkibiy qismlar",
+   "e": "",
+   "l": "B1",
+   "p": "mukawwinat"
+  },
+  {
+   "w": "وصفة",
+   "t": "retsept",
+   "e": "",
+   "l": "B1",
+   "p": "wasfa"
+  },
+  {
+   "w": "مذاق",
+   "t": "ta'm",
+   "e": "",
+   "l": "B1",
+   "p": "madhaq"
+  },
+  {
+   "w": "شهية",
+   "t": "ishtaha",
+   "e": "",
+   "l": "B1",
+   "p": "shahiyya"
+  },
+  {
+   "w": "طبق رئيسي",
+   "t": "asosiy taom",
+   "e": "",
+   "l": "B1",
+   "p": "tabaq ra'isi"
+  },
+  {
+   "w": "عصير طازج",
+   "t": "yangi sharbat",
+   "e": "",
+   "l": "B1",
+   "p": "asir tazij"
+  },
+  {
+   "w": "مقاس",
+   "t": "o'lcham",
+   "e": "",
+   "l": "B1",
+   "p": "maqas"
+  },
+  {
+   "w": "قماش",
+   "t": "mato",
+   "e": "",
+   "l": "B1",
+   "p": "qumash"
+  },
+  {
+   "w": "موضة",
+   "t": "moda",
+   "e": "",
+   "l": "B1",
+   "p": "mudah"
+  },
+  {
+   "w": "مناسب",
+   "t": "mos, munosib",
+   "e": "",
+   "l": "B1",
+   "p": "munasib"
+  },
+  {
+   "w": "تخفيضات",
+   "t": "chegirmalar",
+   "e": "",
+   "l": "B1",
+   "p": "takhfidat"
+  },
+  {
+   "w": "إيصال",
+   "t": "chek",
+   "e": "",
+   "l": "B1",
+   "p": "isal"
+  },
+  {
+   "w": "استرجاع",
+   "t": "qaytarish",
+   "e": "",
+   "l": "B1",
+   "p": "istirja'"
+  },
+  {
+   "w": "ميزانية",
+   "t": "byudjet",
+   "e": "",
+   "l": "B1",
+   "p": "mizaniyya"
+  },
+  {
+   "w": "مركز المدينة",
+   "t": "shahar markazi",
+   "e": "",
+   "l": "B1",
+   "p": "markaz al-madina"
+  },
+  {
+   "w": "ازدحام",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "B1",
+   "p": "izdiham"
+  },
+  {
+   "w": "ضوضاء",
+   "t": "shovqin",
+   "e": "",
+   "l": "B1",
+   "p": "daw'a"
+  },
+  {
+   "w": "حديقة عامة",
+   "t": "jamoat bog'i",
+   "e": "",
+   "l": "B1",
+   "p": "hadiqa amma"
+  },
+  {
+   "w": "موقف",
+   "t": "bekat, to'xtash joyi",
+   "e": "",
+   "l": "B1",
+   "p": "mawqif"
+  },
+  {
+   "w": "تأخير",
+   "t": "kechikish",
+   "e": "",
+   "l": "B1",
+   "p": "ta'khir"
+  },
+  {
+   "w": "رصيف",
+   "t": "platforma",
+   "e": "",
+   "l": "B1",
+   "p": "rasif"
+  },
+  {
+   "w": "قيادة",
+   "t": "haydash",
+   "e": "",
+   "l": "B1",
+   "p": "qiyada"
+  },
+  {
+   "w": "حجز",
+   "t": "bron qilish",
+   "e": "",
+   "l": "B1",
+   "p": "hajz"
+  },
+  {
+   "w": "أمتعة",
+   "t": "yuk, bagaj",
+   "e": "",
+   "l": "B1",
+   "p": "amti'a"
+  },
+  {
+   "w": "تأشيرة",
+   "t": "viza",
+   "e": "",
+   "l": "B1",
+   "p": "ta'shira"
+  },
+  {
+   "w": "مغامرة",
+   "t": "sarguzasht",
+   "e": "",
+   "l": "B1",
+   "p": "mughamara"
+  },
+  {
+   "w": "معالم سياحية",
+   "t": "diqqatga sazovor joylar",
+   "e": "",
+   "l": "B1",
+   "p": "ma'alim siyahiyya"
+  },
+  {
+   "w": "طبيعة",
+   "t": "tabiat",
+   "e": "",
+   "l": "B1",
+   "p": "tabi'a"
+  },
+  {
+   "w": "شلال",
+   "t": "sharshara",
+   "e": "",
+   "l": "B1",
+   "p": "shallal"
+  },
+  {
+   "w": "حماية البيئة",
+   "t": "atrof-muhitni muhofaza qilish",
+   "e": "",
+   "l": "B1",
+   "p": "himayat al-bi'a"
+  },
+  {
+   "w": "حيوان أليف",
+   "t": "uy hayvoni",
+   "e": "",
+   "l": "B1",
+   "p": "hayawan alif"
+  },
+  {
+   "w": "مفترس",
+   "t": "yirtqich",
+   "e": "",
+   "l": "B1",
+   "p": "muftaris"
+  },
+  {
+   "w": "منقرض",
+   "t": "yo'qolib ketgan",
+   "e": "",
+   "l": "B1",
+   "p": "munqarid"
+  },
+  {
+   "w": "عاصفة",
+   "t": "bo'ron",
+   "e": "",
+   "l": "B1",
+   "p": "asifa"
+  },
+  {
+   "w": "رطوبة",
+   "t": "namlik",
+   "e": "",
+   "l": "B1",
+   "p": "rutuba"
+  },
+  {
+   "w": "مقابلة عمل",
+   "t": "ish suhbati",
+   "e": "",
+   "l": "B1",
+   "p": "muqabalat amal"
+  },
+  {
+   "w": "خبرة",
+   "t": "tajriba",
+   "e": "",
+   "l": "B1",
+   "p": "khibra"
+  },
+  {
+   "w": "مشروع",
+   "t": "loyiha",
+   "e": "",
+   "l": "B1",
+   "p": "mashru'"
+  },
+  {
+   "w": "منحة دراسية",
+   "t": "stipendiya",
+   "e": "",
+   "l": "B1",
+   "p": "minha dirasiya"
+  },
+  {
+   "w": "تخصص",
+   "t": "mutaxassislik",
+   "e": "",
+   "l": "B1",
+   "p": "takhassus"
+  },
+  {
+   "w": "موضوع",
+   "t": "mavzu",
+   "e": "",
+   "l": "B1",
+   "p": "mawdu'"
+  },
+  {
+   "w": "يتعلم",
+   "t": "o'rganadi",
+   "e": "",
+   "l": "B1",
+   "p": "yata'allam"
+  },
+  {
+   "w": "تقنية",
+   "t": "texnologiya",
+   "e": "",
+   "l": "B1",
+   "p": "tiqniya"
+  },
+  {
+   "w": "برنامج",
+   "t": "dastur",
+   "e": "",
+   "l": "B1",
+   "p": "barnamaj"
+  },
+  {
+   "w": "شبكة",
+   "t": "tarmoq",
+   "e": "",
+   "l": "B1",
+   "p": "shabaka"
+  },
+  {
+   "w": "كلمة المرور",
+   "t": "parol",
+   "e": "",
+   "l": "B1",
+   "p": "kalimat al-murur"
+  },
+  {
+   "w": "يحمّل",
+   "t": "yuklab oladi",
+   "e": "",
+   "l": "B1",
+   "p": "yuhammil"
+  },
+  {
+   "w": "موعد",
+   "t": "muddat, uchrashuv vaqti",
+   "e": "",
+   "l": "B1",
+   "p": "mawʿid"
+  },
+  {
+   "w": "مستقبل",
+   "t": "kelajak",
+   "e": "",
+   "l": "B1",
+   "p": "mustaqbal"
+  },
+  {
+   "w": "يدخر",
+   "t": "jamg'aradi",
+   "e": "",
+   "l": "B1",
+   "p": "yaddakhir"
+  },
+  {
+   "w": "دين",
+   "t": "qarz",
+   "e": "",
+   "l": "B1",
+   "p": "dayn"
+  },
+  {
+   "w": "حكومة",
+   "t": "hukumat",
+   "e": "",
+   "l": "B1",
+   "p": "hukuma"
+  },
+  {
+   "w": "مشكلة",
+   "t": "muammo",
+   "e": "",
+   "l": "B1",
+   "p": "mushkila"
+  },
+  {
+   "w": "حل",
+   "t": "yechim",
+   "e": "",
+   "l": "B1",
+   "p": "hall"
+  },
+  {
+   "w": "يقرر",
+   "t": "qaror qiladi",
+   "e": "",
+   "l": "B1",
+   "p": "yuqarrir"
+  },
+  {
+   "w": "يحسّن",
+   "t": "yaxshilaydi",
+   "e": "",
+   "l": "B1",
+   "p": "yuhassin"
+  },
+  {
+   "w": "يشارك",
+   "t": "ishtirok etadi",
+   "e": "",
+   "l": "B1",
+   "p": "yushariq"
+  },
+  {
+   "w": "غالبا",
+   "t": "ko'pincha",
+   "e": "",
+   "l": "B1",
+   "p": "ghaliban"
+  },
+  {
+   "w": "متردد",
+   "t": "ikkilangan",
+   "e": "",
+   "l": "B2",
+   "p": "mutaraddid"
+  },
+  {
+   "w": "عواقب",
+   "t": "oqibatlar",
+   "e": "",
+   "l": "B2",
+   "p": "awaqib"
+  },
+  {
+   "w": "تفاوض",
+   "t": "muzokara qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "tafawud"
+  },
+  {
+   "w": "أقارب",
+   "t": "qarindoshlar",
+   "e": "",
+   "l": "B2",
+   "p": "aqarib"
+  },
+  {
+   "w": "عشيرة",
+   "t": "urug'",
+   "e": "",
+   "l": "B2",
+   "p": "ashira"
+  },
+  {
+   "w": "حضانة",
+   "t": "bola vasiyligi",
+   "e": "",
+   "l": "B2",
+   "p": "hadana"
+  },
+  {
+   "w": "ميراث",
+   "t": "meros",
+   "e": "",
+   "l": "B2",
+   "p": "mirath"
+  },
+  {
+   "w": "شقيق",
+   "t": "tug'ishgan aka-uka",
+   "e": "",
+   "l": "B2",
+   "p": "shaqiq"
+  },
+  {
+   "w": "جيل",
+   "t": "avlod",
+   "e": "",
+   "l": "B2",
+   "p": "jil"
+  },
+  {
+   "w": "مفصل",
+   "t": "bo'g'im",
+   "e": "",
+   "l": "B2",
+   "p": "mafsil"
+  },
+  {
+   "w": "رئة",
+   "t": "o'pka",
+   "e": "",
+   "l": "B2",
+   "p": "ri'a"
+  },
+  {
+   "w": "كبد",
+   "t": "jigar",
+   "e": "",
+   "l": "B2",
+   "p": "kabid"
+  },
+  {
+   "w": "كلية",
+   "t": "buyrak",
+   "e": "",
+   "l": "B2",
+   "p": "kulya"
+  },
+  {
+   "w": "عدوى",
+   "t": "infeksiya",
+   "e": "",
+   "l": "B2",
+   "p": "adwa"
+  },
+  {
+   "w": "مناعة",
+   "t": "immunitet",
+   "e": "",
+   "l": "B2",
+   "p": "manaa"
+  },
+  {
+   "w": "تعافى",
+   "t": "sog'ayib ketmoq",
+   "e": "",
+   "l": "B2",
+   "p": "ta'afa"
+  },
+  {
+   "w": "إدمان",
+   "t": "qaramlik",
+   "e": "",
+   "l": "B2",
+   "p": "idman"
+  },
+  {
+   "w": "إرهاق",
+   "t": "charchoq",
+   "e": "",
+   "l": "B2",
+   "p": "irhaq"
+  },
+  {
+   "w": "توتر",
+   "t": "taranglik",
+   "e": "",
+   "l": "B2",
+   "p": "tawattur"
+  },
+  {
+   "w": "اكتئاب",
+   "t": "depressiya",
+   "e": "",
+   "l": "B2",
+   "p": "ikti'ab"
+  },
+  {
+   "w": "حسد",
+   "t": "hasad",
+   "e": "",
+   "l": "B2",
+   "p": "hasad"
+  },
+  {
+   "w": "امتنان",
+   "t": "minnatdorchilik",
+   "e": "",
+   "l": "B2",
+   "p": "imtinan"
+  },
+  {
+   "w": "حنين",
+   "t": "sog'inch",
+   "e": "",
+   "l": "B2",
+   "p": "hanin"
+  },
+  {
+   "w": "خجل",
+   "t": "uyat",
+   "e": "",
+   "l": "B2",
+   "p": "khajal"
+  },
+  {
+   "w": "كرم",
+   "t": "saxovat",
+   "e": "",
+   "l": "B2",
+   "p": "karam"
+  },
+  {
+   "w": "بخيل",
+   "t": "xasis",
+   "e": "",
+   "l": "B2",
+   "p": "bakhil"
+  },
+  {
+   "w": "متواضع",
+   "t": "kamtar",
+   "e": "",
+   "l": "B2",
+   "p": "mutawadi"
+  },
+  {
+   "w": "غرور",
+   "t": "mag'rurlik",
+   "e": "",
+   "l": "B2",
+   "p": "ghurur"
+  },
+  {
+   "w": "موثوق",
+   "t": "ishonchli",
+   "e": "",
+   "l": "B2",
+   "p": "mawthuq"
+  },
+  {
+   "w": "خصام",
+   "t": "nizo",
+   "e": "",
+   "l": "B2",
+   "p": "khisam"
+  },
+  {
+   "w": "مصالحة",
+   "t": "yarashuv",
+   "e": "",
+   "l": "B2",
+   "p": "musalaha"
+  },
+  {
+   "w": "مفروشات",
+   "t": "mebel va jihozlar",
+   "e": "",
+   "l": "B2",
+   "p": "mafrushat"
+  },
+  {
+   "w": "مستأجر",
+   "t": "ijarachi",
+   "e": "",
+   "l": "B2",
+   "p": "musta'jir"
+  },
+  {
+   "w": "شرفة",
+   "t": "balkon",
+   "e": "",
+   "l": "B2",
+   "p": "shurfa"
+  },
+  {
+   "w": "مكنسة كهربائية",
+   "t": "changyutgich",
+   "e": "",
+   "l": "B2",
+   "p": "miknasa kahraba'iyya"
+  },
+  {
+   "w": "شهي",
+   "t": "mazali",
+   "e": "",
+   "l": "B2",
+   "p": "shahiyy"
+  },
+  {
+   "w": "مشروبات غازية",
+   "t": "gazlangan ichimliklar",
+   "e": "",
+   "l": "B2",
+   "p": "mashrubat ghaziyya"
+  },
+  {
+   "w": "حمية",
+   "t": "parhez",
+   "e": "",
+   "l": "B2",
+   "p": "himya"
+  },
+  {
+   "w": "حلويات",
+   "t": "shirinliklar",
+   "e": "",
+   "l": "B2",
+   "p": "halawiyyat"
+  },
+  {
+   "w": "أنيق",
+   "t": "nafis",
+   "e": "",
+   "l": "B2",
+   "p": "anıq"
+  },
+  {
+   "w": "ملابس رياضية",
+   "t": "sport kiyimlari",
+   "e": "",
+   "l": "B2",
+   "p": "malabis riyadiyya"
+  },
+  {
+   "w": "مساومة",
+   "t": "savdolashish",
+   "e": "",
+   "l": "B2",
+   "p": "musawama"
+  },
+  {
+   "w": "مركز تسوق",
+   "t": "savdo markazi",
+   "e": "",
+   "l": "B2",
+   "p": "markaz tasawwuq"
+  },
+  {
+   "w": "ناطحة سحاب",
+   "t": "osmono'par bino",
+   "e": "",
+   "l": "B2",
+   "p": "natihat sahab"
+  },
+  {
+   "w": "ضواحي",
+   "t": "shahar atrofi",
+   "e": "",
+   "l": "B2",
+   "p": "dawahi"
+  },
+  {
+   "w": "تقاطع",
+   "t": "chorraha",
+   "e": "",
+   "l": "B2",
+   "p": "taqatu'"
+  },
+  {
+   "w": "مترو الأنفاق",
+   "t": "metro",
+   "e": "",
+   "l": "B2",
+   "p": "mitru al-anfaq"
+  },
+  {
+   "w": "موقف حافلات",
+   "t": "avtobus bekati",
+   "e": "",
+   "l": "B2",
+   "p": "mawqif hafilat"
+  },
+  {
+   "w": "رحلة جوية",
+   "t": "aviareys",
+   "e": "",
+   "l": "B2",
+   "p": "rihla jawwiyya"
+  },
+  {
+   "w": "سياحة",
+   "t": "turizm",
+   "e": "",
+   "l": "B2",
+   "p": "siyaha"
+  },
+  {
+   "w": "صحراء",
+   "t": "cho'l",
+   "e": "",
+   "l": "B2",
+   "p": "sahra'"
+  },
+  {
+   "w": "حيوانات مفترسة",
+   "t": "yirtqich hayvonlar",
+   "e": "",
+   "l": "B2",
+   "p": "hayawanat muftarisa"
+  },
+  {
+   "w": "صقيع",
+   "t": "qirov",
+   "e": "",
+   "l": "B2",
+   "p": "saqi'"
+  },
+  {
+   "w": "عاقبة",
+   "t": "oqibat",
+   "e": "",
+   "l": "B2",
+   "p": "aqiba"
+  },
+  {
+   "w": "موعد نهائي",
+   "t": "oxirgi muddat",
+   "e": "",
+   "l": "B2",
+   "p": "mawid nihai"
+  },
+  {
+   "w": "بحث علمي",
+   "t": "ilmiy tadqiqot",
+   "e": "",
+   "l": "B2",
+   "p": "bahth ilmi"
+  },
+  {
+   "w": "اختراع",
+   "t": "ixtiro",
+   "e": "",
+   "l": "B2",
+   "p": "ikhtira"
+  },
+  {
+   "w": "ذكاء اصطناعي",
+   "t": "sun'iy intellekt",
+   "e": "",
+   "l": "B2",
+   "p": "dhaka istinai"
+  },
+  {
+   "w": "برمجة",
+   "t": "dasturlash",
+   "e": "",
+   "l": "B2",
+   "p": "barmaja"
+  },
+  {
+   "w": "خصوصية",
+   "t": "maxfiylik",
+   "e": "",
+   "l": "B2",
+   "p": "khususiyya"
+  },
+  {
+   "w": "استثمار",
+   "t": "investitsiya",
+   "e": "",
+   "l": "B2",
+   "p": "istithmar"
+  },
+  {
+   "w": "ضريبة",
+   "t": "soliq",
+   "e": "",
+   "l": "B2",
+   "p": "dariba"
+  },
+  {
+   "w": "تضخم",
+   "t": "inflyatsiya",
+   "e": "",
+   "l": "B2",
+   "p": "tadakhkhum"
+  },
+  {
+   "w": "مساواة",
+   "t": "tenglik",
+   "e": "",
+   "l": "B2",
+   "p": "musawat"
+  },
+  {
+   "w": "تطوع",
+   "t": "ko'ngillilik",
+   "e": "",
+   "l": "B2",
+   "p": "tatawwu"
+  },
+  {
+   "w": "مسؤولية",
+   "t": "mas'uliyat",
+   "e": "",
+   "l": "B2",
+   "p": "masuliyya"
+  },
+  {
+   "w": "تصوير فوتوغرافي",
+   "t": "fotografiya",
+   "e": "",
+   "l": "B2",
+   "p": "tasweer futughrafi"
+  },
+  {
+   "w": "تخييم",
+   "t": "lagerda dam olish",
+   "e": "",
+   "l": "B2",
+   "p": "takhyim"
+  },
+  {
+   "w": "يتغلب على",
+   "t": "yengib o'tmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yataghallab ala"
+  },
+  {
+   "w": "يلتزم",
+   "t": "rioya qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yaltazim"
+  },
+  {
+   "w": "يقترح",
+   "t": "taklif qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yaqtarih"
+  },
+  {
+   "w": "يتجاهل",
+   "t": "e'tiborsiz qoldirmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yatajahal"
+  },
+  {
+   "w": "يعتمد على",
+   "t": "tayanmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yatamid ala"
+  },
+  {
+   "w": "يحقق",
+   "t": "erishmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yuhaqqiq"
+  },
+  {
+   "w": "يؤجل",
+   "t": "kechiktirmoq",
+   "e": "",
+   "l": "B2",
+   "p": "yuajjil"
+  },
+  {
+   "w": "مرهق",
+   "t": "charchatuvchi",
+   "e": "",
+   "l": "B2",
+   "p": "murhiq"
+  },
+  {
+   "w": "مثير للاهتمام",
+   "t": "qiziqarli",
+   "e": "",
+   "l": "B2",
+   "p": "muthir lil-ihtimam"
+  },
+  {
+   "w": "ضروري",
+   "t": "zarur",
+   "e": "",
+   "l": "B2",
+   "p": "daruri"
+  },
+  {
+   "w": "مرن",
+   "t": "moslashuvchan",
+   "e": "",
+   "l": "B2",
+   "p": "marin"
+  },
+  {
+   "w": "فعال",
+   "t": "samarali",
+   "e": "",
+   "l": "B2",
+   "p": "fa'al"
+  },
+  {
+   "w": "تدريجيا",
+   "t": "asta-sekin",
+   "e": "",
+   "l": "B2",
+   "p": "tadrijiyyan"
+  },
+  {
+   "w": "عادة",
+   "t": "odatda",
+   "e": "",
+   "l": "B2",
+   "p": "adatan"
+  },
+  {
+   "w": "بالتأكيد",
+   "t": "albatta",
+   "e": "",
+   "l": "B2",
+   "p": "bil-taakid"
+  },
+  {
+   "w": "على الأرجح",
+   "t": "ehtimol",
+   "e": "",
+   "l": "B2",
+   "p": "ala al-arjah"
+  },
+  {
+   "w": "عناد",
+   "t": "o'jarlik",
+   "e": "",
+   "l": "C1",
+   "p": "inad"
+  },
+  {
+   "w": "تعاطف",
+   "t": "hamdardlik",
+   "e": "",
+   "l": "C1",
+   "p": "ta'atuf"
+  },
+  {
+   "w": "بخل",
+   "t": "baxillik",
+   "e": "",
+   "l": "C1",
+   "p": "bukhl"
+  },
+  {
+   "w": "تواضع",
+   "t": "kamtarlik",
+   "e": "",
+   "l": "C1",
+   "p": "tawadu'"
+  },
+  {
+   "w": "غطرسة",
+   "t": "takabburlik",
+   "e": "",
+   "l": "C1",
+   "p": "ghatrasa"
+  },
+  {
+   "w": "شهامة",
+   "t": "mardlik",
+   "e": "",
+   "l": "C1",
+   "p": "shahama"
+  },
+  {
+   "w": "عقم",
+   "t": "bepushtlik",
+   "e": "",
+   "l": "C1",
+   "p": "uqm"
+  },
+  {
+   "w": "شيخوخة",
+   "t": "qarilik",
+   "e": "",
+   "l": "C1",
+   "p": "shaykhukha"
+  },
+  {
+   "w": "مراهقة",
+   "t": "o'smirlik",
+   "e": "",
+   "l": "C1",
+   "p": "murahaqa"
+  },
+  {
+   "w": "وصاية",
+   "t": "vasiylik",
+   "e": "",
+   "l": "C1",
+   "p": "wisaya"
+  },
+  {
+   "w": "أرملة",
+   "t": "beva ayol",
+   "e": "",
+   "l": "C1",
+   "p": "armala"
+  },
+  {
+   "w": "يتيم",
+   "t": "yetim",
+   "e": "",
+   "l": "C1",
+   "p": "yatim"
+  },
+  {
+   "w": "مصاهرة",
+   "t": "quda bo'lish",
+   "e": "",
+   "l": "C1",
+   "p": "musaahara"
+  },
+  {
+   "w": "خطبة",
+   "t": "unashtiruv",
+   "e": "",
+   "l": "C1",
+   "p": "khitba"
+  },
+  {
+   "w": "قطيعة",
+   "t": "aloqani uzish",
+   "e": "",
+   "l": "C1",
+   "p": "qati'a"
+  },
+  {
+   "w": "وفاء",
+   "t": "sadoqat",
+   "e": "",
+   "l": "C1",
+   "p": "wafa'"
+  },
+  {
+   "w": "خيانة",
+   "t": "xiyonat",
+   "e": "",
+   "l": "C1",
+   "p": "khiyana"
+  },
+  {
+   "w": "عزلة",
+   "t": "yolg'izlik",
+   "e": "",
+   "l": "C1",
+   "p": "uzla"
+  },
+  {
+   "w": "نقاهة",
+   "t": "tuzalish davri",
+   "e": "",
+   "l": "C1",
+   "p": "naqaha"
+  },
+  {
+   "w": "عاهة",
+   "t": "nuqson",
+   "e": "",
+   "l": "C1",
+   "p": "aha"
+  },
+  {
+   "w": "ارتعاش",
+   "t": "titroq",
+   "e": "",
+   "l": "C1",
+   "p": "irti'ash"
+  },
+  {
+   "w": "شحوب",
+   "t": "rangning oqarishi",
+   "e": "",
+   "l": "C1",
+   "p": "shuhub"
+  },
+  {
+   "w": "عنفوان",
+   "t": "yoshlik gullagan davr",
+   "e": "",
+   "l": "C1",
+   "p": "unfuwan"
+  },
+  {
+   "w": "حدس",
+   "t": "sezgi",
+   "e": "",
+   "l": "C1",
+   "p": "hads"
+  },
+  {
+   "w": "ندم",
+   "t": "pushaymonlik",
+   "e": "",
+   "l": "C1",
+   "p": "nadam"
+  },
+  {
+   "w": "شفقة",
+   "t": "rahm-shafqat",
+   "e": "",
+   "l": "C1",
+   "p": "shafaqa"
+  },
+  {
+   "w": "مستلزمات",
+   "t": "ehtiyoj buyumlari",
+   "e": "",
+   "l": "C1",
+   "p": "mustalzamat"
+  },
+  {
+   "w": "مأدبة",
+   "t": "ziyofat",
+   "e": "",
+   "l": "C1",
+   "p": "ma'duba"
+  },
+  {
+   "w": "مأكولات",
+   "t": "taomlar",
+   "e": "",
+   "l": "C1",
+   "p": "ma'kulat"
+  },
+  {
+   "w": "مشروبات",
+   "t": "ichimliklar",
+   "e": "",
+   "l": "C1",
+   "p": "mashrubat"
+  },
+  {
+   "w": "توابل",
+   "t": "ziravorlar",
+   "e": "",
+   "l": "C1",
+   "p": "tawabil"
+  },
+  {
+   "w": "نسيج",
+   "t": "mato",
+   "e": "",
+   "l": "C1",
+   "p": "nasij"
+  },
+  {
+   "w": "أناقة",
+   "t": "nafislik",
+   "e": "",
+   "l": "C1",
+   "p": "anaqa"
+  },
+  {
+   "w": "وشاح",
+   "t": "sharf",
+   "e": "",
+   "l": "C1",
+   "p": "wishah"
+  },
+  {
+   "w": "مجوهرات",
+   "t": "zargarlik buyumlari",
+   "e": "",
+   "l": "C1",
+   "p": "mujawharat"
+  },
+  {
+   "w": "أرصفة",
+   "t": "yo'laklar, trotuarlar",
+   "e": "",
+   "l": "C1",
+   "p": "arsifa"
+  },
+  {
+   "w": "مواصلات",
+   "t": "transport",
+   "e": "",
+   "l": "C1",
+   "p": "muwasalat"
+  },
+  {
+   "w": "رصيف المحطة",
+   "t": "bekat perroni",
+   "e": "",
+   "l": "C1",
+   "p": "rasif al-mahatta"
+  },
+  {
+   "w": "عبّارة",
+   "t": "parom",
+   "e": "",
+   "l": "C1",
+   "p": "abbara"
+  },
+  {
+   "w": "ترحال",
+   "t": "ko'chib yurish",
+   "e": "",
+   "l": "C1",
+   "p": "tarhal"
+  },
+  {
+   "w": "وجهة",
+   "t": "manzil, yo'nalish",
+   "e": "",
+   "l": "C1",
+   "p": "wijha"
+  },
+  {
+   "w": "غابة كثيفة",
+   "t": "qalin o'rmon",
+   "e": "",
+   "l": "C1",
+   "p": "ghaba kathifa"
+  },
+  {
+   "w": "جدول",
+   "t": "soy, ariq",
+   "e": "",
+   "l": "C1",
+   "p": "jadwal"
+  },
+  {
+   "w": "تضاريس",
+   "t": "relyef",
+   "e": "",
+   "l": "C1",
+   "p": "tadarris"
+  },
+  {
+   "w": "منقرضة",
+   "t": "yo'q bo'lib ketgan",
+   "e": "",
+   "l": "C1",
+   "p": "munqarida"
+  },
+  {
+   "w": "هجرة الطيور",
+   "t": "qushlar migratsiyasi",
+   "e": "",
+   "l": "C1",
+   "p": "hijrat at-tuyur"
+  },
+  {
+   "w": "ضباب",
+   "t": "tuman",
+   "e": "",
+   "l": "C1",
+   "p": "dabab"
+  },
+  {
+   "w": "موجة حر",
+   "t": "jazirama issiq",
+   "e": "",
+   "l": "C1",
+   "p": "mawjat harr"
+  },
+  {
+   "w": "تقويض",
+   "t": "zaiflashtirish",
+   "e": "",
+   "l": "C1",
+   "p": "taqwid"
+  },
+  {
+   "w": "دقيق",
+   "t": "puxta",
+   "e": "",
+   "l": "C1",
+   "p": "daqiq"
+  },
+  {
+   "w": "غير مسبوق",
+   "t": "misli ko'rilmagan",
+   "e": "",
+   "l": "C1",
+   "p": "ghayr masbuq"
+  },
+  {
+   "w": "مهارة",
+   "t": "mahorat",
+   "e": "",
+   "l": "C1",
+   "p": "mahara"
+  },
+  {
+   "w": "ترقية",
+   "t": "lavozimda ko'tarilish",
+   "e": "",
+   "l": "C1",
+   "p": "tarqiya"
+  },
+  {
+   "w": "أطروحة",
+   "t": "dissertatsiya",
+   "e": "",
+   "l": "C1",
+   "p": "utruha"
+  },
+  {
+   "w": "خوارزمية",
+   "t": "algoritm",
+   "e": "",
+   "l": "C1",
+   "p": "khawarizmiyya"
+  },
+  {
+   "w": "اختراق",
+   "t": "buzib kirish",
+   "e": "",
+   "l": "C1",
+   "p": "ikhtiraq"
+  },
+  {
+   "w": "تحديث",
+   "t": "yangilash",
+   "e": "",
+   "l": "C1",
+   "p": "tahdith"
+  },
+  {
+   "w": "بيانات",
+   "t": "ma'lumotlar",
+   "e": "",
+   "l": "C1",
+   "p": "bayanat"
+  },
+  {
+   "w": "مؤقت",
+   "t": "vaqtinchalik",
+   "e": "",
+   "l": "C1",
+   "p": "muaqqat"
+  },
+  {
+   "w": "في آن واحد",
+   "t": "bir vaqtning o'zida",
+   "e": "",
+   "l": "C1",
+   "p": "fi an wahid"
+  },
+  {
+   "w": "تفاوت",
+   "t": "tengsizlik",
+   "e": "",
+   "l": "C1",
+   "p": "tafawut"
+  },
+  {
+   "w": "تهميش",
+   "t": "chetga surib qo'yish",
+   "e": "",
+   "l": "C1",
+   "p": "tahmish"
+  },
+  {
+   "w": "تسلق الجبال",
+   "t": "alpinizm",
+   "e": "",
+   "l": "C1",
+   "p": "tasalluq al-jibal"
+  },
+  {
+   "w": "عزف",
+   "t": "cholg'u chalish",
+   "e": "",
+   "l": "C1",
+   "p": "azf"
+  },
+  {
+   "w": "يتجاوز",
+   "t": "oshib o'tmoq",
+   "e": "",
+   "l": "C1",
+   "p": "yatajawaz"
+  },
+  {
+   "w": "يعزز",
+   "t": "mustahkamlamoq",
+   "e": "",
+   "l": "C1",
+   "p": "yuazziz"
+  },
+  {
+   "w": "يتجنب",
+   "t": "qochmoq",
+   "e": "",
+   "l": "C1",
+   "p": "yatajannab"
+  },
+  {
+   "w": "يستلزم",
+   "t": "taqozo etmoq",
+   "e": "",
+   "l": "C1",
+   "p": "yastalzim"
+  },
+  {
+   "w": "يتفاقم",
+   "t": "keskinlashmoq",
+   "e": "",
+   "l": "C1",
+   "p": "yatafaqam"
+  },
+  {
+   "w": "يتبنى",
+   "t": "qabul qilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "yatabanna"
+  },
+  {
+   "w": "عابر",
+   "t": "o'tkinchi",
+   "e": "",
+   "l": "C1",
+   "p": "abir"
+  },
+  {
+   "w": "ملحوظ",
+   "t": "sezilarli",
+   "e": "",
+   "l": "C1",
+   "p": "malhuz"
+  },
+  {
+   "w": "مستدام",
+   "t": "barqaror",
+   "e": "",
+   "l": "C1",
+   "p": "mustadam"
+  },
+  {
+   "w": "بالكاد",
+   "t": "zo'rg'a",
+   "e": "",
+   "l": "C1",
+   "p": "bil-kad"
+  },
+  {
+   "w": "على نحو متزايد",
+   "t": "tobora ortib",
+   "e": "",
+   "l": "C1",
+   "p": "ala nahw mutazayid"
+  },
+  {
+   "w": "بحذر",
+   "t": "ehtiyotkorlik bilan",
+   "e": "",
+   "l": "C1",
+   "p": "bi-hadhar"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "أنا أشرب الماء كل يوم",
+   "t": "Men har kuni suv ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "هي تأكل التفاح الأحمر",
+   "t": "U qizil olma yeydi",
+   "l": "A1"
+  },
+  {
+   "s": "البيت كبير وجميل",
+   "t": "Uy katta va chiroyli",
+   "l": "A1"
+  },
+  {
+   "s": "أبي يشرب القهوة صباحا",
+   "t": "Dadam ertalab qahva ichadi",
+   "l": "A1"
+  },
+  {
+   "s": "الجو حار اليوم",
+   "t": "Bugun havo issiq",
+   "l": "A1"
+  },
+  {
+   "s": "أمي تطبخ الأرز في المطبخ",
+   "t": "Onam oshxonada guruch pishiradi",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نذهب إلى السوق",
+   "t": "Biz bozorga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "هو يحب كرة القدم",
+   "t": "U futbolni yaxshi ko'radi",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أشتري خبزا وحليبا",
+   "t": "Men non va sut sotib olaman",
+   "l": "A1"
+  },
+  {
+   "s": "القطة تنام في الغرفة",
+   "t": "Mushuk xonada uxlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "الطقس بارد في الشتاء",
+   "t": "Qishda havo sovuq",
+   "l": "A1"
+  },
+  {
+   "s": "هي تقرأ كتابا جديدا",
+   "t": "U yangi kitob o'qiydi",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نسافر بالقطار غدا",
+   "t": "Biz ertaga poyezdda sayohat qilamiz",
+   "l": "A1"
+  },
+  {
+   "s": "الولد يلعب في الحديقة",
+   "t": "Bola bog'da o'ynaydi",
+   "l": "A1"
+  },
+  {
+   "s": "أخي يحب البرتقال كثيرا",
+   "t": "Akam apelsinni juda yaxshi ko'radi",
+   "l": "A1"
+  },
+  {
+   "s": "السماء زرقاء والشمس حارة",
+   "t": "Osmon ko'k va quyosh issiq",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أسكن في شقة صغيرة",
+   "t": "Men kichkina kvartirada yashayman",
+   "l": "A1"
+  },
+  {
+   "s": "هو يشتري تذكرة إلى المدينة",
+   "t": "U shaharga chipta sotib oladi",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نأكل السمك على العشاء",
+   "t": "Biz kechki ovqatda baliq yeymiz",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أعمل في مكتب",
+   "t": "Men ofisda ishlayman",
+   "l": "A1"
+  },
+  {
+   "s": "أبي يعمل في مستشفى",
+   "t": "Dadam kasalxonada ishlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أدرس اللغة العربية",
+   "t": "Men arab tilini o'rganaman",
+   "l": "A1"
+  },
+  {
+   "s": "هي طالبة في الجامعة",
+   "t": "U universitetda talaba",
+   "l": "A1"
+  },
+  {
+   "s": "المعلم في المدرسة الآن",
+   "t": "O'qituvchi hozir maktabda",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أقرأ كتابا جديدا",
+   "t": "Men yangi kitob o'qiyman",
+   "l": "A1"
+  },
+  {
+   "s": "أنا مريض اليوم",
+   "t": "Men bugun kasalman",
+   "l": "A1"
+  },
+  {
+   "s": "الطبيب في العيادة",
+   "t": "Shifokor klinikada",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أشرب الماء كثيرا",
+   "t": "Men ko'p suv ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "أنا سعيد جدا اليوم",
+   "t": "Men bugun juda xursandman",
+   "l": "A1"
+  },
+  {
+   "s": "أمي حزينة اليوم",
+   "t": "Onam bugun xafa",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أحب هذه المدينة",
+   "t": "Men bu shaharni yaxshi ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "هذا الكتاب جميل جدا",
+   "t": "Bu kitob juda chiroyli",
+   "l": "A1"
+  },
+  {
+   "s": "الطعام هنا لذيذ",
+   "t": "Bu yerda ovqat mazali",
+   "l": "A1"
+  },
+  {
+   "s": "غدا أنا أسافر إلى القاهرة",
+   "t": "Ertaga men Qohiraga safar qilaman",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نزور جدي غدا",
+   "t": "Biz ertaga bobomnikiga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "أريد أن أتعلم الإنجليزية",
+   "t": "Men ingliz tilini o'rganmoqchiman",
+   "l": "A1"
+  },
+  {
+   "s": "الناس في بلدي لطيفون",
+   "t": "Mening yurtimda odamlar mehribon",
+   "l": "A1"
+  },
+  {
+   "s": "المدرسة قريبة من بيتي",
+   "t": "Maktab uyimga yaqin",
+   "l": "A1"
+  },
+  {
+   "s": "ذهبت إلى السوق أمس مع أمي",
+   "t": "Kecha onam bilan bozorga bordim",
+   "l": "A2"
+  },
+  {
+   "s": "سأسافر إلى القاهرة الأسبوع القادم",
+   "t": "Kelasi hafta Qohiraga sayohat qilaman",
+   "l": "A2"
+  },
+  {
+   "s": "اشترت أختي فستانا جميلا أمس",
+   "t": "Singlim kecha chiroyli ko'ylak sotib oldi",
+   "l": "A2"
+  },
+  {
+   "s": "الطقس اليوم حار جدا في المدينة",
+   "t": "Bugun shaharda havo juda issiq",
+   "l": "A2"
+  },
+  {
+   "s": "أحب أن ألعب كرة القدم مساء",
+   "t": "Men kechqurun futbol o'ynashni yaxshi ko'raman",
+   "l": "A2"
+  },
+  {
+   "s": "أكلنا الغداء في المطعم أمس",
+   "t": "Kecha tushlikni restoranda qildik",
+   "l": "A2"
+  },
+  {
+   "s": "سيزورنا جدي في نهاية الأسبوع",
+   "t": "Bobom hafta oxirida bizni ko'rgani keladi",
+   "l": "A2"
+  },
+  {
+   "s": "غرفة نومي صغيرة لكنها مريحة",
+   "t": "Yotoqxonam kichkina, lekin qulay",
+   "l": "A2"
+  },
+  {
+   "s": "وصلنا إلى المطار في الصباح",
+   "t": "Biz ertalab aeroportga yetib keldik",
+   "l": "A2"
+  },
+  {
+   "s": "سأطبخ الأرز والدجاج لعشاء الليلة",
+   "t": "Bugun kechki ovqatga guruch va tovuq pishiraman",
+   "l": "A2"
+  },
+  {
+   "s": "هل ذهبت إلى المدرسة اليوم",
+   "t": "Bugun maktabga bordingmi",
+   "l": "A2"
+  },
+  {
+   "s": "كان الجو ممطرا وباردا أمس",
+   "t": "Kecha havo yomg'irli va sovuq edi",
+   "l": "A2"
+  },
+  {
+   "s": "يشرب أبي القهوة كل صباح",
+   "t": "Dadam har kuni ertalab qahva ichadi",
+   "l": "A2"
+  },
+  {
+   "s": "سنذهب إلى الشاطئ يوم الجمعة",
+   "t": "Juma kuni plyajga boramiz",
+   "l": "A2"
+  },
+  {
+   "s": "اشتريت خبزا وحليبا من المتجر",
+   "t": "Do'kondan non va sut sotib oldim",
+   "l": "A2"
+  },
+  {
+   "s": "تسكن عائلتي في شقة كبيرة",
+   "t": "Oilam katta kvartirada yashaydi",
+   "l": "A2"
+  },
+  {
+   "s": "قرأت كتابا جديدا في عطلة نهاية الأسبوع",
+   "t": "Dam olish kunlarida yangi kitob o'qidim",
+   "l": "A2"
+  },
+  {
+   "s": "سيأخذ القطار إلى المدينة غدا",
+   "t": "U ertaga poyezdda shaharga boradi",
+   "l": "A2"
+  },
+  {
+   "s": "أين تحب أن تتناول العشاء",
+   "t": "Kechki ovqatni qayerda yeyishni yaxshi ko'rasan",
+   "l": "A2"
+  },
+  {
+   "s": "غسلنا السيارة أمام البيت صباح اليوم",
+   "t": "Bugun ertalab uy oldida mashinani yuvdik",
+   "l": "A2"
+  },
+  {
+   "s": "ذهبت إلى العمل صباح أمس",
+   "t": "Kecha ertalab ishga bordim",
+   "l": "A2"
+  },
+  {
+   "s": "سوف أدرس اللغة العربية غدا",
+   "t": "Ertaga arab tilini o'rganaman",
+   "l": "A2"
+  },
+  {
+   "s": "أشعر بالتعب بعد العمل اليوم",
+   "t": "Bugun ishdan keyin o'zimni charchagan his qilyapman",
+   "l": "A2"
+  },
+  {
+   "s": "ذهبت إلى الطبيب لأنني مريض",
+   "t": "Kasal bo'lganim uchun shifokorga bordim",
+   "l": "A2"
+  },
+  {
+   "s": "أنا سعيد جدا بعملي الجديد",
+   "t": "Men yangi ishimdan juda xursandman",
+   "l": "A2"
+  },
+  {
+   "s": "أعتقد أن هذا الكتاب مفيد",
+   "t": "Menimcha, bu kitob foydali",
+   "l": "A2"
+  },
+  {
+   "s": "سوف نسافر إلى القاهرة الشهر القادم",
+   "t": "Kelasi oy Qohiraga safar qilamiz",
+   "l": "A2"
+  },
+  {
+   "s": "درست في الجامعة لمدة أربع سنوات",
+   "t": "Men to'rt yil universitetda o'qidim",
+   "l": "A2"
+  },
+  {
+   "s": "أخي يعمل مهندسا في شركة كبيرة",
+   "t": "Akam katta kompaniyada muhandis bo'lib ishlaydi",
+   "l": "A2"
+  },
+  {
+   "s": "يجب أن أنام ساعات أكثر",
+   "t": "Men ko'proq soat uxlashim kerak",
+   "l": "A2"
+  },
+  {
+   "s": "لا أحب الجلوس في الازدحام",
+   "t": "Men tirbandlikda o'tirishni yoqtirmayman",
+   "l": "A2"
+  },
+  {
+   "s": "كان الطقس جميلا في المدينة أمس",
+   "t": "Kecha shaharda ob-havo chiroyli edi",
+   "l": "A2"
+  },
+  {
+   "s": "أريد أن أتعلم لغة جديدة",
+   "t": "Men yangi til o'rganmoqchiman",
+   "l": "A2"
+  },
+  {
+   "s": "المعلم شرح الدرس للطلاب أمس",
+   "t": "O'qituvchi kecha talabalarga darsni tushuntirdi",
+   "l": "A2"
+  },
+  {
+   "s": "هل تشعر بالحزن اليوم",
+   "t": "Bugun o'zingizni xafa his qilyapsizmi",
+   "l": "A2"
+  },
+  {
+   "s": "سوف أزور جدتي يوم الجمعة",
+   "t": "Juma kuni buvimnikiga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "أعتقد أن الرياضة مهمة للصحة",
+   "t": "Menimcha, sport salomatlik uchun muhim",
+   "l": "A2"
+  },
+  {
+   "s": "الناس في بلدنا يحبون الضيوف",
+   "t": "Bizning yurtda odamlar mehmonni yaxshi ko'radi",
+   "l": "A2"
+  },
+  {
+   "s": "اشتريت دواء من الصيدلية أمس",
+   "t": "Kecha dorixonadan dori sotib oldim",
+   "l": "A2"
+  },
+  {
+   "s": "سوف نناقش المشروع مع المدير غدا",
+   "t": "Ertaga loyihani direktor bilan muhokama qilamiz",
+   "l": "A2"
+  },
+  {
+   "s": "قررت أن أغير نظامي الغذائي لأحافظ على صحتي",
+   "t": "Men sog'ligimni saqlash uchun ovqatlanish tartibimni o'zgartirishga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "أعتقد أن السفر بالقطار أفضل من السفر بالسيارة",
+   "t": "Menimcha, poyezdda sayohat qilish mashinada sayohat qilishdan yaxshiroq",
+   "l": "B1"
+  },
+  {
+   "s": "كان الطقس اليوم جميلا فخرجنا للمشي في الحديقة",
+   "t": "Bugun ob-havo go'zal edi, shuning uchun biz bog'da sayr qilgani chiqdik",
+   "l": "B1"
+  },
+  {
+   "s": "أحب أن أقضي وقت فراغي في قراءة الكتب",
+   "t": "Men bo'sh vaqtimni kitob o'qish bilan o'tkazishni yaxshi ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "اشترت أمي خضروات طازجة من السوق صباح اليوم",
+   "t": "Onam bugun ertalab bozordan yangi sabzavotlar sotib oldi",
+   "l": "B1"
+  },
+  {
+   "s": "نحتاج إلى تحسين مطبخنا لأنه صغير جدا",
+   "t": "Oshxonamiz juda kichik bo'lgani uchun uni yaxshilashimiz kerak",
+   "l": "B1"
+  },
+  {
+   "s": "سافرت إلى مدينة جديدة وكانت التجربة رائعة جدا",
+   "t": "Men yangi shaharga sayohat qildim va bu tajriba juda ajoyib edi",
+   "l": "B1"
+  },
+  {
+   "s": "لا أحب الطبخ لكنني أستمتع بتناول الطعام اللذيذ",
+   "t": "Men pishirishni yoqtirmayman, lekin mazali ovqat yeyishdan zavqlanaman",
+   "l": "B1"
+  },
+  {
+   "s": "سيكون الجو ممطرا غدا لذلك سآخذ المظلة معي",
+   "t": "Ertaga yomg'irli bo'ladi, shuning uchun men soyabonni o'zim bilan olaman",
+   "l": "B1"
+  },
+  {
+   "s": "يجب علينا أن نوفر المال قبل شراء سيارة جديدة",
+   "t": "Yangi mashina sotib olishdan oldin biz pul yig'ishimiz kerak",
+   "l": "B1"
+  },
+  {
+   "s": "شعرت بالسعادة عندما رأيت أصدقائي في المطار",
+   "t": "Do'stlarimni aeroportda ko'rganimda xursand bo'ldim",
+   "l": "B1"
+  },
+  {
+   "s": "تسكن عائلتي في شقة قريبة من وسط المدينة",
+   "t": "Mening oilam shahar markaziga yaqin kvartirada yashaydi",
+   "l": "B1"
+  },
+  {
+   "s": "أفضل أن أشتري الملابس من المتاجر الصغيرة",
+   "t": "Men kiyimlarni kichik do'konlardan sotib olishni afzal ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "في رأيي المشي كل يوم يحسن الصحة كثيرا",
+   "t": "Mening fikrimcha, har kuni yurish sog'liqni juda yaxshilaydi",
+   "l": "B1"
+  },
+  {
+   "s": "وصلنا إلى الفندق متأخرين بسبب الازدحام في الطريق",
+   "t": "Yo'ldagi tirbandlik tufayli biz mehmonxonaga kech yetib keldik",
+   "l": "B1"
+  },
+  {
+   "s": "أخي يحب لعب كرة القدم مع أصدقائه كل أسبوع",
+   "t": "Akam har hafta do'stlari bilan futbol o'ynashni yaxshi ko'radi",
+   "l": "B1"
+  },
+  {
+   "s": "كان المطعم مزدحما جدا فانتظرنا أكثر من ساعة",
+   "t": "Restoran juda gavjum edi, shuning uchun biz bir soatdan ko'proq kutdik",
+   "l": "B1"
+  },
+  {
+   "s": "أريد أن أتعلم الطبخ حتى أحضر العشاء لعائلتي",
+   "t": "Oilam uchun kechki ovqat tayyorlash maqsadida pishirishni o'rganmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "الجو بارد جدا في الشتاء ولذلك ألبس معطفا ثقيلا",
+   "t": "Qishda havo juda sovuq, shuning uchun men qalin palto kiyaman",
+   "l": "B1"
+  },
+  {
+   "s": "ندمت على شراء هذا الهاتف لأنه غالي ولا يعمل جيدا",
+   "t": "Men bu telefonni sotib olganimdan pushaymon bo'ldim, chunki u qimmat va yaxshi ishlamaydi",
+   "l": "B1"
+  },
+  {
+   "s": "أعتقد أن التعليم هو أهم عامل لتطوير المجتمع",
+   "t": "Menimcha, ta'lim jamiyatni rivojlantirishning eng muhim omilidir",
+   "l": "B1"
+  },
+  {
+   "s": "قررت أن أغير عملي بعد خمس سنوات من الخبرة",
+   "t": "Besh yillik tajribadan keyin ishimni almashtirishga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "يجب علينا أن نهتم بصحتنا أكثر في هذه الأيام",
+   "t": "Biz bu kunlarda sog'ligimizga ko'proq e'tibor berishimiz kerak",
+   "l": "B1"
+  },
+  {
+   "s": "شعرت بالفرح عندما سمعت خبر نجاحي في الامتحان",
+   "t": "Imtihondan o'tganim haqidagi xabarni eshitganimda xursand bo'ldim",
+   "l": "B1"
+  },
+  {
+   "s": "أخطط للسفر إلى الخارج لمواصلة دراستي في الجامعة",
+   "t": "Universitetda o'qishni davom ettirish uchun chet elga borishni rejalashtiryapman",
+   "l": "B1"
+  },
+  {
+   "s": "المشاكل الاجتماعية تزداد بسبب ارتفاع الأسعار وقلة فرص العمل",
+   "t": "Narxlar oshishi va ish o'rinlarining kamligi tufayli ijtimoiy muammolar ko'payib bormoqda",
+   "l": "B1"
+  },
+  {
+   "s": "أحاول كل يوم أن أحسن مستوى لغتي الإنجليزية",
+   "t": "Men har kuni ingliz tili darajamni yaxshilashga harakat qilaman",
+   "l": "B1"
+  },
+  {
+   "s": "لا أوافق على رأيك لأن الحقيقة مختلفة تماما",
+   "t": "Men sening fikringga qo'shilmayman, chunki haqiqat butunlay boshqacha",
+   "l": "B1"
+  },
+  {
+   "s": "يعمل أخي في شركة كبيرة منذ ثلاث سنوات",
+   "t": "Akam uch yildan beri katta kompaniyada ishlaydi",
+   "l": "B1"
+  },
+  {
+   "s": "ينبغي للطلاب أن يستعدوا جيدا قبل بداية الامتحانات",
+   "t": "Talabalar imtihonlar boshlanishidan oldin yaxshi tayyorlanishlari kerak",
+   "l": "B1"
+  },
+  {
+   "s": "أشعر بالقلق لأن الطبيب طلب مني إجراء فحوصات إضافية",
+   "t": "Men xavotirdaman, chunki shifokor mendan qo'shimcha tekshiruvlardan o'tishni so'radi",
+   "l": "B1"
+  },
+  {
+   "s": "من المهم أن نحترم آراء الآخرين حتى لو اختلفنا معهم",
+   "t": "Boshqalar bilan kelishmasak ham, ularning fikrini hurmat qilishimiz muhim",
+   "l": "B1"
+  },
+  {
+   "s": "سأبدأ مشروعي الخاص في الصيف القادم إن شاء الله",
+   "t": "Keyingi yozda, xudo xohlasa, o'z loyihamni boshlayman",
+   "l": "B1"
+  },
+  {
+   "s": "تعلمت من تجربتي أن الصبر مفتاح النجاح في الحياة",
+   "t": "Tajribamdan sabr hayotdagi muvaffaqiyatning kaliti ekanini o'rgandim",
+   "l": "B1"
+  },
+  {
+   "s": "يقضي كثير من الناس ساعات طويلة أمام شاشات الهواتف",
+   "t": "Ko'p odamlar telefon ekranlari oldida uzoq soatlarni o'tkazadi",
+   "l": "B1"
+  },
+  {
+   "s": "أرغب في تحسين مهاراتي حتى أحصل على وظيفة أفضل",
+   "t": "Yaxshiroq ish topish uchun ko'nikmalarimni oshirmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "كان الاجتماع طويلا ومملا ولم نصل إلى أي قرار",
+   "t": "Yig'ilish uzoq va zerikarli bo'ldi va biz hech qanday qarorga kelmadik",
+   "l": "B1"
+  },
+  {
+   "s": "أنصحك بأن تمارس الرياضة بانتظام لتحافظ على صحتك",
+   "t": "Sog'ligingni saqlash uchun muntazam sport bilan shug'ullanishni maslahat beraman",
+   "l": "B1"
+  },
+  {
+   "s": "تلعب وسائل الإعلام دورا كبيرا في تشكيل الرأي العام",
+   "t": "Ommaviy axborot vositalari jamoatchilik fikrini shakllantirishda katta rol o'ynaydi",
+   "l": "B1"
+  },
+  {
+   "s": "كنت مترددا في شراء الشقة لأن الأسعار ارتفعت كثيرا هذا العام",
+   "t": "Bu yil narxlar juda oshib ketgani uchun kvartirani sotib olishga ikkilanayotgan edim",
+   "l": "B2"
+  },
+  {
+   "s": "حاول الجيران التفاوض مع صاحب العمارة حول رفع الإيجار الشهري",
+   "t": "Qo'shnilar bino egasi bilan oylik ijara haqini oshirish borasida muzokara qilishga urinishdi",
+   "l": "B2"
+  },
+  {
+   "s": "لم أتوقع أن تكون عواقب إهمال تنظيف المطبخ بهذه الخطورة",
+   "t": "Oshxonani tozalashni e'tiborsiz qoldirishning oqibatlari bunchalik jiddiy bo'lishini kutmagandim",
+   "l": "B2"
+  },
+  {
+   "s": "تفضل أختي الطبخ في المنزل بدلا من تناول الطعام في المطاعم الغالية",
+   "t": "Singlim qimmat restoranlarda ovqatlanishdan ko'ra uyda pishirishni afzal ko'radi",
+   "l": "B2"
+  },
+  {
+   "s": "اضطررنا إلى تأجيل رحلتنا إلى الجبال بسبب العاصفة الثلجية القوية",
+   "t": "Kuchli qor bo'roni sababli tog'larga safarimizni kechiktirishga majbur bo'ldik",
+   "l": "B2"
+  },
+  {
+   "s": "يقضي والدي معظم وقت فراغه في قراءة الكتب التاريخية القديمة",
+   "t": "Otam bo'sh vaqtining ko'p qismini qadimiy tarixiy kitoblarni o'qishga sarflaydi",
+   "l": "B2"
+  },
+  {
+   "s": "بعد أن قارنت الأسعار في عدة متاجر قررت شراء الغسالة الأرخص",
+   "t": "Bir necha do'konda narxlarni solishtirib, eng arzon kir yuvish mashinasini sotib olishga qaror qildim",
+   "l": "B2"
+  },
+  {
+   "s": "عندما وصلنا إلى المطار اكتشفنا أن حقائبنا ضاعت أثناء الرحلة",
+   "t": "Aeroportga yetib kelganimizda sumkalarimiz safar davomida yo'qolganini bilib qoldik",
+   "l": "B2"
+  },
+  {
+   "s": "كان الجو حارا جدا في الصيف الماضي مما جعلنا نبقى في البيت",
+   "t": "O'tgan yozda havo juda issiq bo'lgani uchun uyda qolishga majbur bo'ldik",
+   "l": "B2"
+  },
+  {
+   "s": "ينبغي عليك أن تحجز تذاكر القطار مبكرا إذا كنت تريد السفر في العطلة",
+   "t": "Ta'tilda sayohat qilmoqchi bo'lsangiz, poyezd chiptalarini oldindan band qilishingiz kerak",
+   "l": "B2"
+  },
+  {
+   "s": "أحب أن أستيقظ مبكرا في عطلة نهاية الأسبوع لأمارس الرياضة في الحديقة",
+   "t": "Hafta oxiri dam olish kunlarida bog'da sport bilan shug'ullanish uchun erta turishni yaxshi ko'raman",
+   "l": "B2"
+  },
+  {
+   "s": "رفض البائع تخفيض سعر الهاتف رغم أنني أخبرته أن العلبة تالفة",
+   "t": "Sotuvchi qutining shikastlanganini aytganimga qaramay telefon narxini tushirishdan bosh tortdi",
+   "l": "B2"
+  },
+  {
+   "s": "تعلمت من أمي كيف أحضر العشاء التقليدي لأفراد العائلة في الأعياد",
+   "t": "Onamdan bayramlarda oila a'zolari uchun an'anaviy kechki ovqat tayyorlashni o'rgandim",
+   "l": "B2"
+  },
+  {
+   "s": "سنذهب إلى السوق صباح الغد لشراء الخضروات الطازجة والفواكه الموسمية",
+   "t": "Ertaga ertalab yangi sabzavotlar va mavsumiy mevalar sotib olish uchun bozorga boramiz",
+   "l": "B2"
+  },
+  {
+   "s": "أصبح الطقس بعد الظهر أكثر برودة فارتدى الأطفال معاطفهم الثقيلة",
+   "t": "Peshindan keyin havo sovib ketdi va bolalar qalin paltolarini kiyib olishdi",
+   "l": "B2"
+  },
+  {
+   "s": "يجب علينا أن نوفر المال هذا الشهر لأن فاتورة الكهرباء كانت مرتفعة جدا",
+   "t": "Bu oy pul tejashimiz kerak, chunki elektr hisobi juda yuqori chiqdi",
+   "l": "B2"
+  },
+  {
+   "s": "استمتعنا كثيرا برحلتنا إلى الساحل رغم أن الفندق كان بعيدا عن الشاطئ",
+   "t": "Mehmonxona sohildan uzoqda bo'lishiga qaramay, qirg'oqqa safarimizdan juda zavqlandik",
+   "l": "B2"
+  },
+  {
+   "s": "طلبت من الجارة أن تخفض صوت الموسيقى لأن الأطفال يحاولون النوم",
+   "t": "Qo'shnidan musiqa ovozini pasaytirishni so'radim, chunki bolalar uxlashga harakat qilishmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "بعد انتهاء العمل أحب أن أشاهد فيلما مع أصدقائي ثم نتناول العشاء معا",
+   "t": "Ishdan keyin do'stlarim bilan film ko'rib, keyin birga kechki ovqatlanishni yaxshi ko'raman",
+   "l": "B2"
+  },
+  {
+   "s": "يتردد كثير من الشباب في قبول وظيفة بعيدة عن مدينتهم",
+   "t": "Ko'plab yoshlar o'z shaharlaridan uzoqdagi ishni qabul qilishga ikkilanadi",
+   "l": "B2"
+  },
+  {
+   "s": "يجب أن نتفاوض مع المدير حول شروط العقد الجديد قبل التوقيع",
+   "t": "Imzolashdan oldin yangi shartnoma shartlari haqida direktor bilan muzokara qilishimiz kerak",
+   "l": "B2"
+  },
+  {
+   "s": "أدت قلة النوم المستمرة إلى مشاكل صحية خطيرة عند أخي",
+   "t": "Doimiy uyqusizlik akamda jiddiy sog'liq muammolariga olib keldi",
+   "l": "B2"
+  },
+  {
+   "s": "أشعر بالفخر لأنني استطعت إنهاء دراستي رغم الظروف الصعبة",
+   "t": "Qiyin sharoitlarga qaramay o'qishimni tugata olganim uchun faxrlanaman",
+   "l": "B2"
+  },
+  {
+   "s": "من وجهة نظري تتحمل الحكومة مسؤولية كبيرة عن ارتفاع الأسعار",
+   "t": "Mening fikrimcha, narxlar ko'tarilishi uchun hukumat katta mas'uliyatni o'z zimmasiga oladi",
+   "l": "B2"
+  },
+  {
+   "s": "نخطط لإطلاق مشروع جديد يساعد الطلاب على إيجاد فرص عمل",
+   "t": "Talabalarga ish topishda yordam beradigan yangi loyihani ishga tushirishni rejalashtirmoqdamiz",
+   "l": "B2"
+  },
+  {
+   "s": "تعاني المدن الكبيرة من مشكلة الازدحام والتلوث في السنوات الأخيرة",
+   "t": "Katta shaharlar so'nggi yillarda tirbandlik va ifloslanish muammosidan aziyat chekmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "يفضل الأطباء أن يمارس المرضى الرياضة بانتظام بدلا من تناول الأدوية",
+   "t": "Shifokorlar bemorlar dori ichish o'rniga muntazam sport bilan shug'ullanishini afzal ko'radi",
+   "l": "B2"
+  },
+  {
+   "s": "كان الموظفون مترددين في الموافقة على القرار الذي اتخذته الإدارة فجأة",
+   "t": "Xodimlar boshqaruv to'satdan qabul qilgan qarorga rozilik berishga ikkilanishdi",
+   "l": "B2"
+  },
+  {
+   "s": "تعلمت من تجربتي أن الصبر مفتاح النجاح في أي عمل",
+   "t": "Tajribamdan har qanday ishda sabr muvaffaqiyat kaliti ekanini o'rgandim",
+   "l": "B2"
+  },
+  {
+   "s": "سيكون لتغير المناخ عواقب وخيمة على الزراعة والاقتصاد في بلادنا",
+   "t": "Iqlim o'zgarishi mamlakatimizda qishloq xo'jaligi va iqtisodiyotga og'ir oqibatlar keltirib chiqaradi",
+   "l": "B2"
+  },
+  {
+   "s": "اضطررت إلى تأجيل سفري بسبب المرض الذي أصابني الأسبوع الماضي",
+   "t": "O'tgan hafta meni tutgan kasallik sababli safarimni kechiktirishga majbur bo'ldim",
+   "l": "B2"
+  },
+  {
+   "s": "تسعى الجامعة إلى تحسين جودة التعليم من خلال تدريب الأساتذة",
+   "t": "Universitet o'qituvchilarni tayyorlash orqali ta'lim sifatini yaxshilashga intilmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "أشعر بالقلق كلما فكرت في المستقبل الغامض الذي ينتظرنا جميعا",
+   "t": "Hammamizni kutayotgan noaniq kelajak haqida o'ylaganimda xavotirga tushaman",
+   "l": "B2"
+  },
+  {
+   "s": "يرى بعض الناس أن وسائل التواصل الاجتماعي تضعف العلاقات الأسرية",
+   "t": "Ba'zi odamlar ijtimoiy tarmoqlar oilaviy munosabatlarni zaiflashtiradi, deb hisoblaydi",
+   "l": "B2"
+  },
+  {
+   "s": "قررت الشركة توظيف عدد أكبر من الخريجين الجدد هذا العام",
+   "t": "Kompaniya bu yil yangi bitiruvchilardan ko'proq xodim yollashga qaror qildi",
+   "l": "B2"
+  },
+  {
+   "s": "تساهم التغذية السليمة في الوقاية من كثير من الأمراض المزمنة",
+   "t": "To'g'ri ovqatlanish ko'plab surunkali kasalliklarning oldini olishga yordam beradi",
+   "l": "B2"
+  },
+  {
+   "s": "لم أكن أتوقع أن تكون نتيجة الامتحان مخيبة للآمال إلى هذا الحد",
+   "t": "Imtihon natijasi shu darajada umidni puchga chiqarishini kutmagan edim",
+   "l": "B2"
+  },
+  {
+   "s": "يجب على المجتمع أن يحترم حقوق المسنين ويوفر لهم الرعاية اللازمة",
+   "t": "Jamiyat qariyalarning huquqlarini hurmat qilishi va ularga zarur g'amxo'rlikni ta'minlashi kerak",
+   "l": "B2"
+  },
+  {
+   "s": "لم أتوقع أن تكون الأسعار في هذا السوق مرتفعة إلى هذا الحد",
+   "t": "Bu bozordagi narxlar bunchalik yuqori bo'lishini kutmagan edim",
+   "l": "C1"
+  },
+  {
+   "s": "أصرت جدتي على إعداد الطعام بنفسها رغم تقدمها في السن",
+   "t": "Buvim keksayganiga qaramay ovqatni o'zi tayyorlashda turib oldi",
+   "l": "C1"
+  },
+  {
+   "s": "تأخرت الرحلة ساعتين بسبب العاصفة الثلجية التي ضربت المنطقة فجأة",
+   "t": "Hududni to'satdan qamrab olgan qor bo'roni sababli reys ikki soatga kechikdi",
+   "l": "C1"
+  },
+  {
+   "s": "يفضل كثير من الناس قضاء أوقات فراغهم في القراءة بدلا من مشاهدة التلفاز",
+   "t": "Ko'pchilik bo'sh vaqtini televizor ko'rish o'rniga kitob o'qishga sarflashni afzal ko'radi",
+   "l": "C1"
+  },
+  {
+   "s": "قررنا إعادة ترتيب أثاث غرفة المعيشة لنستفيد من المساحة المتاحة بشكل أفضل",
+   "t": "Mavjud joydan yaxshiroq foydalanish uchun mehmonxona mebellarini qayta joylashtirishga qaror qildik",
+   "l": "C1"
+  },
+  {
+   "s": "كان الطقس متقلبا طوال الأسبوع فلم نتمكن من تنظيم النزهة التي خططنا لها",
+   "t": "Butun hafta havo o'zgaruvchan bo'ldi, shuning uchun rejalashtirgan sayrimizni o'tkaza olmadik",
+   "l": "C1"
+  },
+  {
+   "s": "اشتريت هذه الحقيبة بسعر مخفض بعدما قارنت العروض في عدة متاجر مختلفة",
+   "t": "Bu sumkani bir necha xil do'konlardagi takliflarni solishtirgach, chegirmali narxda sotib oldim",
+   "l": "C1"
+  },
+  {
+   "s": "تتميز المطبخ التقليدي في بلادنا بتنوع نكهاته واعتماده على التوابل الطبيعية",
+   "t": "Yurtimizning an'anaviy oshxonasi ta'mlarining rang-barangligi va tabiiy ziravorlarga tayanishi bilan ajralib turadi",
+   "l": "C1"
+  },
+  {
+   "s": "سافرنا إلى الجبال هربا من حرارة الصيف الخانقة التي لا تطاق في المدينة",
+   "t": "Shaharning chidab bo'lmas bo'g'uvchi yoz jaziramasidan qochib, tog'larga safar qildik",
+   "l": "C1"
+  },
+  {
+   "s": "ينبغي عليك أن تتحقق من تاريخ انتهاء الصلاحية قبل شراء أي منتج غذائي",
+   "t": "Har qanday oziq-ovqat mahsulotini sotib olishdan oldin yaroqlilik muddatini tekshirishing kerak",
+   "l": "C1"
+  },
+  {
+   "s": "أمضينا عطلة نهاية الأسبوع في ترميم المنزل القديم الذي ورثته عن أبي",
+   "t": "Dam olish kunlarini otamdan meros qolgan eski uyni ta'mirlash bilan o'tkazdik",
+   "l": "C1"
+  },
+  {
+   "s": "يعتبر المشي لمسافات طويلة هواية مفيدة تساعد على تصفية الذهن وتجديد النشاط",
+   "t": "Uzoq masofalarga piyoda yurish ongni tozalashga va quvvatni tiklashga yordam beradigan foydali mashg'ulotdir",
+   "l": "C1"
+  },
+  {
+   "s": "رفض صاحب المتجر استرداد المبلغ بحجة أن الإيصال فقد ولم يعد صالحا",
+   "t": "Do'kon egasi chek yo'qolgani va yaroqsiz bo'lib qolganini bahona qilib pulni qaytarishdan bosh tortdi",
+   "l": "C1"
+  },
+  {
+   "s": "تهب رياح باردة منذ الصباح وتشير التوقعات إلى هطول أمطار غزيرة مساء اليوم",
+   "t": "Ertalabdan beri sovuq shamol esmoqda va prognozlarga ko'ra bugun kechqurun kuchli yomg'ir yog'adi",
+   "l": "C1"
+  },
+  {
+   "s": "استمتعنا بوجبة عشاء فاخرة في مطعم يطل على البحر ويقدم المأكولات الشهية",
+   "t": "Dengizga qaragan va mazali taomlar taklif qiladigan restoranda dabdabali kechki ovqatdan zavqlandik",
+   "l": "C1"
+  },
+  {
+   "s": "أحاول جاهدا أن أوازن بين متطلبات العمل وقضاء وقت كاف مع عائلتي",
+   "t": "Ish talablari va oilam bilan yetarli vaqt o'tkazish o'rtasida muvozanat saqlashga astoydil harakat qilaman",
+   "l": "C1"
+  },
+  {
+   "s": "تعد الأسواق الشعبية القديمة وجهة مفضلة للسياح الباحثين عن الحرف اليدوية الأصيلة",
+   "t": "Qadimiy xalq bozorlari asl hunarmandchilik buyumlarini izlayotgan sayyohlar uchun sevimli manzil hisoblanadi",
+   "l": "C1"
+  },
+  {
+   "s": "أعجبني تصميم الشقة الجديدة لأنها تتمتع بإضاءة طبيعية ممتازة وإطلالة رائعة",
+   "t": "Yangi kvartiraning dizayni menga yoqdi, chunki u ajoyib tabiiy yorug'lik va manzarali ko'rinishga ega",
+   "l": "C1"
+  },
+  {
+   "s": "لا يمكنني الاستغناء عن فنجان القهوة الصباحي الذي يمنحني الطاقة لمواجهة يومي",
+   "t": "Kunimni boshlash uchun menga quvvat beradigan ertalabki bir finjon qahvasiz yashay olmayman",
+   "l": "C1"
+  },
+  {
+   "s": "أدى التطور التكنولوجي المتسارع إلى تغييرات جذرية في سوق العمل خلال العقد الأخير",
+   "t": "Tezlashgan texnologik taraqqiyot so'nggi o'n yillikda mehnat bozorida tub o'zgarishlarga olib keldi",
+   "l": "C1"
+  },
+  {
+   "s": "يجب على الباحث أن يتحلى بالدقة والموضوعية عند تحليل البيانات المعقدة",
+   "t": "Tadqiqotchi murakkab ma'lumotlarni tahlil qilishda aniqlik va xolislikka ega bo'lishi kerak",
+   "l": "C1"
+  },
+  {
+   "s": "إن الإفراط في العمل دون راحة كافية قد يقوض صحة الإنسان على المدى البعيد",
+   "t": "Yetarli dam olmasdan haddan tashqari ishlash uzoq muddatda inson salomatligiga putur yetkazishi mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "شعرت بخيبة أمل عميقة عندما اكتشفت أن جهودي المضنية لم تحقق النتيجة المرجوة",
+   "t": "Mashaqqatli sa'y-harakatlarim kutilgan natijani bermaganini bilganimda chuqur umidsizlikni his qildim",
+   "l": "C1"
+  },
+  {
+   "s": "أرى أن الحوار المفتوح بين الأجيال هو السبيل الأمثل لتجاوز الخلافات الاجتماعية",
+   "t": "Men avlodlar o'rtasidagi ochiq muloqotni ijtimoiy kelishmovchiliklarni bartaraf etishning eng yaxshi yo'li deb bilaman",
+   "l": "C1"
+  },
+  {
+   "s": "نخطط لإطلاق مشروع تعليمي طموح يهدف إلى تطوير مهارات الشباب في المناطق النائية",
+   "t": "Biz chekka hududlardagi yoshlarning ko'nikmalarini rivojlantirishga qaratilgan shijoatli ta'lim loyihasini ishga tushirishni rejalashtirmoqdamiz",
+   "l": "C1"
+  },
+  {
+   "s": "لم يسبق في تاريخ الجامعة أن شهدنا إقبالا بهذا الحجم على التخصصات العلمية",
+   "t": "Universitet tarixida ilmiy yo'nalishlarga bunday ko'lamda qiziqish ilgari hech qachon bo'lmagan",
+   "l": "C1"
+  },
+  {
+   "s": "يتعين على الحكومة أن تعالج جذور البطالة بدلا من الاكتفاء بحلول مؤقتة",
+   "t": "Hukumat vaqtinchalik yechimlar bilan cheklanmasdan, ishsizlikning ildizlarini bartaraf etishi lozim",
+   "l": "C1"
+  },
+  {
+   "s": "أصبح الاعتناء بالصحة النفسية أمرا لا يقل أهمية عن الاعتناء بالصحة الجسدية",
+   "t": "Ruhiy salomatlikka g'amxo'rlik qilish jismoniy salomatlikka g'amxo'rlik qilishdan kam bo'lmagan ahamiyatga ega bo'lib qoldi",
+   "l": "C1"
+  },
+  {
+   "s": "رغم الصعوبات الكثيرة تمكن الفريق من إنجاز المهمة بدقة متناهية وفي الموعد المحدد",
+   "t": "Ko'plab qiyinchiliklarga qaramay, jamoa vazifani nihoyatda aniqlik bilan va belgilangan muddatda bajara oldi",
+   "l": "C1"
+  },
+  {
+   "s": "يعتقد كثير من الخبراء أن وسائل التواصل الاجتماعي تؤثر سلبا على تركيز الطلاب",
+   "t": "Ko'plab mutaxassislar ijtimoiy tarmoqlar talabalarning e'tiboriga salbiy ta'sir ko'rsatadi, deb hisoblaydi",
+   "l": "C1"
+  },
+  {
+   "s": "ينبغي للمجتمع أن يوفر فرصا متكافئة لجميع أفراده بغض النظر عن خلفياتهم",
+   "t": "Jamiyat barcha a'zolariga, ularning kelib chiqishidan qat'i nazar, teng imkoniyatlar yaratib berishi kerak",
+   "l": "C1"
+  },
+  {
+   "s": "أشعر بقلق متزايد حيال المستقبل المهني في ظل المنافسة الشرسة بين الخريجين",
+   "t": "Bitiruvchilar o'rtasidagi shiddatli raqobat sharoitida kasbiy kelajagimdan tobora ko'proq xavotirlanyapman",
+   "l": "C1"
+  },
+  {
+   "s": "تسعى الشركة إلى تعزيز ثقافة الابتكار من خلال تشجيع الموظفين على طرح أفكار جديدة",
+   "t": "Kompaniya xodimlarni yangi g'oyalar taklif qilishga rag'batlantirish orqali innovatsiya madaniyatini mustahkamlashga intilmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "من الضروري أن يخضع المرضى لفحوص دورية للكشف المبكر عن الأمراض المزمنة",
+   "t": "Bemorlar surunkali kasalliklarni erta aniqlash uchun muntazam tekshiruvdan o'tishlari zarur",
+   "l": "C1"
+  },
+  {
+   "s": "اتخذ المجلس قرارا حاسما يهدف إلى الحد من التلوث وحماية البيئة للأجيال القادمة",
+   "t": "Kengash ifloslanishni kamaytirish va kelajak avlodlar uchun atrof-muhitni himoya qilishga qaratilgan qat'iy qaror qabul qildi",
+   "l": "C1"
+  },
+  {
+   "s": "على الرغم من اختلاف آرائنا فإنني أحترم وجهة نظرك وأقدر صراحتك في النقاش",
+   "t": "Fikrlarimiz farq qilishiga qaramay, men sizning nuqtai nazaringizni hurmat qilaman va munozaradagi ochiqligingizni qadrlayman",
+   "l": "C1"
+  },
+  {
+   "s": "تتطلب إدارة الوقت بفعالية انضباطا ذاتيا صارما وقدرة على تحديد الأولويات بوضوح",
+   "t": "Vaqtni samarali boshqarish qat'iy o'zini tuta bilishni va ustuvorliklarni aniq belgilash qobiliyatini talab qiladi",
+   "l": "C1"
+  },
+  {
+   "s": "يرى المحللون أن التفاوت الاقتصادي المتزايد يهدد تماسك المجتمع واستقراره على المدى الطويل",
+   "t": "Tahlilchilarning fikricha, kuchayib borayotgan iqtisodiy tengsizlik jamiyatning birligi va barqarorligiga uzoq muddatda xavf soladi",
+   "l": "C1"
+  }
+ ],
+ "rtl": true
+}

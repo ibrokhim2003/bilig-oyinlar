@@ -1,0 +1,4765 @@
+{
+ "lang": "ru",
+ "ui": "en",
+ "words": [
+  {
+   "w": "мама",
+   "t": "mom",
+   "e": "👩",
+   "l": "A1",
+   "p": "mama"
+  },
+  {
+   "w": "папа",
+   "t": "dad",
+   "e": "👨",
+   "l": "A1",
+   "p": "papa"
+  },
+  {
+   "w": "брат",
+   "t": "brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "brat"
+  },
+  {
+   "w": "сестра",
+   "t": "sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "sestra"
+  },
+  {
+   "w": "бабушка",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A1",
+   "p": "babushka"
+  },
+  {
+   "w": "дедушка",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A1",
+   "p": "dedushka"
+  },
+  {
+   "w": "сын",
+   "t": "son",
+   "e": "👦",
+   "l": "A1",
+   "p": "syn"
+  },
+  {
+   "w": "дочь",
+   "t": "daughter",
+   "e": "👧",
+   "l": "A1",
+   "p": "doch"
+  },
+  {
+   "w": "ребёнок",
+   "t": "child",
+   "e": "👶",
+   "l": "A1",
+   "p": "rebyonok"
+  },
+  {
+   "w": "друг",
+   "t": "friend",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "drug"
+  },
+  {
+   "w": "муж",
+   "t": "husband",
+   "e": "🤵",
+   "l": "A1",
+   "p": "muzh"
+  },
+  {
+   "w": "жена",
+   "t": "wife",
+   "e": "👰",
+   "l": "A1",
+   "p": "zhena"
+  },
+  {
+   "w": "семья",
+   "t": "family",
+   "e": "👪",
+   "l": "A1",
+   "p": "semya"
+  },
+  {
+   "w": "человек",
+   "t": "person",
+   "e": "🧑",
+   "l": "A1",
+   "p": "chelovek"
+  },
+  {
+   "w": "мужчина",
+   "t": "man",
+   "e": "👨",
+   "l": "A1",
+   "p": "muzhchina"
+  },
+  {
+   "w": "женщина",
+   "t": "woman",
+   "e": "👩",
+   "l": "A1",
+   "p": "zhenshchina"
+  },
+  {
+   "w": "голова",
+   "t": "head",
+   "e": "",
+   "l": "A1",
+   "p": "golova"
+  },
+  {
+   "w": "рука",
+   "t": "hand",
+   "e": "✋",
+   "l": "A1",
+   "p": "ruka"
+  },
+  {
+   "w": "нога",
+   "t": "leg",
+   "e": "🦵",
+   "l": "A1",
+   "p": "noga"
+  },
+  {
+   "w": "глаз",
+   "t": "eye",
+   "e": "👁️",
+   "l": "A1",
+   "p": "glaz"
+  },
+  {
+   "w": "ухо",
+   "t": "ear",
+   "e": "👂",
+   "l": "A1",
+   "p": "ukho"
+  },
+  {
+   "w": "нос",
+   "t": "nose",
+   "e": "👃",
+   "l": "A1",
+   "p": "nos"
+  },
+  {
+   "w": "рот",
+   "t": "mouth",
+   "e": "👄",
+   "l": "A1",
+   "p": "rot"
+  },
+  {
+   "w": "зуб",
+   "t": "tooth",
+   "e": "🦷",
+   "l": "A1",
+   "p": "zub"
+  },
+  {
+   "w": "волосы",
+   "t": "hair",
+   "e": "💇",
+   "l": "A1",
+   "p": "volosy"
+  },
+  {
+   "w": "лицо",
+   "t": "face",
+   "e": "",
+   "l": "A1",
+   "p": "litso"
+  },
+  {
+   "w": "сердце",
+   "t": "heart",
+   "e": "❤️",
+   "l": "A1",
+   "p": "serdtse"
+  },
+  {
+   "w": "болеть",
+   "t": "to be sick",
+   "e": "🤒",
+   "l": "A1",
+   "p": "bolet"
+  },
+  {
+   "w": "врач",
+   "t": "doctor",
+   "e": "🧑‍⚕️",
+   "l": "A1",
+   "p": "vrach"
+  },
+  {
+   "w": "здоровый",
+   "t": "healthy",
+   "e": "💪",
+   "l": "A1",
+   "p": "zdorovyy"
+  },
+  {
+   "w": "больной",
+   "t": "sick",
+   "e": "🤧",
+   "l": "A1",
+   "p": "bolnoy"
+  },
+  {
+   "w": "счастливый",
+   "t": "happy",
+   "e": "😊",
+   "l": "A1",
+   "p": "schastlivyy"
+  },
+  {
+   "w": "грустный",
+   "t": "sad",
+   "e": "😢",
+   "l": "A1",
+   "p": "grustnyy"
+  },
+  {
+   "w": "добрый",
+   "t": "kind",
+   "e": "🤗",
+   "l": "A1",
+   "p": "dobryy"
+  },
+  {
+   "w": "смеяться",
+   "t": "to laugh",
+   "e": "😂",
+   "l": "A1",
+   "p": "smeyatsya"
+  },
+  {
+   "w": "плакать",
+   "t": "to cry",
+   "e": "😭",
+   "l": "A1",
+   "p": "plakat"
+  },
+  {
+   "w": "любить",
+   "t": "to love",
+   "e": "🥰",
+   "l": "A1",
+   "p": "lyubit"
+  },
+  {
+   "w": "умный",
+   "t": "smart",
+   "e": "🧐",
+   "l": "A1",
+   "p": "umnyy"
+  },
+  {
+   "w": "сосед",
+   "t": "neighbor",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "sosed"
+  },
+  {
+   "w": "дом",
+   "t": "house",
+   "e": "🏠",
+   "l": "A1",
+   "p": "dom"
+  },
+  {
+   "w": "квартира",
+   "t": "apartment",
+   "e": "🏢",
+   "l": "A1",
+   "p": "kvartira"
+  },
+  {
+   "w": "окно",
+   "t": "window",
+   "e": "🪟",
+   "l": "A1",
+   "p": "okno"
+  },
+  {
+   "w": "стол",
+   "t": "table",
+   "e": "",
+   "l": "A1",
+   "p": "stol"
+  },
+  {
+   "w": "кровать",
+   "t": "bed",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "krovat"
+  },
+  {
+   "w": "хлеб",
+   "t": "bread",
+   "e": "🍞",
+   "l": "A1",
+   "p": "khleb"
+  },
+  {
+   "w": "молоко",
+   "t": "milk",
+   "e": "🥛",
+   "l": "A1",
+   "p": "moloko"
+  },
+  {
+   "w": "вода",
+   "t": "water",
+   "e": "💧",
+   "l": "A1",
+   "p": "voda"
+  },
+  {
+   "w": "чай",
+   "t": "tea",
+   "e": "🍵",
+   "l": "A1",
+   "p": "chay"
+  },
+  {
+   "w": "яблоко",
+   "t": "apple",
+   "e": "🍎",
+   "l": "A1",
+   "p": "yabloko"
+  },
+  {
+   "w": "мясо",
+   "t": "meat",
+   "e": "🥩",
+   "l": "A1",
+   "p": "myaso"
+  },
+  {
+   "w": "суп",
+   "t": "soup",
+   "e": "🍲",
+   "l": "A1",
+   "p": "sup"
+  },
+  {
+   "w": "куртка",
+   "t": "jacket",
+   "e": "🧥",
+   "l": "A1",
+   "p": "kurtka"
+  },
+  {
+   "w": "платье",
+   "t": "dress",
+   "e": "👗",
+   "l": "A1",
+   "p": "platye"
+  },
+  {
+   "w": "ботинки",
+   "t": "boots",
+   "e": "🥾",
+   "l": "A1",
+   "p": "botinki"
+  },
+  {
+   "w": "шапка",
+   "t": "hat",
+   "e": "🧢",
+   "l": "A1",
+   "p": "shapka"
+  },
+  {
+   "w": "магазин",
+   "t": "shop",
+   "e": "🏪",
+   "l": "A1",
+   "p": "magazin"
+  },
+  {
+   "w": "деньги",
+   "t": "money",
+   "e": "💵",
+   "l": "A1",
+   "p": "dengi"
+  },
+  {
+   "w": "дорого",
+   "t": "expensive",
+   "e": "",
+   "l": "A1",
+   "p": "dorogo"
+  },
+  {
+   "w": "рынок",
+   "t": "market",
+   "e": "🛒",
+   "l": "A1",
+   "p": "rynok"
+  },
+  {
+   "w": "город",
+   "t": "city",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "gorod"
+  },
+  {
+   "w": "улица",
+   "t": "street",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "ulitsa"
+  },
+  {
+   "w": "парк",
+   "t": "park",
+   "e": "🌳",
+   "l": "A1",
+   "p": "park"
+  },
+  {
+   "w": "школа",
+   "t": "school",
+   "e": "🏫",
+   "l": "A1",
+   "p": "shkola"
+  },
+  {
+   "w": "больница",
+   "t": "hospital",
+   "e": "🏥",
+   "l": "A1",
+   "p": "bolnitsa"
+  },
+  {
+   "w": "автобус",
+   "t": "bus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "avtobus"
+  },
+  {
+   "w": "машина",
+   "t": "car",
+   "e": "🚗",
+   "l": "A1",
+   "p": "mashina"
+  },
+  {
+   "w": "поезд",
+   "t": "train",
+   "e": "🚆",
+   "l": "A1",
+   "p": "poyezd"
+  },
+  {
+   "w": "самолёт",
+   "t": "airplane",
+   "e": "✈️",
+   "l": "A1",
+   "p": "samolyot"
+  },
+  {
+   "w": "билет",
+   "t": "ticket",
+   "e": "🎫",
+   "l": "A1",
+   "p": "bilet"
+  },
+  {
+   "w": "гостиница",
+   "t": "hotel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "gostinitsa"
+  },
+  {
+   "w": "чемодан",
+   "t": "suitcase",
+   "e": "🧳",
+   "l": "A1",
+   "p": "chemodan"
+  },
+  {
+   "w": "лес",
+   "t": "forest",
+   "e": "🌲",
+   "l": "A1",
+   "p": "les"
+  },
+  {
+   "w": "река",
+   "t": "river",
+   "e": "🏞️",
+   "l": "A1",
+   "p": "reka"
+  },
+  {
+   "w": "гора",
+   "t": "mountain",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "gora"
+  },
+  {
+   "w": "цветок",
+   "t": "flower",
+   "e": "🌸",
+   "l": "A1",
+   "p": "tsvetok"
+  },
+  {
+   "w": "собака",
+   "t": "dog",
+   "e": "🐕",
+   "l": "A1",
+   "p": "sobaka"
+  },
+  {
+   "w": "кошка",
+   "t": "cat",
+   "e": "🐈",
+   "l": "A1",
+   "p": "koshka"
+  },
+  {
+   "w": "солнце",
+   "t": "sun",
+   "e": "☀️",
+   "l": "A1",
+   "p": "solntse"
+  },
+  {
+   "w": "дождь",
+   "t": "rain",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "dozhd"
+  },
+  {
+   "w": "работа",
+   "t": "work",
+   "e": "💼",
+   "l": "A1",
+   "p": "rabota"
+  },
+  {
+   "w": "учитель",
+   "t": "teacher",
+   "e": "👨‍🏫",
+   "l": "A1",
+   "p": "uchitel"
+  },
+  {
+   "w": "студент",
+   "t": "student",
+   "e": "🎓",
+   "l": "A1",
+   "p": "student"
+  },
+  {
+   "w": "книга",
+   "t": "book",
+   "e": "📖",
+   "l": "A1",
+   "p": "kniga"
+  },
+  {
+   "w": "урок",
+   "t": "lesson",
+   "e": "📚",
+   "l": "A1",
+   "p": "urok"
+  },
+  {
+   "w": "компьютер",
+   "t": "computer",
+   "e": "💻",
+   "l": "A1",
+   "p": "kompyuter"
+  },
+  {
+   "w": "телефон",
+   "t": "phone",
+   "e": "📱",
+   "l": "A1",
+   "p": "telefon"
+  },
+  {
+   "w": "интернет",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "internet"
+  },
+  {
+   "w": "время",
+   "t": "time",
+   "e": "⏰",
+   "l": "A1",
+   "p": "vremya"
+  },
+  {
+   "w": "час",
+   "t": "hour",
+   "e": "🕐",
+   "l": "A1",
+   "p": "chas"
+  },
+  {
+   "w": "сегодня",
+   "t": "today",
+   "e": "",
+   "l": "A1",
+   "p": "segodnya"
+  },
+  {
+   "w": "завтра",
+   "t": "tomorrow",
+   "e": "",
+   "l": "A1",
+   "p": "zavtra"
+  },
+  {
+   "w": "вчера",
+   "t": "yesterday",
+   "e": "",
+   "l": "A1",
+   "p": "vchera"
+  },
+  {
+   "w": "цена",
+   "t": "price",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "tsena"
+  },
+  {
+   "w": "дёшево",
+   "t": "cheap",
+   "e": "",
+   "l": "A1",
+   "p": "dyoshevo"
+  },
+  {
+   "w": "люди",
+   "t": "people",
+   "e": "👥",
+   "l": "A1",
+   "p": "lyudi"
+  },
+  {
+   "w": "музыка",
+   "t": "music",
+   "e": "🎵",
+   "l": "A1",
+   "p": "muzyka"
+  },
+  {
+   "w": "футбол",
+   "t": "football",
+   "e": "⚽",
+   "l": "A1",
+   "p": "futbol"
+  },
+  {
+   "w": "фильм",
+   "t": "movie",
+   "e": "🎬",
+   "l": "A1",
+   "p": "film"
+  },
+  {
+   "w": "работать",
+   "t": "to work",
+   "e": "",
+   "l": "A1",
+   "p": "rabotat"
+  },
+  {
+   "w": "учиться",
+   "t": "to study",
+   "e": "",
+   "l": "A1",
+   "p": "uchitsya"
+  },
+  {
+   "w": "читать",
+   "t": "to read",
+   "e": "",
+   "l": "A1",
+   "p": "chitat"
+  },
+  {
+   "w": "писать",
+   "t": "to write",
+   "e": "✍️",
+   "l": "A1",
+   "p": "pisat"
+  },
+  {
+   "w": "играть",
+   "t": "to play",
+   "e": "🎮",
+   "l": "A1",
+   "p": "igrat"
+  },
+  {
+   "w": "покупать",
+   "t": "to buy",
+   "e": "🛒",
+   "l": "A1",
+   "p": "pokupat"
+  },
+  {
+   "w": "знать",
+   "t": "to know",
+   "e": "",
+   "l": "A1",
+   "p": "znat"
+  },
+  {
+   "w": "хотеть",
+   "t": "to want",
+   "e": "",
+   "l": "A1",
+   "p": "khotet"
+  },
+  {
+   "w": "новый",
+   "t": "new",
+   "e": "🆕",
+   "l": "A1",
+   "p": "novyy"
+  },
+  {
+   "w": "большой",
+   "t": "big",
+   "e": "🐘",
+   "l": "A1",
+   "p": "bolshoy"
+  },
+  {
+   "w": "маленький",
+   "t": "small",
+   "e": "🐜",
+   "l": "A1",
+   "p": "malenkiy"
+  },
+  {
+   "w": "хороший",
+   "t": "good",
+   "e": "👍",
+   "l": "A1",
+   "p": "khoroshiy"
+  },
+  {
+   "w": "быстро",
+   "t": "quickly",
+   "e": "🏃",
+   "l": "A1",
+   "p": "bystro"
+  },
+  {
+   "w": "очень",
+   "t": "very",
+   "e": "",
+   "l": "A1",
+   "p": "ochen"
+  },
+  {
+   "w": "родители",
+   "t": "parents",
+   "e": "👫",
+   "l": "A2",
+   "p": "roditeli"
+  },
+  {
+   "w": "дядя",
+   "t": "uncle",
+   "e": "👨",
+   "l": "A2",
+   "p": "dyadya"
+  },
+  {
+   "w": "тётя",
+   "t": "aunt",
+   "e": "👩",
+   "l": "A2",
+   "p": "tyotya"
+  },
+  {
+   "w": "спина",
+   "t": "back",
+   "e": "",
+   "l": "A2",
+   "p": "spina"
+  },
+  {
+   "w": "живот",
+   "t": "stomach, belly",
+   "e": "",
+   "l": "A2",
+   "p": "zhivot"
+  },
+  {
+   "w": "здоровье",
+   "t": "health",
+   "e": "💪",
+   "l": "A2",
+   "p": "zdorovye"
+  },
+  {
+   "w": "лекарство",
+   "t": "medicine",
+   "e": "💊",
+   "l": "A2",
+   "p": "lekarstvo"
+  },
+  {
+   "w": "температура",
+   "t": "fever",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "temperatura"
+  },
+  {
+   "w": "кашель",
+   "t": "cough",
+   "e": "😷",
+   "l": "A2",
+   "p": "kashel"
+  },
+  {
+   "w": "грипп",
+   "t": "flu",
+   "e": "🤧",
+   "l": "A2",
+   "p": "gripp"
+  },
+  {
+   "w": "радость",
+   "t": "joy",
+   "e": "😊",
+   "l": "A2",
+   "p": "radost"
+  },
+  {
+   "w": "сердитый",
+   "t": "angry",
+   "e": "😠",
+   "l": "A2",
+   "p": "serditiy"
+  },
+  {
+   "w": "бояться",
+   "t": "to be afraid",
+   "e": "😨",
+   "l": "A2",
+   "p": "boyatsya"
+  },
+  {
+   "w": "волноваться",
+   "t": "to worry",
+   "e": "😟",
+   "l": "A2",
+   "p": "volnovatsya"
+  },
+  {
+   "w": "смелый",
+   "t": "brave",
+   "e": "🦁",
+   "l": "A2",
+   "p": "smely"
+  },
+  {
+   "w": "ленивый",
+   "t": "lazy",
+   "e": "😴",
+   "l": "A2",
+   "p": "lenivy"
+  },
+  {
+   "w": "ссориться",
+   "t": "to quarrel",
+   "e": "",
+   "l": "A2",
+   "p": "ssoritsya"
+  },
+  {
+   "w": "холодильник",
+   "t": "refrigerator",
+   "e": "🧊",
+   "l": "A2",
+   "p": "kholodilnik"
+  },
+  {
+   "w": "диван",
+   "t": "sofa",
+   "e": "🛋️",
+   "l": "A2",
+   "p": "divan"
+  },
+  {
+   "w": "лестница",
+   "t": "stairs",
+   "e": "🪜",
+   "l": "A2",
+   "p": "lestnitsa"
+  },
+  {
+   "w": "завтрак",
+   "t": "breakfast",
+   "e": "🍳",
+   "l": "A2",
+   "p": "zavtrak"
+  },
+  {
+   "w": "ужин",
+   "t": "dinner",
+   "e": "🍽️",
+   "l": "A2",
+   "p": "uzhin"
+  },
+  {
+   "w": "сыр",
+   "t": "cheese",
+   "e": "🧀",
+   "l": "A2",
+   "p": "syr"
+  },
+  {
+   "w": "сок",
+   "t": "juice",
+   "e": "🧃",
+   "l": "A2",
+   "p": "sok"
+  },
+  {
+   "w": "перчатки",
+   "t": "gloves",
+   "e": "🧤",
+   "l": "A2",
+   "p": "perchatki"
+  },
+  {
+   "w": "скидка",
+   "t": "discount",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "skidka"
+  },
+  {
+   "w": "сдача",
+   "t": "change (money)",
+   "e": "",
+   "l": "A2",
+   "p": "sdacha"
+  },
+  {
+   "w": "площадь",
+   "t": "square",
+   "e": "",
+   "l": "A2",
+   "p": "ploshchad"
+  },
+  {
+   "w": "мост",
+   "t": "bridge",
+   "e": "🌉",
+   "l": "A2",
+   "p": "most"
+  },
+  {
+   "w": "перекрёсток",
+   "t": "intersection",
+   "e": "🚦",
+   "l": "A2",
+   "p": "perekryostok"
+  },
+  {
+   "w": "метро",
+   "t": "subway",
+   "e": "🚇",
+   "l": "A2",
+   "p": "metro"
+  },
+  {
+   "w": "остановка",
+   "t": "bus stop",
+   "e": "🚏",
+   "l": "A2",
+   "p": "ostanovka"
+  },
+  {
+   "w": "отпуск",
+   "t": "vacation",
+   "e": "🏖️",
+   "l": "A2",
+   "p": "otpusk"
+  },
+  {
+   "w": "корова",
+   "t": "cow",
+   "e": "🐄",
+   "l": "A2",
+   "p": "korova"
+  },
+  {
+   "w": "птица",
+   "t": "bird",
+   "e": "🐦",
+   "l": "A2",
+   "p": "ptitsa"
+  },
+  {
+   "w": "ветер",
+   "t": "wind",
+   "e": "💨",
+   "l": "A2",
+   "p": "veter"
+  },
+  {
+   "w": "зарплата",
+   "t": "salary",
+   "e": "💵",
+   "l": "A2",
+   "p": "zarplata"
+  },
+  {
+   "w": "начальник",
+   "t": "boss",
+   "e": "👔",
+   "l": "A2",
+   "p": "nachalnik"
+  },
+  {
+   "w": "коллега",
+   "t": "colleague",
+   "e": "🧑‍💼",
+   "l": "A2",
+   "p": "kollega"
+  },
+  {
+   "w": "офис",
+   "t": "office",
+   "e": "🏢",
+   "l": "A2",
+   "p": "ofis"
+  },
+  {
+   "w": "собеседование",
+   "t": "job interview",
+   "e": "",
+   "l": "A2",
+   "p": "sobesedovanie"
+  },
+  {
+   "w": "экзамен",
+   "t": "exam",
+   "e": "📝",
+   "l": "A2",
+   "p": "ekzamen"
+  },
+  {
+   "w": "университет",
+   "t": "university",
+   "e": "🏫",
+   "l": "A2",
+   "p": "universitet"
+  },
+  {
+   "w": "учить",
+   "t": "to learn",
+   "e": "",
+   "l": "A2",
+   "p": "uchit"
+  },
+  {
+   "w": "сообщение",
+   "t": "message",
+   "e": "💬",
+   "l": "A2",
+   "p": "soobshchenie"
+  },
+  {
+   "w": "пароль",
+   "t": "password",
+   "e": "🔑",
+   "l": "A2",
+   "p": "parol"
+  },
+  {
+   "w": "неделя",
+   "t": "week",
+   "e": "📅",
+   "l": "A2",
+   "p": "nedelya"
+  },
+  {
+   "w": "расписание",
+   "t": "schedule",
+   "e": "🗓️",
+   "l": "A2",
+   "p": "raspisanie"
+  },
+  {
+   "w": "опаздывать",
+   "t": "to be late",
+   "e": "",
+   "l": "A2",
+   "p": "opazdyvat"
+  },
+  {
+   "w": "карта",
+   "t": "card",
+   "e": "💳",
+   "l": "A2",
+   "p": "karta"
+  },
+  {
+   "w": "дешёвый",
+   "t": "cheap",
+   "e": "",
+   "l": "A2",
+   "p": "deshyovyy"
+  },
+  {
+   "w": "платить",
+   "t": "to pay",
+   "e": "",
+   "l": "A2",
+   "p": "platit"
+  },
+  {
+   "w": "экономить",
+   "t": "to save money",
+   "e": "",
+   "l": "A2",
+   "p": "ekonomit"
+  },
+  {
+   "w": "общество",
+   "t": "society",
+   "e": "",
+   "l": "A2",
+   "p": "obshchestvo"
+  },
+  {
+   "w": "хобби",
+   "t": "hobby",
+   "e": "🎨",
+   "l": "A2",
+   "p": "khobbi"
+  },
+  {
+   "w": "рисовать",
+   "t": "to draw",
+   "e": "🖌️",
+   "l": "A2",
+   "p": "risovat"
+  },
+  {
+   "w": "фотографировать",
+   "t": "to take photos",
+   "e": "📷",
+   "l": "A2",
+   "p": "fotografirovat"
+  },
+  {
+   "w": "путешествовать",
+   "t": "to travel",
+   "e": "🧳",
+   "l": "A2",
+   "p": "puteshestvovat"
+  },
+  {
+   "w": "заниматься",
+   "t": "to be engaged in",
+   "e": "",
+   "l": "A2",
+   "p": "zanimatsya"
+  },
+  {
+   "w": "решить",
+   "t": "to decide",
+   "e": "",
+   "l": "A2",
+   "p": "reshit"
+  },
+  {
+   "w": "важный",
+   "t": "important",
+   "e": "",
+   "l": "A2",
+   "p": "vazhnyy"
+  },
+  {
+   "w": "свободный",
+   "t": "free",
+   "e": "",
+   "l": "A2",
+   "p": "svobodnyy"
+  },
+  {
+   "w": "обычно",
+   "t": "usually",
+   "e": "",
+   "l": "A2",
+   "p": "obychno"
+  },
+  {
+   "w": "иногда",
+   "t": "sometimes",
+   "e": "",
+   "l": "A2",
+   "p": "inogda"
+  },
+  {
+   "w": "родственник",
+   "t": "relative",
+   "e": "",
+   "l": "B1",
+   "p": "rodstvennik"
+  },
+  {
+   "w": "отношения",
+   "t": "relationship",
+   "e": "",
+   "l": "B1",
+   "p": "otnosheniya"
+  },
+  {
+   "w": "доверие",
+   "t": "trust",
+   "e": "",
+   "l": "B1",
+   "p": "doverie"
+  },
+  {
+   "w": "ссора",
+   "t": "quarrel",
+   "e": "",
+   "l": "B1",
+   "p": "ssora"
+  },
+  {
+   "w": "обида",
+   "t": "resentment",
+   "e": "",
+   "l": "B1",
+   "p": "obida"
+  },
+  {
+   "w": "характер",
+   "t": "character",
+   "e": "",
+   "l": "B1",
+   "p": "kharakter"
+  },
+  {
+   "w": "терпение",
+   "t": "patience",
+   "e": "",
+   "l": "B1",
+   "p": "terpenie"
+  },
+  {
+   "w": "заботиться",
+   "t": "to take care of",
+   "e": "",
+   "l": "B1",
+   "p": "zabotitsya"
+  },
+  {
+   "w": "уважение",
+   "t": "respect",
+   "e": "",
+   "l": "B1",
+   "p": "uvazhenie"
+  },
+  {
+   "w": "завидовать",
+   "t": "to envy",
+   "e": "",
+   "l": "B1",
+   "p": "zavidovat"
+  },
+  {
+   "w": "смущаться",
+   "t": "to feel embarrassed",
+   "e": "",
+   "l": "B1",
+   "p": "smushchatsya"
+  },
+  {
+   "w": "тревога",
+   "t": "anxiety",
+   "e": "",
+   "l": "B1",
+   "p": "trevoga"
+  },
+  {
+   "w": "разочарование",
+   "t": "disappointment",
+   "e": "",
+   "l": "B1",
+   "p": "razocharovanie"
+  },
+  {
+   "w": "одиночество",
+   "t": "loneliness",
+   "e": "",
+   "l": "B1",
+   "p": "odinochestvo"
+  },
+  {
+   "w": "радоваться",
+   "t": "to rejoice",
+   "e": "",
+   "l": "B1",
+   "p": "radovatsya"
+  },
+  {
+   "w": "щедрый",
+   "t": "generous",
+   "e": "",
+   "l": "B1",
+   "p": "shchedryy"
+  },
+  {
+   "w": "упрямый",
+   "t": "stubborn",
+   "e": "",
+   "l": "B1",
+   "p": "upryamyy"
+  },
+  {
+   "w": "скромный",
+   "t": "modest",
+   "e": "",
+   "l": "B1",
+   "p": "skromnyy"
+  },
+  {
+   "w": "ответственный",
+   "t": "responsible",
+   "e": "",
+   "l": "B1",
+   "p": "otvetstvennyy"
+  },
+  {
+   "w": "застенчивый",
+   "t": "shy",
+   "e": "",
+   "l": "B1",
+   "p": "zastenchivyy"
+  },
+  {
+   "w": "болезнь",
+   "t": "illness",
+   "e": "",
+   "l": "B1",
+   "p": "bolezn"
+  },
+  {
+   "w": "лечение",
+   "t": "treatment",
+   "e": "",
+   "l": "B1",
+   "p": "lechenie"
+  },
+  {
+   "w": "выздороветь",
+   "t": "to recover",
+   "e": "",
+   "l": "B1",
+   "p": "vyzdorovet"
+  },
+  {
+   "w": "привычка",
+   "t": "habit",
+   "e": "",
+   "l": "B1",
+   "p": "privychka"
+  },
+  {
+   "w": "усталость",
+   "t": "fatigue",
+   "e": "",
+   "l": "B1",
+   "p": "ustalost"
+  },
+  {
+   "w": "давление",
+   "t": "blood pressure",
+   "e": "",
+   "l": "B1",
+   "p": "davlenie"
+  },
+  {
+   "w": "осанка",
+   "t": "posture",
+   "e": "",
+   "l": "B1",
+   "p": "osanka"
+  },
+  {
+   "w": "плечо",
+   "t": "shoulder",
+   "e": "",
+   "l": "B1",
+   "p": "plecho"
+  },
+  {
+   "w": "запястье",
+   "t": "wrist",
+   "e": "",
+   "l": "B1",
+   "p": "zapyastye"
+  },
+  {
+   "w": "затылок",
+   "t": "back of the head",
+   "e": "",
+   "l": "B1",
+   "p": "zatylok"
+  },
+  {
+   "w": "бровь",
+   "t": "eyebrow",
+   "e": "",
+   "l": "B1",
+   "p": "brov"
+  },
+  {
+   "w": "поколение",
+   "t": "generation",
+   "e": "",
+   "l": "B1",
+   "p": "pokolenie"
+  },
+  {
+   "w": "воспитание",
+   "t": "upbringing",
+   "e": "",
+   "l": "B1",
+   "p": "vospitanie"
+  },
+  {
+   "w": "сирота",
+   "t": "orphan",
+   "e": "",
+   "l": "B1",
+   "p": "sirota"
+  },
+  {
+   "w": "свекровь",
+   "t": "mother-in-law",
+   "e": "",
+   "l": "B1",
+   "p": "svekrov"
+  },
+  {
+   "w": "зять",
+   "t": "son-in-law",
+   "e": "",
+   "l": "B1",
+   "p": "zyat"
+  },
+  {
+   "w": "знакомый",
+   "t": "acquaintance",
+   "e": "",
+   "l": "B1",
+   "p": "znakomyy"
+  },
+  {
+   "w": "поддержка",
+   "t": "support",
+   "e": "",
+   "l": "B1",
+   "p": "podderzhka"
+  },
+  {
+   "w": "примирение",
+   "t": "reconciliation",
+   "e": "",
+   "l": "B1",
+   "p": "primirenie"
+  },
+  {
+   "w": "ремонт",
+   "t": "renovation",
+   "e": "",
+   "l": "B1",
+   "p": "remont"
+  },
+  {
+   "w": "аренда",
+   "t": "rent",
+   "e": "",
+   "l": "B1",
+   "p": "arenda"
+  },
+  {
+   "w": "мебель",
+   "t": "furniture",
+   "e": "",
+   "l": "B1",
+   "p": "mebel"
+  },
+  {
+   "w": "уборка",
+   "t": "cleaning",
+   "e": "",
+   "l": "B1",
+   "p": "uborka"
+  },
+  {
+   "w": "рецепт",
+   "t": "recipe",
+   "e": "",
+   "l": "B1",
+   "p": "retsept"
+  },
+  {
+   "w": "аппетит",
+   "t": "appetite",
+   "e": "",
+   "l": "B1",
+   "p": "appetit"
+  },
+  {
+   "w": "вкусный",
+   "t": "tasty",
+   "e": "",
+   "l": "B1",
+   "p": "vkusnyy"
+  },
+  {
+   "w": "заказать",
+   "t": "to order",
+   "e": "",
+   "l": "B1",
+   "p": "zakazat"
+  },
+  {
+   "w": "напиток",
+   "t": "drink",
+   "e": "",
+   "l": "B1",
+   "p": "napitok"
+  },
+  {
+   "w": "примерить",
+   "t": "to try on",
+   "e": "",
+   "l": "B1",
+   "p": "primerit"
+  },
+  {
+   "w": "размер",
+   "t": "size",
+   "e": "",
+   "l": "B1",
+   "p": "razmer"
+  },
+  {
+   "w": "покупка",
+   "t": "purchase",
+   "e": "",
+   "l": "B1",
+   "p": "pokupka"
+  },
+  {
+   "w": "чек",
+   "t": "receipt",
+   "e": "",
+   "l": "B1",
+   "p": "chek"
+  },
+  {
+   "w": "кошелёк",
+   "t": "wallet",
+   "e": "",
+   "l": "B1",
+   "p": "koshelyok"
+  },
+  {
+   "w": "прилавок",
+   "t": "counter",
+   "e": "",
+   "l": "B1",
+   "p": "prilavok"
+  },
+  {
+   "w": "район",
+   "t": "district",
+   "e": "",
+   "l": "B1",
+   "p": "rayon"
+  },
+  {
+   "w": "тротуар",
+   "t": "sidewalk",
+   "e": "",
+   "l": "B1",
+   "p": "trotuar"
+  },
+  {
+   "w": "пробка",
+   "t": "traffic jam",
+   "e": "",
+   "l": "B1",
+   "p": "probka"
+  },
+  {
+   "w": "пересадка",
+   "t": "transfer",
+   "e": "",
+   "l": "B1",
+   "p": "peresadka"
+  },
+  {
+   "w": "опоздать",
+   "t": "to be late",
+   "e": "",
+   "l": "B1",
+   "p": "opozdat"
+  },
+  {
+   "w": "путешествие",
+   "t": "journey",
+   "e": "",
+   "l": "B1",
+   "p": "puteshestviye"
+  },
+  {
+   "w": "бронировать",
+   "t": "to book",
+   "e": "",
+   "l": "B1",
+   "p": "bronirovat"
+  },
+  {
+   "w": "достопримечательность",
+   "t": "sight",
+   "e": "",
+   "l": "B1",
+   "p": "dostoprimechatelnost"
+  },
+  {
+   "w": "пейзаж",
+   "t": "landscape",
+   "e": "",
+   "l": "B1",
+   "p": "peyzazh"
+  },
+  {
+   "w": "берег",
+   "t": "shore",
+   "e": "",
+   "l": "B1",
+   "p": "bereg"
+  },
+  {
+   "w": "воздух",
+   "t": "air",
+   "e": "",
+   "l": "B1",
+   "p": "vozdukh"
+  },
+  {
+   "w": "щенок",
+   "t": "puppy",
+   "e": "",
+   "l": "B1",
+   "p": "shchenok"
+  },
+  {
+   "w": "прогноз",
+   "t": "forecast",
+   "e": "",
+   "l": "B1",
+   "p": "prognoz"
+  },
+  {
+   "w": "гроза",
+   "t": "thunderstorm",
+   "e": "",
+   "l": "B1",
+   "p": "groza"
+  },
+  {
+   "w": "туман",
+   "t": "fog",
+   "e": "",
+   "l": "B1",
+   "p": "tuman"
+  },
+  {
+   "w": "решение",
+   "t": "decision",
+   "e": "",
+   "l": "B1",
+   "p": "reshenie"
+  },
+  {
+   "w": "опыт",
+   "t": "experience",
+   "e": "",
+   "l": "B1",
+   "p": "opyt"
+  },
+  {
+   "w": "улучшать",
+   "t": "to improve",
+   "e": "",
+   "l": "B1",
+   "p": "uluchshat"
+  },
+  {
+   "w": "карьера",
+   "t": "career",
+   "e": "",
+   "l": "B1",
+   "p": "karyera"
+  },
+  {
+   "w": "знания",
+   "t": "knowledge",
+   "e": "",
+   "l": "B1",
+   "p": "znaniya"
+  },
+  {
+   "w": "навык",
+   "t": "skill",
+   "e": "",
+   "l": "B1",
+   "p": "navyk"
+  },
+  {
+   "w": "программа",
+   "t": "program",
+   "e": "",
+   "l": "B1",
+   "p": "programma"
+  },
+  {
+   "w": "скачивать",
+   "t": "to download",
+   "e": "",
+   "l": "B1",
+   "p": "skachivat"
+  },
+  {
+   "w": "устройство",
+   "t": "device",
+   "e": "",
+   "l": "B1",
+   "p": "ustroystvo"
+  },
+  {
+   "w": "срок",
+   "t": "deadline",
+   "e": "",
+   "l": "B1",
+   "p": "srok"
+  },
+  {
+   "w": "бюджет",
+   "t": "budget",
+   "e": "",
+   "l": "B1",
+   "p": "byudzhet"
+  },
+  {
+   "w": "кредит",
+   "t": "loan",
+   "e": "",
+   "l": "B1",
+   "p": "kredit"
+  },
+  {
+   "w": "налог",
+   "t": "tax",
+   "e": "",
+   "l": "B1",
+   "p": "nalog"
+  },
+  {
+   "w": "проблема",
+   "t": "problem",
+   "e": "",
+   "l": "B1",
+   "p": "problema"
+  },
+  {
+   "w": "увлечение",
+   "t": "hobby",
+   "e": "",
+   "l": "B1",
+   "p": "uvlechenie"
+  },
+  {
+   "w": "развиваться",
+   "t": "to develop",
+   "e": "",
+   "l": "B1",
+   "p": "razvivatsya"
+  },
+  {
+   "w": "доверять",
+   "t": "to trust",
+   "e": "",
+   "l": "B1",
+   "p": "doveryat"
+  },
+  {
+   "w": "предлагать",
+   "t": "to suggest",
+   "e": "",
+   "l": "B1",
+   "p": "predlagat"
+  },
+  {
+   "w": "соглашаться",
+   "t": "to agree",
+   "e": "",
+   "l": "B1",
+   "p": "soglashatsya"
+  },
+  {
+   "w": "стараться",
+   "t": "to try hard",
+   "e": "",
+   "l": "B1",
+   "p": "staratsya"
+  },
+  {
+   "w": "выбирать",
+   "t": "to choose",
+   "e": "",
+   "l": "B1",
+   "p": "vybirat"
+  },
+  {
+   "w": "сложный",
+   "t": "complicated",
+   "e": "",
+   "l": "B1",
+   "p": "slozhnyy"
+  },
+  {
+   "w": "полезный",
+   "t": "useful",
+   "e": "",
+   "l": "B1",
+   "p": "poleznyy"
+  },
+  {
+   "w": "дорогой",
+   "t": "expensive",
+   "e": "",
+   "l": "B1",
+   "p": "dorogoy"
+  },
+  {
+   "w": "необходимый",
+   "t": "necessary",
+   "e": "",
+   "l": "B1",
+   "p": "neobkhodimyy"
+  },
+  {
+   "w": "недавно",
+   "t": "recently",
+   "e": "",
+   "l": "B1",
+   "p": "nedavno"
+  },
+  {
+   "w": "сразу",
+   "t": "immediately",
+   "e": "",
+   "l": "B1",
+   "p": "srazu"
+  },
+  {
+   "w": "великодушный",
+   "t": "generous",
+   "e": "",
+   "l": "B2",
+   "p": "velikodushnyy"
+  },
+  {
+   "w": "ревность",
+   "t": "jealousy",
+   "e": "",
+   "l": "B2",
+   "p": "revnost"
+  },
+  {
+   "w": "заботливый",
+   "t": "caring",
+   "e": "",
+   "l": "B2",
+   "p": "zabotlivyy"
+  },
+  {
+   "w": "ответственность",
+   "t": "responsibility",
+   "e": "",
+   "l": "B2",
+   "p": "otvetstvennost"
+  },
+  {
+   "w": "усыновить",
+   "t": "to adopt",
+   "e": "",
+   "l": "B2",
+   "p": "usynovit"
+  },
+  {
+   "w": "близнецы",
+   "t": "twins",
+   "e": "",
+   "l": "B2",
+   "p": "bliznetsy"
+  },
+  {
+   "w": "наследство",
+   "t": "inheritance",
+   "e": "",
+   "l": "B2",
+   "p": "nasledstvo"
+  },
+  {
+   "w": "позвоночник",
+   "t": "spine",
+   "e": "",
+   "l": "B2",
+   "p": "pozvonochnik"
+  },
+  {
+   "w": "лодыжка",
+   "t": "ankle",
+   "e": "",
+   "l": "B2",
+   "p": "lodyzhka"
+  },
+  {
+   "w": "ресницы",
+   "t": "eyelashes",
+   "e": "",
+   "l": "B2",
+   "p": "resnitsy"
+  },
+  {
+   "w": "аллергия",
+   "t": "allergy",
+   "e": "",
+   "l": "B2",
+   "p": "allergiya"
+  },
+  {
+   "w": "выздоровление",
+   "t": "recovery",
+   "e": "",
+   "l": "B2",
+   "p": "vyzdorovlenie"
+  },
+  {
+   "w": "прививка",
+   "t": "vaccination",
+   "e": "",
+   "l": "B2",
+   "p": "privivka"
+  },
+  {
+   "w": "бессонница",
+   "t": "insomnia",
+   "e": "",
+   "l": "B2",
+   "p": "bessonnitsa"
+  },
+  {
+   "w": "хронический",
+   "t": "chronic",
+   "e": "",
+   "l": "B2",
+   "p": "khronicheskiy"
+  },
+  {
+   "w": "осложнение",
+   "t": "complication",
+   "e": "",
+   "l": "B2",
+   "p": "oslozhnenie"
+  },
+  {
+   "w": "раздражение",
+   "t": "irritation",
+   "e": "",
+   "l": "B2",
+   "p": "razdrazhenie"
+  },
+  {
+   "w": "смущение",
+   "t": "embarrassment",
+   "e": "",
+   "l": "B2",
+   "p": "smushchenie"
+  },
+  {
+   "w": "сочувствие",
+   "t": "sympathy",
+   "e": "",
+   "l": "B2",
+   "p": "sochuvstvie"
+  },
+  {
+   "w": "высокомерный",
+   "t": "arrogant",
+   "e": "",
+   "l": "B2",
+   "p": "vysokomernyy"
+  },
+  {
+   "w": "сдержанный",
+   "t": "reserved",
+   "e": "",
+   "l": "B2",
+   "p": "sderzhannyy"
+  },
+  {
+   "w": "доброжелательный",
+   "t": "benevolent",
+   "e": "",
+   "l": "B2",
+   "p": "dobrozhelatelnyy"
+  },
+  {
+   "w": "конфликт",
+   "t": "conflict",
+   "e": "",
+   "l": "B2",
+   "p": "konflikt"
+  },
+  {
+   "w": "расставание",
+   "t": "breakup",
+   "e": "",
+   "l": "B2",
+   "p": "rasstavanie"
+  },
+  {
+   "w": "жильё",
+   "t": "housing",
+   "e": "",
+   "l": "B2",
+   "p": "zhilyo"
+  },
+  {
+   "w": "арендовать",
+   "t": "to rent",
+   "e": "",
+   "l": "B2",
+   "p": "arendovat"
+  },
+  {
+   "w": "кладовка",
+   "t": "storeroom",
+   "e": "",
+   "l": "B2",
+   "p": "kladovka"
+  },
+  {
+   "w": "отопление",
+   "t": "heating",
+   "e": "",
+   "l": "B2",
+   "p": "otoplenie"
+  },
+  {
+   "w": "ингредиент",
+   "t": "ingredient",
+   "e": "",
+   "l": "B2",
+   "p": "ingredient"
+  },
+  {
+   "w": "деликатес",
+   "t": "delicacy",
+   "e": "",
+   "l": "B2",
+   "p": "delikates"
+  },
+  {
+   "w": "аппетитный",
+   "t": "appetizing",
+   "e": "",
+   "l": "B2",
+   "p": "appetitnyy"
+  },
+  {
+   "w": "закуска",
+   "t": "appetizer",
+   "e": "",
+   "l": "B2",
+   "p": "zakuska"
+  },
+  {
+   "w": "обжаривать",
+   "t": "to fry",
+   "e": "",
+   "l": "B2",
+   "p": "obzharivat"
+  },
+  {
+   "w": "аксессуар",
+   "t": "accessory",
+   "e": "",
+   "l": "B2",
+   "p": "aksessuar"
+  },
+  {
+   "w": "примерочная",
+   "t": "fitting room",
+   "e": "",
+   "l": "B2",
+   "p": "primerochnaya"
+  },
+  {
+   "w": "ткань",
+   "t": "fabric",
+   "e": "",
+   "l": "B2",
+   "p": "tkan"
+  },
+  {
+   "w": "сезонная распродажа",
+   "t": "seasonal sale",
+   "e": "",
+   "l": "B2",
+   "p": "sezonnaya rasprodazha"
+  },
+  {
+   "w": "возврат",
+   "t": "refund",
+   "e": "",
+   "l": "B2",
+   "p": "vozvrat"
+  },
+  {
+   "w": "гарантия",
+   "t": "warranty",
+   "e": "",
+   "l": "B2",
+   "p": "garantiya"
+  },
+  {
+   "w": "пешеход",
+   "t": "pedestrian",
+   "e": "",
+   "l": "B2",
+   "p": "peshekhod"
+  },
+  {
+   "w": "пригород",
+   "t": "suburb",
+   "e": "",
+   "l": "B2",
+   "p": "prigorod"
+  },
+  {
+   "w": "багаж",
+   "t": "luggage",
+   "e": "",
+   "l": "B2",
+   "p": "bagazh"
+  },
+  {
+   "w": "путёвка",
+   "t": "travel package",
+   "e": "",
+   "l": "B2",
+   "p": "putyovka"
+  },
+  {
+   "w": "заповедник",
+   "t": "nature reserve",
+   "e": "",
+   "l": "B2",
+   "p": "zapovednik"
+  },
+  {
+   "w": "ущелье",
+   "t": "gorge",
+   "e": "",
+   "l": "B2",
+   "p": "ushchelye"
+  },
+  {
+   "w": "водопад",
+   "t": "waterfall",
+   "e": "",
+   "l": "B2",
+   "p": "vodopad"
+  },
+  {
+   "w": "перелётные птицы",
+   "t": "migratory birds",
+   "e": "",
+   "l": "B2",
+   "p": "pereletnye ptitsy"
+  },
+  {
+   "w": "хищник",
+   "t": "predator",
+   "e": "",
+   "l": "B2",
+   "p": "khishchnik"
+  },
+  {
+   "w": "зимовать",
+   "t": "to overwinter",
+   "e": "",
+   "l": "B2",
+   "p": "zimovat"
+  },
+  {
+   "w": "заморозки",
+   "t": "frost",
+   "e": "",
+   "l": "B2",
+   "p": "zamorozki"
+  },
+  {
+   "w": "ливень",
+   "t": "downpour",
+   "e": "",
+   "l": "B2",
+   "p": "liven"
+  },
+  {
+   "w": "прогноз погоды",
+   "t": "weather forecast",
+   "e": "",
+   "l": "B2",
+   "p": "prognoz pogody"
+  },
+  {
+   "w": "переговоры",
+   "t": "negotiations",
+   "e": "",
+   "l": "B2",
+   "p": "peregovory"
+  },
+  {
+   "w": "последствие",
+   "t": "consequence",
+   "e": "",
+   "l": "B2",
+   "p": "posledstviye"
+  },
+  {
+   "w": "неохотно",
+   "t": "reluctantly",
+   "e": "",
+   "l": "B2",
+   "p": "neokhotno"
+  },
+  {
+   "w": "сотрудничество",
+   "t": "cooperation",
+   "e": "",
+   "l": "B2",
+   "p": "sotrudnichestvo"
+  },
+  {
+   "w": "увольнение",
+   "t": "dismissal",
+   "e": "",
+   "l": "B2",
+   "p": "uvolneniye"
+  },
+  {
+   "w": "повышение",
+   "t": "promotion",
+   "e": "",
+   "l": "B2",
+   "p": "povysheniye"
+  },
+  {
+   "w": "стипендия",
+   "t": "scholarship",
+   "e": "",
+   "l": "B2",
+   "p": "stipendiya"
+  },
+  {
+   "w": "диссертация",
+   "t": "dissertation",
+   "e": "",
+   "l": "B2",
+   "p": "dissertatsiya"
+  },
+  {
+   "w": "преподаватель",
+   "t": "lecturer",
+   "e": "",
+   "l": "B2",
+   "p": "prepodavatel"
+  },
+  {
+   "w": "разработка",
+   "t": "development",
+   "e": "",
+   "l": "B2",
+   "p": "razrabotka"
+  },
+  {
+   "w": "приложение",
+   "t": "application (app)",
+   "e": "",
+   "l": "B2",
+   "p": "prilozheniye"
+  },
+  {
+   "w": "обновление",
+   "t": "update",
+   "e": "",
+   "l": "B2",
+   "p": "obnovleniye"
+  },
+  {
+   "w": "сбой",
+   "t": "failure, glitch",
+   "e": "",
+   "l": "B2",
+   "p": "sboy"
+  },
+  {
+   "w": "откладывать",
+   "t": "to postpone",
+   "e": "",
+   "l": "B2",
+   "p": "otkladyvat"
+  },
+  {
+   "w": "своевременно",
+   "t": "in a timely manner",
+   "e": "",
+   "l": "B2",
+   "p": "svoyevremenno"
+  },
+  {
+   "w": "сбережения",
+   "t": "savings",
+   "e": "",
+   "l": "B2",
+   "p": "sberezheniya"
+  },
+  {
+   "w": "инфляция",
+   "t": "inflation",
+   "e": "",
+   "l": "B2",
+   "p": "inflyatsiya"
+  },
+  {
+   "w": "неравенство",
+   "t": "inequality",
+   "e": "",
+   "l": "B2",
+   "p": "neravenstvo"
+  },
+  {
+   "w": "волонтёр",
+   "t": "volunteer",
+   "e": "",
+   "l": "B2",
+   "p": "volontyor"
+  },
+  {
+   "w": "выборы",
+   "t": "elections",
+   "e": "",
+   "l": "B2",
+   "p": "vybory"
+  },
+  {
+   "w": "рукоделие",
+   "t": "handicraft",
+   "e": "",
+   "l": "B2",
+   "p": "rukodeliye"
+  },
+  {
+   "w": "коллекционировать",
+   "t": "to collect (as a hobby)",
+   "e": "",
+   "l": "B2",
+   "p": "kollektsionirovat"
+  },
+  {
+   "w": "достигать",
+   "t": "to achieve",
+   "e": "",
+   "l": "B2",
+   "p": "dostigat"
+  },
+  {
+   "w": "справляться",
+   "t": "to cope with",
+   "e": "",
+   "l": "B2",
+   "p": "spravlyatsya"
+  },
+  {
+   "w": "обеспечивать",
+   "t": "to provide, ensure",
+   "e": "",
+   "l": "B2",
+   "p": "obespechivat"
+  },
+  {
+   "w": "надёжный",
+   "t": "reliable",
+   "e": "",
+   "l": "B2",
+   "p": "nadyozhnyy"
+  },
+  {
+   "w": "значительно",
+   "t": "significantly",
+   "e": "",
+   "l": "B2",
+   "p": "znachitelno"
+  },
+  {
+   "w": "вместо",
+   "t": "instead of",
+   "e": "",
+   "l": "B2",
+   "p": "vmesto"
+  },
+  {
+   "w": "недоверчивый",
+   "t": "distrustful",
+   "e": "",
+   "l": "C1",
+   "p": "nedoverchivyy"
+  },
+  {
+   "w": "упрямство",
+   "t": "stubbornness",
+   "e": "",
+   "l": "C1",
+   "p": "upryamstvo"
+  },
+  {
+   "w": "сострадание",
+   "t": "compassion",
+   "e": "",
+   "l": "C1",
+   "p": "sostradaniye"
+  },
+  {
+   "w": "недуг",
+   "t": "ailment",
+   "e": "",
+   "l": "C1",
+   "p": "nedug"
+  },
+  {
+   "w": "предубеждение",
+   "t": "prejudice",
+   "e": "",
+   "l": "C1",
+   "p": "predubezhdeniye"
+  },
+  {
+   "w": "привязанность",
+   "t": "attachment",
+   "e": "",
+   "l": "C1",
+   "p": "privyazannost"
+  },
+  {
+   "w": "предки",
+   "t": "ancestors",
+   "e": "",
+   "l": "C1",
+   "p": "predki"
+  },
+  {
+   "w": "потомки",
+   "t": "descendants",
+   "e": "",
+   "l": "C1",
+   "p": "potomki"
+  },
+  {
+   "w": "опекун",
+   "t": "guardian",
+   "e": "",
+   "l": "C1",
+   "p": "opekun"
+  },
+  {
+   "w": "сутулиться",
+   "t": "to stoop",
+   "e": "",
+   "l": "C1",
+   "p": "sutulitsya"
+  },
+  {
+   "w": "морщина",
+   "t": "wrinkle",
+   "e": "",
+   "l": "C1",
+   "p": "morshchina"
+  },
+  {
+   "w": "кровообращение",
+   "t": "blood circulation",
+   "e": "",
+   "l": "C1",
+   "p": "krovoobrashcheniye"
+  },
+  {
+   "w": "иммунитет",
+   "t": "immunity",
+   "e": "",
+   "l": "C1",
+   "p": "immunitet"
+  },
+  {
+   "w": "тревожность",
+   "t": "anxiety",
+   "e": "",
+   "l": "C1",
+   "p": "trevozhnost"
+  },
+  {
+   "w": "раздражительный",
+   "t": "irritable",
+   "e": "",
+   "l": "C1",
+   "p": "razdrazhitelnyy"
+  },
+  {
+   "w": "отчуждение",
+   "t": "alienation",
+   "e": "",
+   "l": "C1",
+   "p": "otchuzhdeniye"
+  },
+  {
+   "w": "тоска",
+   "t": "melancholy",
+   "e": "",
+   "l": "C1",
+   "p": "toska"
+  },
+  {
+   "w": "раскаяние",
+   "t": "remorse",
+   "e": "",
+   "l": "C1",
+   "p": "raskayaniye"
+  },
+  {
+   "w": "негодование",
+   "t": "indignation",
+   "e": "",
+   "l": "C1",
+   "p": "negodovaniye"
+  },
+  {
+   "w": "благодарность",
+   "t": "gratitude",
+   "e": "",
+   "l": "C1",
+   "p": "blagodarnost"
+  },
+  {
+   "w": "предательство",
+   "t": "betrayal",
+   "e": "",
+   "l": "C1",
+   "p": "predatelstvo"
+  },
+  {
+   "w": "взаимопонимание",
+   "t": "mutual understanding",
+   "e": "",
+   "l": "C1",
+   "p": "vzaimoponimaniye"
+  },
+  {
+   "w": "сплотить",
+   "t": "to unite",
+   "e": "",
+   "l": "C1",
+   "p": "splotit"
+  },
+  {
+   "w": "отдалиться",
+   "t": "to grow apart",
+   "e": "",
+   "l": "C1",
+   "p": "otdalitsya"
+  },
+  {
+   "w": "неразлучный",
+   "t": "inseparable",
+   "e": "",
+   "l": "C1",
+   "p": "nerazluchnyy"
+  },
+  {
+   "w": "сноха",
+   "t": "daughter-in-law",
+   "e": "",
+   "l": "C1",
+   "p": "snokha"
+  },
+  {
+   "w": "деверь",
+   "t": "husband's brother",
+   "e": "",
+   "l": "C1",
+   "p": "dever"
+  },
+  {
+   "w": "недоброжелатель",
+   "t": "ill-wisher",
+   "e": "",
+   "l": "C1",
+   "p": "nedobrozhelatel"
+  },
+  {
+   "w": "самолюбие",
+   "t": "self-esteem",
+   "e": "",
+   "l": "C1",
+   "p": "samolyubiye"
+  },
+  {
+   "w": "обустраивать",
+   "t": "to furnish, to set up",
+   "e": "",
+   "l": "C1",
+   "p": "obustraivat"
+  },
+  {
+   "w": "застеклённый балкон",
+   "t": "glazed-in balcony",
+   "e": "",
+   "l": "C1",
+   "p": "zastyoklyonny balkon"
+  },
+  {
+   "w": "утварь",
+   "t": "utensils, household items",
+   "e": "",
+   "l": "C1",
+   "p": "utvar"
+  },
+  {
+   "w": "прихожая",
+   "t": "entrance hall",
+   "e": "",
+   "l": "C1",
+   "p": "prikhozhaya"
+  },
+  {
+   "w": "засолка",
+   "t": "pickling, salting",
+   "e": "",
+   "l": "C1",
+   "p": "zasolka"
+  },
+  {
+   "w": "перекусить",
+   "t": "to have a snack",
+   "e": "",
+   "l": "C1",
+   "p": "perekusit"
+  },
+  {
+   "w": "утолить жажду",
+   "t": "to quench one's thirst",
+   "e": "",
+   "l": "C1",
+   "p": "utolit zhazhdu"
+  },
+  {
+   "w": "дегустация",
+   "t": "tasting",
+   "e": "",
+   "l": "C1",
+   "p": "degustatsiya"
+  },
+  {
+   "w": "заварить",
+   "t": "to brew",
+   "e": "",
+   "l": "C1",
+   "p": "zavarit"
+  },
+  {
+   "w": "в обтяжку",
+   "t": "skin-tight",
+   "e": "",
+   "l": "C1",
+   "p": "v obtyazhku"
+  },
+  {
+   "w": "подкладка",
+   "t": "lining",
+   "e": "",
+   "l": "C1",
+   "p": "podkladka"
+  },
+  {
+   "w": "ушить",
+   "t": "to take in (clothes)",
+   "e": "",
+   "l": "C1",
+   "p": "ushit"
+  },
+  {
+   "w": "носить как влитое",
+   "t": "to fit like a glove",
+   "e": "",
+   "l": "C1",
+   "p": "nosit kak vlitoe"
+  },
+  {
+   "w": "торговаться",
+   "t": "to haggle",
+   "e": "",
+   "l": "C1",
+   "p": "torgovatsya"
+  },
+  {
+   "w": "расточительный",
+   "t": "wasteful, extravagant",
+   "e": "",
+   "l": "C1",
+   "p": "rastochitelny"
+  },
+  {
+   "w": "застройка",
+   "t": "development (urban)",
+   "e": "",
+   "l": "C1",
+   "p": "zastroyka"
+  },
+  {
+   "w": "окраина",
+   "t": "outskirts",
+   "e": "",
+   "l": "C1",
+   "p": "okraina"
+  },
+  {
+   "w": "путепровод",
+   "t": "overpass, flyover",
+   "e": "",
+   "l": "C1",
+   "p": "puteprovod"
+  },
+  {
+   "w": "маршрутка",
+   "t": "minibus, shared taxi",
+   "e": "",
+   "l": "C1",
+   "p": "marshrutka"
+  },
+  {
+   "w": "бескрайний",
+   "t": "boundless, vast",
+   "e": "",
+   "l": "C1",
+   "p": "beskrayniy"
+  },
+  {
+   "w": "гололёд",
+   "t": "black ice",
+   "e": "",
+   "l": "C1",
+   "p": "gololyod"
+  },
+  {
+   "w": "затяжные дожди",
+   "t": "prolonged rains",
+   "e": "",
+   "l": "C1",
+   "p": "zatyazhnye dozhdi"
+  },
+  {
+   "w": "добросовестный",
+   "t": "conscientious",
+   "e": "",
+   "l": "C1",
+   "p": "dobrosovestnyy"
+  },
+  {
+   "w": "предприимчивый",
+   "t": "enterprising",
+   "e": "",
+   "l": "C1",
+   "p": "predpriimchivyy"
+  },
+  {
+   "w": "кропотливый",
+   "t": "painstaking",
+   "e": "",
+   "l": "C1",
+   "p": "kropotlivyy"
+  },
+  {
+   "w": "подрывать",
+   "t": "to undermine",
+   "e": "",
+   "l": "C1",
+   "p": "podryvat'"
+  },
+  {
+   "w": "беспрецедентный",
+   "t": "unprecedented",
+   "e": "",
+   "l": "C1",
+   "p": "besprecedentnyy"
+  },
+  {
+   "w": "дотошный",
+   "t": "meticulous",
+   "e": "",
+   "l": "C1",
+   "p": "dotoshnyy"
+  },
+  {
+   "w": "квалификация",
+   "t": "qualification",
+   "e": "",
+   "l": "C1",
+   "p": "kvalifikatsiya"
+  },
+  {
+   "w": "совместительство",
+   "t": "moonlighting, part-time second job",
+   "e": "",
+   "l": "C1",
+   "p": "sovmestitel'stvo"
+  },
+  {
+   "w": "аттестация",
+   "t": "assessment, certification",
+   "e": "",
+   "l": "C1",
+   "p": "attestatsiya"
+  },
+  {
+   "w": "стажировка",
+   "t": "internship",
+   "e": "",
+   "l": "C1",
+   "p": "stazhirovka"
+  },
+  {
+   "w": "вникать",
+   "t": "to delve into",
+   "e": "",
+   "l": "C1",
+   "p": "vnikat'"
+  },
+  {
+   "w": "алгоритм",
+   "t": "algorithm",
+   "e": "",
+   "l": "C1",
+   "p": "algoritm"
+  },
+  {
+   "w": "уязвимость",
+   "t": "vulnerability",
+   "e": "",
+   "l": "C1",
+   "p": "uyazvimost'"
+  },
+  {
+   "w": "шифрование",
+   "t": "encryption",
+   "e": "",
+   "l": "C1",
+   "p": "shifrovanie"
+  },
+  {
+   "w": "внедрять",
+   "t": "to implement, introduce",
+   "e": "",
+   "l": "C1",
+   "p": "vnedryat'"
+  },
+  {
+   "w": "сроки",
+   "t": "deadlines",
+   "e": "",
+   "l": "C1",
+   "p": "sroki"
+  },
+  {
+   "w": "оперативно",
+   "t": "promptly",
+   "e": "",
+   "l": "C1",
+   "p": "operativno"
+  },
+  {
+   "w": "впопад",
+   "t": "aptly, at the right moment",
+   "e": "",
+   "l": "C1",
+   "p": "vpopad"
+  },
+  {
+   "w": "отсрочка",
+   "t": "deferral, postponement",
+   "e": "",
+   "l": "C1",
+   "p": "otsrochka"
+  },
+  {
+   "w": "бережливый",
+   "t": "thrifty",
+   "e": "",
+   "l": "C1",
+   "p": "berezhlivyy"
+  },
+  {
+   "w": "задолженность",
+   "t": "debt, arrears",
+   "e": "",
+   "l": "C1",
+   "p": "zadolzhennost'"
+  },
+  {
+   "w": "накопления",
+   "t": "savings",
+   "e": "",
+   "l": "C1",
+   "p": "nakopleniya"
+  },
+  {
+   "w": "расточительность",
+   "t": "wastefulness",
+   "e": "",
+   "l": "C1",
+   "p": "rastochitel'nost'"
+  },
+  {
+   "w": "сплочённость",
+   "t": "cohesion, solidarity",
+   "e": "",
+   "l": "C1",
+   "p": "splochyonnost'"
+  },
+  {
+   "w": "предрассудок",
+   "t": "prejudice",
+   "e": "",
+   "l": "C1",
+   "p": "predrassudok"
+  },
+  {
+   "w": "волонтёрство",
+   "t": "volunteering",
+   "e": "",
+   "l": "C1",
+   "p": "volontyorstvo"
+  },
+  {
+   "w": "коллекционирование",
+   "t": "collecting (as a hobby)",
+   "e": "",
+   "l": "C1",
+   "p": "kollektsionirovanie"
+  },
+  {
+   "w": "азарт",
+   "t": "zeal, passion",
+   "e": "",
+   "l": "C1",
+   "p": "azart"
+  },
+  {
+   "w": "скрупулёзный",
+   "t": "scrupulous",
+   "e": "",
+   "l": "C1",
+   "p": "skrupulyozny"
+  },
+  {
+   "w": "упорство",
+   "t": "persistence",
+   "e": "",
+   "l": "C1",
+   "p": "uporstvo"
+  },
+  {
+   "w": "затевать",
+   "t": "to start up, to embark on",
+   "e": "",
+   "l": "C1",
+   "p": "zatevat'"
+  },
+  {
+   "w": "обуздать",
+   "t": "to curb, restrain",
+   "e": "",
+   "l": "C1",
+   "p": "obuzdat'"
+  },
+  {
+   "w": "отстаивать",
+   "t": "to defend, uphold",
+   "e": "",
+   "l": "C1",
+   "p": "otstaivat'"
+  },
+  {
+   "w": "предвзятый",
+   "t": "biased",
+   "e": "",
+   "l": "C1",
+   "p": "predvzyatyy"
+  },
+  {
+   "w": "неукоснительно",
+   "t": "strictly, unswervingly",
+   "e": "",
+   "l": "C1",
+   "p": "neukosnitel'no"
+  },
+  {
+   "w": "вопреки",
+   "t": "despite, contrary to",
+   "e": "",
+   "l": "C1",
+   "p": "vopreki"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Я люблю чай с молоком",
+   "t": "I like tea with milk",
+   "l": "A1"
+  },
+  {
+   "s": "Мама готовит суп на кухне",
+   "t": "Mom is cooking soup in the kitchen",
+   "l": "A1"
+  },
+  {
+   "s": "Мы живем в большом доме",
+   "t": "We live in a big house",
+   "l": "A1"
+  },
+  {
+   "s": "Брат читает книгу в комнате",
+   "t": "My brother is reading a book in the room",
+   "l": "A1"
+  },
+  {
+   "s": "Сегодня на улице тепло",
+   "t": "It is warm outside today",
+   "l": "A1"
+  },
+  {
+   "s": "Я покупаю хлеб в магазине",
+   "t": "I buy bread at the store",
+   "l": "A1"
+  },
+  {
+   "s": "Папа пьет кофе утром",
+   "t": "Dad drinks coffee in the morning",
+   "l": "A1"
+  },
+  {
+   "s": "Сестра рисует красную машину",
+   "t": "My sister is drawing a red car",
+   "l": "A1"
+  },
+  {
+   "s": "Мы едем на поезде",
+   "t": "We are traveling by train",
+   "l": "A1"
+  },
+  {
+   "s": "Дети играют во дворе",
+   "t": "The children are playing in the yard",
+   "l": "A1"
+  },
+  {
+   "s": "Я ем яблоко и грушу",
+   "t": "I eat an apple and a pear",
+   "l": "A1"
+  },
+  {
+   "s": "Сегодня идет холодный дождь",
+   "t": "A cold rain is falling today",
+   "l": "A1"
+  },
+  {
+   "s": "Бабушка вяжет теплый шарф",
+   "t": "Grandma is knitting a warm scarf",
+   "l": "A1"
+  },
+  {
+   "s": "Мы смотрим фильм дома",
+   "t": "We are watching a movie at home",
+   "l": "A1"
+  },
+  {
+   "s": "Я хочу купить молоко",
+   "t": "I want to buy milk",
+   "l": "A1"
+  },
+  {
+   "s": "Наш автобус едет быстро",
+   "t": "Our bus is going fast",
+   "l": "A1"
+  },
+  {
+   "s": "Кошка спит на диване",
+   "t": "The cat is sleeping on the sofa",
+   "l": "A1"
+  },
+  {
+   "s": "Я гуляю в парке вечером",
+   "t": "I walk in the park in the evening",
+   "l": "A1"
+  },
+  {
+   "s": "Это мой новый друг",
+   "t": "This is my new friend",
+   "l": "A1"
+  },
+  {
+   "s": "Я работаю в школе",
+   "t": "I work at a school",
+   "l": "A1"
+  },
+  {
+   "s": "Мой папа работает в банке",
+   "t": "My dad works at a bank",
+   "l": "A1"
+  },
+  {
+   "s": "Мы учим русский язык",
+   "t": "We are learning the Russian language",
+   "l": "A1"
+  },
+  {
+   "s": "Она учится в университете",
+   "t": "She studies at a university",
+   "l": "A1"
+  },
+  {
+   "s": "Мой брат читает книгу",
+   "t": "My brother is reading a book",
+   "l": "A1"
+  },
+  {
+   "s": "У меня болит голова",
+   "t": "I have a headache",
+   "l": "A1"
+  },
+  {
+   "s": "Сегодня я хорошо себя чувствую",
+   "t": "Today I feel good",
+   "l": "A1"
+  },
+  {
+   "s": "Мама идёт к врачу",
+   "t": "Mom is going to the doctor",
+   "l": "A1"
+  },
+  {
+   "s": "Я очень рад сегодня",
+   "t": "I am very happy today",
+   "l": "A1"
+  },
+  {
+   "s": "Моя сестра грустная сегодня",
+   "t": "My sister is sad today",
+   "l": "A1"
+  },
+  {
+   "s": "Я думаю, это хорошо",
+   "t": "I think this is good",
+   "l": "A1"
+  },
+  {
+   "s": "Этот фильм мне нравится",
+   "t": "I like this movie",
+   "l": "A1"
+  },
+  {
+   "s": "Завтра мы идём в парк",
+   "t": "Tomorrow we are going to the park",
+   "l": "A1"
+  },
+  {
+   "s": "Я хочу купить хлеб",
+   "t": "I want to buy bread",
+   "l": "A1"
+  },
+  {
+   "s": "В субботу мы едем домой",
+   "t": "On Saturday we are going home",
+   "l": "A1"
+  },
+  {
+   "s": "Мой друг любит спорт",
+   "t": "My friend loves sports",
+   "l": "A1"
+  },
+  {
+   "s": "В городе много людей",
+   "t": "There are many people in the city",
+   "l": "A1"
+  },
+  {
+   "s": "Наша семья живёт здесь",
+   "t": "Our family lives here",
+   "l": "A1"
+  },
+  {
+   "s": "Мы работаем каждый день",
+   "t": "We work every day",
+   "l": "A1"
+  },
+  {
+   "s": "Вчера мы ходили в большой магазин",
+   "t": "Yesterday we went to a big store",
+   "l": "A2"
+  },
+  {
+   "s": "Завтра я поеду к бабушке",
+   "t": "Tomorrow I will go to my grandmother's",
+   "l": "A2"
+  },
+  {
+   "s": "Сегодня на улице очень холодно",
+   "t": "It is very cold outside today",
+   "l": "A2"
+  },
+  {
+   "s": "Мама приготовила вкусный суп на обед",
+   "t": "Mom made a tasty soup for lunch",
+   "l": "A2"
+  },
+  {
+   "s": "Мы купили хлеб и молоко",
+   "t": "We bought bread and milk",
+   "l": "A2"
+  },
+  {
+   "s": "Завтра мы пойдём гулять в парк",
+   "t": "Tomorrow we will go for a walk in the park",
+   "l": "A2"
+  },
+  {
+   "s": "Вчера вечером я смотрел интересный фильм",
+   "t": "Yesterday evening I watched an interesting movie",
+   "l": "A2"
+  },
+  {
+   "s": "Наша квартира находится на третьем этаже",
+   "t": "Our apartment is on the third floor",
+   "l": "A2"
+  },
+  {
+   "s": "Я хочу купить новую куртку",
+   "t": "I want to buy a new jacket",
+   "l": "A2"
+  },
+  {
+   "s": "Поезд в Москву отправляется в восемь часов",
+   "t": "The train to Moscow departs at eight o'clock",
+   "l": "A2"
+  },
+  {
+   "s": "Вчера мы долго ждали автобус",
+   "t": "Yesterday we waited a long time for the bus",
+   "l": "A2"
+  },
+  {
+   "s": "Летом мы поедем на море",
+   "t": "In the summer we will go to the sea",
+   "l": "A2"
+  },
+  {
+   "s": "Брат любит играть в футбол",
+   "t": "My brother likes to play football",
+   "l": "A2"
+  },
+  {
+   "s": "Утром я пью чай с лимоном",
+   "t": "In the morning I drink tea with lemon",
+   "l": "A2"
+  },
+  {
+   "s": "Вчера шёл дождь целый день",
+   "t": "Yesterday it rained all day long",
+   "l": "A2"
+  },
+  {
+   "s": "Мы с друзьями пойдём в кино",
+   "t": "My friends and I will go to the cinema",
+   "l": "A2"
+  },
+  {
+   "s": "На кухне стоит большой холодильник",
+   "t": "There is a big refrigerator in the kitchen",
+   "l": "A2"
+  },
+  {
+   "s": "Я забыл дома свой телефон",
+   "t": "I forgot my phone at home",
+   "l": "A2"
+  },
+  {
+   "s": "Сестра купила красивое платье в магазине",
+   "t": "My sister bought a beautiful dress at the store",
+   "l": "A2"
+  },
+  {
+   "s": "Завтра будет тепло и солнечно",
+   "t": "Tomorrow it will be warm and sunny",
+   "l": "A2"
+  },
+  {
+   "s": "Вчера я работал в офисе",
+   "t": "Yesterday I worked in the office",
+   "l": "A2"
+  },
+  {
+   "s": "Завтра мы пойдём на урок",
+   "t": "Tomorrow we will go to class",
+   "l": "A2"
+  },
+  {
+   "s": "Моя сестра учится в университете",
+   "t": "My sister studies at the university",
+   "l": "A2"
+  },
+  {
+   "s": "Вчера у меня болела голова",
+   "t": "Yesterday I had a headache",
+   "l": "A2"
+  },
+  {
+   "s": "Я был очень рад тебя видеть",
+   "t": "I was very glad to see you",
+   "l": "A2"
+  },
+  {
+   "s": "Я думаю что это хорошая идея",
+   "t": "I think that this is a good idea",
+   "l": "A2"
+  },
+  {
+   "s": "Мой брат хочет найти новую работу",
+   "t": "My brother wants to find a new job",
+   "l": "A2"
+  },
+  {
+   "s": "Врач сказал что я здоров",
+   "t": "The doctor said that I am healthy",
+   "l": "A2"
+  },
+  {
+   "s": "Сегодня я чувствую себя плохо",
+   "t": "Today I feel bad",
+   "l": "A2"
+  },
+  {
+   "s": "Мы вчера говорили о работе",
+   "t": "We talked about work yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "На следующей неделе у нас экзамен",
+   "t": "Next week we have an exam",
+   "l": "A2"
+  },
+  {
+   "s": "Моя мама сегодня очень устала",
+   "t": "My mom is very tired today",
+   "l": "A2"
+  },
+  {
+   "s": "Я хочу изучать русский язык",
+   "t": "I want to study the Russian language",
+   "l": "A2"
+  },
+  {
+   "s": "В нашем городе много парков",
+   "t": "There are many parks in our city",
+   "l": "A2"
+  },
+  {
+   "s": "Вчера мы купили новые книги",
+   "t": "Yesterday we bought new books",
+   "l": "A2"
+  },
+  {
+   "s": "Я не согласен с этим мнением",
+   "t": "I do not agree with this opinion",
+   "l": "A2"
+  },
+  {
+   "s": "Через час я позвоню врачу",
+   "t": "In an hour I will call the doctor",
+   "l": "A2"
+  },
+  {
+   "s": "Все люди должны уважать друг друга",
+   "t": "All people must respect each other",
+   "l": "A2"
+  },
+  {
+   "s": "Мой друг не любит свою работу",
+   "t": "My friend does not like his job",
+   "l": "A2"
+  },
+  {
+   "s": "Я думаю что нам нужно поменять наш старый диван",
+   "t": "I think we need to replace our old sofa",
+   "l": "B1"
+  },
+  {
+   "s": "Вчера мы долго выбирали подарок для моей мамы",
+   "t": "Yesterday we spent a long time choosing a gift for my mom",
+   "l": "B1"
+  },
+  {
+   "s": "Мне очень нравится готовить ужин вместе с семьёй",
+   "t": "I really like cooking dinner together with my family",
+   "l": "B1"
+  },
+  {
+   "s": "В выходные мы обычно ездим за город на дачу",
+   "t": "On weekends we usually go out of town to our country house",
+   "l": "B1"
+  },
+  {
+   "s": "Сегодня на улице очень холодно поэтому я надену тёплую куртку",
+   "t": "It is very cold outside today so I will put on a warm jacket",
+   "l": "B1"
+  },
+  {
+   "s": "Этот магазин предлагает хорошие скидки на свежие овощи и фрукты",
+   "t": "This store offers good discounts on fresh vegetables and fruit",
+   "l": "B1"
+  },
+  {
+   "s": "Мы решили провести отпуск на море в этом году",
+   "t": "We decided to spend our vacation by the sea this year",
+   "l": "B1"
+  },
+  {
+   "s": "Мой брат всегда опаздывает на работу из-за пробок",
+   "t": "My brother is always late for work because of traffic jams",
+   "l": "B1"
+  },
+  {
+   "s": "Я хочу улучшить свой английский поэтому хожу на курсы",
+   "t": "I want to improve my English so I go to courses",
+   "l": "B1"
+  },
+  {
+   "s": "На прошлой неделе мы ходили в новый ресторан рядом с домом",
+   "t": "Last week we went to a new restaurant near our house",
+   "l": "B1"
+  },
+  {
+   "s": "Мне кажется что в этом районе очень удобно жить",
+   "t": "It seems to me that it is very convenient to live in this area",
+   "l": "B1"
+  },
+  {
+   "s": "Когда у меня есть свободное время я люблю читать книги",
+   "t": "When I have free time I like to read books",
+   "l": "B1"
+  },
+  {
+   "s": "Нам пришлось долго ждать автобус под сильным дождём",
+   "t": "We had to wait a long time for the bus in the heavy rain",
+   "l": "B1"
+  },
+  {
+   "s": "Она купила себе красивое платье для праздника в субботу",
+   "t": "She bought herself a beautiful dress for the holiday on Saturday",
+   "l": "B1"
+  },
+  {
+   "s": "Мои родители хотят переехать в более тихий город",
+   "t": "My parents want to move to a quieter city",
+   "l": "B1"
+  },
+  {
+   "s": "Этот суп получился очень вкусным потому что я добавил специи",
+   "t": "This soup turned out very tasty because I added spices",
+   "l": "B1"
+  },
+  {
+   "s": "После долгой поездки мы наконец добрались до гостиницы",
+   "t": "After a long trip we finally reached the hotel",
+   "l": "B1"
+  },
+  {
+   "s": "Мой опыт показывает что лучше планировать поездку заранее",
+   "t": "My experience shows that it is better to plan a trip in advance",
+   "l": "B1"
+  },
+  {
+   "s": "Завтра обещают солнечную погоду поэтому мы пойдём гулять в парк",
+   "t": "Tomorrow they promise sunny weather so we will go for a walk in the park",
+   "l": "B1"
+  },
+  {
+   "s": "Мы с друзьями часто собираемся вечером и играем в настольные игры",
+   "t": "My friends and I often get together in the evening and play board games",
+   "l": "B1"
+  },
+  {
+   "s": "Я думаю что это решение очень важно для нашей семьи",
+   "t": "I think this decision is very important for our family",
+   "l": "B1"
+  },
+  {
+   "s": "Мне нужно улучшить свой английский язык до осени",
+   "t": "I need to improve my English before autumn",
+   "l": "B1"
+  },
+  {
+   "s": "Вчера на работе у нас было очень длинное собрание",
+   "t": "Yesterday at work we had a very long meeting",
+   "l": "B1"
+  },
+  {
+   "s": "Врач посоветовал мне больше отдыхать и спать",
+   "t": "The doctor advised me to rest and sleep more",
+   "l": "B1"
+  },
+  {
+   "s": "Я очень расстроился когда узнал о плохих новостях",
+   "t": "I got very upset when I found out the bad news",
+   "l": "B1"
+  },
+  {
+   "s": "Мы планируем поехать в горы в конце лета",
+   "t": "We are planning to go to the mountains at the end of summer",
+   "l": "B1"
+  },
+  {
+   "s": "Опыт работы в команде очень полезен для молодых людей",
+   "t": "Experience of working in a team is very useful for young people",
+   "l": "B1"
+  },
+  {
+   "s": "Многие студенты считают что экзамен был слишком сложным",
+   "t": "Many students think that the exam was too difficult",
+   "l": "B1"
+  },
+  {
+   "s": "Я не согласен с мнением моего начальника",
+   "t": "I do not agree with my boss's opinion",
+   "l": "B1"
+  },
+  {
+   "s": "После долгой болезни он наконец вернулся на работу",
+   "t": "After a long illness he finally returned to work",
+   "l": "B1"
+  },
+  {
+   "s": "Каждый человек должен заботиться о своём здоровье",
+   "t": "Every person should take care of their health",
+   "l": "B1"
+  },
+  {
+   "s": "Мне кажется что в нашем городе слишком много машин",
+   "t": "It seems to me that our city has too many cars",
+   "l": "B1"
+  },
+  {
+   "s": "Она решила изменить свою жизнь и найти новую работу",
+   "t": "She decided to change her life and find a new job",
+   "l": "B1"
+  },
+  {
+   "s": "Мы с друзьями часто спорим о политике и экономике",
+   "t": "My friends and I often argue about politics and the economy",
+   "l": "B1"
+  },
+  {
+   "s": "Он был очень рад что наконец сдал трудный экзамен",
+   "t": "He was very glad that he had finally passed the difficult exam",
+   "l": "B1"
+  },
+  {
+   "s": "Нам нужно обсудить этот вопрос до конца недели",
+   "t": "We need to discuss this issue before the end of the week",
+   "l": "B1"
+  },
+  {
+   "s": "Современное общество сильно зависит от новых технологий",
+   "t": "Modern society depends heavily on new technologies",
+   "l": "B1"
+  },
+  {
+   "s": "Я чувствую себя гораздо лучше после этого отпуска",
+   "t": "I feel much better after this vacation",
+   "l": "B1"
+  },
+  {
+   "s": "Моя сестра мечтает стать врачом и помогать людям",
+   "t": "My sister dreams of becoming a doctor and helping people",
+   "l": "B1"
+  },
+  {
+   "s": "Несмотря на дождь, мы решили устроить пикник в парке недалеко от дома",
+   "t": "Despite the rain, we decided to have a picnic in the park not far from home",
+   "l": "B2"
+  },
+  {
+   "s": "Мне пришлось долго торговаться с продавцом, чтобы купить этот старинный ковёр по разумной цене",
+   "t": "I had to haggle with the seller for a long time to buy this antique carpet at a reasonable price",
+   "l": "B2"
+  },
+  {
+   "s": "Если погода завтра не испортится, мы обязательно поедем за город на целый день",
+   "t": "If the weather doesn't get worse tomorrow, we will definitely go out of town for the whole day",
+   "l": "B2"
+  },
+  {
+   "s": "Мой брат неохотно согласился помочь мне с переездом в новую квартиру",
+   "t": "My brother reluctantly agreed to help me move into the new apartment",
+   "l": "B2"
+  },
+  {
+   "s": "После ужина мы обычно пьём чай с вареньем и обсуждаем планы на выходные",
+   "t": "After dinner we usually drink tea with jam and discuss our plans for the weekend",
+   "l": "B2"
+  },
+  {
+   "s": "Из-за задержки рейса нам пришлось провести ночь в аэропорту без всяких удобств",
+   "t": "Because of the flight delay we had to spend the night at the airport without any comfort",
+   "l": "B2"
+  },
+  {
+   "s": "Врач посоветовал мне больше гулять на свежем воздухе и меньше сидеть за компьютером",
+   "t": "The doctor advised me to walk more in the fresh air and sit less at the computer",
+   "l": "B2"
+  },
+  {
+   "s": "Мы с соседями договорились по очереди убирать лестничную площадку в нашем подъезде",
+   "t": "My neighbors and I agreed to take turns cleaning the landing in our building entrance",
+   "l": "B2"
+  },
+  {
+   "s": "Прежде чем купить новый телефон, я внимательно сравнил цены в нескольких интернет-магазинах",
+   "t": "Before buying a new phone, I carefully compared prices in several online stores",
+   "l": "B2"
+  },
+  {
+   "s": "Последствия сильного урагана оказались гораздо серьёзнее, чем предсказывали синоптики вчера вечером",
+   "t": "The consequences of the strong hurricane turned out to be much more serious than forecasters predicted last night",
+   "l": "B2"
+  },
+  {
+   "s": "Бабушка всегда готовит борщ по старому семейному рецепту, который передаётся из поколения в поколение",
+   "t": "Grandmother always cooks borscht according to an old family recipe that is passed down from generation to generation",
+   "l": "B2"
+  },
+  {
+   "s": "Нам удалось забронировать недорогой номер в гостинице недалеко от центра города",
+   "t": "We managed to book an inexpensive room in a hotel not far from the city center",
+   "l": "B2"
+  },
+  {
+   "s": "В свободное время я предпочитаю читать детективы или смотреть старые фильмы с хорошим сюжетом",
+   "t": "In my free time I prefer to read detective novels or watch old films with a good plot",
+   "l": "B2"
+  },
+  {
+   "s": "Хозяйка квартиры отказалась снизить арендную плату, хотя мы договаривались об этом ещё месяц назад",
+   "t": "The landlady refused to lower the rent, although we had agreed on this a month ago",
+   "l": "B2"
+  },
+  {
+   "s": "Вчера мне пришлось отменить встречу с друзьями из-за внезапной головной боли",
+   "t": "Yesterday I had to cancel a meeting with friends because of a sudden headache",
+   "l": "B2"
+  },
+  {
+   "s": "На рынке можно купить свежие овощи и фрукты намного дешевле, чем в супермаркете",
+   "t": "At the market you can buy fresh vegetables and fruit much cheaper than in the supermarket",
+   "l": "B2"
+  },
+  {
+   "s": "Когда за окном холодно и идёт снег, особенно приятно сидеть дома с книгой",
+   "t": "When it is cold outside and snowing, it is especially pleasant to sit at home with a book",
+   "l": "B2"
+  },
+  {
+   "s": "Мы планируем отправиться в путешествие по Золотому кольцу, как только закончится учебный год",
+   "t": "We plan to set off on a trip along the Golden Ring as soon as the school year ends",
+   "l": "B2"
+  },
+  {
+   "s": "Продавец убедил меня купить более дорогой пылесос, пообещав длительную гарантию на ремонт",
+   "t": "The salesman persuaded me to buy a more expensive vacuum cleaner by promising a long warranty on repairs",
+   "l": "B2"
+  },
+  {
+   "s": "Несмотря на усталость, он решил закончить проект до конца недели",
+   "t": "Despite his fatigue, he decided to finish the project by the end of the week",
+   "l": "B2"
+  },
+  {
+   "s": "Многие студенты неохотно соглашаются работать в выходные дни",
+   "t": "Many students reluctantly agree to work on weekends",
+   "l": "B2"
+  },
+  {
+   "s": "Врач посоветовал мне больше отдыхать и меньше нервничать на работе",
+   "t": "The doctor advised me to rest more and worry less at work",
+   "l": "B2"
+  },
+  {
+   "s": "Мы долго обсуждали условия контракта, прежде чем подписать документ",
+   "t": "We discussed the terms of the contract for a long time before signing the document",
+   "l": "B2"
+  },
+  {
+   "s": "Последствия этого решения могут оказаться гораздо серьёзнее, чем мы думали",
+   "t": "The consequences of this decision may turn out to be much more serious than we thought",
+   "l": "B2"
+  },
+  {
+   "s": "Она давно мечтает переехать в другую страну и найти интересную работу",
+   "t": "She has long dreamed of moving to another country and finding an interesting job",
+   "l": "B2"
+  },
+  {
+   "s": "Я считаю, что образование должно быть доступным для всех слоёв общества",
+   "t": "I believe that education should be accessible to all segments of society",
+   "l": "B2"
+  },
+  {
+   "s": "После долгих переговоров обе стороны наконец пришли к взаимному соглашению",
+   "t": "After lengthy negotiations, both sides finally reached a mutual agreement",
+   "l": "B2"
+  },
+  {
+   "s": "Он старается не показывать свои чувства, когда разговаривает с начальником",
+   "t": "He tries not to show his feelings when he talks to his boss",
+   "l": "B2"
+  },
+  {
+   "s": "Регулярные физические упражнения помогают справиться со стрессом и улучшают самочувствие",
+   "t": "Regular physical exercise helps cope with stress and improves well-being",
+   "l": "B2"
+  },
+  {
+   "s": "Компания планирует открыть новый офис в соседнем городе уже в следующем году",
+   "t": "The company plans to open a new office in the neighboring city as early as next year",
+   "l": "B2"
+  },
+  {
+   "s": "Нам необходимо внимательно изучить все возможные варианты, прежде чем принимать окончательное решение",
+   "t": "We need to carefully study all possible options before making a final decision",
+   "l": "B2"
+  },
+  {
+   "s": "Эксперты предупреждают, что загрязнение воздуха серьёзно влияет на здоровье жителей больших городов",
+   "t": "Experts warn that air pollution seriously affects the health of residents of big cities",
+   "l": "B2"
+  },
+  {
+   "s": "Она была разочарована тем, что коллеги не поддержали её предложение на собрании",
+   "t": "She was disappointed that her colleagues did not support her proposal at the meeting",
+   "l": "B2"
+  },
+  {
+   "s": "Молодым специалистам часто трудно найти хорошую работу без опыта и связей",
+   "t": "It is often difficult for young specialists to find a good job without experience and connections",
+   "l": "B2"
+  },
+  {
+   "s": "Мне кажется, что современные технологии одновременно упрощают и усложняют нашу повседневную жизнь",
+   "t": "It seems to me that modern technology both simplifies and complicates our everyday life",
+   "l": "B2"
+  },
+  {
+   "s": "Перед экзаменом студентка волновалась и никак не могла сосредоточиться на вопросах",
+   "t": "Before the exam the student was nervous and could not concentrate on the questions at all",
+   "l": "B2"
+  },
+  {
+   "s": "Правительство обещает повысить зарплаты учителям и врачам в ближайшие несколько лет",
+   "t": "The government promises to raise the salaries of teachers and doctors in the next few years",
+   "l": "B2"
+  },
+  {
+   "s": "Несмотря на критику, руководитель твёрдо отстаивал свою точку зрения до самого конца",
+   "t": "Despite the criticism, the manager firmly defended his point of view to the very end",
+   "l": "B2"
+  },
+  {
+   "s": "Несмотря на проливной дождь, мы всё же решили отправиться на длительную прогулку по набережной",
+   "t": "Despite the pouring rain, we still decided to go for a long walk along the embankment",
+   "l": "C1"
+  },
+  {
+   "s": "Прежде чем покупать эту дорогую технику, стоит тщательно изучить отзывы других покупателей",
+   "t": "Before buying this expensive appliance, it is worth carefully studying the reviews of other customers",
+   "l": "C1"
+  },
+  {
+   "s": "Старый дом, доставшийся мне от бабушки, требует капитального ремонта и значительных финансовых вложений",
+   "t": "The old house I inherited from my grandmother requires major renovation and significant financial investment",
+   "l": "C1"
+  },
+  {
+   "s": "Погода в горах настолько непредсказуема, что туристам необходимо всегда брать с собой тёплую одежду",
+   "t": "The weather in the mountains is so unpredictable that tourists must always take warm clothes with them",
+   "l": "C1"
+  },
+  {
+   "s": "Опытная хозяйка всегда знает, как из самых простых продуктов приготовить изысканное и сытное блюдо",
+   "t": "An experienced housewife always knows how to prepare an exquisite and filling dish from the simplest ingredients",
+   "l": "C1"
+  },
+  {
+   "s": "Благодаря скидкам и акциям нам удалось существенно сэкономить на покупке новой мебели для гостиной",
+   "t": "Thanks to discounts and promotions we managed to save substantially on buying new furniture for the living room",
+   "l": "C1"
+  },
+  {
+   "s": "Вместо того чтобы сидеть дома, мы предпочли провести выходные на природе, вдали от городской суеты",
+   "t": "Instead of staying at home, we preferred to spend the weekend in nature, far from the city bustle",
+   "l": "C1"
+  },
+  {
+   "s": "Авиакомпания неожиданно отменила наш рейс, и нам пришлось срочно искать альтернативный способ добраться до места",
+   "t": "The airline unexpectedly cancelled our flight, and we had to urgently look for an alternative way to get there",
+   "l": "C1"
+  },
+  {
+   "s": "Каждое воскресенье вся наша семья собирается за большим столом, чтобы вместе пообедать и обсудить новости",
+   "t": "Every Sunday our whole family gathers at the big table to have lunch together and discuss the news",
+   "l": "C1"
+  },
+  {
+   "s": "Недавно открывшийся на нашей улице магазин предлагает широкий ассортимент свежих и экологически чистых продуктов",
+   "t": "The store that recently opened on our street offers a wide range of fresh and organic products",
+   "l": "C1"
+  },
+  {
+   "s": "Мне давно хотелось найти увлекательное хобби, которое помогало бы отвлечься от повседневных забот и рабочих проблем",
+   "t": "I had long wanted to find an engaging hobby that would help me take my mind off everyday worries and work problems",
+   "l": "C1"
+  },
+  {
+   "s": "Из-за внезапного похолодания пришлось отложить поездку на дачу и заняться генеральной уборкой в квартире",
+   "t": "Because of the sudden cold snap, we had to postpone the trip to the dacha and do a thorough cleaning of the apartment",
+   "l": "C1"
+  },
+  {
+   "s": "Путешествуя по незнакомой стране, особенно важно уважительно относиться к местным традициям и обычаям",
+   "t": "When travelling in an unfamiliar country, it is especially important to treat local traditions and customs with respect",
+   "l": "C1"
+  },
+  {
+   "s": "Аромат свежеиспечённого хлеба, доносившийся из соседней пекарни, невольно заставлял прохожих замедлять шаг",
+   "t": "The aroma of freshly baked bread wafting from the neighbouring bakery made passers-by involuntarily slow their steps",
+   "l": "C1"
+  },
+  {
+   "s": "Прогноз погоды обещает ясное небо и тёплый ветер, так что пикник на берегу озера обязательно состоится",
+   "t": "The weather forecast promises a clear sky and a warm breeze, so the picnic on the lakeshore will definitely take place",
+   "l": "C1"
+  },
+  {
+   "s": "Чтобы не тратить лишних денег, я составляю подробный список покупок перед каждым походом в супермаркет",
+   "t": "To avoid spending extra money, I make a detailed shopping list before every trip to the supermarket",
+   "l": "C1"
+  },
+  {
+   "s": "После тяжёлой рабочей недели нет ничего приятнее, чем устроиться в кресле с интересной книгой",
+   "t": "After a hard working week there is nothing nicer than settling into an armchair with an interesting book",
+   "l": "C1"
+  },
+  {
+   "s": "Мои соседи недавно сделали в квартире дорогостоящий ремонт, не пожалев ни времени, ни сил, ни средств",
+   "t": "My neighbours recently carried out an expensive renovation in their apartment, sparing neither time, nor effort, nor money",
+   "l": "C1"
+  },
+  {
+   "s": "Путешественники, добравшиеся до вершины горы на рассвете, были вознаграждены поистине незабываемым зрелищем",
+   "t": "The travellers who reached the mountain summit at dawn were rewarded with a truly unforgettable sight",
+   "l": "C1"
+  },
+  {
+   "s": "Тщательная подготовка к экзамену позволила ему избежать многих досадных ошибок на последнем этапе",
+   "t": "Thorough preparation for the exam allowed him to avoid many annoying mistakes at the final stage",
+   "l": "C1"
+  },
+  {
+   "s": "Эта беспрецедентная ситуация заставила руководство полностью пересмотреть стратегию развития компании на ближайшие годы",
+   "t": "This unprecedented situation forced management to completely reconsider the company's development strategy for the coming years",
+   "l": "C1"
+  },
+  {
+   "s": "Постоянный стресс на работе может серьёзно подорвать здоровье даже самого выносливого человека",
+   "t": "Constant stress at work can seriously undermine the health of even the most resilient person",
+   "l": "C1"
+  },
+  {
+   "s": "Многие эксперты убеждены, что система образования нуждается в кардинальных переменах уже в ближайшее время",
+   "t": "Many experts are convinced that the education system needs radical changes in the near future",
+   "l": "C1"
+  },
+  {
+   "s": "Она была настолько взволнована предстоящим выступлением, что не могла сосредоточиться ни на чём другом",
+   "t": "She was so excited about the upcoming performance that she could not concentrate on anything else",
+   "l": "C1"
+  },
+  {
+   "s": "Нам следует трезво оценить все возможные риски, прежде чем принимать окончательное решение по этому вопросу",
+   "t": "We should soberly assess all possible risks before making a final decision on this issue",
+   "l": "C1"
+  },
+  {
+   "s": "Современное общество всё чаще сталкивается с проблемой информационной перегрузки и недостоверных сведений в интернете",
+   "t": "Modern society increasingly faces the problem of information overload and unreliable information on the internet",
+   "l": "C1"
+  },
+  {
+   "s": "Несмотря на значительные трудности, наша команда сумела выполнить проект в срок и уложиться в бюджет",
+   "t": "Despite considerable difficulties, our team managed to complete the project on time and stay within budget",
+   "l": "C1"
+  },
+  {
+   "s": "Врач настоятельно рекомендовал мне пересмотреть образ жизни и отказаться от вредных привычек как можно скорее",
+   "t": "The doctor strongly recommended that I reconsider my lifestyle and give up bad habits as soon as possible",
+   "l": "C1"
+  },
+  {
+   "s": "Его скрупулёзный подход к деталям вызывал уважение коллег, хотя иногда и замедлял общую работу",
+   "t": "His meticulous approach to details earned his colleagues' respect, although it sometimes slowed down the overall work",
+   "l": "C1"
+  },
+  {
+   "s": "Мы планируем расширить наш бизнес на международный рынок, как только стабилизируется экономическая обстановка в стране",
+   "t": "We plan to expand our business to the international market as soon as the economic situation in the country stabilizes",
+   "l": "C1"
+  },
+  {
+   "s": "Большинство студентов признаются, что испытывают сильное давление со стороны родителей и преподавателей во время сессии",
+   "t": "Most students admit that they feel strong pressure from parents and teachers during the exam period",
+   "l": "C1"
+  },
+  {
+   "s": "Я придерживаюсь мнения, что настоящий профессионал никогда не перестаёт учиться и совершенствовать свои навыки",
+   "t": "I am of the opinion that a true professional never stops learning and improving their skills",
+   "l": "C1"
+  },
+  {
+   "s": "Неожиданное известие о повышении привело её в такое замешательство, что она не сразу нашлась с ответом",
+   "t": "The unexpected news of her promotion threw her into such confusion that she did not immediately find an answer",
+   "l": "C1"
+  },
+  {
+   "s": "Благотворительные организации играют важную роль в поддержке людей, оказавшихся в трудной жизненной ситуации",
+   "t": "Charitable organizations play an important role in supporting people who find themselves in difficult life situations",
+   "l": "C1"
+  },
+  {
+   "s": "Недостаток сна негативно сказывается не только на самочувствии, но и на способности принимать взвешенные решения",
+   "t": "Lack of sleep negatively affects not only well-being but also the ability to make well-considered decisions",
+   "l": "C1"
+  },
+  {
+   "s": "Руководитель отдела выразил надежду на то, что новые сотрудники быстро адаптируются к корпоративной культуре",
+   "t": "The head of the department expressed hope that the new employees would quickly adapt to the corporate culture",
+   "l": "C1"
+  },
+  {
+   "s": "Экологические проблемы требуют совместных усилий всех государств, поскольку ни одна страна не способна справиться с ними в одиночку",
+   "t": "Environmental problems require the joint efforts of all states, since no single country is able to cope with them alone",
+   "l": "C1"
+  },
+  {
+   "s": "После долгих раздумий она решила оставить престижную должность ради того, чтобы заняться любимым делом",
+   "t": "After much deliberation, she decided to leave a prestigious position in order to pursue the work she loved",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "ЙЦУКЕНГШЩЗХ|ФЫВАПРОЛДЖЭ|ЯЧСМИТЬБЮЪ",
+ "daily": [
+  "ВРЕМЯ",
+  "ЗЕМЛЯ",
+  "РУЧКА",
+  "СУМКА",
+  "ГРУША",
+  "СЛИВА",
+  "УЗКИЙ",
+  "ШКОЛА",
+  "ОСЕНЬ",
+  "ГОЛОС",
+  "КУХНЯ",
+  "ДВЕРЬ",
+  "КРЫША",
+  "РУКАВ",
+  "БЕЛЫЙ",
+  "ВЕСНА",
+  "СТУЛЬ",
+  "БРАТЬ",
+  "ШАПКА",
+  "КОВЕР",
+  "КОШКА",
+  "ЗАВОД",
+  "СПАТЬ",
+  "ТРАВА",
+  "САХАР",
+  "ВИЛКА",
+  "РАДИО",
+  "МЕСЯЦ",
+  "СЕМЬЯ",
+  "СТЕНА",
+  "ЖИЗНЬ",
+  "ВЕЧЕР",
+  "ВЕТЕР",
+  "ОЗЕРО",
+  "ПОЛКА",
+  "ГОРОД",
+  "БАНАН",
+  "СЛОВО",
+  "НОВЫЙ",
+  "ЛИМОН",
+  "ЧАШКА",
+  "ЗНАТЬ",
+  "ПОЧТА",
+  "ТИХИЙ",
+  "ПТИЦА",
+  "КАРТА",
+  "ЖДАТЬ",
+  "СИНИЙ",
+  "ПЕРЕЦ",
+  "ВЗЯТЬ",
+  "ПОЕЗД",
+  "ДИВАН",
+  "БЕРЕГ",
+  "ПЕСНЯ",
+  "КНИГА",
+  "ЛАМПА",
+  "УЛИЦА",
+  "РЫБАК",
+  "ЛОЖКА",
+  "РЫНОК",
+  "ГОСТЬ",
+  "ДОЖДЬ",
+  "ОТВЕТ"
+ ],
+ "levels": [
+  {
+   "letters": "КОТЫ",
+   "rows": 3,
+   "cols": 3,
+   "bonus": [],
+   "words": [
+    {
+     "w": "КОТ",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "cat",
+     "p": "kot"
+    },
+    {
+     "w": "ТОК",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "electric current",
+     "p": "tok"
+    },
+    {
+     "w": "КТО",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "who",
+     "p": "kto"
+    }
+   ]
+  },
+  {
+   "letters": "ДОМА",
+   "rows": 4,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ДОМА",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "at home",
+     "p": "doma"
+    },
+    {
+     "w": "МОДА",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "fashion",
+     "p": "moda"
+    },
+    {
+     "w": "ДОМ",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "house",
+     "p": "dom"
+    }
+   ]
+  },
+  {
+   "letters": "ТОРТ",
+   "rows": 5,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ТОРТ",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "cake",
+     "p": "tort"
+    },
+    {
+     "w": "ТОТ",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "that",
+     "p": "tot"
+    },
+    {
+     "w": "РОТ",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "mouth",
+     "p": "rot"
+    }
+   ]
+  },
+  {
+   "letters": "РЫБА",
+   "rows": 3,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "РЫБА",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "fish",
+     "p": "ryba"
+    },
+    {
+     "w": "РАБ",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "slave",
+     "p": "rab"
+    },
+    {
+     "w": "БАР",
+     "r": 2,
+     "c": 3,
+     "d": "h",
+     "t": "bar",
+     "p": "bar"
+    }
+   ]
+  },
+  {
+   "letters": "ВОДАР",
+   "rows": 3,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ВОДА",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "water",
+     "p": "voda"
+    },
+    {
+     "w": "ВОР",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "thief",
+     "p": "vor"
+    },
+    {
+     "w": "РОВ",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "ditch",
+     "p": "rov"
+    }
+   ]
+  },
+  {
+   "letters": "РЫБАК",
+   "rows": 6,
+   "cols": 5,
+   "bonus": [
+    "БАК"
+   ],
+   "words": [
+    {
+     "w": "РЫБАК",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "fisherman",
+     "p": "rybak"
+    },
+    {
+     "w": "РЫБА",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "fish",
+     "p": "ryba"
+    },
+    {
+     "w": "КРАБ",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "crab",
+     "p": "krab"
+    }
+   ]
+  },
+  {
+   "letters": "СОЛНЕ",
+   "rows": 3,
+   "cols": 6,
+   "bonus": [
+    "ЛЕС"
+   ],
+   "words": [
+    {
+     "w": "СЕЛО",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "village",
+     "p": "selo"
+    },
+    {
+     "w": "СОН",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "sleep",
+     "p": "son"
+    },
+    {
+     "w": "НОС",
+     "r": 2,
+     "c": 3,
+     "d": "h",
+     "t": "nose",
+     "p": "nos"
+    }
+   ]
+  },
+  {
+   "letters": "ДОМРА",
+   "rows": 4,
+   "cols": 5,
+   "bonus": [],
+   "words": [
+    {
+     "w": "МОРДА",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "muzzle (animal's face)",
+     "p": "morda"
+    },
+    {
+     "w": "ДОМ",
+     "r": 1,
+     "c": 3,
+     "d": "v",
+     "t": "house",
+     "p": "dom"
+    },
+    {
+     "w": "РОМ",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "rum",
+     "p": "rom"
+    }
+   ]
+  },
+  {
+   "letters": "МОРЕЛ",
+   "rows": 3,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "МОРЕ",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "sea",
+     "p": "morye"
+    },
+    {
+     "w": "МЕЛ",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "chalk",
+     "p": "mel"
+    },
+    {
+     "w": "РОМ",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "rum",
+     "p": "rom"
+    }
+   ]
+  },
+  {
+   "letters": "КОТАР",
+   "rows": 4,
+   "cols": 6,
+   "bonus": [
+    "ТАК"
+   ],
+   "words": [
+    {
+     "w": "КОРТ",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "court (tennis)",
+     "p": "kort"
+    },
+    {
+     "w": "РОТА",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "company (military)",
+     "p": "rota"
+    },
+    {
+     "w": "КОТ",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "cat",
+     "p": "kot"
+    },
+    {
+     "w": "РОТ",
+     "r": 0,
+     "c": 3,
+     "d": "h",
+     "t": "mouth",
+     "p": "rot"
+    }
+   ]
+  },
+  {
+   "letters": "МАСТО",
+   "rows": 5,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "МОСТ",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "bridge",
+     "p": "most"
+    },
+    {
+     "w": "СОМ",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "catfish",
+     "p": "som"
+    },
+    {
+     "w": "ТОМ",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "volume (book)",
+     "p": "tom"
+    },
+    {
+     "w": "ТАМ",
+     "r": 4,
+     "c": 1,
+     "d": "h",
+     "t": "there",
+     "p": "tam"
+    }
+   ]
+  },
+  {
+   "letters": "ПОЛЕТИ",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ПОЛЕТ",
+     "r": 2,
+     "c": 1,
+     "d": "h",
+     "t": "flight",
+     "p": "polyot"
+    },
+    {
+     "w": "ПОЛЕ",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "field",
+     "p": "pole"
+    },
+    {
+     "w": "ПЛОТ",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "raft",
+     "p": "plot"
+    },
+    {
+     "w": "ЛЕТО",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "summer",
+     "p": "leto"
+    }
+   ]
+  },
+  {
+   "letters": "ГОРОДА",
+   "rows": 7,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ДОРОГА",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "road",
+     "p": "doroga"
+    },
+    {
+     "w": "ГОРОД",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "city",
+     "p": "gorod"
+    },
+    {
+     "w": "ГОРА",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "mountain",
+     "p": "gora"
+    },
+    {
+     "w": "ГОД",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "year",
+     "p": "god"
+    },
+    {
+     "w": "РОД",
+     "r": 6,
+     "c": 1,
+     "d": "h",
+     "t": "kin, clan",
+     "p": "rod"
+    }
+   ]
+  },
+  {
+   "letters": "ПИСАТЬ",
+   "rows": 8,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ПИСАТЬ",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "to write",
+     "p": "pisat'"
+    },
+    {
+     "w": "СПАТЬ",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "to sleep",
+     "p": "spat'"
+    },
+    {
+     "w": "ПАСТИ",
+     "r": 3,
+     "c": 3,
+     "d": "v",
+     "t": "to graze, tend (livestock)",
+     "p": "pasti"
+    },
+    {
+     "w": "ПИТЬ",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "to drink",
+     "p": "pit'"
+    },
+    {
+     "w": "ТИП",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "type",
+     "p": "tip"
+    }
+   ]
+  },
+  {
+   "letters": "ПОДАРОК",
+   "rows": 5,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ПОДАРОК",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "gift",
+     "p": "podarok"
+    },
+    {
+     "w": "ПОРОК",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "vice",
+     "p": "porok"
+    },
+    {
+     "w": "ПОД",
+     "r": 1,
+     "c": 0,
+     "d": "v",
+     "t": "under",
+     "p": "pod"
+    }
+   ]
+  },
+  {
+   "letters": "МАГАЗИН",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "МАГАЗИН",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "shop",
+     "p": "magazin"
+    },
+    {
+     "w": "ЗИМА",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "winter",
+     "p": "zima"
+    },
+    {
+     "w": "ГАЗ",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "gas",
+     "p": "gaz"
+    }
+   ]
+  },
+  {
+   "letters": "ПИСАТЬЕ",
+   "rows": 7,
+   "cols": 8,
+   "bonus": [
+    "ПИТЬ"
+   ],
+   "words": [
+    {
+     "w": "ПИСАТЬ",
+     "r": 6,
+     "c": 0,
+     "d": "h",
+     "t": "to write",
+     "p": "pisat'"
+    },
+    {
+     "w": "ПАСТЬ",
+     "r": 2,
+     "c": 5,
+     "d": "v",
+     "t": "jaws, maw",
+     "p": "past'"
+    },
+    {
+     "w": "СПАТЬ",
+     "r": 3,
+     "c": 3,
+     "d": "h",
+     "t": "to sleep",
+     "p": "spat'"
+    },
+    {
+     "w": "ПЕТЬ",
+     "r": 0,
+     "c": 7,
+     "d": "v",
+     "t": "to sing",
+     "p": "pet'"
+    }
+   ]
+  },
+  {
+   "letters": "УЧИТЕЛЬ",
+   "rows": 5,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "УЧИТЕЛЬ",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "teacher",
+     "p": "uchitel"
+    },
+    {
+     "w": "УЧИТЬ",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "to teach",
+     "p": "uchit"
+    },
+    {
+     "w": "ЛИТЬ",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "to pour",
+     "p": "lit"
+    },
+    {
+     "w": "ЕЛЬ",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "spruce",
+     "p": "yel"
+    }
+   ]
+  }
+ ]
+}

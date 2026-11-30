@@ -1,0 +1,5535 @@
+{
+ "lang": "en",
+ "ui": "tr",
+ "words": [
+  {
+   "w": "mother",
+   "t": "anne",
+   "e": "👩",
+   "l": "A1",
+   "p": "ma-dher"
+  },
+  {
+   "w": "father",
+   "t": "baba",
+   "e": "👨",
+   "l": "A1",
+   "p": "fa-dher"
+  },
+  {
+   "w": "brother",
+   "t": "erkek kardeş",
+   "e": "👦",
+   "l": "A1",
+   "p": "bra-dher"
+  },
+  {
+   "w": "sister",
+   "t": "kız kardeş",
+   "e": "👧",
+   "l": "A1",
+   "p": "sis-ter"
+  },
+  {
+   "w": "grandmother",
+   "t": "büyükanne",
+   "e": "👵",
+   "l": "A1",
+   "p": "grand-ma-dher"
+  },
+  {
+   "w": "grandfather",
+   "t": "büyükbaba",
+   "e": "👴",
+   "l": "A1",
+   "p": "grand-fa-dher"
+  },
+  {
+   "w": "baby",
+   "t": "bebek",
+   "e": "👶",
+   "l": "A1",
+   "p": "bey-bi"
+  },
+  {
+   "w": "friend",
+   "t": "arkadaş",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "frend"
+  },
+  {
+   "w": "husband",
+   "t": "koca",
+   "e": "🤵",
+   "l": "A1",
+   "p": "haz-bend"
+  },
+  {
+   "w": "wife",
+   "t": "eş",
+   "e": "👰",
+   "l": "A1",
+   "p": "vayf"
+  },
+  {
+   "w": "head",
+   "t": "kafa",
+   "e": "👤",
+   "l": "A1",
+   "p": "hed"
+  },
+  {
+   "w": "hand",
+   "t": "el",
+   "e": "✋",
+   "l": "A1",
+   "p": "hand"
+  },
+  {
+   "w": "eye",
+   "t": "göz",
+   "e": "👁️",
+   "l": "A1",
+   "p": "ay"
+  },
+  {
+   "w": "nose",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "nouz"
+  },
+  {
+   "w": "mouth",
+   "t": "ağız",
+   "e": "👄",
+   "l": "A1",
+   "p": "mauth"
+  },
+  {
+   "w": "ear",
+   "t": "kulak",
+   "e": "👂",
+   "l": "A1",
+   "p": "ier"
+  },
+  {
+   "w": "leg",
+   "t": "bacak",
+   "e": "🦵",
+   "l": "A1",
+   "p": "leg"
+  },
+  {
+   "w": "foot",
+   "t": "ayak",
+   "e": "🦶",
+   "l": "A1",
+   "p": "fut"
+  },
+  {
+   "w": "hair",
+   "t": "saç",
+   "e": "💇",
+   "l": "A1",
+   "p": "her"
+  },
+  {
+   "w": "face",
+   "t": "yüz",
+   "e": "🙂",
+   "l": "A1",
+   "p": "feys"
+  },
+  {
+   "w": "sick",
+   "t": "hasta",
+   "e": "🤒",
+   "l": "A1",
+   "p": "sik"
+  },
+  {
+   "w": "doctor",
+   "t": "doktor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "dok-ter"
+  },
+  {
+   "w": "healthy",
+   "t": "sağlıklı",
+   "e": "💪",
+   "l": "A1",
+   "p": "hel-thi"
+  },
+  {
+   "w": "pain",
+   "t": "ağrı",
+   "e": "😣",
+   "l": "A1",
+   "p": "peyn"
+  },
+  {
+   "w": "happy",
+   "t": "mutlu",
+   "e": "😊",
+   "l": "A1",
+   "p": "ha-pi"
+  },
+  {
+   "w": "sad",
+   "t": "üzgün",
+   "e": "😢",
+   "l": "A1",
+   "p": "sad"
+  },
+  {
+   "w": "angry",
+   "t": "kızgın",
+   "e": "😠",
+   "l": "A1",
+   "p": "ang-gri"
+  },
+  {
+   "w": "tired",
+   "t": "yorgun",
+   "e": "😴",
+   "l": "A1",
+   "p": "tay-erd"
+  },
+  {
+   "w": "hungry",
+   "t": "aç",
+   "e": "🍽️",
+   "l": "A1",
+   "p": "hang-gri"
+  },
+  {
+   "w": "scared",
+   "t": "korkmuş",
+   "e": "😨",
+   "l": "A1",
+   "p": "skeyrd"
+  },
+  {
+   "w": "kind",
+   "t": "nazik",
+   "e": "🤗",
+   "l": "A1",
+   "p": "kaynd"
+  },
+  {
+   "w": "funny",
+   "t": "komik",
+   "e": "😄",
+   "l": "A1",
+   "p": "fa-ni"
+  },
+  {
+   "w": "shy",
+   "t": "utangaç",
+   "e": "😳",
+   "l": "A1",
+   "p": "shay"
+  },
+  {
+   "w": "smart",
+   "t": "akıllı",
+   "e": "🧠",
+   "l": "A1",
+   "p": "smart"
+  },
+  {
+   "w": "nice",
+   "t": "hoş",
+   "e": "🙂",
+   "l": "A1",
+   "p": "nays"
+  },
+  {
+   "w": "love",
+   "t": "sevmek",
+   "e": "❤️",
+   "l": "A1",
+   "p": "lav"
+  },
+  {
+   "w": "neighbor",
+   "t": "komşu",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "ney-ber"
+  },
+  {
+   "w": "family",
+   "t": "aile",
+   "e": "👨‍👩‍👧",
+   "l": "A1",
+   "p": "fa-mi-li"
+  },
+  {
+   "w": "cousin",
+   "t": "kuzen",
+   "e": "",
+   "l": "A1",
+   "p": "ka-zin"
+  },
+  {
+   "w": "house",
+   "t": "ev",
+   "e": "🏠",
+   "l": "A1",
+   "p": "haus"
+  },
+  {
+   "w": "kitchen",
+   "t": "mutfak",
+   "e": "🍳",
+   "l": "A1",
+   "p": "kichin"
+  },
+  {
+   "w": "bed",
+   "t": "yatak",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "bed"
+  },
+  {
+   "w": "door",
+   "t": "kapı",
+   "e": "🚪",
+   "l": "A1",
+   "p": "dor"
+  },
+  {
+   "w": "window",
+   "t": "pencere",
+   "e": "🪟",
+   "l": "A1",
+   "p": "windou"
+  },
+  {
+   "w": "bread",
+   "t": "ekmek",
+   "e": "🍞",
+   "l": "A1",
+   "p": "bred"
+  },
+  {
+   "w": "milk",
+   "t": "süt",
+   "e": "🥛",
+   "l": "A1",
+   "p": "milk"
+  },
+  {
+   "w": "water",
+   "t": "su",
+   "e": "💧",
+   "l": "A1",
+   "p": "voter"
+  },
+  {
+   "w": "apple",
+   "t": "elma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "epl"
+  },
+  {
+   "w": "cheese",
+   "t": "peynir",
+   "e": "🧀",
+   "l": "A1",
+   "p": "chiz"
+  },
+  {
+   "w": "rice",
+   "t": "pirinç",
+   "e": "🍚",
+   "l": "A1",
+   "p": "rais"
+  },
+  {
+   "w": "tea",
+   "t": "çay",
+   "e": "🍵",
+   "l": "A1",
+   "p": "ti"
+  },
+  {
+   "w": "coffee",
+   "t": "kahve",
+   "e": "☕",
+   "l": "A1",
+   "p": "kofi"
+  },
+  {
+   "w": "shirt",
+   "t": "gömlek",
+   "e": "👕",
+   "l": "A1",
+   "p": "shert"
+  },
+  {
+   "w": "shoes",
+   "t": "ayakkabı",
+   "e": "👟",
+   "l": "A1",
+   "p": "shuz"
+  },
+  {
+   "w": "hat",
+   "t": "şapka",
+   "e": "🧢",
+   "l": "A1",
+   "p": "het"
+  },
+  {
+   "w": "dress",
+   "t": "elbise",
+   "e": "👗",
+   "l": "A1",
+   "p": "dres"
+  },
+  {
+   "w": "shop",
+   "t": "dükkan",
+   "e": "🏪",
+   "l": "A1",
+   "p": "shop"
+  },
+  {
+   "w": "money",
+   "t": "para",
+   "e": "💵",
+   "l": "A1",
+   "p": "mani"
+  },
+  {
+   "w": "market",
+   "t": "pazar",
+   "e": "🛒",
+   "l": "A1",
+   "p": "market"
+  },
+  {
+   "w": "street",
+   "t": "sokak",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "strit"
+  },
+  {
+   "w": "city",
+   "t": "şehir",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "siti"
+  },
+  {
+   "w": "park",
+   "t": "park",
+   "e": "🌳",
+   "l": "A1",
+   "p": "park"
+  },
+  {
+   "w": "school",
+   "t": "okul",
+   "e": "🏫",
+   "l": "A1",
+   "p": "skul"
+  },
+  {
+   "w": "hospital",
+   "t": "hastane",
+   "e": "🏥",
+   "l": "A1",
+   "p": "hospital"
+  },
+  {
+   "w": "car",
+   "t": "araba",
+   "e": "🚗",
+   "l": "A1",
+   "p": "kar"
+  },
+  {
+   "w": "bus",
+   "t": "otobüs",
+   "e": "🚌",
+   "l": "A1",
+   "p": "bas"
+  },
+  {
+   "w": "train",
+   "t": "tren",
+   "e": "🚆",
+   "l": "A1",
+   "p": "trein"
+  },
+  {
+   "w": "bicycle",
+   "t": "bisiklet",
+   "e": "🚲",
+   "l": "A1",
+   "p": "baisikl"
+  },
+  {
+   "w": "airplane",
+   "t": "uçak",
+   "e": "✈️",
+   "l": "A1",
+   "p": "erplein"
+  },
+  {
+   "w": "ticket",
+   "t": "bilet",
+   "e": "🎫",
+   "l": "A1",
+   "p": "tikit"
+  },
+  {
+   "w": "hotel",
+   "t": "otel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "houtel"
+  },
+  {
+   "w": "map",
+   "t": "harita",
+   "e": "🗺️",
+   "l": "A1",
+   "p": "mep"
+  },
+  {
+   "w": "tree",
+   "t": "ağaç",
+   "e": "🌲",
+   "l": "A1",
+   "p": "tri"
+  },
+  {
+   "w": "flower",
+   "t": "çiçek",
+   "e": "🌸",
+   "l": "A1",
+   "p": "flauer"
+  },
+  {
+   "w": "dog",
+   "t": "köpek",
+   "e": "🐶",
+   "l": "A1",
+   "p": "dog"
+  },
+  {
+   "w": "cat",
+   "t": "kedi",
+   "e": "🐱",
+   "l": "A1",
+   "p": "ket"
+  },
+  {
+   "w": "bird",
+   "t": "kuş",
+   "e": "🐦",
+   "l": "A1",
+   "p": "berd"
+  },
+  {
+   "w": "sun",
+   "t": "güneş",
+   "e": "☀️",
+   "l": "A1",
+   "p": "san"
+  },
+  {
+   "w": "rain",
+   "t": "yağmur",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "rein"
+  },
+  {
+   "w": "snow",
+   "t": "kar",
+   "e": "❄️",
+   "l": "A1",
+   "p": "snou"
+  },
+  {
+   "w": "teacher",
+   "t": "öğretmen",
+   "e": "👩‍🏫",
+   "l": "A1",
+   "p": "tee-cher"
+  },
+  {
+   "w": "student",
+   "t": "öğrenci",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "styoo-dent"
+  },
+  {
+   "w": "book",
+   "t": "kitap",
+   "e": "📖",
+   "l": "A1",
+   "p": "buk"
+  },
+  {
+   "w": "computer",
+   "t": "bilgisayar",
+   "e": "💻",
+   "l": "A1",
+   "p": "kom-pyoo-ter"
+  },
+  {
+   "w": "phone",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "fohn"
+  },
+  {
+   "w": "clock",
+   "t": "saat",
+   "e": "🕒",
+   "l": "A1",
+   "p": "klok"
+  },
+  {
+   "w": "time",
+   "t": "zaman",
+   "e": "⏰",
+   "l": "A1",
+   "p": "taym"
+  },
+  {
+   "w": "office",
+   "t": "ofis",
+   "e": "🏢",
+   "l": "A1",
+   "p": "o-fis"
+  },
+  {
+   "w": "job",
+   "t": "iş",
+   "e": "💼",
+   "l": "A1",
+   "p": "job"
+  },
+  {
+   "w": "work",
+   "t": "çalışmak",
+   "e": "",
+   "l": "A1",
+   "p": "werk"
+  },
+  {
+   "w": "study",
+   "t": "ders çalışmak",
+   "e": "📚",
+   "l": "A1",
+   "p": "stah-dee"
+  },
+  {
+   "w": "learn",
+   "t": "öğrenmek",
+   "e": "",
+   "l": "A1",
+   "p": "lern"
+  },
+  {
+   "w": "buy",
+   "t": "satın almak",
+   "e": "🛒",
+   "l": "A1",
+   "p": "bay"
+  },
+  {
+   "w": "pay",
+   "t": "ödemek",
+   "e": "💳",
+   "l": "A1",
+   "p": "pey"
+  },
+  {
+   "w": "play",
+   "t": "oynamak",
+   "e": "⚽",
+   "l": "A1",
+   "p": "pley"
+  },
+  {
+   "w": "music",
+   "t": "müzik",
+   "e": "🎵",
+   "l": "A1",
+   "p": "myoo-zik"
+  },
+  {
+   "w": "game",
+   "t": "oyun",
+   "e": "🎮",
+   "l": "A1",
+   "p": "geym"
+  },
+  {
+   "w": "read",
+   "t": "okumak",
+   "e": "📖",
+   "l": "A1",
+   "p": "reed"
+  },
+  {
+   "w": "write",
+   "t": "yazmak",
+   "e": "✍️",
+   "l": "A1",
+   "p": "rayt"
+  },
+  {
+   "w": "swim",
+   "t": "yüzmek",
+   "e": "🏊",
+   "l": "A1",
+   "p": "swim"
+  },
+  {
+   "w": "dance",
+   "t": "dans etmek",
+   "e": "💃",
+   "l": "A1",
+   "p": "dans"
+  },
+  {
+   "w": "sing",
+   "t": "şarkı söylemek",
+   "e": "🎤",
+   "l": "A1",
+   "p": "sing"
+  },
+  {
+   "w": "people",
+   "t": "insanlar",
+   "e": "👥",
+   "l": "A1",
+   "p": "pee-pl"
+  },
+  {
+   "w": "want",
+   "t": "istemek",
+   "e": "",
+   "l": "A1",
+   "p": "wont"
+  },
+  {
+   "w": "need",
+   "t": "ihtiyacı olmak",
+   "e": "",
+   "l": "A1",
+   "p": "need"
+  },
+  {
+   "w": "help",
+   "t": "yardım etmek",
+   "e": "🤝",
+   "l": "A1",
+   "p": "help"
+  },
+  {
+   "w": "new",
+   "t": "yeni",
+   "e": "🆕",
+   "l": "A1",
+   "p": "nyoo"
+  },
+  {
+   "w": "old",
+   "t": "eski",
+   "e": "",
+   "l": "A1",
+   "p": "ohld"
+  },
+  {
+   "w": "busy",
+   "t": "meşgul",
+   "e": "",
+   "l": "A1",
+   "p": "bi-zee"
+  },
+  {
+   "w": "free",
+   "t": "boş",
+   "e": "",
+   "l": "A1",
+   "p": "free"
+  },
+  {
+   "w": "cheap",
+   "t": "ucuz",
+   "e": "",
+   "l": "A1",
+   "p": "cheep"
+  },
+  {
+   "w": "expensive",
+   "t": "pahalı",
+   "e": "💎",
+   "l": "A1",
+   "p": "ik-spen-siv"
+  },
+  {
+   "w": "early",
+   "t": "erken",
+   "e": "🌅",
+   "l": "A1",
+   "p": "er-lee"
+  },
+  {
+   "w": "late",
+   "t": "geç",
+   "e": "🌙",
+   "l": "A1",
+   "p": "leyt"
+  },
+  {
+   "w": "always",
+   "t": "her zaman",
+   "e": "",
+   "l": "A1",
+   "p": "ol-weyz"
+  },
+  {
+   "w": "never",
+   "t": "asla",
+   "e": "",
+   "l": "A1",
+   "p": "ne-ver"
+  },
+  {
+   "w": "uncle",
+   "t": "amca",
+   "e": "👨",
+   "l": "A2",
+   "p": "angkl"
+  },
+  {
+   "w": "aunt",
+   "t": "teyze",
+   "e": "👩",
+   "l": "A2",
+   "p": "aant"
+  },
+  {
+   "w": "neighbour",
+   "t": "komşu",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "neybor"
+  },
+  {
+   "w": "friendship",
+   "t": "arkadaşlık",
+   "e": "🤝",
+   "l": "A2",
+   "p": "frendship"
+  },
+  {
+   "w": "shoulder",
+   "t": "omuz",
+   "e": "",
+   "l": "A2",
+   "p": "shoulder"
+  },
+  {
+   "w": "knee",
+   "t": "diz",
+   "e": "🦵",
+   "l": "A2",
+   "p": "nii"
+  },
+  {
+   "w": "finger",
+   "t": "parmak",
+   "e": "☝️",
+   "l": "A2",
+   "p": "fingger"
+  },
+  {
+   "w": "stomach",
+   "t": "mide",
+   "e": "",
+   "l": "A2",
+   "p": "stamak"
+  },
+  {
+   "w": "throat",
+   "t": "boğaz",
+   "e": "",
+   "l": "A2",
+   "p": "throut"
+  },
+  {
+   "w": "heart",
+   "t": "kalp",
+   "e": "❤️",
+   "l": "A2",
+   "p": "haart"
+  },
+  {
+   "w": "headache",
+   "t": "baş ağrısı",
+   "e": "🤕",
+   "l": "A2",
+   "p": "hedeyk"
+  },
+  {
+   "w": "toothache",
+   "t": "diş ağrısı",
+   "e": "🦷",
+   "l": "A2",
+   "p": "tuuseyk"
+  },
+  {
+   "w": "cough",
+   "t": "öksürük",
+   "e": "😷",
+   "l": "A2",
+   "p": "kof"
+  },
+  {
+   "w": "fever",
+   "t": "ateş",
+   "e": "🤒",
+   "l": "A2",
+   "p": "fiiver"
+  },
+  {
+   "w": "medicine",
+   "t": "ilaç",
+   "e": "💊",
+   "l": "A2",
+   "p": "medsin"
+  },
+  {
+   "w": "nurse",
+   "t": "hemşire",
+   "e": "👩‍⚕️",
+   "l": "A2",
+   "p": "nors"
+  },
+  {
+   "w": "ill",
+   "t": "hasta",
+   "e": "🤒",
+   "l": "A2",
+   "p": "il"
+  },
+  {
+   "w": "nervous",
+   "t": "gergin",
+   "e": "😰",
+   "l": "A2",
+   "p": "norvas"
+  },
+  {
+   "w": "worried",
+   "t": "endişeli",
+   "e": "😟",
+   "l": "A2",
+   "p": "warid"
+  },
+  {
+   "w": "excited",
+   "t": "heyecanlı",
+   "e": "🤩",
+   "l": "A2",
+   "p": "iksaytid"
+  },
+  {
+   "w": "lonely",
+   "t": "yalnız",
+   "e": "😔",
+   "l": "A2",
+   "p": "lounli"
+  },
+  {
+   "w": "afraid",
+   "t": "korkmuş",
+   "e": "😨",
+   "l": "A2",
+   "p": "afreyd"
+  },
+  {
+   "w": "proud",
+   "t": "gururlu",
+   "e": "😌",
+   "l": "A2",
+   "p": "praud"
+  },
+  {
+   "w": "polite",
+   "t": "kibar",
+   "e": "",
+   "l": "A2",
+   "p": "polayt"
+  },
+  {
+   "w": "lazy",
+   "t": "tembel",
+   "e": "",
+   "l": "A2",
+   "p": "leyzi"
+  },
+  {
+   "w": "clever",
+   "t": "zeki",
+   "e": "🧠",
+   "l": "A2",
+   "p": "klever"
+  },
+  {
+   "w": "argue",
+   "t": "tartışmak",
+   "e": "",
+   "l": "A2",
+   "p": "aagyuu"
+  },
+  {
+   "w": "get married",
+   "t": "evlenmek",
+   "e": "💒",
+   "l": "A2",
+   "p": "get merid"
+  },
+  {
+   "w": "bedroom",
+   "t": "yatak odası",
+   "e": "🛏️",
+   "l": "A2",
+   "p": "bedrum"
+  },
+  {
+   "w": "bathroom",
+   "t": "banyo",
+   "e": "🛁",
+   "l": "A2",
+   "p": "bathrum"
+  },
+  {
+   "w": "garden",
+   "t": "bahçe",
+   "e": "🌳",
+   "l": "A2",
+   "p": "gaadn"
+  },
+  {
+   "w": "fridge",
+   "t": "buzdolabı",
+   "e": "🧊",
+   "l": "A2",
+   "p": "frij"
+  },
+  {
+   "w": "vegetables",
+   "t": "sebzeler",
+   "e": "🥕",
+   "l": "A2",
+   "p": "vejtabls"
+  },
+  {
+   "w": "chicken",
+   "t": "tavuk",
+   "e": "🍗",
+   "l": "A2",
+   "p": "chikin"
+  },
+  {
+   "w": "breakfast",
+   "t": "kahvaltı",
+   "e": "🥞",
+   "l": "A2",
+   "p": "brekfast"
+  },
+  {
+   "w": "juice",
+   "t": "meyve suyu",
+   "e": "🧃",
+   "l": "A2",
+   "p": "juus"
+  },
+  {
+   "w": "jacket",
+   "t": "ceket",
+   "e": "🧥",
+   "l": "A2",
+   "p": "jakit"
+  },
+  {
+   "w": "trousers",
+   "t": "pantolon",
+   "e": "👖",
+   "l": "A2",
+   "p": "trauzez"
+  },
+  {
+   "w": "scarf",
+   "t": "atkı",
+   "e": "🧣",
+   "l": "A2",
+   "p": "skaaf"
+  },
+  {
+   "w": "customer",
+   "t": "müşteri",
+   "e": "",
+   "l": "A2",
+   "p": "kastama"
+  },
+  {
+   "w": "bakery",
+   "t": "fırın",
+   "e": "🥖",
+   "l": "A2",
+   "p": "beykeri"
+  },
+  {
+   "w": "bank",
+   "t": "banka",
+   "e": "🏦",
+   "l": "A2",
+   "p": "baank"
+  },
+  {
+   "w": "bridge",
+   "t": "köprü",
+   "e": "🌉",
+   "l": "A2",
+   "p": "brij"
+  },
+  {
+   "w": "corner",
+   "t": "köşe",
+   "e": "",
+   "l": "A2",
+   "p": "koona"
+  },
+  {
+   "w": "traffic",
+   "t": "trafik",
+   "e": "🚦",
+   "l": "A2",
+   "p": "traafik"
+  },
+  {
+   "w": "underground",
+   "t": "metro",
+   "e": "🚇",
+   "l": "A2",
+   "p": "andagraund"
+  },
+  {
+   "w": "platform",
+   "t": "peron",
+   "e": "",
+   "l": "A2",
+   "p": "plaatfoom"
+  },
+  {
+   "w": "passport",
+   "t": "pasaport",
+   "e": "🛂",
+   "l": "A2",
+   "p": "paaspoot"
+  },
+  {
+   "w": "suitcase",
+   "t": "bavul",
+   "e": "🧳",
+   "l": "A2",
+   "p": "suutkeys"
+  },
+  {
+   "w": "airport",
+   "t": "havalimanı",
+   "e": "✈️",
+   "l": "A2",
+   "p": "eapoot"
+  },
+  {
+   "w": "beach",
+   "t": "plaj",
+   "e": "🏖️",
+   "l": "A2",
+   "p": "biich"
+  },
+  {
+   "w": "mountain",
+   "t": "dağ",
+   "e": "⛰️",
+   "l": "A2",
+   "p": "mauntin"
+  },
+  {
+   "w": "river",
+   "t": "nehir",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "riva"
+  },
+  {
+   "w": "forest",
+   "t": "orman",
+   "e": "🌲",
+   "l": "A2",
+   "p": "forist"
+  },
+  {
+   "w": "rabbit",
+   "t": "tavşan",
+   "e": "🐇",
+   "l": "A2",
+   "p": "raabit"
+  },
+  {
+   "w": "cloudy",
+   "t": "bulutlu",
+   "e": "☁️",
+   "l": "A2",
+   "p": "klaudi"
+  },
+  {
+   "w": "windy",
+   "t": "rüzgarlı",
+   "e": "💨",
+   "l": "A2",
+   "p": "windi"
+  },
+  {
+   "w": "umbrella",
+   "t": "şemsiye",
+   "e": "☂️",
+   "l": "A2",
+   "p": "ambrela"
+  },
+  {
+   "w": "salary",
+   "t": "maaĹź",
+   "e": "",
+   "l": "A2",
+   "p": "sali ri"
+  },
+  {
+   "w": "meeting",
+   "t": "toplantÄ±",
+   "e": "",
+   "l": "A2",
+   "p": "miting"
+  },
+  {
+   "w": "boss",
+   "t": "patron",
+   "e": "",
+   "l": "A2",
+   "p": "bos"
+  },
+  {
+   "w": "colleague",
+   "t": "iĹź arkadaĹźÄ±",
+   "e": "",
+   "l": "A2",
+   "p": "kolig"
+  },
+  {
+   "w": "exam",
+   "t": "sınav",
+   "e": "📝",
+   "l": "A2",
+   "p": "igzem"
+  },
+  {
+   "w": "lesson",
+   "t": "ders",
+   "e": "📖",
+   "l": "A2",
+   "p": "lesn"
+  },
+  {
+   "w": "homework",
+   "t": "ev ödevi",
+   "e": "✏️",
+   "l": "A2",
+   "p": "houmvork"
+  },
+  {
+   "w": "university",
+   "t": "üniversite",
+   "e": "🎓",
+   "l": "A2",
+   "p": "yuniversiti"
+  },
+  {
+   "w": "internet",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A2",
+   "p": "internet"
+  },
+  {
+   "w": "password",
+   "t": "Ĺźifre",
+   "e": "🔑",
+   "l": "A2",
+   "p": "pasvord"
+  },
+  {
+   "w": "message",
+   "t": "mesaj",
+   "e": "",
+   "l": "A2",
+   "p": "mesij"
+  },
+  {
+   "w": "weekend",
+   "t": "hafta sonu",
+   "e": "🎉",
+   "l": "A2",
+   "p": "vikend"
+  },
+  {
+   "w": "save",
+   "t": "biriktirmek",
+   "e": "🐷",
+   "l": "A2",
+   "p": "seyv"
+  },
+  {
+   "w": "spend",
+   "t": "harcamak",
+   "e": "",
+   "l": "A2",
+   "p": "spend"
+  },
+  {
+   "w": "community",
+   "t": "topluluk",
+   "e": "",
+   "l": "A2",
+   "p": "komyuniti"
+  },
+  {
+   "w": "volunteer",
+   "t": "gönüllü",
+   "e": "🤝",
+   "l": "A2",
+   "p": "volantie"
+  },
+  {
+   "w": "law",
+   "t": "yasa",
+   "e": "⚖️",
+   "l": "A2",
+   "p": "lo"
+  },
+  {
+   "w": "hobby",
+   "t": "hobi",
+   "e": "🎨",
+   "l": "A2",
+   "p": "hobi"
+  },
+  {
+   "w": "painting",
+   "t": "resim yapmak",
+   "e": "🖼️",
+   "l": "A2",
+   "p": "peynting"
+  },
+  {
+   "w": "guitar",
+   "t": "gitar",
+   "e": "🎸",
+   "l": "A2",
+   "p": "gitar"
+  },
+  {
+   "w": "collect",
+   "t": "biriktirmek",
+   "e": "",
+   "l": "A2",
+   "p": "kolekt"
+  },
+  {
+   "w": "decide",
+   "t": "karar vermek",
+   "e": "",
+   "l": "A2",
+   "p": "disayd"
+  },
+  {
+   "w": "borrow",
+   "t": "ödünç almak",
+   "e": "",
+   "l": "A2",
+   "p": "borou"
+  },
+  {
+   "w": "difficult",
+   "t": "zor",
+   "e": "",
+   "l": "A2",
+   "p": "difikalt"
+  },
+  {
+   "w": "important",
+   "t": "önemli",
+   "e": "",
+   "l": "A2",
+   "p": "importnt"
+  },
+  {
+   "w": "usually",
+   "t": "genellikle",
+   "e": "",
+   "l": "A2",
+   "p": "yuzhuali"
+  },
+  {
+   "w": "quickly",
+   "t": "hızlıca",
+   "e": "",
+   "l": "A2",
+   "p": "kvikli"
+  },
+  {
+   "w": "relative",
+   "t": "akraba",
+   "e": "",
+   "l": "B1",
+   "p": "rellativ"
+  },
+  {
+   "w": "stepfather",
+   "t": "üvey baba",
+   "e": "",
+   "l": "B1",
+   "p": "stepfaadhe"
+  },
+  {
+   "w": "twin",
+   "t": "ikiz",
+   "e": "",
+   "l": "B1",
+   "p": "twin"
+  },
+  {
+   "w": "teenager",
+   "t": "ergen",
+   "e": "",
+   "l": "B1",
+   "p": "tineyje"
+  },
+  {
+   "w": "elderly",
+   "t": "yaşlı",
+   "e": "",
+   "l": "B1",
+   "p": "elderli"
+  },
+  {
+   "w": "muscle",
+   "t": "kas",
+   "e": "",
+   "l": "B1",
+   "p": "masl"
+  },
+  {
+   "w": "bone",
+   "t": "kemik",
+   "e": "",
+   "l": "B1",
+   "p": "boun"
+  },
+  {
+   "w": "skin",
+   "t": "cilt",
+   "e": "",
+   "l": "B1",
+   "p": "skin"
+  },
+  {
+   "w": "injury",
+   "t": "yaralanma",
+   "e": "",
+   "l": "B1",
+   "p": "indjeri"
+  },
+  {
+   "w": "symptom",
+   "t": "belirti",
+   "e": "",
+   "l": "B1",
+   "p": "simptem"
+  },
+  {
+   "w": "cure",
+   "t": "çare",
+   "e": "",
+   "l": "B1",
+   "p": "kyuer"
+  },
+  {
+   "w": "allergy",
+   "t": "alerji",
+   "e": "",
+   "l": "B1",
+   "p": "aledji"
+  },
+  {
+   "w": "prescription",
+   "t": "reçete",
+   "e": "",
+   "l": "B1",
+   "p": "priskripshn"
+  },
+  {
+   "w": "recover",
+   "t": "iyileşmek",
+   "e": "",
+   "l": "B1",
+   "p": "rikave"
+  },
+  {
+   "w": "exhausted",
+   "t": "bitkin",
+   "e": "",
+   "l": "B1",
+   "p": "igzostid"
+  },
+  {
+   "w": "jealous",
+   "t": "kıskanç",
+   "e": "",
+   "l": "B1",
+   "p": "djeles"
+  },
+  {
+   "w": "embarrassed",
+   "t": "utanmış",
+   "e": "",
+   "l": "B1",
+   "p": "imbarest"
+  },
+  {
+   "w": "disappointed",
+   "t": "hayal kırıklığına uğramış",
+   "e": "",
+   "l": "B1",
+   "p": "disapointid"
+  },
+  {
+   "w": "grateful",
+   "t": "minnettar",
+   "e": "",
+   "l": "B1",
+   "p": "greytful"
+  },
+  {
+   "w": "stressed",
+   "t": "stresli",
+   "e": "",
+   "l": "B1",
+   "p": "strest"
+  },
+  {
+   "w": "curious",
+   "t": "meraklı",
+   "e": "",
+   "l": "B1",
+   "p": "kyuerias"
+  },
+  {
+   "w": "generous",
+   "t": "cömert",
+   "e": "",
+   "l": "B1",
+   "p": "djenerəs"
+  },
+  {
+   "w": "selfish",
+   "t": "bencil",
+   "e": "",
+   "l": "B1",
+   "p": "selfish"
+  },
+  {
+   "w": "stubborn",
+   "t": "inatçı",
+   "e": "",
+   "l": "B1",
+   "p": "stabən"
+  },
+  {
+   "w": "honest",
+   "t": "dürüst",
+   "e": "",
+   "l": "B1",
+   "p": "onist"
+  },
+  {
+   "w": "reliable",
+   "t": "güvenilir",
+   "e": "",
+   "l": "B1",
+   "p": "rilayabl"
+  },
+  {
+   "w": "ambitious",
+   "t": "hırslı",
+   "e": "",
+   "l": "B1",
+   "p": "ambishes"
+  },
+  {
+   "w": "get along with",
+   "t": "iyi geçinmek",
+   "e": "",
+   "l": "B1",
+   "p": "get elong widh"
+  },
+  {
+   "w": "argument",
+   "t": "tartışma",
+   "e": "",
+   "l": "B1",
+   "p": "aagyument"
+  },
+  {
+   "w": "trust",
+   "t": "güven",
+   "e": "",
+   "l": "B1",
+   "p": "trast"
+  },
+  {
+   "w": "apologise",
+   "t": "özür dilemek",
+   "e": "",
+   "l": "B1",
+   "p": "epolodjayz"
+  },
+  {
+   "w": "support",
+   "t": "desteklemek",
+   "e": "",
+   "l": "B1",
+   "p": "sepoot"
+  },
+  {
+   "w": "break up",
+   "t": "ayrılmak",
+   "e": "",
+   "l": "B1",
+   "p": "breyk ap"
+  },
+  {
+   "w": "gossip",
+   "t": "dedikodu",
+   "e": "",
+   "l": "B1",
+   "p": "gosip"
+  },
+  {
+   "w": "apartment",
+   "t": "daire",
+   "e": "",
+   "l": "B1",
+   "p": "apartment"
+  },
+  {
+   "w": "furniture",
+   "t": "mobilya",
+   "e": "",
+   "l": "B1",
+   "p": "fernicher"
+  },
+  {
+   "w": "rent",
+   "t": "kira",
+   "e": "",
+   "l": "B1",
+   "p": "rent"
+  },
+  {
+   "w": "ingredient",
+   "t": "malzeme",
+   "e": "",
+   "l": "B1",
+   "p": "ingridient"
+  },
+  {
+   "w": "recipe",
+   "t": "tarif",
+   "e": "",
+   "l": "B1",
+   "p": "resipi"
+  },
+  {
+   "w": "delicious",
+   "t": "lezzetli",
+   "e": "",
+   "l": "B1",
+   "p": "dilishes"
+  },
+  {
+   "w": "vegetarian",
+   "t": "vejetaryen",
+   "e": "",
+   "l": "B1",
+   "p": "vejiteyriyen"
+  },
+  {
+   "w": "beverage",
+   "t": "içecek",
+   "e": "",
+   "l": "B1",
+   "p": "beverij"
+  },
+  {
+   "w": "leftovers",
+   "t": "artık yemek",
+   "e": "",
+   "l": "B1",
+   "p": "leftouvers"
+  },
+  {
+   "w": "fashionable",
+   "t": "modaya uygun",
+   "e": "",
+   "l": "B1",
+   "p": "feshenebl"
+  },
+  {
+   "w": "fit",
+   "t": "uymak",
+   "e": "",
+   "l": "B1",
+   "p": "fit"
+  },
+  {
+   "w": "sleeve",
+   "t": "kol",
+   "e": "",
+   "l": "B1",
+   "p": "sliiv"
+  },
+  {
+   "w": "fabric",
+   "t": "kumaş",
+   "e": "",
+   "l": "B1",
+   "p": "febrik"
+  },
+  {
+   "w": "receipt",
+   "t": "fiş",
+   "e": "",
+   "l": "B1",
+   "p": "risiit"
+  },
+  {
+   "w": "discount",
+   "t": "indirim",
+   "e": "",
+   "l": "B1",
+   "p": "diskaunt"
+  },
+  {
+   "w": "refund",
+   "t": "geri ödeme",
+   "e": "",
+   "l": "B1",
+   "p": "rifand"
+  },
+  {
+   "w": "bargain",
+   "t": "kelepir",
+   "e": "",
+   "l": "B1",
+   "p": "baargin"
+  },
+  {
+   "w": "suburb",
+   "t": "banliyö",
+   "e": "",
+   "l": "B1",
+   "p": "sabarb"
+  },
+  {
+   "w": "crowded",
+   "t": "kalabalık",
+   "e": "",
+   "l": "B1",
+   "p": "kraudid"
+  },
+  {
+   "w": "pavement",
+   "t": "kaldırım",
+   "e": "",
+   "l": "B1",
+   "p": "peyvment"
+  },
+  {
+   "w": "traffic jam",
+   "t": "trafik sıkışıklığı",
+   "e": "",
+   "l": "B1",
+   "p": "trafik jem"
+  },
+  {
+   "w": "public transport",
+   "t": "toplu taşıma",
+   "e": "",
+   "l": "B1",
+   "p": "pablik transport"
+  },
+  {
+   "w": "delay",
+   "t": "gecikme",
+   "e": "",
+   "l": "B1",
+   "p": "dilei"
+  },
+  {
+   "w": "fare",
+   "t": "bilet ücreti",
+   "e": "",
+   "l": "B1",
+   "p": "fer"
+  },
+  {
+   "w": "luggage",
+   "t": "bagaj",
+   "e": "",
+   "l": "B1",
+   "p": "lagij"
+  },
+  {
+   "w": "journey",
+   "t": "yolculuk",
+   "e": "",
+   "l": "B1",
+   "p": "jorni"
+  },
+  {
+   "w": "sightseeing",
+   "t": "gezi",
+   "e": "",
+   "l": "B1",
+   "p": "saytsiing"
+  },
+  {
+   "w": "accommodation",
+   "t": "konaklama",
+   "e": "",
+   "l": "B1",
+   "p": "akomedeyshn"
+  },
+  {
+   "w": "landscape",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "landskeyp"
+  },
+  {
+   "w": "environment",
+   "t": "çevre",
+   "e": "",
+   "l": "B1",
+   "p": "inviyronment"
+  },
+  {
+   "w": "wildlife",
+   "t": "yaban hayatı",
+   "e": "",
+   "l": "B1",
+   "p": "waildlayf"
+  },
+  {
+   "w": "endangered",
+   "t": "nesli tükenmekte olan",
+   "e": "",
+   "l": "B1",
+   "p": "indeyndjerd"
+  },
+  {
+   "w": "forecast",
+   "t": "hava tahmini",
+   "e": "",
+   "l": "B1",
+   "p": "forkast"
+  },
+  {
+   "w": "thunderstorm",
+   "t": "gök gürültülü fırtına",
+   "e": "",
+   "l": "B1",
+   "p": "thandersstorm"
+  },
+  {
+   "w": "drought",
+   "t": "kuraklık",
+   "e": "",
+   "l": "B1",
+   "p": "draut"
+  },
+  {
+   "w": "temperature",
+   "t": "sıcaklık",
+   "e": "",
+   "l": "B1",
+   "p": "temperecher"
+  },
+  {
+   "w": "decision",
+   "t": "karar",
+   "e": "",
+   "l": "B1",
+   "p": "disizhn"
+  },
+  {
+   "w": "experience",
+   "t": "deneyim",
+   "e": "",
+   "l": "B1",
+   "p": "ikspiriens"
+  },
+  {
+   "w": "improve",
+   "t": "geliştirmek",
+   "e": "",
+   "l": "B1",
+   "p": "imprUv"
+  },
+  {
+   "w": "deadline",
+   "t": "son teslim tarihi",
+   "e": "",
+   "l": "B1",
+   "p": "dedlayn"
+  },
+  {
+   "w": "career",
+   "t": "kariyer",
+   "e": "",
+   "l": "B1",
+   "p": "kariir"
+  },
+  {
+   "w": "employee",
+   "t": "çalışan",
+   "e": "",
+   "l": "B1",
+   "p": "emploii"
+  },
+  {
+   "w": "degree",
+   "t": "derece, diploma",
+   "e": "",
+   "l": "B1",
+   "p": "digrii"
+  },
+  {
+   "w": "knowledge",
+   "t": "bilgi",
+   "e": "",
+   "l": "B1",
+   "p": "nolij"
+  },
+  {
+   "w": "skill",
+   "t": "beceri",
+   "e": "",
+   "l": "B1",
+   "p": "skil"
+  },
+  {
+   "w": "software",
+   "t": "yazılım",
+   "e": "",
+   "l": "B1",
+   "p": "softver"
+  },
+  {
+   "w": "device",
+   "t": "cihaz",
+   "e": "",
+   "l": "B1",
+   "p": "divays"
+  },
+  {
+   "w": "download",
+   "t": "indirmek",
+   "e": "",
+   "l": "B1",
+   "p": "daunloud"
+  },
+  {
+   "w": "schedule",
+   "t": "program",
+   "e": "",
+   "l": "B1",
+   "p": "skedjul"
+  },
+  {
+   "w": "waste",
+   "t": "boşa harcamak",
+   "e": "",
+   "l": "B1",
+   "p": "veyst"
+  },
+  {
+   "w": "afford",
+   "t": "gücü yetmek",
+   "e": "",
+   "l": "B1",
+   "p": "efod"
+  },
+  {
+   "w": "budget",
+   "t": "bütçe",
+   "e": "",
+   "l": "B1",
+   "p": "badjit"
+  },
+  {
+   "w": "savings",
+   "t": "birikim",
+   "e": "",
+   "l": "B1",
+   "p": "seyvingz"
+  },
+  {
+   "w": "debt",
+   "t": "borç",
+   "e": "",
+   "l": "B1",
+   "p": "det"
+  },
+  {
+   "w": "society",
+   "t": "toplum",
+   "e": "",
+   "l": "B1",
+   "p": "sesayeti"
+  },
+  {
+   "w": "opinion",
+   "t": "görüş",
+   "e": "",
+   "l": "B1",
+   "p": "opinyen"
+  },
+  {
+   "w": "gardening",
+   "t": "bahçecilik",
+   "e": "",
+   "l": "B1",
+   "p": "gardening"
+  },
+  {
+   "w": "achieve",
+   "t": "başarmak",
+   "e": "",
+   "l": "B1",
+   "p": "echiiv"
+  },
+  {
+   "w": "suggest",
+   "t": "önermek",
+   "e": "",
+   "l": "B1",
+   "p": "sedjest"
+  },
+  {
+   "w": "manage",
+   "t": "başarmak",
+   "e": "",
+   "l": "B1",
+   "p": "menij"
+  },
+  {
+   "w": "depend on",
+   "t": "bağlı olmak",
+   "e": "",
+   "l": "B1",
+   "p": "dipend on"
+  },
+  {
+   "w": "valuable",
+   "t": "değerli",
+   "e": "",
+   "l": "B1",
+   "p": "valyubl"
+  },
+  {
+   "w": "necessary",
+   "t": "gerekli",
+   "e": "",
+   "l": "B1",
+   "p": "nesaseri"
+  },
+  {
+   "w": "recently",
+   "t": "geçenlerde",
+   "e": "",
+   "l": "B1",
+   "p": "risentli"
+  },
+  {
+   "w": "nowadays",
+   "t": "günümüzde",
+   "e": "",
+   "l": "B1",
+   "p": "nauadeyz"
+  },
+  {
+   "w": "gradually",
+   "t": "yavaş yavaş",
+   "e": "",
+   "l": "B1",
+   "p": "gradjuali"
+  },
+  {
+   "w": "reluctant",
+   "t": "isteksiz",
+   "e": "",
+   "l": "B2",
+   "p": "rilaktent"
+  },
+  {
+   "w": "sibling",
+   "t": "kardeş",
+   "e": "",
+   "l": "B2",
+   "p": "sibling"
+  },
+  {
+   "w": "ancestor",
+   "t": "ata",
+   "e": "",
+   "l": "B2",
+   "p": "ensestir"
+  },
+  {
+   "w": "stepmother",
+   "t": "üvey anne",
+   "e": "",
+   "l": "B2",
+   "p": "stepmader"
+  },
+  {
+   "w": "upbringing",
+   "t": "yetiştirilme",
+   "e": "",
+   "l": "B2",
+   "p": "apbringing"
+  },
+  {
+   "w": "toddler",
+   "t": "yeni yürüyen çocuk",
+   "e": "",
+   "l": "B2",
+   "p": "todler"
+  },
+  {
+   "w": "orphan",
+   "t": "yetim",
+   "e": "",
+   "l": "B2",
+   "p": "orfen"
+  },
+  {
+   "w": "widow",
+   "t": "dul kadın",
+   "e": "",
+   "l": "B2",
+   "p": "vidou"
+  },
+  {
+   "w": "spine",
+   "t": "omurga",
+   "e": "",
+   "l": "B2",
+   "p": "spain"
+  },
+  {
+   "w": "ankle",
+   "t": "ayak bileği",
+   "e": "",
+   "l": "B2",
+   "p": "enkl"
+  },
+  {
+   "w": "eyebrow",
+   "t": "kaş",
+   "e": "",
+   "l": "B2",
+   "p": "aybrau"
+  },
+  {
+   "w": "skull",
+   "t": "kafatası",
+   "e": "",
+   "l": "B2",
+   "p": "skal"
+  },
+  {
+   "w": "fatigue",
+   "t": "yorgunluk",
+   "e": "",
+   "l": "B2",
+   "p": "fetig"
+  },
+  {
+   "w": "surgery",
+   "t": "ameliyat",
+   "e": "",
+   "l": "B2",
+   "p": "serjeri"
+  },
+  {
+   "w": "ashamed",
+   "t": "utanmış",
+   "e": "",
+   "l": "B2",
+   "p": "asheymd"
+  },
+  {
+   "w": "anxious",
+   "t": "endişeli",
+   "e": "",
+   "l": "B2",
+   "p": "enkshes"
+  },
+  {
+   "w": "trustworthy",
+   "t": "güvenilir",
+   "e": "",
+   "l": "B2",
+   "p": "trastvorzi"
+  },
+  {
+   "w": "arrogant",
+   "t": "kibirli",
+   "e": "",
+   "l": "B2",
+   "p": "eregent"
+  },
+  {
+   "w": "cheerful",
+   "t": "neşeli",
+   "e": "",
+   "l": "B2",
+   "p": "chirful"
+  },
+  {
+   "w": "quarrel",
+   "t": "kavga",
+   "e": "",
+   "l": "B2",
+   "p": "kvorel"
+  },
+  {
+   "w": "reconcile",
+   "t": "barışmak",
+   "e": "",
+   "l": "B2",
+   "p": "rekensayl"
+  },
+  {
+   "w": "acquaintance",
+   "t": "tanıdık",
+   "e": "",
+   "l": "B2",
+   "p": "ekveyntens"
+  },
+  {
+   "w": "fiancé",
+   "t": "nişanlı",
+   "e": "",
+   "l": "B2",
+   "p": "fiansey"
+  },
+  {
+   "w": "divorce",
+   "t": "boşanma",
+   "e": "",
+   "l": "B2",
+   "p": "divors"
+  },
+  {
+   "w": "negotiate",
+   "t": "müzakere etmek",
+   "e": "",
+   "l": "B2",
+   "p": "negoshieyt"
+  },
+  {
+   "w": "bond",
+   "t": "bağ",
+   "e": "",
+   "l": "B2",
+   "p": "bond"
+  },
+  {
+   "w": "cozy",
+   "t": "rahat, sıcacık",
+   "e": "",
+   "l": "B2",
+   "p": "kouzi"
+  },
+  {
+   "w": "cupboard",
+   "t": "dolap",
+   "e": "",
+   "l": "B2",
+   "p": "kabbord"
+  },
+  {
+   "w": "landlord",
+   "t": "ev sahibi",
+   "e": "",
+   "l": "B2",
+   "p": "landlord"
+  },
+  {
+   "w": "flavour",
+   "t": "lezzet",
+   "e": "",
+   "l": "B2",
+   "p": "fleyver"
+  },
+  {
+   "w": "stylish",
+   "t": "şık",
+   "e": "",
+   "l": "B2",
+   "p": "stailish"
+  },
+  {
+   "w": "alter",
+   "t": "değiştirmek",
+   "e": "",
+   "l": "B2",
+   "p": "olter"
+  },
+  {
+   "w": "purchase",
+   "t": "satın alma",
+   "e": "",
+   "l": "B2",
+   "p": "pyorchis"
+  },
+  {
+   "w": "pedestrian",
+   "t": "yaya",
+   "e": "",
+   "l": "B2",
+   "p": "pedestrian"
+  },
+  {
+   "w": "skyscraper",
+   "t": "gökdelen",
+   "e": "",
+   "l": "B2",
+   "p": "skayskreyper"
+  },
+  {
+   "w": "commute",
+   "t": "işe gidip gelmek",
+   "e": "",
+   "l": "B2",
+   "p": "komyuut"
+  },
+  {
+   "w": "itinerary",
+   "t": "seyahat programı",
+   "e": "",
+   "l": "B2",
+   "p": "aitinereri"
+  },
+  {
+   "w": "souvenir",
+   "t": "hediyelik eşya",
+   "e": "",
+   "l": "B2",
+   "p": "suvenir"
+  },
+  {
+   "w": "waterfall",
+   "t": "şelale",
+   "e": "",
+   "l": "B2",
+   "p": "woterfol"
+  },
+  {
+   "w": "cliff",
+   "t": "uçurum",
+   "e": "",
+   "l": "B2",
+   "p": "klif"
+  },
+  {
+   "w": "predator",
+   "t": "yırtıcı",
+   "e": "",
+   "l": "B2",
+   "p": "predeter"
+  },
+  {
+   "w": "migrate",
+   "t": "göç etmek",
+   "e": "",
+   "l": "B2",
+   "p": "maigreyt"
+  },
+  {
+   "w": "consequence",
+   "t": "sonuç",
+   "e": "",
+   "l": "B2",
+   "p": "konsikuens"
+  },
+  {
+   "w": "scholarship",
+   "t": "burs",
+   "e": "",
+   "l": "B2",
+   "p": "skolaship"
+  },
+  {
+   "w": "assignment",
+   "t": "ödev",
+   "e": "",
+   "l": "B2",
+   "p": "asaynment"
+  },
+  {
+   "w": "upgrade",
+   "t": "yükseltmek",
+   "e": "",
+   "l": "B2",
+   "p": "apgreyd"
+  },
+  {
+   "w": "invention",
+   "t": "icat",
+   "e": "",
+   "l": "B2",
+   "p": "invenshn"
+  },
+  {
+   "w": "procrastinate",
+   "t": "ertelemek",
+   "e": "",
+   "l": "B2",
+   "p": "prokrastineyt"
+  },
+  {
+   "w": "invest",
+   "t": "yatırım yapmak",
+   "e": "",
+   "l": "B2",
+   "p": "invest"
+  },
+  {
+   "w": "unemployment",
+   "t": "işsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "animploymant"
+  },
+  {
+   "w": "inequality",
+   "t": "eşitsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "inikuoliti"
+  },
+  {
+   "w": "embroidery",
+   "t": "nakış",
+   "e": "",
+   "l": "B2",
+   "p": "imbroyderi"
+  },
+  {
+   "w": "challenge",
+   "t": "zorluk",
+   "e": "",
+   "l": "B2",
+   "p": "chalinj"
+  },
+  {
+   "w": "struggle",
+   "t": "mücadele etmek",
+   "e": "",
+   "l": "B2",
+   "p": "stragl"
+  },
+  {
+   "w": "overcome",
+   "t": "üstesinden gelmek",
+   "e": "",
+   "l": "B2",
+   "p": "ovakam"
+  },
+  {
+   "w": "efficient",
+   "t": "verimli",
+   "e": "",
+   "l": "B2",
+   "p": "ifishent"
+  },
+  {
+   "w": "flexible",
+   "t": "esnek",
+   "e": "",
+   "l": "B2",
+   "p": "fleksibl"
+  },
+  {
+   "w": "significant",
+   "t": "önemli",
+   "e": "",
+   "l": "B2",
+   "p": "signifikent"
+  },
+  {
+   "w": "eventually",
+   "t": "sonunda",
+   "e": "",
+   "l": "B2",
+   "p": "iventshuali"
+  },
+  {
+   "w": "apparently",
+   "t": "görünüşe göre",
+   "e": "",
+   "l": "B2",
+   "p": "aparentli"
+  },
+  {
+   "w": "currently",
+   "t": "şu anda",
+   "e": "",
+   "l": "B2",
+   "p": "karentli"
+  },
+  {
+   "w": "deserve",
+   "t": "hak etmek",
+   "e": "",
+   "l": "B2",
+   "p": "dizerv"
+  },
+  {
+   "w": "conduct",
+   "t": "yürütmek",
+   "e": "",
+   "l": "B2",
+   "p": "kandakt"
+  },
+  {
+   "w": "promote",
+   "t": "teşvik etmek",
+   "e": "",
+   "l": "B2",
+   "p": "promout"
+  },
+  {
+   "w": "resign",
+   "t": "istifa etmek",
+   "e": "",
+   "l": "B2",
+   "p": "rizayn"
+  },
+  {
+   "w": "resilient",
+   "t": "dayanıklı",
+   "e": "",
+   "l": "C1",
+   "p": "rezilient"
+  },
+  {
+   "w": "empathy",
+   "t": "empati",
+   "e": "",
+   "l": "C1",
+   "p": "empasi"
+  },
+  {
+   "w": "offspring",
+   "t": "yavru, döl",
+   "e": "",
+   "l": "C1",
+   "p": "ofspring"
+  },
+  {
+   "w": "spouse",
+   "t": "eş",
+   "e": "",
+   "l": "C1",
+   "p": "spaus"
+  },
+  {
+   "w": "rapport",
+   "t": "uyum, yakınlık",
+   "e": "",
+   "l": "C1",
+   "p": "rapor"
+  },
+  {
+   "w": "to confide in",
+   "t": "sır vermek",
+   "e": "",
+   "l": "C1",
+   "p": "tu konfaid in"
+  },
+  {
+   "w": "to resent",
+   "t": "içerlemek",
+   "e": "",
+   "l": "C1",
+   "p": "tu rizent"
+  },
+  {
+   "w": "jealousy",
+   "t": "kıskançlık",
+   "e": "",
+   "l": "C1",
+   "p": "jelasi"
+  },
+  {
+   "w": "grief",
+   "t": "keder",
+   "e": "",
+   "l": "C1",
+   "p": "grif"
+  },
+  {
+   "w": "remorse",
+   "t": "pişmanlık",
+   "e": "",
+   "l": "C1",
+   "p": "rimors"
+  },
+  {
+   "w": "anxiety",
+   "t": "kaygı",
+   "e": "",
+   "l": "C1",
+   "p": "enzaieti"
+  },
+  {
+   "w": "gullible",
+   "t": "saf, kolay kanan",
+   "e": "",
+   "l": "C1",
+   "p": "gabil"
+  },
+  {
+   "w": "humble",
+   "t": "alçakgönüllü",
+   "e": "",
+   "l": "C1",
+   "p": "hambl"
+  },
+  {
+   "w": "meticulous",
+   "t": "titiz",
+   "e": "",
+   "l": "C1",
+   "p": "metikyules"
+  },
+  {
+   "w": "insecure",
+   "t": "güvensiz",
+   "e": "",
+   "l": "C1",
+   "p": "insikyur"
+  },
+  {
+   "w": "to bicker",
+   "t": "atışmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu biker"
+  },
+  {
+   "w": "to reconcile",
+   "t": "barışmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu rekonsayl"
+  },
+  {
+   "w": "to bond with",
+   "t": "bağ kurmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu bond uit"
+  },
+  {
+   "w": "to nurture",
+   "t": "beslemek, yetiştirmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu nechur"
+  },
+  {
+   "w": "bereaved",
+   "t": "yas tutan",
+   "e": "",
+   "l": "C1",
+   "p": "birivd"
+  },
+  {
+   "w": "immune system",
+   "t": "bağışıklık sistemi",
+   "e": "",
+   "l": "C1",
+   "p": "imyun sistem"
+  },
+  {
+   "w": "chronic",
+   "t": "kronik",
+   "e": "",
+   "l": "C1",
+   "p": "kronik"
+  },
+  {
+   "w": "to recuperate",
+   "t": "iyileşmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu rikyuperet"
+  },
+  {
+   "w": "ailment",
+   "t": "rahatsızlık",
+   "e": "",
+   "l": "C1",
+   "p": "eylment"
+  },
+  {
+   "w": "to sprain",
+   "t": "burkmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu sprein"
+  },
+  {
+   "w": "to frown",
+   "t": "kaşlarını çatmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu fraun"
+  },
+  {
+   "w": "wrinkle",
+   "t": "kırışıklık",
+   "e": "",
+   "l": "C1",
+   "p": "rinkl"
+  },
+  {
+   "w": "affectionate",
+   "t": "sevecen",
+   "e": "",
+   "l": "C1",
+   "p": "efekshenet"
+  },
+  {
+   "w": "to estrange",
+   "t": "yabancılaştırmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu istreynj"
+  },
+  {
+   "w": "cluttered",
+   "t": "darmadağınık",
+   "e": "",
+   "l": "C1",
+   "p": "klatterd"
+  },
+  {
+   "w": "spacious",
+   "t": "geniş, ferah",
+   "e": "",
+   "l": "C1",
+   "p": "speyshes"
+  },
+  {
+   "w": "renovation",
+   "t": "yenileme, tadilat",
+   "e": "",
+   "l": "C1",
+   "p": "renovEYshn"
+  },
+  {
+   "w": "cutlery",
+   "t": "çatal bıçak takımı",
+   "e": "",
+   "l": "C1",
+   "p": "katleri"
+  },
+  {
+   "w": "savoury",
+   "t": "tuzlu, lezzetli",
+   "e": "",
+   "l": "C1",
+   "p": "seyveri"
+  },
+  {
+   "w": "to simmer",
+   "t": "kısık ateşte pişirmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu simer"
+  },
+  {
+   "w": "vintage",
+   "t": "vintage, nostaljik",
+   "e": "",
+   "l": "C1",
+   "p": "vintij"
+  },
+  {
+   "w": "tailored",
+   "t": "ısmarlama dikilmiş",
+   "e": "",
+   "l": "C1",
+   "p": "teylerd"
+  },
+  {
+   "w": "cuff",
+   "t": "manşet",
+   "e": "",
+   "l": "C1",
+   "p": "kaf"
+  },
+  {
+   "w": "to haggle",
+   "t": "pazarlık etmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu hegl"
+  },
+  {
+   "w": "retailer",
+   "t": "perakendeci",
+   "e": "",
+   "l": "C1",
+   "p": "ritEYler"
+  },
+  {
+   "w": "gridlock",
+   "t": "trafik kilitlenmesi",
+   "e": "",
+   "l": "C1",
+   "p": "gridlok"
+  },
+  {
+   "w": "commuter",
+   "t": "günlük işe gidip gelen yolcu",
+   "e": "",
+   "l": "C1",
+   "p": "kemyuter"
+  },
+  {
+   "w": "to commute",
+   "t": "işe gidip gelmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu kemyut"
+  },
+  {
+   "w": "layover",
+   "t": "aktarma beklemesi",
+   "e": "",
+   "l": "C1",
+   "p": "leyover"
+  },
+  {
+   "w": "to embark",
+   "t": "gemiye/uçağa binmek; yola çıkmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu imbark"
+  },
+  {
+   "w": "baggage allowance",
+   "t": "bagaj hakkı",
+   "e": "",
+   "l": "C1",
+   "p": "begij alauens"
+  },
+  {
+   "w": "wilderness",
+   "t": "vahşi doğa",
+   "e": "",
+   "l": "C1",
+   "p": "wilderness"
+  },
+  {
+   "w": "foliage",
+   "t": "yapraklar, yeşillik",
+   "e": "",
+   "l": "C1",
+   "p": "fouliij"
+  },
+  {
+   "w": "ravine",
+   "t": "yarma, dar vadi",
+   "e": "",
+   "l": "C1",
+   "p": "ravin"
+  },
+  {
+   "w": "to erode",
+   "t": "aşınmak, aşındırmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu irOud"
+  },
+  {
+   "w": "habitat",
+   "t": "yaşam alanı",
+   "e": "",
+   "l": "C1",
+   "p": "hebitet"
+  },
+  {
+   "w": "to hibernate",
+   "t": "kış uykusuna yatmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu haybernEYt"
+  },
+  {
+   "w": "migratory",
+   "t": "göçmen",
+   "e": "",
+   "l": "C1",
+   "p": "maygreteri"
+  },
+  {
+   "w": "drizzle",
+   "t": "çiseleyen yağmur",
+   "e": "",
+   "l": "C1",
+   "p": "drizl"
+  },
+  {
+   "w": "downpour",
+   "t": "sağanak",
+   "e": "",
+   "l": "C1",
+   "p": "daunpor"
+  },
+  {
+   "w": "scorching",
+   "t": "kavurucu",
+   "e": "",
+   "l": "C1",
+   "p": "skorching"
+  },
+  {
+   "w": "blizzard",
+   "t": "kar fırtınası",
+   "e": "",
+   "l": "C1",
+   "p": "blizerd"
+  },
+  {
+   "w": "overcast",
+   "t": "kapalı, bulutlu",
+   "e": "",
+   "l": "C1",
+   "p": "ouverkast"
+  },
+  {
+   "w": "humid",
+   "t": "nemli",
+   "e": "",
+   "l": "C1",
+   "p": "hyumid"
+  },
+  {
+   "w": "gale",
+   "t": "kuvvetli rüzgâr",
+   "e": "",
+   "l": "C1",
+   "p": "geyl"
+  },
+  {
+   "w": "unprecedented",
+   "t": "eşi benzeri görülmemiş",
+   "e": "",
+   "l": "C1",
+   "p": "un-PRES-i-den-tid"
+  },
+  {
+   "w": "to undermine",
+   "t": "baltalamak, zayıflatmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu un-der-MAYN"
+  },
+  {
+   "w": "workload",
+   "t": "iş yükü",
+   "e": "",
+   "l": "C1",
+   "p": "WERK-lowd"
+  },
+  {
+   "w": "to delegate",
+   "t": "yetki devretmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu DEL-i-geyt"
+  },
+  {
+   "w": "breakthrough",
+   "t": "çığır açan gelişme",
+   "e": "",
+   "l": "C1",
+   "p": "BREYK-thru"
+  },
+  {
+   "w": "to scrutinize",
+   "t": "didikleyerek incelemek",
+   "e": "",
+   "l": "C1",
+   "p": "tu SKRU-ti-nayz"
+  },
+  {
+   "w": "cutting-edge",
+   "t": "son teknoloji, ileri",
+   "e": "",
+   "l": "C1",
+   "p": "KUT-ing EJ"
+  },
+  {
+   "w": "to streamline",
+   "t": "verimli hale getirmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu STREEM-layn"
+  },
+  {
+   "w": "glitch",
+   "t": "aksaklık, arıza",
+   "e": "",
+   "l": "C1",
+   "p": "GLICH"
+  },
+  {
+   "w": "obsolete",
+   "t": "modası geçmiş",
+   "e": "",
+   "l": "C1",
+   "p": "ob-so-LEET"
+  },
+  {
+   "w": "to procrastinate",
+   "t": "ertelemek, oyalanmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu pro-KRAS-ti-neyt"
+  },
+  {
+   "w": "in the long run",
+   "t": "uzun vadede",
+   "e": "",
+   "l": "C1",
+   "p": "in dhe LONG run"
+  },
+  {
+   "w": "swiftly",
+   "t": "çabucak, hızla",
+   "e": "",
+   "l": "C1",
+   "p": "SWIFT-li"
+  },
+  {
+   "w": "to squander",
+   "t": "israf etmek, har vurup harman savurmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu SKWON-der"
+  },
+  {
+   "w": "frugal",
+   "t": "tutumlu",
+   "e": "",
+   "l": "C1",
+   "p": "FRU-gl"
+  },
+  {
+   "w": "affluent",
+   "t": "varlıklı, zengin",
+   "e": "",
+   "l": "C1",
+   "p": "AF-lu-ent"
+  },
+  {
+   "w": "inflation",
+   "t": "enflasyon",
+   "e": "",
+   "l": "C1",
+   "p": "in-FLEY-shn"
+  },
+  {
+   "w": "to invest",
+   "t": "yatırım yapmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu in-VEST"
+  },
+  {
+   "w": "to afford",
+   "t": "gücü yetmek, karşılayabilmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu a-FORD"
+  },
+  {
+   "w": "to marginalize",
+   "t": "marjinalleştirmek, dışlamak",
+   "e": "",
+   "l": "C1",
+   "p": "tu MAR-ji-na-layz"
+  },
+  {
+   "w": "grassroots",
+   "t": "taban, halk düzeyindeki",
+   "e": "",
+   "l": "C1",
+   "p": "GRAS-roots"
+  },
+  {
+   "w": "controversial",
+   "t": "tartışmalı",
+   "e": "",
+   "l": "C1",
+   "p": "kon-tro-VER-shl"
+  },
+  {
+   "w": "to foster",
+   "t": "teşvik etmek, geliştirmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu FOS-ter"
+  },
+  {
+   "w": "hobbyist",
+   "t": "hobi sahibi, amatör",
+   "e": "",
+   "l": "C1",
+   "p": "HOB-i-ist"
+  },
+  {
+   "w": "to pursue",
+   "t": "peşinden gitmek, sürdürmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu per-SYU"
+  },
+  {
+   "w": "pastime",
+   "t": "boş zaman uğraşı",
+   "e": "",
+   "l": "C1",
+   "p": "PAS-taym"
+  },
+  {
+   "w": "adept",
+   "t": "usta, becerikli",
+   "e": "",
+   "l": "C1",
+   "p": "a-DEPT"
+  },
+  {
+   "w": "to hinder",
+   "t": "engellemek, köstek olmak",
+   "e": "",
+   "l": "C1",
+   "p": "tu HIN-der"
+  },
+  {
+   "w": "to overcome",
+   "t": "üstesinden gelmek",
+   "e": "",
+   "l": "C1",
+   "p": "tu o-ver-KUM"
+  },
+  {
+   "w": "reluctantly",
+   "t": "isteksizce",
+   "e": "",
+   "l": "C1",
+   "p": "ri-LUK-tant-li"
+  },
+  {
+   "w": "consequently",
+   "t": "sonuç olarak, dolayısıyla",
+   "e": "",
+   "l": "C1",
+   "p": "KON-si-kwent-li"
+  },
+  {
+   "w": "notwithstanding",
+   "t": "-e rağmen",
+   "e": "",
+   "l": "C1",
+   "p": "not-with-STAN-ding"
+  },
+  {
+   "w": "to hone",
+   "t": "geliştirmek, bilemek",
+   "e": "",
+   "l": "C1",
+   "p": "tu HOWN"
+  },
+  {
+   "w": "tenure",
+   "t": "görev süresi, kadro",
+   "e": "",
+   "l": "C1",
+   "p": "TEN-yer"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "I drink water every day",
+   "t": "Her gün su içerim",
+   "l": "A1"
+  },
+  {
+   "s": "She has a red bag",
+   "t": "Onun kırmızı bir çantası var",
+   "l": "A1"
+  },
+  {
+   "s": "We eat breakfast at home",
+   "t": "Kahvaltıyı evde yaparız",
+   "l": "A1"
+  },
+  {
+   "s": "My mother cooks rice today",
+   "t": "Annem bugün pilav pişiriyor",
+   "l": "A1"
+  },
+  {
+   "s": "The sun is hot today",
+   "t": "Bugün güneş sıcak",
+   "l": "A1"
+  },
+  {
+   "s": "I like my small house",
+   "t": "Küçük evimi severim",
+   "l": "A1"
+  },
+  {
+   "s": "He buys milk at the shop",
+   "t": "O dükkândan süt alır",
+   "l": "A1"
+  },
+  {
+   "s": "The bus is very big",
+   "t": "Otobüs çok büyük",
+   "l": "A1"
+  },
+  {
+   "s": "They play football in the park",
+   "t": "Parkta futbol oynarlar",
+   "l": "A1"
+  },
+  {
+   "s": "I have two brothers",
+   "t": "İki erkek kardeşim var",
+   "l": "A1"
+  },
+  {
+   "s": "It is cold in winter",
+   "t": "Kışın hava soğuk",
+   "l": "A1"
+  },
+  {
+   "s": "She reads a book at night",
+   "t": "O akşam kitap okur",
+   "l": "A1"
+  },
+  {
+   "s": "We go to school by bus",
+   "t": "Okula otobüsle gideriz",
+   "l": "A1"
+  },
+  {
+   "s": "My father drinks hot tea",
+   "t": "Babam sıcak çay içer",
+   "l": "A1"
+  },
+  {
+   "s": "The apples are very cheap",
+   "t": "Elmalar çok ucuz",
+   "l": "A1"
+  },
+  {
+   "s": "I watch TV after dinner",
+   "t": "Akşam yemeğinden sonra televizyon izlerim",
+   "l": "A1"
+  },
+  {
+   "s": "The train is not late",
+   "t": "Tren geç kalmadı",
+   "l": "A1"
+  },
+  {
+   "s": "Her cat sleeps on the bed",
+   "t": "Onun kedisi yatakta uyur",
+   "l": "A1"
+  },
+  {
+   "s": "We need bread and eggs",
+   "t": "Ekmek ve yumurta lazım",
+   "l": "A1"
+  },
+  {
+   "s": "It rains a lot here",
+   "t": "Burada çok yağmur yağar",
+   "l": "A1"
+  },
+  {
+   "s": "I work in an office",
+   "t": "Ben bir ofiste çalışıyorum",
+   "l": "A1"
+  },
+  {
+   "s": "My brother works in a shop",
+   "t": "Kardeşim bir dükkânda çalışıyor",
+   "l": "A1"
+  },
+  {
+   "s": "She is a good teacher",
+   "t": "O iyi bir öğretmen",
+   "l": "A1"
+  },
+  {
+   "s": "We study English every day",
+   "t": "Biz her gün İngilizce çalışıyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "I like my new school",
+   "t": "Yeni okulumu seviyorum",
+   "l": "A1"
+  },
+  {
+   "s": "He has a big book",
+   "t": "Onun büyük bir kitabı var",
+   "l": "A1"
+  },
+  {
+   "s": "My head hurts today",
+   "t": "Bugün başım ağrıyor",
+   "l": "A1"
+  },
+  {
+   "s": "I am sick today",
+   "t": "Bugün hastayım",
+   "l": "A1"
+  },
+  {
+   "s": "She goes to the doctor",
+   "t": "O doktora gidiyor",
+   "l": "A1"
+  },
+  {
+   "s": "I am very happy today",
+   "t": "Bugün çok mutluyum",
+   "l": "A1"
+  },
+  {
+   "s": "My mother is sad today",
+   "t": "Annem bugün üzgün",
+   "l": "A1"
+  },
+  {
+   "s": "They are tired and hungry",
+   "t": "Onlar yorgun ve aç",
+   "l": "A1"
+  },
+  {
+   "s": "I think this food is good",
+   "t": "Bence bu yemek güzel",
+   "l": "A1"
+  },
+  {
+   "s": "I like this red car",
+   "t": "Bu kırmızı arabayı seviyorum",
+   "l": "A1"
+  },
+  {
+   "s": "We go to the park tomorrow",
+   "t": "Yarın parka gidiyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "I visit my friend tomorrow",
+   "t": "Yarın arkadaşımı ziyaret ediyorum",
+   "l": "A1"
+  },
+  {
+   "s": "She cooks dinner for her family",
+   "t": "O ailesi için akşam yemeği pişiriyor",
+   "l": "A1"
+  },
+  {
+   "s": "Many people live in this city",
+   "t": "Bu şehirde birçok insan yaşıyor",
+   "l": "A1"
+  },
+  {
+   "s": "The people here are kind",
+   "t": "Buradaki insanlar nazik",
+   "l": "A1"
+  },
+  {
+   "s": "I woke up at seven o'clock",
+   "t": "Saat yedide uyandım",
+   "l": "A2"
+  },
+  {
+   "s": "We are going to cook dinner tonight",
+   "t": "Bu akşam akşam yemeği pişireceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "She bought some fresh bread yesterday",
+   "t": "Dün biraz taze ekmek aldı",
+   "l": "A2"
+  },
+  {
+   "s": "They visited their grandmother last weekend",
+   "t": "Geçen hafta sonu büyükannelerini ziyaret ettiler",
+   "l": "A2"
+  },
+  {
+   "s": "It was very cold this morning",
+   "t": "Bu sabah hava çok soğuktu",
+   "l": "A2"
+  },
+  {
+   "s": "I am going to buy new shoes",
+   "t": "Yeni ayakkabılar alacağım",
+   "l": "A2"
+  },
+  {
+   "s": "We took a taxi to the station",
+   "t": "İstasyona taksiyle gittik",
+   "l": "A2"
+  },
+  {
+   "s": "My brother plays football every Saturday",
+   "t": "Erkek kardeşim her cumartesi futbol oynar",
+   "l": "A2"
+  },
+  {
+   "s": "She cleaned the kitchen after lunch",
+   "t": "Öğle yemeğinden sonra mutfağı temizledi",
+   "l": "A2"
+  },
+  {
+   "s": "It will rain tomorrow afternoon",
+   "t": "Yarın öğleden sonra yağmur yağacak",
+   "l": "A2"
+  },
+  {
+   "s": "I want a cup of tea",
+   "t": "Bir fincan çay istiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "We watched a funny film last night",
+   "t": "Dün gece komik bir film izledik",
+   "l": "A2"
+  },
+  {
+   "s": "He is going to visit Paris",
+   "t": "Paris'i ziyaret edecek",
+   "l": "A2"
+  },
+  {
+   "s": "The shop closes at six o'clock",
+   "t": "Dükkân saat altıda kapanıyor",
+   "l": "A2"
+  },
+  {
+   "s": "I lost my keys on the bus",
+   "t": "Anahtarlarımı otobüste kaybettim",
+   "l": "A2"
+  },
+  {
+   "s": "They ate rice and chicken for dinner",
+   "t": "Akşam yemeğinde pilav ve tavuk yediler",
+   "l": "A2"
+  },
+  {
+   "s": "My sister is going to study English",
+   "t": "Kız kardeşim İngilizce çalışacak",
+   "l": "A2"
+  },
+  {
+   "s": "We walked in the park yesterday",
+   "t": "Dün parkta yürüyüş yaptık",
+   "l": "A2"
+  },
+  {
+   "s": "The weather will be sunny tomorrow",
+   "t": "Yarın hava güneşli olacak",
+   "l": "A2"
+  },
+  {
+   "s": "I paid for the tickets online",
+   "t": "Biletlerin parasını internetten ödedim",
+   "l": "A2"
+  },
+  {
+   "s": "I work in a small office",
+   "t": "Küçük bir ofiste çalışıyorum",
+   "l": "A2"
+  },
+  {
+   "s": "She studied English at university last year",
+   "t": "Geçen yıl üniversitede İngilizce okudu",
+   "l": "A2"
+  },
+  {
+   "s": "I have a bad headache today",
+   "t": "Bugün başım çok ağrıyor",
+   "l": "A2"
+  },
+  {
+   "s": "He felt very tired after work",
+   "t": "İşten sonra çok yorgun hissetti",
+   "l": "A2"
+  },
+  {
+   "s": "We are going to visit Samarkand next week",
+   "t": "Önümüzdeki hafta Semerkant'ı ziyaret edeceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "I think this book is very interesting",
+   "t": "Bence bu kitap çok ilginç",
+   "l": "A2"
+  },
+  {
+   "s": "My brother wants to become a doctor",
+   "t": "Kardeşim doktor olmak istiyor",
+   "l": "A2"
+  },
+  {
+   "s": "Yesterday I went to the doctor",
+   "t": "Dün doktora gittim",
+   "l": "A2"
+  },
+  {
+   "s": "She is happy because she passed the exam",
+   "t": "Sınavı geçtiği için mutlu",
+   "l": "A2"
+  },
+  {
+   "s": "Many people use public transport in big cities",
+   "t": "Büyük şehirlerde birçok insan toplu taşıma kullanır",
+   "l": "A2"
+  },
+  {
+   "s": "I do not like my new job",
+   "t": "Yeni işimi sevmiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "They will start a new project tomorrow",
+   "t": "Yarın yeni bir proje başlatacaklar",
+   "l": "A2"
+  },
+  {
+   "s": "You should drink more water every day",
+   "t": "Her gün daha fazla su içmelisin",
+   "l": "A2"
+  },
+  {
+   "s": "We studied together for the test",
+   "t": "Sınav için birlikte çalıştık",
+   "l": "A2"
+  },
+  {
+   "s": "I was nervous before the job interview",
+   "t": "İş görüşmesinden önce gergindim",
+   "l": "A2"
+  },
+  {
+   "s": "In my opinion, school should start later",
+   "t": "Bence okul daha geç başlamalı",
+   "l": "A2"
+  },
+  {
+   "s": "My sister is going to move to Tashkent",
+   "t": "Kız kardeşim Taşkent'e taşınacak",
+   "l": "A2"
+  },
+  {
+   "s": "He could not come because he was sick",
+   "t": "Hasta olduğu için gelemedi",
+   "l": "A2"
+  },
+  {
+   "s": "The teacher gave us a lot of homework",
+   "t": "Öğretmen bize çok fazla ödev verdi",
+   "l": "A2"
+  },
+  {
+   "s": "I am worried about the traffic in our city",
+   "t": "Şehrimizdeki trafik beni endişelendiriyor",
+   "l": "A2"
+  },
+  {
+   "s": "I think we should make a decision about the trip soon",
+   "t": "Bence gezi hakkında yakında bir karar vermeliyiz",
+   "l": "B1"
+  },
+  {
+   "s": "She was really excited about her new job in the city",
+   "t": "Şehirdeki yeni işi için gerçekten çok heyecanlıydı",
+   "l": "B1"
+  },
+  {
+   "s": "We need to buy some vegetables for dinner tonight",
+   "t": "Bu akşamki yemek için biraz sebze almamız gerekiyor",
+   "l": "B1"
+  },
+  {
+   "s": "The weather was terrible, so we stayed at home all day",
+   "t": "Hava berbattı, bu yüzden bütün gün evde kaldık",
+   "l": "B1"
+  },
+  {
+   "s": "I would like to improve my English by watching more films",
+   "t": "Daha fazla film izleyerek İngilizcemi geliştirmek istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "My brother usually cooks dinner when my parents work late",
+   "t": "Annem babam geç saatlere kadar çalışınca kardeşim genellikle akşam yemeği yapar",
+   "l": "B1"
+  },
+  {
+   "s": "It was a great experience to travel alone for the first time",
+   "t": "İlk kez yalnız seyahat etmek harika bir deneyimdi",
+   "l": "B1"
+  },
+  {
+   "s": "I usually spend my free time reading books or walking",
+   "t": "Boş zamanımı genellikle kitap okuyarak veya yürüyüş yaparak geçiririm",
+   "l": "B1"
+  },
+  {
+   "s": "The shop was closed, so we had to go somewhere else",
+   "t": "Dükkan kapalıydı, bu yüzden başka bir yere gitmek zorunda kaldık",
+   "l": "B1"
+  },
+  {
+   "s": "I prefer staying in a small hotel to a big one",
+   "t": "Küçük bir otelde kalmayı büyük bir otelde kalmaya tercih ederim",
+   "l": "B1"
+  },
+  {
+   "s": "He feels nervous because he has an important exam tomorrow",
+   "t": "Yarın önemli bir sınavı olduğu için gergin hissediyor",
+   "l": "B1"
+  },
+  {
+   "s": "We could try the new restaurant near the station tonight",
+   "t": "Bu akşam istasyonun yakınındaki yeni restoranı deneyebiliriz",
+   "l": "B1"
+  },
+  {
+   "s": "The flight was delayed, which made everyone feel very tired",
+   "t": "Uçuş gecikti ve bu herkesi çok yordu",
+   "l": "B1"
+  },
+  {
+   "s": "I always check the prices before I buy anything online",
+   "t": "İnternetten bir şey almadan önce her zaman fiyatlara bakarım",
+   "l": "B1"
+  },
+  {
+   "s": "My neighbours are friendly, but their dog is very noisy",
+   "t": "Komşularım cana yakın ama köpekleri çok gürültücü",
+   "l": "B1"
+  },
+  {
+   "s": "It rained so heavily that we could not go to the park",
+   "t": "O kadar şiddetli yağmur yağdı ki parka gidemedik",
+   "l": "B1"
+  },
+  {
+   "s": "She decided to move to a bigger flat closer to work",
+   "t": "İşe daha yakın, daha büyük bir daireye taşınmaya karar verdi",
+   "l": "B1"
+  },
+  {
+   "s": "I was disappointed because the film was much worse than expected",
+   "t": "Hayal kırıklığına uğradım çünkü film beklediğimden çok daha kötüydü",
+   "l": "B1"
+  },
+  {
+   "s": "They plan to visit their grandparents every weekend this summer",
+   "t": "Bu yaz her hafta sonu büyükanne ve büyükbabalarını ziyaret etmeyi planlıyorlar",
+   "l": "B1"
+  },
+  {
+   "s": "I think working from home can improve your daily life",
+   "t": "Bence evden çalışmak günlük hayatınızı iyileştirebilir",
+   "l": "B1"
+  },
+  {
+   "s": "She made a difficult decision about her future career",
+   "t": "Gelecekteki kariyeri hakkında zor bir karar verdi",
+   "l": "B1"
+  },
+  {
+   "s": "We are planning to visit our grandparents next weekend",
+   "t": "Önümüzdeki hafta sonu büyükanne ve büyükbabamızı ziyaret etmeyi planlıyoruz",
+   "l": "B1"
+  },
+  {
+   "s": "Regular exercise is important if you want to stay healthy",
+   "t": "Sağlıklı kalmak istiyorsanız düzenli egzersiz önemlidir",
+   "l": "B1"
+  },
+  {
+   "s": "My manager gave me some useful advice about my work",
+   "t": "Müdürüm bana işim hakkında bazı faydalı tavsiyeler verdi",
+   "l": "B1"
+  },
+  {
+   "s": "I felt nervous before my first job interview yesterday",
+   "t": "Dün ilk iş görüşmemden önce gergin hissettim",
+   "l": "B1"
+  },
+  {
+   "s": "Students should learn how to manage their time better",
+   "t": "Öğrenciler zamanlarını daha iyi yönetmeyi öğrenmelidir",
+   "l": "B1"
+  },
+  {
+   "s": "The government should do more to protect the environment",
+   "t": "Hükümet çevreyi korumak için daha fazlasını yapmalıdır",
+   "l": "B1"
+  },
+  {
+   "s": "He was disappointed because he did not pass the exam",
+   "t": "Sınavı geçemediği için hayal kırıklığına uğradı",
+   "l": "B1"
+  },
+  {
+   "s": "I would like to improve my English by reading more",
+   "t": "Daha fazla okuyarak İngilizcemi geliştirmek istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Many people feel stressed when they have too much work",
+   "t": "Birçok insan çok fazla işi olduğunda stres hisseder",
+   "l": "B1"
+  },
+  {
+   "s": "In my opinion, public transport should be cheaper for everyone",
+   "t": "Bence toplu taşıma herkes için daha ucuz olmalı",
+   "l": "B1"
+  },
+  {
+   "s": "She has a lot of experience working with young children",
+   "t": "Küçük çocuklarla çalışma konusunda çok tecrübesi var",
+   "l": "B1"
+  },
+  {
+   "s": "I need to see a doctor because my back hurts",
+   "t": "Sırtım ağrıdığı için doktora gitmem gerekiyor",
+   "l": "B1"
+  },
+  {
+   "s": "They decided to move to the city for better opportunities",
+   "t": "Daha iyi fırsatlar için şehre taşınmaya karar verdiler",
+   "l": "B1"
+  },
+  {
+   "s": "I am proud of my sister because she works so hard",
+   "t": "Kız kardeşimle gurur duyuyorum çünkü çok çok çalışıyor",
+   "l": "B1"
+  },
+  {
+   "s": "The new law will help families who have low incomes",
+   "t": "Yeni yasa düşük gelirli ailelere yardımcı olacak",
+   "l": "B1"
+  },
+  {
+   "s": "I usually feel better after I talk to my friends",
+   "t": "Arkadaşlarımla konuştuktan sonra genellikle kendimi daha iyi hissederim",
+   "l": "B1"
+  },
+  {
+   "s": "Our teacher explained the problem clearly so everyone could understand",
+   "t": "Öğretmenimiz sorunu açıkça anlattı, böylece herkes anlayabildi",
+   "l": "B1"
+  },
+  {
+   "s": "I hope to find a job that makes me happy",
+   "t": "Beni mutlu eden bir iş bulmayı umuyorum",
+   "l": "B1"
+  },
+  {
+   "s": "I was reluctant to cook dinner after such a long and tiring day",
+   "t": "Bu kadar uzun ve yorucu bir günden sonra akşam yemeği pişirmeye isteksizdim",
+   "l": "B2"
+  },
+  {
+   "s": "We had to negotiate the price with the seller before buying the sofa",
+   "t": "Kanepeyi almadan önce satıcıyla fiyat konusunda pazarlık yapmak zorunda kaldık",
+   "l": "B2"
+  },
+  {
+   "s": "If it rains tomorrow, we will have to postpone our picnic by the lake",
+   "t": "Yarın yağmur yağarsa, göl kenarındaki pikniğimizi ertelemek zorunda kalacağız",
+   "l": "B2"
+  },
+  {
+   "s": "The flight was delayed because of the heavy snow that had fallen overnight",
+   "t": "Uçuş, gece boyunca yağan yoğun kar yüzünden ertelendi",
+   "l": "B2"
+  },
+  {
+   "s": "She prefers to buy fresh vegetables at the local market rather than online",
+   "t": "Taze sebzeleri internetten değil, yerel pazardan almayı tercih ediyor",
+   "l": "B2"
+  },
+  {
+   "s": "My neighbour, who works night shifts, usually sleeps until the early afternoon",
+   "t": "Gece vardiyasında çalışan komşum genellikle öğleden sonraya kadar uyur",
+   "l": "B2"
+  },
+  {
+   "s": "They decided to renovate the kitchen even though it would cost a fortune",
+   "t": "Çok pahalıya mal olacak olsa da mutfağı yenilemeye karar verdiler",
+   "l": "B2"
+  },
+  {
+   "s": "The restaurant we visited last weekend was far better than I had expected",
+   "t": "Geçen hafta sonu gittiğimiz restoran beklediğimden çok daha iyiydi",
+   "l": "B2"
+  },
+  {
+   "s": "Unless you book your train ticket early, it might be extremely expensive",
+   "t": "Tren biletinizi erken ayırtmazsanız, son derece pahalı olabilir",
+   "l": "B2"
+  },
+  {
+   "s": "I have been trying to learn the guitar since I moved into this flat",
+   "t": "Bu daireye taşındığımdan beri gitar çalmayı öğrenmeye çalışıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "The weather forecast predicts that temperatures will drop sharply by the end of the week",
+   "t": "Hava durumu tahmini, hafta sonuna doğru sıcaklıkların keskin biçimde düşeceğini öngörüyor",
+   "l": "B2"
+  },
+  {
+   "s": "Despite feeling exhausted, he still went to the gym to keep his routine",
+   "t": "Yorgun olmasına rağmen rutinini sürdürmek için yine de spor salonuna gitti",
+   "l": "B2"
+  },
+  {
+   "s": "We should leave early to avoid the traffic that builds up every morning",
+   "t": "Her sabah oluşan trafikten kaçınmak için erken yola çıkmalıyız",
+   "l": "B2"
+  },
+  {
+   "s": "The hotel receptionist apologised for the mistake and offered us a free breakfast",
+   "t": "Otel resepsiyonisti hata için özür diledi ve bize ücretsiz kahvaltı teklif etti",
+   "l": "B2"
+  },
+  {
+   "s": "Her grandmother taught her how to bake bread without using any special equipment",
+   "t": "Büyükannesi ona özel hiçbir ekipman kullanmadan ekmek yapmayı öğretti",
+   "l": "B2"
+  },
+  {
+   "s": "I would rather stay at home than go shopping on a crowded Saturday",
+   "t": "Kalabalık bir cumartesi günü alışverişe gitmektense evde kalmayı tercih ederim",
+   "l": "B2"
+  },
+  {
+   "s": "The little café around the corner serves the best coffee in the whole neighbourhood",
+   "t": "Köşedeki küçük kafe, bütün mahalledeki en iyi kahveyi servis ediyor",
+   "l": "B2"
+  },
+  {
+   "s": "After spending hours in the sun, she realised she had forgotten her sunscreen",
+   "t": "Saatlerce güneşte kaldıktan sonra güneş kremini unuttuğunu fark etti",
+   "l": "B2"
+  },
+  {
+   "s": "Although the journey was long, the breathtaking scenery made every minute worthwhile",
+   "t": "Yolculuk uzun olsa da nefes kesen manzara her dakikayı değerli kıldı",
+   "l": "B2"
+  },
+  {
+   "s": "She was reluctant to accept the job offer without negotiating the salary first",
+   "t": "Önce maaşı müzakere etmeden iş teklifini kabul etmekte isteksizdi",
+   "l": "B2"
+  },
+  {
+   "s": "If you neglect your health now you will face serious consequences later in life",
+   "t": "Şimdi sağlığını ihmal edersen ileride hayatta ciddi sonuçlarla karşılaşacaksın",
+   "l": "B2"
+  },
+  {
+   "s": "The manager decided to postpone the meeting until everyone had finished their reports",
+   "t": "Müdür, herkes raporlarını bitirene kadar toplantıyı ertelemeye karar verdi",
+   "l": "B2"
+  },
+  {
+   "s": "Many students feel overwhelmed by the pressure to achieve perfect results in exams",
+   "t": "Birçok öğrenci sınavlarda mükemmel sonuçlar elde etme baskısı altında bunalmış hissediyor",
+   "l": "B2"
+  },
+  {
+   "s": "I strongly believe that governments should invest more money in public transport systems",
+   "t": "Hükümetlerin toplu taşıma sistemlerine daha fazla para yatırması gerektiğine kesinlikle inanıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "Although she was exhausted after work she still went to the gym",
+   "t": "İşten sonra çok yorgun olmasına rağmen yine de spor salonuna gitti",
+   "l": "B2"
+  },
+  {
+   "s": "We need to find a solution that will satisfy both sides of the argument",
+   "t": "Tartışmanın her iki tarafını da memnun edecek bir çözüm bulmamız gerekiyor",
+   "l": "B2"
+  },
+  {
+   "s": "He has been feeling anxious ever since he heard about the upcoming layoffs",
+   "t": "Yaklaşan işten çıkarmaları duyduğundan beri endişeli hissediyor",
+   "l": "B2"
+  },
+  {
+   "s": "They are planning to launch their own company as soon as they graduate",
+   "t": "Mezun olur olmaz kendi şirketlerini kurmayı planlıyorlar",
+   "l": "B2"
+  },
+  {
+   "s": "The doctor advised him to reduce stress and get more sleep every night",
+   "t": "Doktor ona stresi azaltmasını ve her gece daha fazla uyumasını tavsiye etti",
+   "l": "B2"
+  },
+  {
+   "s": "Social media has changed the way young people communicate with their friends and family",
+   "t": "Sosyal medya gençlerin arkadaşları ve aileleriyle iletişim kurma biçimini değiştirdi",
+   "l": "B2"
+  },
+  {
+   "s": "I would have applied for the position if I had known about it earlier",
+   "t": "Bu pozisyondan daha önce haberim olsaydı başvururdum",
+   "l": "B2"
+  },
+  {
+   "s": "The company's main objective is to reduce costs without lowering the quality of products",
+   "t": "Şirketin ana hedefi, ürün kalitesini düşürmeden maliyetleri azaltmaktır",
+   "l": "B2"
+  },
+  {
+   "s": "Despite the heavy criticism he refused to change his opinion on the matter",
+   "t": "Sert eleştirilere rağmen bu konudaki fikrini değiştirmeyi reddetti",
+   "l": "B2"
+  },
+  {
+   "s": "Regular exercise can significantly improve both your physical condition and your mental well-being",
+   "t": "Düzenli egzersiz hem fiziksel durumunuzu hem de ruhsal iyilik halinizi önemli ölçüde iyileştirebilir",
+   "l": "B2"
+  },
+  {
+   "s": "Many employees complained that the new policy was unfair and poorly explained",
+   "t": "Birçok çalışan yeni politikanın adaletsiz olduğundan ve kötü açıklandığından şikâyet etti",
+   "l": "B2"
+  },
+  {
+   "s": "It took her several years to overcome the fear of speaking in public",
+   "t": "Topluluk önünde konuşma korkusunu yenmesi birkaç yılını aldı",
+   "l": "B2"
+  },
+  {
+   "s": "Unless we take action now the gap between rich and poor will keep growing",
+   "t": "Şimdi harekete geçmezsek zenginle yoksul arasındaki uçurum büyümeye devam edecek",
+   "l": "B2"
+  },
+  {
+   "s": "She was so disappointed with the results that she considered quitting her studies altogether",
+   "t": "Sonuçlardan o kadar hayal kırıklığına uğradı ki eğitimini tamamen bırakmayı düşündü",
+   "l": "B2"
+  },
+  {
+   "s": "Despite the unprecedented heatwave, we managed to finish renovating the kitchen before the guests arrived",
+   "t": "Eşi görülmemiş sıcak hava dalgasına rağmen, misafirler gelmeden önce mutfağı yenilemeyi bitirmeyi başardık",
+   "l": "C1"
+  },
+  {
+   "s": "She meticulously planned every detail of the trip to avoid any last-minute complications",
+   "t": "Son dakika aksiliklerinden kaçınmak için gezinin her ayrıntısını titizlikle planladı",
+   "l": "C1"
+  },
+  {
+   "s": "The rising cost of groceries has undermined many families' ability to eat out regularly",
+   "t": "Market fiyatlarındaki artış, birçok ailenin düzenli olarak dışarıda yemek yeme imkânını zayıflattı",
+   "l": "C1"
+  },
+  {
+   "s": "We stumbled upon a charming little bistro tucked away in a quiet side street",
+   "t": "Sakin bir yan sokağın köşesine gizlenmiş şirin bir küçük bistroya tesadüfen rastladık",
+   "l": "C1"
+  },
+  {
+   "s": "The forecast predicts torrential rain throughout the weekend, so we have scrapped our hiking plans",
+   "t": "Hava tahmini hafta sonu boyunca sağanak yağış öngörüyor, bu yüzden yürüyüş planlarımızı iptal ettik",
+   "l": "C1"
+  },
+  {
+   "s": "He has an uncanny knack for finding bargains at even the most expensive department stores",
+   "t": "En pahalı mağazalarda bile indirimli ürünler bulma konusunda inanılmaz bir yeteneği var",
+   "l": "C1"
+  },
+  {
+   "s": "After a gruelling week at the office, nothing beats curling up with a good novel",
+   "t": "Ofiste yorucu bir haftanın ardından iyi bir romanla kıvrılıp oturmaktan daha güzeli yoktur",
+   "l": "C1"
+  },
+  {
+   "s": "We decided to splurge on a luxurious hotel suite for our long-awaited anniversary getaway",
+   "t": "Uzun zamandır beklediğimiz yıldönümü kaçamağı için lüks bir otel süitine para harcamaya karar verdik",
+   "l": "C1"
+  },
+  {
+   "s": "The old farmhouse needed extensive repairs, but its rustic charm made the effort worthwhile",
+   "t": "Eski çiftlik evi kapsamlı onarım gerektiriyordu, ancak rustik çekiciliği çabaya değer kılıyordu",
+   "l": "C1"
+  },
+  {
+   "s": "I always carry a collapsible umbrella because the weather here is notoriously unpredictable",
+   "t": "Her zaman katlanır bir şemsiye taşırım çünkü buradaki hava durumu kötü bir şekilde öngörülemezdir",
+   "l": "C1"
+  },
+  {
+   "s": "They spent the entire afternoon haggling over the price of a handwoven carpet",
+   "t": "Bütün öğleden sonrayı el dokuması bir halının fiyatı için pazarlık yaparak geçirdiler",
+   "l": "C1"
+  },
+  {
+   "s": "Our flight was delayed indefinitely, which left us stranded at the airport overnight",
+   "t": "Uçuşumuz süresiz olarak ertelendi ve bu da bizi bütün gece havalimanında mahsur bıraktı",
+   "l": "C1"
+  },
+  {
+   "s": "Fresh herbs from the garden can transform even the simplest dish into something extraordinary",
+   "t": "Bahçeden toplanan taze otlar en basit yemeği bile olağanüstü bir şeye dönüştürebilir",
+   "l": "C1"
+  },
+  {
+   "s": "The neighbours complained about the incessant noise coming from the construction site next door",
+   "t": "Komşular yan taraftaki inşaat alanından gelen kesintisiz gürültüden şikâyet ettiler",
+   "l": "C1"
+  },
+  {
+   "s": "She resolved to declutter her wardrobe and donate everything she hadn't worn in years",
+   "t": "Gardırobunu düzenlemeye ve yıllardır giymediği her şeyi bağışlamaya karar verdi",
+   "l": "C1"
+  },
+  {
+   "s": "Although the museum was crowded, we were thoroughly captivated by its remarkable collection of antiques",
+   "t": "Müze kalabalık olmasına rağmen, olağanüstü antika koleksiyonuna tamamen hayran kaldık",
+   "l": "C1"
+  },
+  {
+   "s": "It took us ages to haggle our way through the bustling market, but it was worth it",
+   "t": "Kalabalık pazarda pazarlık yaparak ilerlemek bize uzun zaman aldı ama buna değdi",
+   "l": "C1"
+  },
+  {
+   "s": "A spontaneous picnic by the lake turned out to be the highlight of our holiday",
+   "t": "Göl kenarındaki ani bir piknik, tatilimizin en parlak anı olduğu ortaya çıktı",
+   "l": "C1"
+  },
+  {
+   "s": "My grandmother insists that homemade preserves taste infinitely better than anything you can buy in shops",
+   "t": "Büyükannem evde yapılan reçellerin mağazalardan alabileceğiniz her şeyden sonsuz derecede daha lezzetli olduğunda ısrar ediyor",
+   "l": "C1"
+  },
+  {
+   "s": "The committee conducted a meticulous review of the proposal before approving the unprecedented budget",
+   "t": "Komite, benzeri görülmemiş bütçeyi onaylamadan önce teklifi titizlikle inceledi",
+   "l": "C1"
+  },
+  {
+   "s": "Constant criticism from colleagues can seriously undermine an employee's confidence and long-term motivation at work",
+   "t": "Meslektaşlardan gelen sürekli eleştiri, bir çalışanın özgüvenini ve işteki uzun vadeli motivasyonunu ciddi biçimde zayıflatabilir",
+   "l": "C1"
+  },
+  {
+   "s": "She decided to pursue a postgraduate degree despite the considerable financial burden it would inevitably place on her family",
+   "t": "Ailesine kaçınılmaz olarak getireceği ciddi mali yüke rağmen yüksek lisans yapmaya karar verdi",
+   "l": "C1"
+  },
+  {
+   "s": "Regular physical activity is widely regarded as essential for maintaining both mental clarity and overall cardiovascular health",
+   "t": "Düzenli fiziksel aktivite, hem zihinsel berraklığı hem de genel kalp-damar sağlığını korumak için gerekli olarak yaygın biçimde kabul edilir",
+   "l": "C1"
+  },
+  {
+   "s": "After months of relentless pressure, he finally admitted that he felt completely overwhelmed by his responsibilities",
+   "t": "Aylarca süren amansız baskıdan sonra, sonunda sorumluluklarının altında tamamen ezildiğini hissettiğini itiraf etti",
+   "l": "C1"
+  },
+  {
+   "s": "I strongly believe that governments should invest far more in public transport to reduce urban congestion",
+   "t": "Hükümetlerin kentsel trafik sıkışıklığını azaltmak için toplu taşımaya çok daha fazla yatırım yapması gerektiğine kesinlikle inanıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "We are planning to expand our operations into several emerging markets over the course of the next decade",
+   "t": "Önümüzdeki on yıl boyunca faaliyetlerimizi birkaç gelişmekte olan pazara genişletmeyi planlıyoruz",
+   "l": "C1"
+  },
+  {
+   "s": "The growing gap between the wealthy and the poor poses a serious threat to social stability",
+   "t": "Zenginler ile yoksullar arasında büyüyen uçurum, toplumsal istikrar için ciddi bir tehdit oluşturuyor",
+   "l": "C1"
+  },
+  {
+   "s": "Her ability to remain composed under pressure has earned her the unwavering respect of her entire team",
+   "t": "Baskı altında soğukkanlılığını koruyabilme yeteneği, ona tüm ekibinin sarsılmaz saygısını kazandırdı",
+   "l": "C1"
+  },
+  {
+   "s": "Many graduates struggle to find stable employment because the job market has become increasingly competitive and unpredictable",
+   "t": "Birçok mezun istikrarlı bir iş bulmakta zorlanıyor çünkü iş piyasası giderek daha rekabetçi ve öngörülemez hale geldi",
+   "l": "C1"
+  },
+  {
+   "s": "The doctor strongly advised him to reduce his stress levels before they began to affect his health",
+   "t": "Doktor, sağlığını etkilemeye başlamadan önce stres seviyesini düşürmesini ona şiddetle tavsiye etti",
+   "l": "C1"
+  },
+  {
+   "s": "Critics argue that social media has fundamentally altered the way people form opinions and engage with politics",
+   "t": "Eleştirmenler, sosyal medyanın insanların fikir oluşturma ve siyasetle ilgilenme biçimini kökten değiştirdiğini savunuyor",
+   "l": "C1"
+  },
+  {
+   "s": "Despite her initial reservations about the role, she gradually came to appreciate the challenges it presented",
+   "t": "Role ilişkin ilk çekincelerine rağmen, zamanla getirdiği zorlukların değerini anlamaya başladı",
+   "l": "C1"
+  },
+  {
+   "s": "It is essential that students develop critical thinking skills rather than simply memorising facts for their examinations",
+   "t": "Öğrencilerin sınavlar için sadece bilgileri ezberlemek yerine eleştirel düşünme becerilerini geliştirmeleri çok önemlidir",
+   "l": "C1"
+  },
+  {
+   "s": "The company has implemented a flexible working policy in order to improve employee satisfaction and retain talented staff",
+   "t": "Şirket, çalışan memnuniyetini artırmak ve yetenekli personeli elde tutmak için esnek çalışma politikası uyguladı",
+   "l": "C1"
+  },
+  {
+   "s": "Having been overlooked for promotion twice, he began to question whether his efforts were genuinely valued",
+   "t": "Terfi için iki kez göz ardı edilince, çabalarının gerçekten değer görüp görmediğini sorgulamaya başladı",
+   "l": "C1"
+  },
+  {
+   "s": "Environmental degradation is no longer a distant concern but an urgent issue demanding immediate collective action",
+   "t": "Çevresel bozulma artık uzak bir endişe değil, acil ortak eylem gerektiren acil bir meseledir",
+   "l": "C1"
+  },
+  {
+   "s": "She has been working tirelessly to secure funding for a project that could transform local healthcare services",
+   "t": "Yerel sağlık hizmetlerini dönüştürebilecek bir proje için kaynak sağlamak üzere yorulmadan çalışıyor",
+   "l": "C1"
+  },
+  {
+   "s": "Although the new regulations seem restrictive, they are intended to safeguard consumers against deceptive marketing practices",
+   "t": "Yeni düzenlemeler kısıtlayıcı görünse de, tüketicileri yanıltıcı pazarlama uygulamalarına karşı korumayı amaçlıyor",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "QWERTYUIOP|ASDFGHJKL|ZXCVBNM",
+ "daily": [
+  "GREAT",
+  "FLOOR",
+  "EARLY",
+  "LAUGH",
+  "MOUSE",
+  "APPLE",
+  "CHAIR",
+  "PIZZA",
+  "MOUTH",
+  "HORSE",
+  "QUIET",
+  "DRESS",
+  "SPOON",
+  "MONEY",
+  "SWEEP",
+  "WHITE",
+  "KNIFE",
+  "TABLE",
+  "ALONE",
+  "BLACK",
+  "PLANT",
+  "WORRY",
+  "SMALL",
+  "LIGHT",
+  "BUILD",
+  "WATER",
+  "CLOUD",
+  "CATCH",
+  "CLEAN",
+  "PHONE",
+  "PAPER",
+  "YOUNG",
+  "GLASS",
+  "TRAIN",
+  "CHILD",
+  "FRUIT",
+  "SMILE",
+  "LARGE",
+  "DANCE",
+  "DREAM",
+  "MUSIC",
+  "OCEAN",
+  "WRITE",
+  "GREEN",
+  "WINDY",
+  "CLIMB",
+  "SWEET",
+  "BRUSH",
+  "BEGIN",
+  "SHARE",
+  "THROW",
+  "HOUSE",
+  "BEACH",
+  "TRUCK",
+  "EARTH",
+  "STUDY",
+  "SNAKE",
+  "STORM",
+  "SUNNY",
+  "WORLD",
+  "SPICY",
+  "WATCH",
+  "VISIT",
+  "SLEEP",
+  "STONE",
+  "DRIVE",
+  "SKIRT",
+  "SPEAK",
+  "PARTY",
+  "SHIRT",
+  "TIGER",
+  "TIRED",
+  "FRESH",
+  "HAPPY",
+  "CARRY",
+  "PAINT",
+  "LEMON",
+  "PLATE",
+  "THINK",
+  "PRICE",
+  "CLOCK",
+  "PLANE",
+  "ZEBRA",
+  "NIGHT",
+  "ANGRY",
+  "SCARF",
+  "LEARN",
+  "BIRTH",
+  "GRAPE",
+  "BREAD",
+  "BROWN",
+  "STORE",
+  "SHEEP",
+  "RIVER",
+  "HEART",
+  "TEACH",
+  "RIGHT"
+ ],
+ "levels": [
+  {
+   "letters": "STAR",
+   "rows": 5,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "STAR",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "yıldız",
+     "p": "star"
+    },
+    {
+     "w": "RAT",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "sıçan",
+     "p": "rat"
+    },
+    {
+     "w": "ART",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "sanat",
+     "p": "art"
+    }
+   ]
+  },
+  {
+   "letters": "BEACH",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "BEACH",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "plaj",
+     "p": "bich"
+    },
+    {
+     "w": "ACHE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "ağrı",
+     "p": "eyk"
+    },
+    {
+     "w": "EACH",
+     "r": 3,
+     "c": 3,
+     "d": "h",
+     "t": "her",
+     "p": "ich"
+    }
+   ]
+  },
+  {
+   "letters": "PLATE",
+   "rows": 5,
+   "cols": 5,
+   "bonus": [
+    "LEAP",
+    "PALE",
+    "TALE"
+   ],
+   "words": [
+    {
+     "w": "PLATE",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "tabak",
+     "p": "pleit"
+    },
+    {
+     "w": "LATE",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "geç",
+     "p": "leyt"
+    },
+    {
+     "w": "TEA",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "çay",
+     "p": "ti"
+    },
+    {
+     "w": "EAT",
+     "r": 4,
+     "c": 1,
+     "d": "h",
+     "t": "yemek",
+     "p": "it"
+    }
+   ]
+  },
+  {
+   "letters": "HOUSE",
+   "rows": 5,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "HOUSE",
+     "r": 2,
+     "c": 2,
+     "d": "h",
+     "t": "ev",
+     "p": "haus"
+    },
+    {
+     "w": "HOSE",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "hortum",
+     "p": "houz"
+    },
+    {
+     "w": "SHOE",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "ayakkabı",
+     "p": "shu"
+    },
+    {
+     "w": "USE",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "kullanmak",
+     "p": "yuz"
+    }
+   ]
+  },
+  {
+   "letters": "STONE",
+   "rows": 6,
+   "cols": 5,
+   "bonus": [
+    "NET",
+    "SET",
+    "TEN"
+   ],
+   "words": [
+    {
+     "w": "STONE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "taş",
+     "p": "stoun"
+    },
+    {
+     "w": "TONE",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "ton",
+     "p": "toun"
+    },
+    {
+     "w": "NOTE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "not",
+     "p": "nout"
+    },
+    {
+     "w": "NEST",
+     "r": 5,
+     "c": 1,
+     "d": "h",
+     "t": "yuva",
+     "p": "nest"
+    }
+   ]
+  },
+  {
+   "letters": "PLANE",
+   "rows": 7,
+   "cols": 5,
+   "bonus": [
+    "LEAN",
+    "PANE",
+    "PEN"
+   ],
+   "words": [
+    {
+     "w": "PLANE",
+     "r": 6,
+     "c": 0,
+     "d": "h",
+     "t": "uçak",
+     "p": "plein"
+    },
+    {
+     "w": "PLAN",
+     "r": 3,
+     "c": 3,
+     "d": "v",
+     "t": "plan",
+     "p": "plan"
+    },
+    {
+     "w": "LEAP",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "sıçramak",
+     "p": "liip"
+    },
+    {
+     "w": "PALE",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "soluk",
+     "p": "peyl"
+    },
+    {
+     "w": "LANE",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "dar sokak",
+     "p": "leyn"
+    }
+   ]
+  },
+  {
+   "letters": "STARE",
+   "rows": 7,
+   "cols": 6,
+   "bonus": [
+    "SEAT",
+    "TEAR"
+   ],
+   "words": [
+    {
+     "w": "STARE",
+     "r": 6,
+     "c": 1,
+     "d": "h",
+     "t": "dik dik bakmak",
+     "p": "ster"
+    },
+    {
+     "w": "STAR",
+     "r": 3,
+     "c": 4,
+     "d": "v",
+     "t": "yıldız",
+     "p": "star"
+    },
+    {
+     "w": "EAST",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "doğu",
+     "p": "ist"
+    },
+    {
+     "w": "RATE",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "oran",
+     "p": "reyt"
+    },
+    {
+     "w": "TEA",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "çay",
+     "p": "ti"
+    },
+    {
+     "w": "EAT",
+     "r": 1,
+     "c": 5,
+     "d": "v",
+     "t": "yemek",
+     "p": "it"
+    }
+   ]
+  },
+  {
+   "letters": "HORSE",
+   "rows": 8,
+   "cols": 7,
+   "bonus": [
+    "SORE"
+   ],
+   "words": [
+    {
+     "w": "HORSE",
+     "r": 6,
+     "c": 1,
+     "d": "h",
+     "t": "at",
+     "p": "hors"
+    },
+    {
+     "w": "SHORE",
+     "r": 3,
+     "c": 3,
+     "d": "v",
+     "t": "kıyı",
+     "p": "shor"
+    },
+    {
+     "w": "HERO",
+     "r": 4,
+     "c": 3,
+     "d": "h",
+     "t": "kahraman",
+     "p": "hiirou"
+    },
+    {
+     "w": "HERS",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "onunki",
+     "p": "hers"
+    },
+    {
+     "w": "ROSE",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "gül",
+     "p": "rouz"
+    },
+    {
+     "w": "HOSE",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "hortum",
+     "p": "houz"
+    }
+   ]
+  },
+  {
+   "letters": "BREAD",
+   "rows": 8,
+   "cols": 6,
+   "bonus": [
+    "ARE",
+    "BAR",
+    "BARE",
+    "DARE",
+    "EAR",
+    "RED"
+   ],
+   "words": [
+    {
+     "w": "BREAD",
+     "r": 3,
+     "c": 1,
+     "d": "h",
+     "t": "ekmek",
+     "p": "bred"
+    },
+    {
+     "w": "BEARD",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "sakal",
+     "p": "bird"
+    },
+    {
+     "w": "BEAR",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "ayı",
+     "p": "beer"
+    },
+    {
+     "w": "READ",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "okumak",
+     "p": "rid"
+    },
+    {
+     "w": "DEAR",
+     "r": 0,
+     "c": 2,
+     "d": "h",
+     "t": "sevgili",
+     "p": "dir"
+    },
+    {
+     "w": "BAD",
+     "r": 5,
+     "c": 0,
+     "d": "v",
+     "t": "kötü",
+     "p": "bad"
+    }
+   ]
+  },
+  {
+   "letters": "BRIGHT",
+   "rows": 5,
+   "cols": 8,
+   "bonus": [
+    "BIG",
+    "HIT",
+    "RIB"
+   ],
+   "words": [
+    {
+     "w": "BRIGHT",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "parlak",
+     "p": "brayt"
+    },
+    {
+     "w": "RIGHT",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "sağ",
+     "p": "rayt"
+    },
+    {
+     "w": "BIRTH",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "doğum",
+     "p": "bers"
+    }
+   ]
+  },
+  {
+   "letters": "SILENT",
+   "rows": 8,
+   "cols": 6,
+   "bonus": [
+    "LENS",
+    "LET",
+    "LIE",
+    "LIST",
+    "NEST",
+    "NET",
+    "SIT",
+    "TEN",
+    "TILE",
+    "TIN"
+   ],
+   "words": [
+    {
+     "w": "LISTEN",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "dinlemek",
+     "p": "lisn"
+    },
+    {
+     "w": "SILENT",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "sessiz",
+     "p": "saylent"
+    },
+    {
+     "w": "LINE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "çizgi",
+     "p": "layn"
+    }
+   ]
+  },
+  {
+   "letters": "BRIDGE",
+   "rows": 4,
+   "cols": 6,
+   "bonus": [
+    "BED",
+    "BIG",
+    "DIG",
+    "RED",
+    "RIB"
+   ],
+   "words": [
+    {
+     "w": "BRIDGE",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "köprü",
+     "p": "brij"
+    },
+    {
+     "w": "BIRD",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "kuş",
+     "p": "berd"
+    },
+    {
+     "w": "RIDE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "binmek",
+     "p": "rayd"
+    }
+   ]
+  },
+  {
+   "letters": "CHANGE",
+   "rows": 4,
+   "cols": 7,
+   "bonus": [
+    "HEN"
+   ],
+   "words": [
+    {
+     "w": "CHANGE",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "değiştirmek",
+     "p": "cheynj"
+    },
+    {
+     "w": "ACHE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "ağrı",
+     "p": "eyk"
+    },
+    {
+     "w": "CAGE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "kafes",
+     "p": "keyj"
+    }
+   ]
+  },
+  {
+   "letters": "SPRING",
+   "rows": 4,
+   "cols": 6,
+   "bonus": [
+    "GRIN",
+    "GRIP",
+    "PIG",
+    "PIN",
+    "RING",
+    "SIGN"
+   ],
+   "words": [
+    {
+     "w": "SPRING",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "ilkbahar",
+     "p": "spring"
+    },
+    {
+     "w": "SING",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "şarkı söylemek",
+     "p": "sing"
+    },
+    {
+     "w": "SPIN",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "dönmek",
+     "p": "spin"
+    }
+   ]
+  },
+  {
+   "letters": "GARDEN",
+   "rows": 7,
+   "cols": 6,
+   "bonus": [
+    "DARE",
+    "DEAR",
+    "GRAND"
+   ],
+   "words": [
+    {
+     "w": "GARDEN",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "bahçe",
+     "p": "gaadn"
+    },
+    {
+     "w": "DANGER",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "tehlike",
+     "p": "deynjer"
+    },
+    {
+     "w": "READ",
+     "r": 1,
+     "c": 2,
+     "d": "h",
+     "t": "okumak",
+     "p": "rid"
+    },
+    {
+     "w": "RAGE",
+     "r": 3,
+     "c": 1,
+     "d": "v",
+     "t": "öfke",
+     "p": "reydj"
+    }
+   ]
+  },
+  {
+   "letters": "WINTER",
+   "rows": 7,
+   "cols": 7,
+   "bonus": [
+    "RENT",
+    "TWIN"
+   ],
+   "words": [
+    {
+     "w": "WINTER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "kış",
+     "p": "vinter"
+    },
+    {
+     "w": "WRITE",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "yazmak",
+     "p": "rayt"
+    },
+    {
+     "w": "WINE",
+     "r": 3,
+     "c": 0,
+     "d": "v",
+     "t": "şarap",
+     "p": "vayn"
+    },
+    {
+     "w": "WIRE",
+     "r": 0,
+     "c": 3,
+     "d": "h",
+     "t": "tel",
+     "p": "vayer"
+    }
+   ]
+  },
+  {
+   "letters": "FLOWER",
+   "rows": 7,
+   "cols": 6,
+   "bonus": [
+    "WOLF"
+   ],
+   "words": [
+    {
+     "w": "FLOWER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "çiçek",
+     "p": "flauer"
+    },
+    {
+     "w": "LOWER",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "daha alçak",
+     "p": "louer"
+    },
+    {
+     "w": "FLOW",
+     "r": 3,
+     "c": 0,
+     "d": "v",
+     "t": "akmak",
+     "p": "flou"
+    },
+    {
+     "w": "ROLE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "rol",
+     "p": "roul"
+    }
+   ]
+  },
+  {
+   "letters": "MOTHER",
+   "rows": 7,
+   "cols": 6,
+   "bonus": [
+    "METRO"
+   ],
+   "words": [
+    {
+     "w": "MOTHER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "anne",
+     "p": "maza"
+    },
+    {
+     "w": "MOTH",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "güve",
+     "p": "mos"
+    },
+    {
+     "w": "HOME",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "ev",
+     "p": "houm"
+    },
+    {
+     "w": "MORE",
+     "r": 1,
+     "c": 5,
+     "d": "v",
+     "t": "daha fazla",
+     "p": "mor"
+    },
+    {
+     "w": "THEM",
+     "r": 3,
+     "c": 2,
+     "d": "v",
+     "t": "onları",
+     "p": "dhem"
+    }
+   ]
+  },
+  {
+   "letters": "STREAM",
+   "rows": 8,
+   "cols": 8,
+   "bonus": [
+    "ARM",
+    "RAM",
+    "RATE",
+    "SEA",
+    "SEAT",
+    "STAR",
+    "TEAM",
+    "TEAR"
+   ],
+   "words": [
+    {
+     "w": "STREAM",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "dere",
+     "p": "strim"
+    },
+    {
+     "w": "MASTER",
+     "r": 2,
+     "c": 4,
+     "d": "v",
+     "t": "usta",
+     "p": "master"
+    },
+    {
+     "w": "STEAM",
+     "r": 5,
+     "c": 3,
+     "d": "h",
+     "t": "buhar",
+     "p": "stim"
+    },
+    {
+     "w": "EAST",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "doğu",
+     "p": "ist"
+    },
+    {
+     "w": "MEAT",
+     "r": 0,
+     "c": 0,
+     "d": "h",
+     "t": "et",
+     "p": "mit"
+    }
+   ]
+  },
+  {
+   "letters": "FRIEND",
+   "rows": 6,
+   "cols": 9,
+   "bonus": [
+    "DIE",
+    "END",
+    "FIN",
+    "RED"
+   ],
+   "words": [
+    {
+     "w": "FRIEND",
+     "r": 2,
+     "c": 3,
+     "d": "h",
+     "t": "arkadaş",
+     "p": "frend"
+    },
+    {
+     "w": "FIND",
+     "r": 1,
+     "c": 5,
+     "d": "v",
+     "t": "bulmak",
+     "p": "faynd"
+    },
+    {
+     "w": "FIRE",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "ateş",
+     "p": "fayr"
+    },
+    {
+     "w": "FINE",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "iyi",
+     "p": "fayn"
+    },
+    {
+     "w": "RIDE",
+     "r": 0,
+     "c": 8,
+     "d": "v",
+     "t": "binmek",
+     "p": "rayd"
+    }
+   ]
+  },
+  {
+   "letters": "MARKET",
+   "rows": 7,
+   "cols": 8,
+   "bonus": [
+    "ART",
+    "EAT",
+    "MAT",
+    "MEAT",
+    "RAKE",
+    "RAT",
+    "RATE",
+    "TAME",
+    "TEA",
+    "TEAR"
+   ],
+   "words": [
+    {
+     "w": "MARKET",
+     "r": 3,
+     "c": 2,
+     "d": "h",
+     "t": "pazar",
+     "p": "market"
+    },
+    {
+     "w": "TAKE",
+     "r": 2,
+     "c": 3,
+     "d": "v",
+     "t": "almak",
+     "p": "teyk"
+    },
+    {
+     "w": "MAKE",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "yapmak",
+     "p": "meyk"
+    },
+    {
+     "w": "TEAM",
+     "r": 3,
+     "c": 7,
+     "d": "v",
+     "t": "takım",
+     "p": "tim"
+    },
+    {
+     "w": "MARK",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "işaret",
+     "p": "mark"
+    }
+   ]
+  },
+  {
+   "letters": "SUMMER",
+   "rows": 5,
+   "cols": 8,
+   "bonus": [
+    "EMU"
+   ],
+   "words": [
+    {
+     "w": "SUMMER",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "yaz",
+     "p": "samer"
+    },
+    {
+     "w": "SUM",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "toplam",
+     "p": "sam"
+    },
+    {
+     "w": "MUM",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "anne",
+     "p": "mam"
+    },
+    {
+     "w": "RUM",
+     "r": 2,
+     "c": 5,
+     "d": "v",
+     "t": "rom",
+     "p": "ram"
+    },
+    {
+     "w": "USE",
+     "r": 3,
+     "c": 5,
+     "d": "h",
+     "t": "kullanmak",
+     "p": "yuz"
+    }
+   ]
+  },
+  {
+   "letters": "PLANET",
+   "rows": 8,
+   "cols": 9,
+   "bonus": [
+    "LANE",
+    "LEAN",
+    "PLANE",
+    "TALE"
+   ],
+   "words": [
+    {
+     "w": "PLANET",
+     "r": 3,
+     "c": 3,
+     "d": "h",
+     "t": "gezegen",
+     "p": "planit"
+    },
+    {
+     "w": "PLANT",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "bitki",
+     "p": "plant"
+    },
+    {
+     "w": "PLATE",
+     "r": 3,
+     "c": 3,
+     "d": "v",
+     "t": "tabak",
+     "p": "pleit"
+    },
+    {
+     "w": "PANEL",
+     "r": 1,
+     "c": 2,
+     "d": "h",
+     "t": "panel",
+     "p": "panl"
+    },
+    {
+     "w": "PLAN",
+     "r": 5,
+     "c": 1,
+     "d": "h",
+     "t": "plan",
+     "p": "plan"
+    },
+    {
+     "w": "LATE",
+     "r": 7,
+     "c": 0,
+     "d": "h",
+     "t": "geç",
+     "p": "leyt"
+    }
+   ]
+  },
+  {
+   "letters": "PLAYER",
+   "rows": 8,
+   "cols": 9,
+   "bonus": [
+    "PALE",
+    "PEAR",
+    "YEAR"
+   ],
+   "words": [
+    {
+     "w": "PLAYER",
+     "r": 4,
+     "c": 3,
+     "d": "h",
+     "t": "oyuncu",
+     "p": "pleyer"
+    },
+    {
+     "w": "EARLY",
+     "r": 2,
+     "c": 8,
+     "d": "v",
+     "t": "erken",
+     "p": "erli"
+    },
+    {
+     "w": "LAYER",
+     "r": 2,
+     "c": 6,
+     "d": "v",
+     "t": "katman",
+     "p": "leyer"
+    },
+    {
+     "w": "PEARL",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "inci",
+     "p": "perl"
+    },
+    {
+     "w": "PLAY",
+     "r": 4,
+     "c": 3,
+     "d": "v",
+     "t": "oynamak",
+     "p": "pley"
+    },
+    {
+     "w": "REAL",
+     "r": 5,
+     "c": 0,
+     "d": "h",
+     "t": "gerçek",
+     "p": "ril"
+    }
+   ]
+  },
+  {
+   "letters": "MONSTER",
+   "rows": 9,
+   "cols": 9,
+   "bonus": [
+    "MOST",
+    "SNORE",
+    "SORT"
+   ],
+   "words": [
+    {
+     "w": "MONSTER",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "canavar",
+     "p": "MON-ster"
+    },
+    {
+     "w": "STONE",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "taş",
+     "p": "stoun"
+    },
+    {
+     "w": "STORE",
+     "r": 4,
+     "c": 3,
+     "d": "v",
+     "t": "mağaza",
+     "p": "stor"
+    },
+    {
+     "w": "STORM",
+     "r": 1,
+     "c": 4,
+     "d": "h",
+     "t": "fırtına",
+     "p": "storm"
+    },
+    {
+     "w": "MORE",
+     "r": 1,
+     "c": 8,
+     "d": "v",
+     "t": "daha fazla",
+     "p": "mor"
+    }
+   ]
+  },
+  {
+   "letters": "JOURNEY",
+   "rows": 5,
+   "cols": 9,
+   "bonus": [
+    "JOY"
+   ],
+   "words": [
+    {
+     "w": "JOURNEY",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "yolculuk",
+     "p": "jorni"
+    },
+    {
+     "w": "YOUR",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "senin",
+     "p": "yor"
+    },
+    {
+     "w": "YOU",
+     "r": 2,
+     "c": 6,
+     "d": "v",
+     "t": "sen",
+     "p": "yu"
+    },
+    {
+     "w": "RUN",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "koşmak",
+     "p": "ran"
+    },
+    {
+     "w": "ONE",
+     "r": 3,
+     "c": 6,
+     "d": "h",
+     "t": "bir",
+     "p": "uan"
+    }
+   ]
+  }
+ ]
+}

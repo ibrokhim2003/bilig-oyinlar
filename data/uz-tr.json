@@ -1,0 +1,3796 @@
+{
+ "lang": "uz",
+ "ui": "tr",
+ "words": [
+  {
+   "w": "ona",
+   "t": "anne",
+   "e": "👩",
+   "l": "A1",
+   "p": "ona"
+  },
+  {
+   "w": "ota",
+   "t": "baba",
+   "e": "👨",
+   "l": "A1",
+   "p": "ota"
+  },
+  {
+   "w": "aka",
+   "t": "ağabey",
+   "e": "👦",
+   "l": "A1",
+   "p": "aka"
+  },
+  {
+   "w": "uka",
+   "t": "küçük erkek kardeş",
+   "e": "👦",
+   "l": "A1",
+   "p": "uka"
+  },
+  {
+   "w": "opa",
+   "t": "abla",
+   "e": "👧",
+   "l": "A1",
+   "p": "opa"
+  },
+  {
+   "w": "singil",
+   "t": "küçük kız kardeş",
+   "e": "👧",
+   "l": "A1",
+   "p": "singil"
+  },
+  {
+   "w": "bobo",
+   "t": "dede",
+   "e": "👴",
+   "l": "A1",
+   "p": "bobo"
+  },
+  {
+   "w": "buvi",
+   "t": "nine",
+   "e": "👵",
+   "l": "A1",
+   "p": "buvi"
+  },
+  {
+   "w": "oila",
+   "t": "aile",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "oyla"
+  },
+  {
+   "w": "bola",
+   "t": "çocuk",
+   "e": "🧒",
+   "l": "A1",
+   "p": "bola"
+  },
+  {
+   "w": "o'g'il",
+   "t": "oğul",
+   "e": "👦",
+   "l": "A1",
+   "p": "oʻgʻil"
+  },
+  {
+   "w": "qiz",
+   "t": "kız",
+   "e": "👧",
+   "l": "A1",
+   "p": "qiz"
+  },
+  {
+   "w": "do'st",
+   "t": "arkadaş",
+   "e": "🤝",
+   "l": "A1",
+   "p": "doʻst"
+  },
+  {
+   "w": "erkak",
+   "t": "erkek",
+   "e": "👨",
+   "l": "A1",
+   "p": "erkak"
+  },
+  {
+   "w": "ayol",
+   "t": "kadın",
+   "e": "👩",
+   "l": "A1",
+   "p": "ayol"
+  },
+  {
+   "w": "bosh",
+   "t": "baş",
+   "e": "",
+   "l": "A1",
+   "p": "bosh"
+  },
+  {
+   "w": "ko'z",
+   "t": "göz",
+   "e": "👁️",
+   "l": "A1",
+   "p": "koʻz"
+  },
+  {
+   "w": "quloq",
+   "t": "kulak",
+   "e": "👂",
+   "l": "A1",
+   "p": "quloq"
+  },
+  {
+   "w": "burun",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "burun"
+  },
+  {
+   "w": "og'iz",
+   "t": "ağız",
+   "e": "👄",
+   "l": "A1",
+   "p": "oʻgʻiz"
+  },
+  {
+   "w": "qo'l",
+   "t": "el, kol",
+   "e": "✋",
+   "l": "A1",
+   "p": "qoʻl"
+  },
+  {
+   "w": "oyoq",
+   "t": "bacak, ayak",
+   "e": "🦶",
+   "l": "A1",
+   "p": "oyoq"
+  },
+  {
+   "w": "tish",
+   "t": "diş",
+   "e": "🦷",
+   "l": "A1",
+   "p": "tish"
+  },
+  {
+   "w": "yurak",
+   "t": "kalp",
+   "e": "❤️",
+   "l": "A1",
+   "p": "yurak"
+  },
+  {
+   "w": "sochi",
+   "t": "saç",
+   "e": "💇",
+   "l": "A1",
+   "p": "sochi"
+  },
+  {
+   "w": "kasal",
+   "t": "hasta",
+   "e": "🤒",
+   "l": "A1",
+   "p": "kasal"
+  },
+  {
+   "w": "sog'lom",
+   "t": "sağlıklı",
+   "e": "💪",
+   "l": "A1",
+   "p": "soglom"
+  },
+  {
+   "w": "shifokor",
+   "t": "doktor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "shifokor"
+  },
+  {
+   "w": "dori",
+   "t": "ilaç",
+   "e": "💊",
+   "l": "A1",
+   "p": "dori"
+  },
+  {
+   "w": "og'riq",
+   "t": "ağrı",
+   "e": "🤕",
+   "l": "A1",
+   "p": "ogʻriq"
+  },
+  {
+   "w": "xursand",
+   "t": "mutlu",
+   "e": "😊",
+   "l": "A1",
+   "p": "xursand"
+  },
+  {
+   "w": "xafa",
+   "t": "üzgün",
+   "e": "😢",
+   "l": "A1",
+   "p": "xafa"
+  },
+  {
+   "w": "charchagan",
+   "t": "yorgun",
+   "e": "😩",
+   "l": "A1",
+   "p": "charchagan"
+  },
+  {
+   "w": "qo'rqmoq",
+   "t": "korkmak",
+   "e": "😨",
+   "l": "A1",
+   "p": "qoʻrqmoq"
+  },
+  {
+   "w": "yaxshi",
+   "t": "iyi",
+   "e": "👍",
+   "l": "A1",
+   "p": "yakhshi"
+  },
+  {
+   "w": "yomon",
+   "t": "kötü",
+   "e": "👎",
+   "l": "A1",
+   "p": "yomon"
+  },
+  {
+   "w": "mehribon",
+   "t": "nazik, şefkatli",
+   "e": "🥰",
+   "l": "A1",
+   "p": "mehribon"
+  },
+  {
+   "w": "aqlli",
+   "t": "akıllı",
+   "e": "🧠",
+   "l": "A1",
+   "p": "aqlli"
+  },
+  {
+   "w": "sevmoq",
+   "t": "sevmek",
+   "e": "💕",
+   "l": "A1",
+   "p": "sevmoq"
+  },
+  {
+   "w": "qo'shni",
+   "t": "komşu",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "qoʻshni"
+  },
+  {
+   "w": "uy",
+   "t": "ev",
+   "e": "🏠",
+   "l": "A1",
+   "p": "uy"
+  },
+  {
+   "w": "xona",
+   "t": "oda",
+   "e": "",
+   "l": "A1",
+   "p": "xona"
+  },
+  {
+   "w": "eshik",
+   "t": "kapı",
+   "e": "🚪",
+   "l": "A1",
+   "p": "eshik"
+  },
+  {
+   "w": "deraza",
+   "t": "pencere",
+   "e": "🪟",
+   "l": "A1",
+   "p": "deraza"
+  },
+  {
+   "w": "stol",
+   "t": "masa",
+   "e": "",
+   "l": "A1",
+   "p": "stol"
+  },
+  {
+   "w": "karavot",
+   "t": "yatak",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "karavot"
+  },
+  {
+   "w": "non",
+   "t": "ekmek",
+   "e": "🍞",
+   "l": "A1",
+   "p": "non"
+  },
+  {
+   "w": "suv",
+   "t": "su",
+   "e": "💧",
+   "l": "A1",
+   "p": "suv"
+  },
+  {
+   "w": "choy",
+   "t": "çay",
+   "e": "🍵",
+   "l": "A1",
+   "p": "choy"
+  },
+  {
+   "w": "sut",
+   "t": "süt",
+   "e": "🥛",
+   "l": "A1",
+   "p": "sut"
+  },
+  {
+   "w": "go'sht",
+   "t": "et",
+   "e": "🥩",
+   "l": "A1",
+   "p": "gosht"
+  },
+  {
+   "w": "olma",
+   "t": "elma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "olma"
+  },
+  {
+   "w": "tuxum",
+   "t": "yumurta",
+   "e": "🥚",
+   "l": "A1",
+   "p": "tuxum"
+  },
+  {
+   "w": "ko'ylak",
+   "t": "gömlek",
+   "e": "👕",
+   "l": "A1",
+   "p": "koylak"
+  },
+  {
+   "w": "shim",
+   "t": "pantolon",
+   "e": "👖",
+   "l": "A1",
+   "p": "shim"
+  },
+  {
+   "w": "poyabzal",
+   "t": "ayakkabı",
+   "e": "👟",
+   "l": "A1",
+   "p": "poyabzal"
+  },
+  {
+   "w": "do'kon",
+   "t": "mağaza",
+   "e": "🏪",
+   "l": "A1",
+   "p": "dokon"
+  },
+  {
+   "w": "bozor",
+   "t": "pazar",
+   "e": "🛒",
+   "l": "A1",
+   "p": "bozor"
+  },
+  {
+   "w": "pul",
+   "t": "para",
+   "e": "💵",
+   "l": "A1",
+   "p": "pul"
+  },
+  {
+   "w": "narx",
+   "t": "fiyat",
+   "e": "",
+   "l": "A1",
+   "p": "narx"
+  },
+  {
+   "w": "shahar",
+   "t": "şehir",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "shahar"
+  },
+  {
+   "w": "ko'cha",
+   "t": "sokak",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "kocha"
+  },
+  {
+   "w": "maktab",
+   "t": "okul",
+   "e": "🏫",
+   "l": "A1",
+   "p": "maktab"
+  },
+  {
+   "w": "kasalxona",
+   "t": "hastane",
+   "e": "🏥",
+   "l": "A1",
+   "p": "kasalxona"
+  },
+  {
+   "w": "avtobus",
+   "t": "otobüs",
+   "e": "🚌",
+   "l": "A1",
+   "p": "avtobus"
+  },
+  {
+   "w": "mashina",
+   "t": "araba",
+   "e": "🚗",
+   "l": "A1",
+   "p": "mashina"
+  },
+  {
+   "w": "poyezd",
+   "t": "tren",
+   "e": "🚆",
+   "l": "A1",
+   "p": "poyezd"
+  },
+  {
+   "w": "samolyot",
+   "t": "uçak",
+   "e": "✈️",
+   "l": "A1",
+   "p": "samolyot"
+  },
+  {
+   "w": "velosiped",
+   "t": "bisiklet",
+   "e": "🚲",
+   "l": "A1",
+   "p": "velosiped"
+  },
+  {
+   "w": "chipta",
+   "t": "bilet",
+   "e": "🎫",
+   "l": "A1",
+   "p": "chipta"
+  },
+  {
+   "w": "mehmonxona",
+   "t": "otel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "mehmonxona"
+  },
+  {
+   "w": "tog'",
+   "t": "dağ",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "tog"
+  },
+  {
+   "w": "daryo",
+   "t": "nehir",
+   "e": "🏞️",
+   "l": "A1",
+   "p": "daryo"
+  },
+  {
+   "w": "daraxt",
+   "t": "ağaç",
+   "e": "🌳",
+   "l": "A1",
+   "p": "daraxt"
+  },
+  {
+   "w": "gul",
+   "t": "çiçek",
+   "e": "🌸",
+   "l": "A1",
+   "p": "gul"
+  },
+  {
+   "w": "it",
+   "t": "köpek",
+   "e": "🐕",
+   "l": "A1",
+   "p": "it"
+  },
+  {
+   "w": "mushuk",
+   "t": "kedi",
+   "e": "🐈",
+   "l": "A1",
+   "p": "mushuk"
+  },
+  {
+   "w": "quyosh",
+   "t": "güneş",
+   "e": "☀️",
+   "l": "A1",
+   "p": "quyosh"
+  },
+  {
+   "w": "yomg'ir",
+   "t": "yağmur",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "yomgir"
+  },
+  {
+   "w": "ish",
+   "t": "iƟ",
+   "e": "",
+   "l": "A1",
+   "p": "ish"
+  },
+  {
+   "w": "o'qituvchi",
+   "t": "öğretmen",
+   "e": "",
+   "l": "A1",
+   "p": "oqituvchi"
+  },
+  {
+   "w": "talaba",
+   "t": "öğrenci",
+   "e": "",
+   "l": "A1",
+   "p": "talaba"
+  },
+  {
+   "w": "kitob",
+   "t": "kitap",
+   "e": "📖",
+   "l": "A1",
+   "p": "kitob"
+  },
+  {
+   "w": "kompyuter",
+   "t": "bilgisayar",
+   "e": "💻",
+   "l": "A1",
+   "p": "kompyuter"
+  },
+  {
+   "w": "telefon",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "telefon"
+  },
+  {
+   "w": "internet",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "internet"
+  },
+  {
+   "w": "soat",
+   "t": "saat",
+   "e": "⏰",
+   "l": "A1",
+   "p": "soat"
+  },
+  {
+   "w": "vaqt",
+   "t": "zaman",
+   "e": "⌛",
+   "l": "A1",
+   "p": "vaqt"
+  },
+  {
+   "w": "bugun",
+   "t": "bugĂŒn",
+   "e": "",
+   "l": "A1",
+   "p": "bugun"
+  },
+  {
+   "w": "ertaga",
+   "t": "yarın",
+   "e": "",
+   "l": "A1",
+   "p": "ertaga"
+  },
+  {
+   "w": "kecha",
+   "t": "dĂŒn",
+   "e": "",
+   "l": "A1",
+   "p": "kecha"
+  },
+  {
+   "w": "odamlar",
+   "t": "insanlar",
+   "e": "👥",
+   "l": "A1",
+   "p": "odamlar"
+  },
+  {
+   "w": "amaki",
+   "t": "amca",
+   "e": "👨",
+   "l": "A2",
+   "p": "amaki"
+  },
+  {
+   "w": "xola",
+   "t": "teyze",
+   "e": "👩",
+   "l": "A2",
+   "p": "khola"
+  },
+  {
+   "w": "qarindosh",
+   "t": "akraba",
+   "e": "",
+   "l": "A2",
+   "p": "qarindosh"
+  },
+  {
+   "w": "farzand",
+   "t": "evlat",
+   "e": "👶",
+   "l": "A2",
+   "p": "farzand"
+  },
+  {
+   "w": "turmush o'rtoq",
+   "t": "eş",
+   "e": "💑",
+   "l": "A2",
+   "p": "turmush ortoq"
+  },
+  {
+   "w": "yelka",
+   "t": "omuz",
+   "e": "",
+   "l": "A2",
+   "p": "yelka"
+  },
+  {
+   "w": "bo'yin",
+   "t": "boyun",
+   "e": "",
+   "l": "A2",
+   "p": "boyin"
+  },
+  {
+   "w": "tirsak",
+   "t": "dirsek",
+   "e": "",
+   "l": "A2",
+   "p": "tirsak"
+  },
+  {
+   "w": "tizza",
+   "t": "diz",
+   "e": "🦵",
+   "l": "A2",
+   "p": "tizza"
+  },
+  {
+   "w": "barmoq",
+   "t": "parmak",
+   "e": "☝️",
+   "l": "A2",
+   "p": "barmoq"
+  },
+  {
+   "w": "qorin",
+   "t": "karın",
+   "e": "",
+   "l": "A2",
+   "p": "qorin"
+  },
+  {
+   "w": "bosh og'rig'i",
+   "t": "baş ağrısı",
+   "e": "🤕",
+   "l": "A2",
+   "p": "bosh ogrigi"
+  },
+  {
+   "w": "shamollash",
+   "t": "soğuk algınlığı",
+   "e": "🤧",
+   "l": "A2",
+   "p": "shamollash"
+  },
+  {
+   "w": "isitma",
+   "t": "ateş",
+   "e": "🤒",
+   "l": "A2",
+   "p": "isitma"
+  },
+  {
+   "w": "yo'tal",
+   "t": "öksürük",
+   "e": "😷",
+   "l": "A2",
+   "p": "yotal"
+  },
+  {
+   "w": "jahli chiqmoq",
+   "t": "kızmak",
+   "e": "😠",
+   "l": "A2",
+   "p": "jahli chiqmoq"
+  },
+  {
+   "w": "hayron",
+   "t": "şaşkın",
+   "e": "😲",
+   "l": "A2",
+   "p": "hayron"
+  },
+  {
+   "w": "yaxshi ko'rmoq",
+   "t": "sevmek",
+   "e": "🥰",
+   "l": "A2",
+   "p": "yakhshi kormoq"
+  },
+  {
+   "w": "sabrli",
+   "t": "sabırlı",
+   "e": "",
+   "l": "A2",
+   "p": "sabrli"
+  },
+  {
+   "w": "dangasa",
+   "t": "tembel",
+   "e": "😴",
+   "l": "A2",
+   "p": "dangasa"
+  },
+  {
+   "w": "mehnatsevar",
+   "t": "çalışkan",
+   "e": "",
+   "l": "A2",
+   "p": "mehnatsevar"
+  },
+  {
+   "w": "uyatchan",
+   "t": "utangaç",
+   "e": "😳",
+   "l": "A2",
+   "p": "uyatchan"
+  },
+  {
+   "w": "xonadon",
+   "t": "daire",
+   "e": "🏢",
+   "l": "A2",
+   "p": "khonadon"
+  },
+  {
+   "w": "oshxona",
+   "t": "mutfak",
+   "e": "🍳",
+   "l": "A2",
+   "p": "oshkhona"
+  },
+  {
+   "w": "ko'rpa",
+   "t": "battaniye",
+   "e": "",
+   "l": "A2",
+   "p": "korpa"
+  },
+  {
+   "w": "sabzavot",
+   "t": "sebze",
+   "e": "🥕",
+   "l": "A2",
+   "p": "sabzavot"
+  },
+  {
+   "w": "meva",
+   "t": "meyve",
+   "e": "🍎",
+   "l": "A2",
+   "p": "meva"
+  },
+  {
+   "w": "etik",
+   "t": "çizme",
+   "e": "👢",
+   "l": "A2",
+   "p": "etik"
+  },
+  {
+   "w": "qalpoq",
+   "t": "şapka",
+   "e": "🧢",
+   "l": "A2",
+   "p": "qalpoq"
+  },
+  {
+   "w": "arzon",
+   "t": "ucuz",
+   "e": "",
+   "l": "A2",
+   "p": "arzon"
+  },
+  {
+   "w": "qimmat",
+   "t": "pahalı",
+   "e": "💰",
+   "l": "A2",
+   "p": "qimmat"
+  },
+  {
+   "w": "ko'prik",
+   "t": "köprü",
+   "e": "🌉",
+   "l": "A2",
+   "p": "koprik"
+  },
+  {
+   "w": "maydon",
+   "t": "meydan",
+   "e": "",
+   "l": "A2",
+   "p": "maydon"
+  },
+  {
+   "w": "bekat",
+   "t": "durak",
+   "e": "🚏",
+   "l": "A2",
+   "p": "bekat"
+  },
+  {
+   "w": "yo'lovchi",
+   "t": "yolcu",
+   "e": "🧳",
+   "l": "A2",
+   "p": "yolovchi"
+  },
+  {
+   "w": "sayohat",
+   "t": "seyahat",
+   "e": "🧭",
+   "l": "A2",
+   "p": "sayohat"
+  },
+  {
+   "w": "o'rmon",
+   "t": "orman",
+   "e": "🌲",
+   "l": "A2",
+   "p": "ormon"
+  },
+  {
+   "w": "quyon",
+   "t": "tavşan",
+   "e": "🐇",
+   "l": "A2",
+   "p": "quyon"
+  },
+  {
+   "w": "sigir",
+   "t": "inek",
+   "e": "🐄",
+   "l": "A2",
+   "p": "sigir"
+  },
+  {
+   "w": "shamol",
+   "t": "rüzgâr",
+   "e": "💨",
+   "l": "A2",
+   "p": "shamol"
+  },
+  {
+   "w": "ishchi",
+   "t": "işçi",
+   "e": "👷",
+   "l": "A2",
+   "p": "ishchi"
+  },
+  {
+   "w": "o'quvchi",
+   "t": "öğrenci",
+   "e": "🧑‍🎓",
+   "l": "A2",
+   "p": "o'kuvchi"
+  },
+  {
+   "w": "imtihon",
+   "t": "sınav",
+   "e": "📝",
+   "l": "A2",
+   "p": "imtihon"
+  },
+  {
+   "w": "dars",
+   "t": "ders",
+   "e": "📚",
+   "l": "A2",
+   "p": "dars"
+  },
+  {
+   "w": "uy vazifasi",
+   "t": "ev ödevi",
+   "e": "📓",
+   "l": "A2",
+   "p": "uy vazifasi"
+  },
+  {
+   "w": "dastur",
+   "t": "program",
+   "e": "",
+   "l": "A2",
+   "p": "dastur"
+  },
+  {
+   "w": "daqiqa",
+   "t": "dakika",
+   "e": "⏱️",
+   "l": "A2",
+   "p": "dakika"
+  },
+  {
+   "w": "hafta",
+   "t": "hafta",
+   "e": "📅",
+   "l": "A2",
+   "p": "hafta"
+  },
+  {
+   "w": "maosh",
+   "t": "maaş",
+   "e": "💰",
+   "l": "A2",
+   "p": "maosh"
+  },
+  {
+   "w": "qarz",
+   "t": "borç",
+   "e": "",
+   "l": "A2",
+   "p": "karz"
+  },
+  {
+   "w": "bank",
+   "t": "banka",
+   "e": "🏦",
+   "l": "A2",
+   "p": "bank"
+  },
+  {
+   "w": "jamiyat",
+   "t": "toplum",
+   "e": "",
+   "l": "A2",
+   "p": "jamiyat"
+  },
+  {
+   "w": "sport",
+   "t": "spor",
+   "e": "⚽",
+   "l": "A2",
+   "p": "sport"
+  },
+  {
+   "w": "musiqa",
+   "t": "müzik",
+   "e": "🎵",
+   "l": "A2",
+   "p": "musika"
+  },
+  {
+   "w": "rasm chizish",
+   "t": "resim yapmak",
+   "e": "🎨",
+   "l": "A2",
+   "p": "rasm chizish"
+  },
+  {
+   "w": "o'ynamoq",
+   "t": "oynamak",
+   "e": "🎮",
+   "l": "A2",
+   "p": "o'ynamok"
+  },
+  {
+   "w": "o'qimoq",
+   "t": "okumak",
+   "e": "",
+   "l": "A2",
+   "p": "o'kimok"
+  },
+  {
+   "w": "yozmoq",
+   "t": "yazmak",
+   "e": "✍️",
+   "l": "A2",
+   "p": "yozmok"
+  },
+  {
+   "w": "sotib olmoq",
+   "t": "satın almak",
+   "e": "🛒",
+   "l": "A2",
+   "p": "sotib olmok"
+  },
+  {
+   "w": "to'lamoq",
+   "t": "ödemek",
+   "e": "",
+   "l": "A2",
+   "p": "tulamok"
+  },
+  {
+   "w": "kutmoq",
+   "t": "beklemek",
+   "e": "",
+   "l": "A2",
+   "p": "kutmok"
+  },
+  {
+   "w": "yordam bermoq",
+   "t": "yardım etmek",
+   "e": "",
+   "l": "A2",
+   "p": "yordam bermok"
+  },
+  {
+   "w": "muhim",
+   "t": "önemli",
+   "e": "",
+   "l": "A2",
+   "p": "muhim"
+  },
+  {
+   "w": "qiyin",
+   "t": "zor",
+   "e": "",
+   "l": "A2",
+   "p": "kiyin"
+  },
+  {
+   "w": "oson",
+   "t": "kolay",
+   "e": "",
+   "l": "A2",
+   "p": "oson"
+  },
+  {
+   "w": "band",
+   "t": "meşgul",
+   "e": "",
+   "l": "A2",
+   "p": "band"
+  },
+  {
+   "w": "tez",
+   "t": "hızlı",
+   "e": "🏃",
+   "l": "A2",
+   "p": "tez"
+  },
+  {
+   "w": "ko'pincha",
+   "t": "sık sık",
+   "e": "",
+   "l": "A2",
+   "p": "kupincha"
+  },
+  {
+   "w": "nevara",
+   "t": "torun",
+   "e": "",
+   "l": "B1",
+   "p": "nevara"
+  },
+  {
+   "w": "quda",
+   "t": "hısım, bacanak ailesi",
+   "e": "",
+   "l": "B1",
+   "p": "quda"
+  },
+  {
+   "w": "kelin",
+   "t": "gelin",
+   "e": "",
+   "l": "B1",
+   "p": "kelin"
+  },
+  {
+   "w": "o'gay",
+   "t": "üvey",
+   "e": "",
+   "l": "B1",
+   "p": "ogay"
+  },
+  {
+   "w": "tarbiya",
+   "t": "terbiye, yetiştirme",
+   "e": "",
+   "l": "B1",
+   "p": "tarbiya"
+  },
+  {
+   "w": "bo'g'im",
+   "t": "eklem",
+   "e": "",
+   "l": "B1",
+   "p": "bogim"
+  },
+  {
+   "w": "suyak",
+   "t": "kemik",
+   "e": "",
+   "l": "B1",
+   "p": "suyak"
+  },
+  {
+   "w": "jigar",
+   "t": "karaciğer",
+   "e": "",
+   "l": "B1",
+   "p": "jigar"
+  },
+  {
+   "w": "oshqozon",
+   "t": "mide",
+   "e": "",
+   "l": "B1",
+   "p": "oshqozon"
+  },
+  {
+   "w": "o'pka",
+   "t": "akciğer",
+   "e": "",
+   "l": "B1",
+   "p": "opka"
+  },
+  {
+   "w": "tomoq",
+   "t": "boğaz",
+   "e": "",
+   "l": "B1",
+   "p": "tomoq"
+  },
+  {
+   "w": "kasallik",
+   "t": "hastalık",
+   "e": "",
+   "l": "B1",
+   "p": "kasallik"
+  },
+  {
+   "w": "davolanish",
+   "t": "tedavi",
+   "e": "",
+   "l": "B1",
+   "p": "davolanish"
+  },
+  {
+   "w": "charchoq",
+   "t": "yorgun",
+   "e": "",
+   "l": "B1",
+   "p": "charchoq"
+  },
+  {
+   "w": "xavotir",
+   "t": "endişe",
+   "e": "",
+   "l": "B1",
+   "p": "xavotir"
+  },
+  {
+   "w": "hayajon",
+   "t": "heyecan",
+   "e": "",
+   "l": "B1",
+   "p": "hayajon"
+  },
+  {
+   "w": "g'azab",
+   "t": "öfke",
+   "e": "",
+   "l": "B1",
+   "p": "gazab"
+  },
+  {
+   "w": "qayg'u",
+   "t": "keder",
+   "e": "",
+   "l": "B1",
+   "p": "qaygu"
+  },
+  {
+   "w": "quvonch",
+   "t": "sevinç",
+   "e": "",
+   "l": "B1",
+   "p": "quvonch"
+  },
+  {
+   "w": "sabr-toqat",
+   "t": "sabır",
+   "e": "",
+   "l": "B1",
+   "p": "sabr-toqat"
+  },
+  {
+   "w": "jizzaki",
+   "t": "huysuz",
+   "e": "",
+   "l": "B1",
+   "p": "jizzaki"
+  },
+  {
+   "w": "xudbin",
+   "t": "bencil",
+   "e": "",
+   "l": "B1",
+   "p": "xudbin"
+  },
+  {
+   "w": "saxiy",
+   "t": "cömert",
+   "e": "",
+   "l": "B1",
+   "p": "saxiy"
+  },
+  {
+   "w": "kamtar",
+   "t": "alçakgönüllü",
+   "e": "",
+   "l": "B1",
+   "p": "kamtar"
+  },
+  {
+   "w": "ishonch",
+   "t": "güven",
+   "e": "",
+   "l": "B1",
+   "p": "ishonch"
+  },
+  {
+   "w": "hurmat",
+   "t": "saygı",
+   "e": "",
+   "l": "B1",
+   "p": "hurmat"
+  },
+  {
+   "w": "do'stlik",
+   "t": "arkadaşlık",
+   "e": "",
+   "l": "B1",
+   "p": "dostlik"
+  },
+  {
+   "w": "nizo",
+   "t": "anlaşmazlık",
+   "e": "",
+   "l": "B1",
+   "p": "nizo"
+  },
+  {
+   "w": "kechirmoq",
+   "t": "affetmek",
+   "e": "",
+   "l": "B1",
+   "p": "kechirmoq"
+  },
+  {
+   "w": "hasad",
+   "t": "kıskançlık",
+   "e": "",
+   "l": "B1",
+   "p": "hasad"
+  },
+  {
+   "w": "yolg'izlik",
+   "t": "yalnızlık",
+   "e": "",
+   "l": "B1",
+   "p": "yolgizlik"
+  },
+  {
+   "w": "mas'uliyat",
+   "t": "sorumluluk",
+   "e": "",
+   "l": "B1",
+   "p": "masuliyat"
+  },
+  {
+   "w": "ijara",
+   "t": "kira",
+   "e": "",
+   "l": "B1",
+   "p": "ijara"
+  },
+  {
+   "w": "ta'mirlash",
+   "t": "onarmak",
+   "e": "",
+   "l": "B1",
+   "p": "tamirlash"
+  },
+  {
+   "w": "mebel",
+   "t": "mobilya",
+   "e": "",
+   "l": "B1",
+   "p": "mebel"
+  },
+  {
+   "w": "parda",
+   "t": "perde",
+   "e": "",
+   "l": "B1",
+   "p": "parda"
+  },
+  {
+   "w": "ombor",
+   "t": "depo",
+   "e": "",
+   "l": "B1",
+   "p": "ombor"
+  },
+  {
+   "w": "tayyorlash",
+   "t": "hazırlamak",
+   "e": "",
+   "l": "B1",
+   "p": "tayyorlash"
+  },
+  {
+   "w": "ziravor",
+   "t": "baharat",
+   "e": "",
+   "l": "B1",
+   "p": "ziravor"
+  },
+  {
+   "w": "mazali",
+   "t": "lezzetli",
+   "e": "",
+   "l": "B1",
+   "p": "mazali"
+  },
+  {
+   "w": "nonushta",
+   "t": "kahvaltı",
+   "e": "",
+   "l": "B1",
+   "p": "nonushta"
+  },
+  {
+   "w": "ichimlik",
+   "t": "içecek",
+   "e": "",
+   "l": "B1",
+   "p": "ichimlik"
+  },
+  {
+   "w": "retsept",
+   "t": "tarif",
+   "e": "",
+   "l": "B1",
+   "p": "retsept"
+  },
+  {
+   "w": "o'lcham",
+   "t": "beden",
+   "e": "",
+   "l": "B1",
+   "p": "olcham"
+  },
+  {
+   "w": "kiyib ko'rmoq",
+   "t": "denemek",
+   "e": "",
+   "l": "B1",
+   "p": "kiyib kormoq"
+  },
+  {
+   "w": "chegirma",
+   "t": "indirim",
+   "e": "",
+   "l": "B1",
+   "p": "chegirma"
+  },
+  {
+   "w": "hamyon",
+   "t": "cüzdan",
+   "e": "",
+   "l": "B1",
+   "p": "hamyon"
+  },
+  {
+   "w": "chorraha",
+   "t": "kavşak",
+   "e": "",
+   "l": "B1",
+   "p": "chorraha"
+  },
+  {
+   "w": "jamoat transporti",
+   "t": "toplu taşıma",
+   "e": "",
+   "l": "B1",
+   "p": "jamoat transporti"
+  },
+  {
+   "w": "tirbandlik",
+   "t": "trafik sıkışıklığı",
+   "e": "",
+   "l": "B1",
+   "p": "tirbandlik"
+  },
+  {
+   "w": "kechikmoq",
+   "t": "geç kalmak",
+   "e": "",
+   "l": "B1",
+   "p": "kechikmoq"
+  },
+  {
+   "w": "xarita",
+   "t": "harita",
+   "e": "",
+   "l": "B1",
+   "p": "xarita"
+  },
+  {
+   "w": "cho'l",
+   "t": "çöl",
+   "e": "",
+   "l": "B1",
+   "p": "chol"
+  },
+  {
+   "w": "qush",
+   "t": "kuş",
+   "e": "",
+   "l": "B1",
+   "p": "qush"
+  },
+  {
+   "w": "bo'ri",
+   "t": "kurt",
+   "e": "",
+   "l": "B1",
+   "p": "bori"
+  },
+  {
+   "w": "bo'ron",
+   "t": "fırtına",
+   "e": "",
+   "l": "B1",
+   "p": "boron"
+  },
+  {
+   "w": "qaror",
+   "t": "karar",
+   "e": "",
+   "l": "B1",
+   "p": "qaror"
+  },
+  {
+   "w": "tajriba",
+   "t": "deneyim",
+   "e": "",
+   "l": "B1",
+   "p": "tajriba"
+  },
+  {
+   "w": "yaxshilamoq",
+   "t": "geliştirmek",
+   "e": "",
+   "l": "B1",
+   "p": "yakhshilamoq"
+  },
+  {
+   "w": "ish haqi",
+   "t": "maaş",
+   "e": "",
+   "l": "B1",
+   "p": "ish haqi"
+  },
+  {
+   "w": "mutaxassis",
+   "t": "uzman",
+   "e": "",
+   "l": "B1",
+   "p": "mutakhassis"
+  },
+  {
+   "w": "bilim",
+   "t": "bilgi",
+   "e": "",
+   "l": "B1",
+   "p": "bilim"
+  },
+  {
+   "w": "ilova",
+   "t": "uygulama",
+   "e": "",
+   "l": "B1",
+   "p": "ilova"
+  },
+  {
+   "w": "tarmoq",
+   "t": "ağ",
+   "e": "",
+   "l": "B1",
+   "p": "tarmoq"
+  },
+  {
+   "w": "muddat",
+   "t": "süre",
+   "e": "",
+   "l": "B1",
+   "p": "muddat"
+  },
+  {
+   "w": "tejamoq",
+   "t": "tasarruf etmek",
+   "e": "",
+   "l": "B1",
+   "p": "tejamoq"
+  },
+  {
+   "w": "daromad",
+   "t": "gelir",
+   "e": "",
+   "l": "B1",
+   "p": "daromad"
+  },
+  {
+   "w": "xarajat",
+   "t": "harcama",
+   "e": "",
+   "l": "B1",
+   "p": "kharajat"
+  },
+  {
+   "w": "hamkorlik",
+   "t": "işbirliği",
+   "e": "",
+   "l": "B1",
+   "p": "hamkorlik"
+  },
+  {
+   "w": "ko'ngilli",
+   "t": "gönüllü",
+   "e": "",
+   "l": "B1",
+   "p": "kongilli"
+  },
+  {
+   "w": "qiziqish",
+   "t": "ilgi, hobi",
+   "e": "",
+   "l": "B1",
+   "p": "qiziqish"
+  },
+  {
+   "w": "rasm chizmoq",
+   "t": "resim çizmek",
+   "e": "",
+   "l": "B1",
+   "p": "rasm chizmoq"
+  },
+  {
+   "w": "mashq qilmoq",
+   "t": "alıştırma yapmak",
+   "e": "",
+   "l": "B1",
+   "p": "mashq qilmoq"
+  },
+  {
+   "w": "qaror qilmoq",
+   "t": "karar vermek",
+   "e": "",
+   "l": "B1",
+   "p": "qaror qilmoq"
+  },
+  {
+   "w": "o'rganmoq",
+   "t": "öğrenmek",
+   "e": "",
+   "l": "B1",
+   "p": "organmoq"
+  },
+  {
+   "w": "rejalashtirmoq",
+   "t": "planlamak",
+   "e": "",
+   "l": "B1",
+   "p": "rejalashtirmoq"
+  },
+  {
+   "w": "erishmoq",
+   "t": "başarmak",
+   "e": "",
+   "l": "B1",
+   "p": "erishmoq"
+  },
+  {
+   "w": "taqqoslamoq",
+   "t": "karşılaştırmak",
+   "e": "",
+   "l": "B1",
+   "p": "taqqoslamoq"
+  },
+  {
+   "w": "foydali",
+   "t": "faydalı",
+   "e": "",
+   "l": "B1",
+   "p": "foydali"
+  },
+  {
+   "w": "mashhur",
+   "t": "ünlü",
+   "e": "",
+   "l": "B1",
+   "p": "mashhur"
+  },
+  {
+   "w": "ba'zan",
+   "t": "bazen",
+   "e": "",
+   "l": "B1",
+   "p": "bazan"
+  },
+  {
+   "w": "odatda",
+   "t": "genellikle",
+   "e": "",
+   "l": "B1",
+   "p": "odatda"
+  },
+  {
+   "w": "albatta",
+   "t": "elbette",
+   "e": "",
+   "l": "B1",
+   "p": "albatta"
+  },
+  {
+   "w": "ikkilanmoq",
+   "t": "tereddüt etmek",
+   "e": "",
+   "l": "B2",
+   "p": "ikkilanmoq"
+  },
+  {
+   "w": "o'jar",
+   "t": "inatçı",
+   "e": "",
+   "l": "B2",
+   "p": "o'jar"
+  },
+  {
+   "w": "xiyonat",
+   "t": "ihanet",
+   "e": "",
+   "l": "B2",
+   "p": "khiyonat"
+  },
+  {
+   "w": "avlod",
+   "t": "nesil",
+   "e": "",
+   "l": "B2",
+   "p": "avlod"
+  },
+  {
+   "w": "merosxo'r",
+   "t": "varis",
+   "e": "",
+   "l": "B2",
+   "p": "merosxo'r"
+  },
+  {
+   "w": "buyrak",
+   "t": "böbrek",
+   "e": "",
+   "l": "B2",
+   "p": "buyrak"
+  },
+  {
+   "w": "yurak xuruji",
+   "t": "kalp krizi",
+   "e": "",
+   "l": "B2",
+   "p": "yurak khuruji"
+  },
+  {
+   "w": "allergiya",
+   "t": "alerji",
+   "e": "",
+   "l": "B2",
+   "p": "allergiya"
+  },
+  {
+   "w": "surunkali",
+   "t": "kronik",
+   "e": "",
+   "l": "B2",
+   "p": "surunkali"
+  },
+  {
+   "w": "tuzalmoq",
+   "t": "iyileşmek",
+   "e": "",
+   "l": "B2",
+   "p": "tuzalmoq"
+  },
+  {
+   "w": "chidamli",
+   "t": "dayanıklı",
+   "e": "",
+   "l": "B2",
+   "p": "chidamli"
+  },
+  {
+   "w": "tashvish",
+   "t": "endişe",
+   "e": "",
+   "l": "B2",
+   "p": "tashvish"
+  },
+  {
+   "w": "ranjimoq",
+   "t": "gücenmek",
+   "e": "",
+   "l": "B2",
+   "p": "ranjimoq"
+  },
+  {
+   "w": "hafsalasi pir bo'lmoq",
+   "t": "hayal kırıklığına uğramak",
+   "e": "",
+   "l": "B2",
+   "p": "hafsalasi pir bo'lmoq"
+  },
+  {
+   "w": "pushaymon",
+   "t": "pişmanlık",
+   "e": "",
+   "l": "B2",
+   "p": "pushaymon"
+  },
+  {
+   "w": "ibratli",
+   "t": "öğretici",
+   "e": "",
+   "l": "B2",
+   "p": "ibratli"
+  },
+  {
+   "w": "mag'rur",
+   "t": "gururlu",
+   "e": "",
+   "l": "B2",
+   "p": "mag'rur"
+  },
+  {
+   "w": "vijdonli",
+   "t": "vicdanlı",
+   "e": "",
+   "l": "B2",
+   "p": "vijdonli"
+  },
+  {
+   "w": "hamdardlik",
+   "t": "sempati",
+   "e": "",
+   "l": "B2",
+   "p": "hamdardlik"
+  },
+  {
+   "w": "kelishmovchilik",
+   "t": "anlaşmazlık",
+   "e": "",
+   "l": "B2",
+   "p": "kelishmovchilik"
+  },
+  {
+   "w": "yarashmoq",
+   "t": "barışmak",
+   "e": "",
+   "l": "B2",
+   "p": "yarashmoq"
+  },
+  {
+   "w": "qo'llab-quvvatlamoq",
+   "t": "desteklemek",
+   "e": "",
+   "l": "B2",
+   "p": "qo'llab-quvvatlamoq"
+  },
+  {
+   "w": "befarq",
+   "t": "ilgisiz",
+   "e": "",
+   "l": "B2",
+   "p": "befarq"
+  },
+  {
+   "w": "nosamimiy",
+   "t": "samimiyetsiz",
+   "e": "",
+   "l": "B2",
+   "p": "nosamimiy"
+  },
+  {
+   "w": "ko'chmas mulk",
+   "t": "gayrimenkul",
+   "e": "",
+   "l": "B2",
+   "p": "kochmas mulk"
+  },
+  {
+   "w": "ijara haqi",
+   "t": "kira bedeli",
+   "e": "",
+   "l": "B2",
+   "p": "ijara haqi"
+  },
+  {
+   "w": "jihozlar",
+   "t": "mobilya ve eşyalar",
+   "e": "",
+   "l": "B2",
+   "p": "jihozlar"
+  },
+  {
+   "w": "gilam",
+   "t": "halı",
+   "e": "",
+   "l": "B2",
+   "p": "gilam"
+  },
+  {
+   "w": "muzlatgich",
+   "t": "dondurucu",
+   "e": "",
+   "l": "B2",
+   "p": "muzlatgich"
+  },
+  {
+   "w": "to'yimli",
+   "t": "doyurucu",
+   "e": "",
+   "l": "B2",
+   "p": "toyimli"
+  },
+  {
+   "w": "ta'm",
+   "t": "tat",
+   "e": "",
+   "l": "B2",
+   "p": "tam"
+  },
+  {
+   "w": "hamyonbop",
+   "t": "uygun fiyatlı",
+   "e": "",
+   "l": "B2",
+   "p": "hamyonbop"
+  },
+  {
+   "w": "kafolat",
+   "t": "garanti",
+   "e": "",
+   "l": "B2",
+   "p": "kafolat"
+  },
+  {
+   "w": "piyodalar o'tish joyi",
+   "t": "yaya geçidi",
+   "e": "",
+   "l": "B2",
+   "p": "piyodalar otish joyi"
+  },
+  {
+   "w": "turar joy",
+   "t": "yerleşim alanı",
+   "e": "",
+   "l": "B2",
+   "p": "turar joy"
+  },
+  {
+   "w": "chekka",
+   "t": "varoş",
+   "e": "",
+   "l": "B2",
+   "p": "chekka"
+  },
+  {
+   "w": "jarima",
+   "t": "ceza",
+   "e": "",
+   "l": "B2",
+   "p": "jarima"
+  },
+  {
+   "w": "qatnov",
+   "t": "ulaşım seferi",
+   "e": "",
+   "l": "B2",
+   "p": "qatnov"
+  },
+  {
+   "w": "kechikish",
+   "t": "gecikme",
+   "e": "",
+   "l": "B2",
+   "p": "kechikish"
+  },
+  {
+   "w": "bojxona",
+   "t": "gümrük",
+   "e": "",
+   "l": "B2",
+   "p": "bojxona"
+  },
+  {
+   "w": "yo'nalish",
+   "t": "güzergah",
+   "e": "",
+   "l": "B2",
+   "p": "yonalish"
+  },
+  {
+   "w": "bron qilish",
+   "t": "rezervasyon yapmak",
+   "e": "",
+   "l": "B2",
+   "p": "bron qilish"
+  },
+  {
+   "w": "cho'qqi",
+   "t": "zirve",
+   "e": "",
+   "l": "B2",
+   "p": "choqqi"
+  },
+  {
+   "w": "sharshara",
+   "t": "şelale",
+   "e": "",
+   "l": "B2",
+   "p": "sharshara"
+  },
+  {
+   "w": "vodiy",
+   "t": "vadi",
+   "e": "",
+   "l": "B2",
+   "p": "vodiy"
+  },
+  {
+   "w": "yovvoyi hayvon",
+   "t": "yabani hayvan",
+   "e": "",
+   "l": "B2",
+   "p": "yovvoyi hayvon"
+  },
+  {
+   "w": "qo'riqxona",
+   "t": "koruma alanı",
+   "e": "",
+   "l": "B2",
+   "p": "qoriqxona"
+  },
+  {
+   "w": "yo'qolib borayotgan",
+   "t": "nesli tükenen",
+   "e": "",
+   "l": "B2",
+   "p": "yoqolib borayotgan"
+  },
+  {
+   "w": "qush uyasi",
+   "t": "kuş yuvası",
+   "e": "",
+   "l": "B2",
+   "p": "qush uyasi"
+  },
+  {
+   "w": "jala",
+   "t": "sağanak",
+   "e": "",
+   "l": "B2",
+   "p": "jala"
+  },
+  {
+   "w": "ob-havo bashorati",
+   "t": "hava tahmini",
+   "e": "",
+   "l": "B2",
+   "p": "ob havo bashorati"
+  },
+  {
+   "w": "muvaffaqiyat",
+   "t": "başarı",
+   "e": "",
+   "l": "B2",
+   "p": "muvaffaqiyat"
+  },
+  {
+   "w": "muzokara qilmoq",
+   "t": "müzakere etmek",
+   "e": "",
+   "l": "B2",
+   "p": "muzokara qilmoq"
+  },
+  {
+   "w": "kechiktirmoq",
+   "t": "ertelemek",
+   "e": "",
+   "l": "B2",
+   "p": "kechiktirmoq"
+  },
+  {
+   "w": "malaka",
+   "t": "nitelik, yeterlilik",
+   "e": "",
+   "l": "B2",
+   "p": "malaka"
+  },
+  {
+   "w": "stipendiya",
+   "t": "burs",
+   "e": "",
+   "l": "B2",
+   "p": "stipendiya"
+  },
+  {
+   "w": "dissertatsiya",
+   "t": "tez",
+   "e": "",
+   "l": "B2",
+   "p": "dissertatsiya"
+  },
+  {
+   "w": "dasturlash",
+   "t": "programlama",
+   "e": "",
+   "l": "B2",
+   "p": "dasturlash"
+  },
+  {
+   "w": "xavfsizlik",
+   "t": "güvenlik",
+   "e": "",
+   "l": "B2",
+   "p": "xavfsizlik"
+  },
+  {
+   "w": "yangilanish",
+   "t": "güncelleme",
+   "e": "",
+   "l": "B2",
+   "p": "yangilanish"
+  },
+  {
+   "w": "rivojlanmoq",
+   "t": "gelişmek",
+   "e": "",
+   "l": "B2",
+   "p": "rivojlanmoq"
+  },
+  {
+   "w": "ixtiro",
+   "t": "icat",
+   "e": "",
+   "l": "B2",
+   "p": "ixtiro"
+  },
+  {
+   "w": "vaqtni boshqarish",
+   "t": "zaman yönetimi",
+   "e": "",
+   "l": "B2",
+   "p": "vaqtni boshqarish"
+  },
+  {
+   "w": "muhlat",
+   "t": "mühlet",
+   "e": "",
+   "l": "B2",
+   "p": "muhlat"
+  },
+  {
+   "w": "tejamkor",
+   "t": "tutumlu",
+   "e": "",
+   "l": "B2",
+   "p": "tejamkor"
+  },
+  {
+   "w": "soliq",
+   "t": "vergi",
+   "e": "",
+   "l": "B2",
+   "p": "soliq"
+  },
+  {
+   "w": "investitsiya",
+   "t": "yatırım",
+   "e": "",
+   "l": "B2",
+   "p": "investitsiya"
+  },
+  {
+   "w": "tengsizlik",
+   "t": "eşitsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "tengsizlik"
+  },
+  {
+   "w": "oqibat",
+   "t": "sonuç",
+   "e": "",
+   "l": "B2",
+   "p": "oqibat"
+  },
+  {
+   "w": "istaksiz",
+   "t": "isteksiz",
+   "e": "",
+   "l": "B2",
+   "p": "istaksiz"
+  },
+  {
+   "w": "bardoshli",
+   "t": "dayanıklı",
+   "e": "",
+   "l": "B2",
+   "p": "bardoshli"
+  },
+  {
+   "w": "qiziqarli",
+   "t": "ilginç",
+   "e": "",
+   "l": "B2",
+   "p": "qiziqarli"
+  },
+  {
+   "w": "muntazam",
+   "t": "düzenli olarak",
+   "e": "",
+   "l": "B2",
+   "p": "muntazam"
+  },
+  {
+   "w": "deyarli",
+   "t": "neredeyse",
+   "e": "",
+   "l": "B2",
+   "p": "deyarli"
+  },
+  {
+   "w": "suratga olish",
+   "t": "fotoğrafçılık",
+   "e": "",
+   "l": "B2",
+   "p": "suratga olish"
+  },
+  {
+   "w": "kolleksiya",
+   "t": "koleksiyon",
+   "e": "",
+   "l": "B2",
+   "p": "kolleksiya"
+  },
+  {
+   "w": "vijdon",
+   "t": "vicdan",
+   "e": "",
+   "l": "C1",
+   "p": "vijdon"
+  },
+  {
+   "w": "hamdard",
+   "t": "duygudaş",
+   "e": "",
+   "l": "C1",
+   "p": "hamdard"
+  },
+  {
+   "w": "alam",
+   "t": "acı, dert",
+   "e": "",
+   "l": "C1",
+   "p": "alam"
+  },
+  {
+   "w": "xijolat",
+   "t": "utanç",
+   "e": "",
+   "l": "C1",
+   "p": "xijolat"
+  },
+  {
+   "w": "g'urur",
+   "t": "gurur",
+   "e": "",
+   "l": "C1",
+   "p": "g'urur"
+  },
+  {
+   "w": "nafrat",
+   "t": "nefret",
+   "e": "",
+   "l": "C1",
+   "p": "nafrat"
+  },
+  {
+   "w": "sadoqat",
+   "t": "sadakat",
+   "e": "",
+   "l": "C1",
+   "p": "sadoqat"
+  },
+  {
+   "w": "ota-bobolar",
+   "t": "ataları, ecdat",
+   "e": "",
+   "l": "C1",
+   "p": "ota-bobolar"
+  },
+  {
+   "w": "yetim",
+   "t": "yetim",
+   "e": "",
+   "l": "C1",
+   "p": "yetim"
+  },
+  {
+   "w": "bevafo",
+   "t": "vefasız",
+   "e": "",
+   "l": "C1",
+   "p": "bevafo"
+  },
+  {
+   "w": "mehr-oqibat",
+   "t": "şefkat, vefa",
+   "e": "",
+   "l": "C1",
+   "p": "mehr-oqibat"
+  },
+  {
+   "w": "jonkuyar",
+   "t": "candan, özenli",
+   "e": "",
+   "l": "C1",
+   "p": "jonkuyar"
+  },
+  {
+   "w": "bilak",
+   "t": "bilek",
+   "e": "",
+   "l": "C1",
+   "p": "bilak"
+  },
+  {
+   "w": "tomir",
+   "t": "damar",
+   "e": "",
+   "l": "C1",
+   "p": "tomir"
+  },
+  {
+   "w": "qon bosimi",
+   "t": "tansiyon",
+   "e": "",
+   "l": "C1",
+   "p": "qon bosimi"
+  },
+  {
+   "w": "hushidan ketmoq",
+   "t": "bayılmak",
+   "e": "",
+   "l": "C1",
+   "p": "hushidan ketmoq"
+  },
+  {
+   "w": "asabiylashmoq",
+   "t": "sinirlenmek",
+   "e": "",
+   "l": "C1",
+   "p": "asabiylashmoq"
+  },
+  {
+   "w": "kechirimli",
+   "t": "affedici",
+   "e": "",
+   "l": "C1",
+   "p": "kechirimli"
+  },
+  {
+   "w": "andisha",
+   "t": "çekingenlik, nezaket",
+   "e": "",
+   "l": "C1",
+   "p": "andisha"
+  },
+  {
+   "w": "koshona",
+   "t": "yuva",
+   "e": "",
+   "l": "C1",
+   "p": "koshona"
+  },
+  {
+   "w": "ta'mirlamoq",
+   "t": "onarmak",
+   "e": "",
+   "l": "C1",
+   "p": "tamirlamoq"
+  },
+  {
+   "w": "jihozlamoq",
+   "t": "döşemek",
+   "e": "",
+   "l": "C1",
+   "p": "jihozlamoq"
+  },
+  {
+   "w": "ayvon",
+   "t": "veranda",
+   "e": "",
+   "l": "C1",
+   "p": "ayvon"
+  },
+  {
+   "w": "tomorqa",
+   "t": "bahçe",
+   "e": "",
+   "l": "C1",
+   "p": "tomorqa"
+  },
+  {
+   "w": "pishirmoq",
+   "t": "pişirmek",
+   "e": "",
+   "l": "C1",
+   "p": "pishirmoq"
+  },
+  {
+   "w": "tuz-namak",
+   "t": "tuz",
+   "e": "",
+   "l": "C1",
+   "p": "tuz-namak"
+  },
+  {
+   "w": "ziyofat",
+   "t": "ziyafet",
+   "e": "",
+   "l": "C1",
+   "p": "ziyofat"
+  },
+  {
+   "w": "chopon",
+   "t": "çapan",
+   "e": "",
+   "l": "C1",
+   "p": "chopon"
+  },
+  {
+   "w": "do'ppi",
+   "t": "takke",
+   "e": "",
+   "l": "C1",
+   "p": "doppi"
+  },
+  {
+   "w": "matolar",
+   "t": "kumaşlar",
+   "e": "",
+   "l": "C1",
+   "p": "matolar"
+  },
+  {
+   "w": "bichim",
+   "t": "kesim",
+   "e": "",
+   "l": "C1",
+   "p": "bichim"
+  },
+  {
+   "w": "savdolashmoq",
+   "t": "pazarlık etmek",
+   "e": "",
+   "l": "C1",
+   "p": "savdolashmoq"
+  },
+  {
+   "w": "xaridor",
+   "t": "müşteri",
+   "e": "",
+   "l": "C1",
+   "p": "xaridor"
+  },
+  {
+   "w": "hunarmandchilik",
+   "t": "el sanatları",
+   "e": "",
+   "l": "C1",
+   "p": "hunarmandchilik"
+  },
+  {
+   "w": "mahalla",
+   "t": "mahalle",
+   "e": "",
+   "l": "C1",
+   "p": "mahalla"
+  },
+  {
+   "w": "gavjum",
+   "t": "kalabalık",
+   "e": "",
+   "l": "C1",
+   "p": "gavjum"
+  },
+  {
+   "w": "obodonlashtirmoq",
+   "t": "güzelleştirmek",
+   "e": "",
+   "l": "C1",
+   "p": "obodonlashtirmoq"
+  },
+  {
+   "w": "safarga otlanmoq",
+   "t": "yola çıkmak",
+   "e": "",
+   "l": "C1",
+   "p": "safarga otlanmoq"
+  },
+  {
+   "w": "sarguzasht",
+   "t": "macera",
+   "e": "",
+   "l": "C1",
+   "p": "sarguzasht"
+  },
+  {
+   "w": "tog' tizmasi",
+   "t": "dağ silsilesi",
+   "e": "",
+   "l": "C1",
+   "p": "tog tizmasi"
+  },
+  {
+   "w": "yirtqich",
+   "t": "yırtıcı",
+   "e": "",
+   "l": "C1",
+   "p": "yirtqich"
+  },
+  {
+   "w": "ko'chib yuruvchi qush",
+   "t": "göçmen kuş",
+   "e": "",
+   "l": "C1",
+   "p": "kochib yuruvchi qush"
+  },
+  {
+   "w": "mas'uliyatli",
+   "t": "sorumlu",
+   "e": "",
+   "l": "C1",
+   "p": "masuliyatli"
+  },
+  {
+   "w": "muvaffaqiyatga erishmoq",
+   "t": "başarıya ulaşmak",
+   "e": "",
+   "l": "C1",
+   "p": "muvaffaqiyatga erishmoq"
+  },
+  {
+   "w": "kasbiy mahorat",
+   "t": "mesleki beceri",
+   "e": "",
+   "l": "C1",
+   "p": "kasbiy mahorat"
+  },
+  {
+   "w": "raqobatbardosh",
+   "t": "rekabetçi",
+   "e": "",
+   "l": "C1",
+   "p": "raqobatbardosh"
+  },
+  {
+   "w": "muddatni uzaytirmoq",
+   "t": "süreyi uzatmak",
+   "e": "",
+   "l": "C1",
+   "p": "muddatni uzaytirmoq"
+  },
+  {
+   "w": "ixtisoslashmoq",
+   "t": "uzmanlaşmak",
+   "e": "",
+   "l": "C1",
+   "p": "ixtisoslashmoq"
+  },
+  {
+   "w": "malaka oshirish",
+   "t": "mesleki gelişim",
+   "e": "",
+   "l": "C1",
+   "p": "malaka oshirish"
+  },
+  {
+   "w": "tadqiqot",
+   "t": "araştırma",
+   "e": "",
+   "l": "C1",
+   "p": "tadqiqot"
+  },
+  {
+   "w": "bilimdon",
+   "t": "bilgili kişi",
+   "e": "",
+   "l": "C1",
+   "p": "bilimdon"
+  },
+  {
+   "w": "raqamlashtirish",
+   "t": "dijitalleşme",
+   "e": "",
+   "l": "C1",
+   "p": "raqamlashtirish"
+  },
+  {
+   "w": "sun'iy intellekt",
+   "t": "yapay zekâ",
+   "e": "",
+   "l": "C1",
+   "p": "sun'iy intellekt"
+  },
+  {
+   "w": "ma'lumotlar bazasi",
+   "t": "veri tabanı",
+   "e": "",
+   "l": "C1",
+   "p": "malumotlar bazasi"
+  },
+  {
+   "w": "axborot xavfsizligi",
+   "t": "bilgi güvenliği",
+   "e": "",
+   "l": "C1",
+   "p": "axborot xavfsizligi"
+  },
+  {
+   "w": "yangilik kiritmoq",
+   "t": "yenilik getirmek",
+   "e": "",
+   "l": "C1",
+   "p": "yangilik kiritmoq"
+  },
+  {
+   "w": "o'tkinchi",
+   "t": "geçici",
+   "e": "",
+   "l": "C1",
+   "p": "otkinchi"
+  },
+  {
+   "w": "vaqtni tejamoq",
+   "t": "zaman kazanmak",
+   "e": "",
+   "l": "C1",
+   "p": "vaqtni tejamoq"
+  },
+  {
+   "w": "bir zumda",
+   "t": "bir anda",
+   "e": "",
+   "l": "C1",
+   "p": "bir zumda"
+  },
+  {
+   "w": "inflyatsiya",
+   "t": "enflasyon",
+   "e": "",
+   "l": "C1",
+   "p": "inflyatsiya"
+  },
+  {
+   "w": "sarmoya kiritmoq",
+   "t": "yatırım yapmak",
+   "e": "",
+   "l": "C1",
+   "p": "sarmoya kiritmoq"
+  },
+  {
+   "w": "qarzdor",
+   "t": "borçlu",
+   "e": "",
+   "l": "C1",
+   "p": "qarzdor"
+  },
+  {
+   "w": "byudjet",
+   "t": "bütçe",
+   "e": "",
+   "l": "C1",
+   "p": "byudjet"
+  },
+  {
+   "w": "ijtimoiy adolat",
+   "t": "sosyal adalet",
+   "e": "",
+   "l": "C1",
+   "p": "ijtimoiy adolat"
+  },
+  {
+   "w": "fuqarolik",
+   "t": "vatandaşlık",
+   "e": "",
+   "l": "C1",
+   "p": "fuqarolik"
+  },
+  {
+   "w": "sustlashtirmoq",
+   "t": "zayıflatmak",
+   "e": "",
+   "l": "C1",
+   "p": "sustlashtirmoq"
+  },
+  {
+   "w": "sermazmun",
+   "t": "içerikli",
+   "e": "",
+   "l": "C1",
+   "p": "sermazmun"
+  },
+  {
+   "w": "ehtiyotkor",
+   "t": "ihtiyatlı",
+   "e": "",
+   "l": "C1",
+   "p": "ehtiyotkor"
+  },
+  {
+   "w": "misli ko'rilmagan",
+   "t": "eşi benzeri görülmemiş",
+   "e": "",
+   "l": "C1",
+   "p": "misli korilmagan"
+  },
+  {
+   "w": "kolleksiya yig'ish",
+   "t": "koleksiyonculuk",
+   "e": "",
+   "l": "C1",
+   "p": "kolleksiya yigish"
+  },
+  {
+   "w": "sayohat qilmoq",
+   "t": "seyahat etmek",
+   "e": "",
+   "l": "C1",
+   "p": "sayohat qilmoq"
+  },
+  {
+   "w": "shaxmat",
+   "t": "satranç",
+   "e": "",
+   "l": "C1",
+   "p": "shaxmat"
+  },
+  {
+   "w": "ishtiyoq",
+   "t": "heves",
+   "e": "",
+   "l": "C1",
+   "p": "ishtiyoq"
+  },
+  {
+   "w": "astoydil",
+   "t": "içtenlikle",
+   "e": "",
+   "l": "C1",
+   "p": "astoydil"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Men har kuni non yeyman",
+   "t": "Ben her gün ekmek yerim",
+   "l": "A1"
+  },
+  {
+   "s": "Onam oshxonada ovqat pishiradi",
+   "t": "Annem mutfakta yemek pişiriyor",
+   "l": "A1"
+  },
+  {
+   "s": "Bizning uyimiz katta va chiroyli",
+   "t": "Bizim evimiz büyük ve güzel",
+   "l": "A1"
+  },
+  {
+   "s": "Men bozorda olma sotib olaman",
+   "t": "Ben pazardan elma alıyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Bugun havo juda issiq",
+   "t": "Bugün hava çok sıcak",
+   "l": "A1"
+  },
+  {
+   "s": "Otam ishga avtobusda boradi",
+   "t": "Babam işe otobüsle gidiyor",
+   "l": "A1"
+  },
+  {
+   "s": "Biz kechqurun televizor ko'ramiz",
+   "t": "Biz akşam televizyon izliyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Mening qizil mashinam bor",
+   "t": "Benim kırmızı bir arabam var",
+   "l": "A1"
+  },
+  {
+   "s": "Akam kitob o'qishni yaxshi ko'radi",
+   "t": "Ağabeyim kitap okumayı sever",
+   "l": "A1"
+  },
+  {
+   "s": "Men ertalab choy ichaman",
+   "t": "Ben sabah çay içerim",
+   "l": "A1"
+  },
+  {
+   "s": "Do'konda sut va non bor",
+   "t": "Dükkânda süt ve ekmek var",
+   "l": "A1"
+  },
+  {
+   "s": "Opam maktabda o'qiydi",
+   "t": "Ablam okulda okuyor",
+   "l": "A1"
+  },
+  {
+   "s": "Biz shanba kuni parkka boramiz",
+   "t": "Biz cumartesi günü parka gidiyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Tashqarida yomg'ir yog'yapti",
+   "t": "Dışarıda yağmur yağıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Mening ismim Ali",
+   "t": "Benim adım Ali",
+   "l": "A1"
+  },
+  {
+   "s": "Biz poyezdda Toshkentga boramiz",
+   "t": "Biz trenle Taşkent'e gidiyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Men har kuni sabzi yeyman",
+   "t": "Ben her gün havuç yerim",
+   "l": "A1"
+  },
+  {
+   "s": "Xonamda yangi stol bor",
+   "t": "Odamda yeni bir masa var",
+   "l": "A1"
+  },
+  {
+   "s": "Bolalar bog'da o'ynaydi",
+   "t": "Çocuklar bahçede oynuyor",
+   "l": "A1"
+  },
+  {
+   "s": "Men kechqurun do'stim bilan futbol o'ynayman",
+   "t": "Ben akşam arkadaşımla futbol oynarım",
+   "l": "A1"
+  },
+  {
+   "s": "Men bugun ishga boraman",
+   "t": "Bugün işe gidiyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Dadam shifokor bo'lib ishlaydi",
+   "t": "Babam doktor olarak çalışıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Biz maktabda o'qiymiz",
+   "t": "Biz okulda okuyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Men ingliz tilini o'rganaman",
+   "t": "Ben İngilizce öğreniyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Mening boshim og'riyapti",
+   "t": "Başım ağrıyor",
+   "l": "A1"
+  },
+  {
+   "s": "Akam bugun kasal",
+   "t": "Ağabeyim bugün hasta",
+   "l": "A1"
+  },
+  {
+   "s": "Men juda xursandman",
+   "t": "Ben çok mutluyum",
+   "l": "A1"
+  },
+  {
+   "s": "Onam bugun charchagan",
+   "t": "Annem bugün yorgun",
+   "l": "A1"
+  },
+  {
+   "s": "Bu kitob juda yaxshi",
+   "t": "Bu kitap çok iyi",
+   "l": "A1"
+  },
+  {
+   "s": "Menga bu shahar yoqadi",
+   "t": "Bu şehri seviyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Ertaga biz bozorga boramiz",
+   "t": "Yarın pazara gidiyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Men dam olish kuni uyda qolaman",
+   "t": "Tatil günü evde kalıyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Opam universitetda o'qiydi",
+   "t": "Ablam üniversitede okuyor",
+   "l": "A1"
+  },
+  {
+   "s": "O'qituvchi bizga kitob beradi",
+   "t": "Öğretmen bize kitap veriyor",
+   "l": "A1"
+  },
+  {
+   "s": "Men har kuni suv ichaman",
+   "t": "Her gün su içiyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Do'stim menga yordam beradi",
+   "t": "Arkadaşım bana yardım ediyor",
+   "l": "A1"
+  },
+  {
+   "s": "Biz yangi uyga ko'chamiz",
+   "t": "Yeni eve taşınıyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "Mening oilam juda katta",
+   "t": "Ailem çok büyük",
+   "l": "A1"
+  },
+  {
+   "s": "Shifokor menga dori beradi",
+   "t": "Doktor bana ilaç veriyor",
+   "l": "A1"
+  },
+  {
+   "s": "Men kechqurun kitob o'qiyman",
+   "t": "Akşam kitap okuyorum",
+   "l": "A1"
+  },
+  {
+   "s": "Men kecha bozorga bordim",
+   "t": "Dün pazara gittim",
+   "l": "A2"
+  },
+  {
+   "s": "Biz ertaga Samarqandga boramiz",
+   "t": "Yarın Semerkant'a gideceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "Bugun havo juda issiq edi",
+   "t": "Bugün hava çok sıcaktı",
+   "l": "A2"
+  },
+  {
+   "s": "Onam kechqurun osh pishirdi",
+   "t": "Annem akşam pilav pişirdi",
+   "l": "A2"
+  },
+  {
+   "s": "Men ertaga ishga erta ketaman",
+   "t": "Yarın işe erken gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "Biz do'konda non va sut sotib oldik",
+   "t": "Mağazadan ekmek ve süt aldık",
+   "l": "A2"
+  },
+  {
+   "s": "Dugonam bilan kinoga bordik",
+   "t": "Arkadaşımla sinemaya gittik",
+   "l": "A2"
+  },
+  {
+   "s": "Ertaga yomg'ir yog'adi deb aytishdi",
+   "t": "Yarın yağmur yağacak dediler",
+   "l": "A2"
+  },
+  {
+   "s": "Mening uyim shahar markazida joylashgan",
+   "t": "Evim şehir merkezinde bulunuyor",
+   "l": "A2"
+  },
+  {
+   "s": "Dam olish kuni biz parkka boramiz",
+   "t": "Hafta sonu parka gideriz",
+   "l": "A2"
+  },
+  {
+   "s": "Men bugun ertalab choy ichdim",
+   "t": "Bu sabah çay içtim",
+   "l": "A2"
+  },
+  {
+   "s": "Ukam maktabdan uyga kech qaytdi",
+   "t": "Kardeşim okuldan eve geç döndü",
+   "l": "A2"
+  },
+  {
+   "s": "Biz poyezdda Toshkentga sayohat qildik",
+   "t": "Trenle Taşkent'e seyahat ettik",
+   "l": "A2"
+  },
+  {
+   "s": "Bozorda olma va uzum juda arzon",
+   "t": "Pazarda elma ve üzüm çok ucuz",
+   "l": "A2"
+  },
+  {
+   "s": "Men ertaga do'stimga telefon qilaman",
+   "t": "Yarın arkadaşıma telefon edeceğim",
+   "l": "A2"
+  },
+  {
+   "s": "Kecha kechqurun men kitob o'qidim",
+   "t": "Dün akşam kitap okudum",
+   "l": "A2"
+  },
+  {
+   "s": "Qishda bizning shaharda juda sovuq bo'ladi",
+   "t": "Kışın şehrimizde hava çok soğuk olur",
+   "l": "A2"
+  },
+  {
+   "s": "Opam yangi ko'ylak sotib oldi",
+   "t": "Ablam yeni bir elbise aldı",
+   "l": "A2"
+  },
+  {
+   "s": "Biz yakshanba kuni ziyofatga boramiz",
+   "t": "Pazar günü davete gideceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "Men kechqurun do'stlarim bilan futbol o'ynadim",
+   "t": "Akşam arkadaşlarımla futbol oynadım",
+   "l": "A2"
+  },
+  {
+   "s": "Men kecha kechqurun ishda qoldim",
+   "t": "Dün akşam işte kaldım",
+   "l": "A2"
+  },
+  {
+   "s": "Ertaga biz yangi loyihani boshlaymiz",
+   "t": "Yarın yeni projeye başlayacağız",
+   "l": "A2"
+  },
+  {
+   "s": "Men o'tgan yili universitetda o'qidim",
+   "t": "Geçen yıl üniversitede okudum",
+   "l": "A2"
+  },
+  {
+   "s": "Kecha men juda charchagan edim",
+   "t": "Dün çok yorgundum",
+   "l": "A2"
+  },
+  {
+   "s": "Bugun boshim og'riyapti va men uyda qolaman",
+   "t": "Bugün başım ağrıyor ve evde kalacağım",
+   "l": "A2"
+  },
+  {
+   "s": "Men shifokorga bordim va dori oldim",
+   "t": "Doktora gittim ve ilaç aldım",
+   "l": "A2"
+  },
+  {
+   "s": "Men bu filmni juda yoqtirdim",
+   "t": "Bu filmi çok beğendim",
+   "l": "A2"
+  },
+  {
+   "s": "Menimcha, bu juda yaxshi fikr",
+   "t": "Bence bu çok iyi bir fikir",
+   "l": "A2"
+  },
+  {
+   "s": "Kelasi oy biz Samarqandga sayohatga boramiz",
+   "t": "Gelecek ay Semerkant'a seyahate gideceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "Dugonamning tug'ilgan kuni uchun sovg'a sotib oldim",
+   "t": "Arkadaşımın doğum günü için hediye aldım",
+   "l": "A2"
+  },
+  {
+   "s": "Ukam bugun maktabda yangi do'st topdi",
+   "t": "Küçük kardeşim bugün okulda yeni bir arkadaş edindi",
+   "l": "A2"
+  },
+  {
+   "s": "Men imtihondan oldin juda xavotirda edim",
+   "t": "Sınavdan önce çok endişeliydim",
+   "l": "A2"
+  },
+  {
+   "s": "Biz shanba kuni parkda dam olamiz",
+   "t": "Cumartesi günü parkta dinleneceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "Mening ukam kasalxonada hamshira bo'lib ishlaydi",
+   "t": "Küçük kardeşim hastanede hemşire olarak çalışıyor",
+   "l": "A2"
+  },
+  {
+   "s": "Men ingliz tilini har kuni o'rganaman",
+   "t": "Her gün İngilizce öğreniyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Shahrimizda yangi kutubxona ochildi",
+   "t": "Şehrimizde yeni bir kütüphane açıldı",
+   "l": "A2"
+  },
+  {
+   "s": "Bugun men juda xursand edim",
+   "t": "Bugün çok mutluydum",
+   "l": "A2"
+  },
+  {
+   "s": "Men kelasi yili yangi ish topmoqchiman",
+   "t": "Gelecek yıl yeni bir iş bulmak istiyorum",
+   "l": "A2"
+  },
+  {
+   "s": "Hamkasbim menga ishda yordam berdi",
+   "t": "İş arkadaşım bana işte yardım etti",
+   "l": "A2"
+  },
+  {
+   "s": "Men bugun ishdan keyin do'konga borishga qaror qildim",
+   "t": "Bugün işten sonra markete gitmeye karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "Kecha oilam bilan juda yaxshi vaqt o'tkazdik",
+   "t": "Dün ailemle çok güzel vakit geçirdik",
+   "l": "B1"
+  },
+  {
+   "s": "Bu hafta oxirida havo yomg'irli bo'lishi kutilmoqda",
+   "t": "Bu hafta sonu havanın yağmurlu olması bekleniyor",
+   "l": "B1"
+  },
+  {
+   "s": "Men yangi kvartirani juda qulay va yorug' deb o'ylayman",
+   "t": "Yeni daireyi çok rahat ve aydınlık buluyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Onam har yakshanba kuni mazali palov pishirishni yaxshi ko'radi",
+   "t": "Annem her pazar günü lezzetli pilav pişirmeyi sever",
+   "l": "B1"
+  },
+  {
+   "s": "Biz yozgi ta'tilda dengiz bo'yiga borishni rejalashtirmoqdamiz",
+   "t": "Yaz tatilinde deniz kenarına gitmeyi planlıyoruz",
+   "l": "B1"
+  },
+  {
+   "s": "Bu restoranning taomlari juda mazali, lekin narxlari biroz qimmat",
+   "t": "Bu restoranın yemekleri çok lezzetli ama fiyatları biraz pahalı",
+   "l": "B1"
+  },
+  {
+   "s": "Men har kuni ertalab soat ettida turishga odatlanganman",
+   "t": "Her sabah saat yedide kalkmaya alıştım",
+   "l": "B1"
+  },
+  {
+   "s": "Do'stim menga yangi kitob sovg'a qilib juda xursand qildi",
+   "t": "Arkadaşım bana yeni bir kitap hediye ederek beni çok sevindirdi",
+   "l": "B1"
+  },
+  {
+   "s": "Shahar markazida to'xtash joyi topish juda qiyin bo'lib qoldi",
+   "t": "Şehir merkezinde park yeri bulmak çok zorlaştı",
+   "l": "B1"
+  },
+  {
+   "s": "Men tajribamdan kelib chiqib sizga bir maslahat bermoqchiman",
+   "t": "Tecrübeme dayanarak size bir tavsiye vermek istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Bugun havo juda sovuq, shuning uchun issiq kiyim kiyib chiqdim",
+   "t": "Bugün hava çok soğuk, bu yüzden sıcak giysiler giyip çıktım",
+   "l": "B1"
+  },
+  {
+   "s": "Oshxonadagi eski muzlatkichni yangisiga almashtirish vaqti keldi, deb o'ylayman",
+   "t": "Bence mutfaktaki eski buzdolabını yenisiyle değiştirme zamanı geldi",
+   "l": "B1"
+  },
+  {
+   "s": "Biz poyezdda sayohat qilishni samolyotda uchishdan ko'ra ko'proq yoqtiramiz",
+   "t": "Trenle seyahat etmeyi uçakla uçmaktan daha çok seviyoruz",
+   "l": "B1"
+  },
+  {
+   "s": "Kutubxonada o'qish vaqtimni yaxshilashga va bilimimni oshirishga yordam beradi",
+   "t": "Kütüphanede okumak zamanımı iyi kullanmama ve bilgimi artırmama yardımcı oluyor",
+   "l": "B1"
+  },
+  {
+   "s": "Bozorda sabzavot va mevalar do'konga qaraganda ancha arzon sotiladi",
+   "t": "Pazarda sebze ve meyveler marketten çok daha ucuza satılıyor",
+   "l": "B1"
+  },
+  {
+   "s": "Dam olish kunlari biz ko'pincha bog'da sayr qilib vaqt o'tkazamiz",
+   "t": "Hafta sonları genellikle parkta yürüyüş yaparak vakit geçiririz",
+   "l": "B1"
+  },
+  {
+   "s": "Mehmonlar kelishidan oldin uyni yig'ishtirib, stolga ovqat tayyorlab qo'ydik",
+   "t": "Misafirler gelmeden önce evi toplayıp masaya yemek hazırladık",
+   "l": "B1"
+  },
+  {
+   "s": "Yangi telefon sotib olishdan oldin sharhlarni o'qib chiqish juda muhim",
+   "t": "Yeni bir telefon almadan önce yorumları okumak çok önemlidir",
+   "l": "B1"
+  },
+  {
+   "s": "Bahorda tabiat uyg'onadi va hamma joy yam-yashil va go'zal bo'ladi",
+   "t": "İlkbaharda doğa uyanır ve her yer yemyeşil ve güzel olur",
+   "l": "B1"
+  },
+  {
+   "s": "Men kelasi yili chet elda o'qishga qaror qildim",
+   "t": "Gelecek yıl yurt dışında okumaya karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "Sog'lig'imni yaxshilash uchun har kuni ertalab yuguraman",
+   "t": "Sağlığımı iyileştirmek için her sabah koşuyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Menimcha, har bir inson o'z fikrini erkin aytishi kerak",
+   "t": "Bence her insan fikrini özgürce söyleyebilmeli",
+   "l": "B1"
+  },
+  {
+   "s": "Bu ishda katta tajribaga ega bo'lish juda muhim",
+   "t": "Bu işte büyük bir deneyime sahip olmak çok önemli",
+   "l": "B1"
+  },
+  {
+   "s": "Imtihondan oldin juda xavotirda edim, lekin yaxshi topshirdim",
+   "t": "Sınavdan önce çok endişeliydim ama iyi geçtim",
+   "l": "B1"
+  },
+  {
+   "s": "Do'stim menga yangi ish topishda katta yordam berdi",
+   "t": "Arkadaşım yeni bir iş bulmamda bana çok yardım etti",
+   "l": "B1"
+  },
+  {
+   "s": "Shaharda havo ifloslanishi tobora katta muammoga aylanmoqda",
+   "t": "Şehirde hava kirliliği giderek daha büyük bir sorun haline geliyor",
+   "l": "B1"
+  },
+  {
+   "s": "Kelgusi hafta men direktor bilan muhim uchrashuvga boraman",
+   "t": "Gelecek hafta müdürle önemli bir toplantıya gideceğim",
+   "l": "B1"
+  },
+  {
+   "s": "Kasal bo'lganimda shifokor menga ko'proq dam olishni maslahat berdi",
+   "t": "Hasta olduğumda doktor bana daha çok dinlenmemi tavsiye etti",
+   "l": "B1"
+  },
+  {
+   "s": "Yangi texnologiyalar bizning hayotimizni ancha osonlashtirdi, deb o'ylayman",
+   "t": "Bence yeni teknolojiler hayatımızı oldukça kolaylaştırdı",
+   "l": "B1"
+  },
+  {
+   "s": "U yangi loyiha ustida ishlashdan juda xursand bo'ldi",
+   "t": "Yeni proje üzerinde çalışmaktan çok mutlu oldu",
+   "l": "B1"
+  },
+  {
+   "s": "Talabalar uchun xorijiy tillarni bilish kelajakda katta imkoniyat yaratadi",
+   "t": "Öğrenciler için yabancı dil bilmek gelecekte büyük fırsatlar yaratır",
+   "l": "B1"
+  },
+  {
+   "s": "Biz jamoa bo'lib ishlasak, muammoni tezroq hal qilamiz",
+   "t": "Takım olarak çalışırsak sorunu daha çabuk çözeriz",
+   "l": "B1"
+  },
+  {
+   "s": "Ota-onam doim mening qarorlarimni hurmat qilishadi va qo'llab-quvvatlashadi",
+   "t": "Ailem her zaman kararlarıma saygı duyar ve destekler",
+   "l": "B1"
+  },
+  {
+   "s": "Ish kunining oxirida men odatda juda charchagan bo'laman",
+   "t": "İş gününün sonunda genellikle çok yorgun oluyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Jamiyatda yoshlarga ko'proq e'tibor berilishi kerak, deb hisoblayman",
+   "t": "Bence toplumda gençlere daha fazla önem verilmeli",
+   "l": "B1"
+  },
+  {
+   "s": "Uzoq vaqt kompyuter oldida o'tirish ko'zlarimning sog'lig'iga zarar yetkazadi",
+   "t": "Uzun süre bilgisayar başında oturmak gözlerimin sağlığına zarar veriyor",
+   "l": "B1"
+  },
+  {
+   "s": "Men bu yozda qishloqdagi buvimning uyiga borishni rejalashtiryapman",
+   "t": "Bu yaz köydeki büyükannemin evine gitmeyi planlıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "Yaxshi o'qituvchi o'quvchilarga faqat bilim emas, ishonch ham beradi",
+   "t": "İyi bir öğretmen öğrencilere sadece bilgi değil, güven de verir",
+   "l": "B1"
+  },
+  {
+   "s": "Kecha yomg'ir yog'ayotgani uchun biz piknikni boshqa kunga qoldirishga qaror qildik",
+   "t": "Dün yağmur yağdığı için pikniği başka bir güne ertelemeye karar verdik",
+   "l": "B2"
+  },
+  {
+   "s": "Do'kondagi sotuvchi bizga yangi mahsulotning afzalliklari haqida batafsil gapirib berdi",
+   "t": "Mağazadaki satıcı bize yeni ürünün avantajları hakkında ayrıntılı bilgi verdi",
+   "l": "B2"
+  },
+  {
+   "s": "Men ish tufayli uyda kam bo'lganim uchun oilam bilan vaqt o'tkazishni juda yaxshi ko'raman",
+   "t": "İş yüzünden evde az bulunduğum için ailemle vakit geçirmeyi çok severim",
+   "l": "B2"
+  },
+  {
+   "s": "Ovqat tayyorlashdan oldin barcha masalliqlarni yaxshilab yuvib olish juda muhim hisoblanadi",
+   "t": "Yemek yapmadan önce tüm malzemeleri iyice yıkamak çok önemli sayılır",
+   "l": "B2"
+  },
+  {
+   "s": "Samolyot kechikkani sababli biz aeroportda uch soat davomida kutishga majbur bo'ldik",
+   "t": "Uçak gecikti diye havalimanında üç saat boyunca beklemek zorunda kaldık",
+   "l": "B2"
+  },
+  {
+   "s": "Qo'shnilarimiz yangi kvartiraga ko'chib o'tgani uchun biz ularga sovg'a olib bordik",
+   "t": "Komşularımız yeni daireye taşındığı için onlara hediye götürdük",
+   "l": "B2"
+  },
+  {
+   "s": "Narxlar juda ko'tarilib ketgani sababli ko'pchilik odamlar xaridlarini ancha kamaytirishga majbur bo'lmoqda",
+   "t": "Fiyatlar çok yükseldiği için birçok insan alışverişlerini epeyce azaltmak zorunda kalıyor",
+   "l": "B2"
+  },
+  {
+   "s": "Dam olish kunlari biz odatda do'stlarimiz bilan tog'ga chiqib, toza havodan bahramand bo'lamiz",
+   "t": "Hafta sonları genellikle arkadaşlarımızla dağa çıkıp temiz havanın tadını çıkarırız",
+   "l": "B2"
+  },
+  {
+   "s": "Uyimizning ta'mirlash ishlari kutilganidan ko'ra ancha uzoq davom etgani bizni juda charchatdi",
+   "t": "Evimizin tadilat işlerinin beklenenden çok daha uzun sürmesi bizi çok yordu",
+   "l": "B2"
+  },
+  {
+   "s": "Menga yoqadigan kitobni topish uchun men ko'pincha kutubxonada soatlab vaqt o'tkazishga tayyorman",
+   "t": "Hoşuma giden bir kitabı bulmak için çoğu zaman kütüphanede saatlerce vakit geçirmeye hazırım",
+   "l": "B2"
+  },
+  {
+   "s": "Bozorda sotuvchi bilan narx bo'yicha kelishib olish uchun ba'zan ancha sabr talab qilinadi",
+   "t": "Pazarda satıcıyla fiyat konusunda anlaşmak için bazen epey sabır gerekir",
+   "l": "B2"
+  },
+  {
+   "s": "Havo ochiq bo'lishiga qaramay, shamol shunchalik kuchli ediki, biz dengiz bo'yida uzoq turolmadik",
+   "t": "Hava açık olmasına rağmen rüzgâr o kadar güçlüydü ki deniz kenarında uzun süre duramadık",
+   "l": "B2"
+  },
+  {
+   "s": "Men har kuni ertalab qahva ichib, kun rejasini tuzib olishni o'zimga odat qilib olganman",
+   "t": "Her sabah kahve içip günün planını yapmayı kendime alışkanlık edindim",
+   "l": "B2"
+  },
+  {
+   "s": "Mehmonxonadagi xizmat sifati bizning kutganimizdan ancha past bo'lgani uchun biz shikoyat bildirdik",
+   "t": "Otelin hizmet kalitesi beklediğimizden çok daha düşük olduğu için şikâyette bulunduk",
+   "l": "B2"
+  },
+  {
+   "s": "Kechki ovqatdan keyin biz odatda hovlida aylanib yurib, kun davomidagi voqealarni muhokama qilamiz",
+   "t": "Akşam yemeğinden sonra genellikle avluda dolaşıp gün içindeki olayları konuşuruz",
+   "l": "B2"
+  },
+  {
+   "s": "Sayohat paytida yo'qotib qo'ygan hujjatlarimizni tiklash uchun biz elchixonaga murojaat qilishga majbur bo'ldik",
+   "t": "Seyahat sırasında kaybettiğimiz belgelerimizi yeniden aldırmak için büyükelçiliğe başvurmak zorunda kaldık",
+   "l": "B2"
+  },
+  {
+   "s": "Yangi muzlatgich sotib olishdan oldin biz bir nechta do'konlarda narxlarni solishtirib ko'rishga qaror qildik",
+   "t": "Yeni bir buzdolabı satın almadan önce birkaç mağazada fiyatları karşılaştırmaya karar verdik",
+   "l": "B2"
+  },
+  {
+   "s": "Qish juda sovuq kelishini bashorat qilishgani uchun biz uyimizni oldindan yaxshilab isitishga tayyorlandik",
+   "t": "Kışın çok soğuk geçeceği tahmin edildiği için evimizi önceden iyice ısıtmaya hazırladık",
+   "l": "B2"
+  },
+  {
+   "s": "Do'stim bilan bo'sh vaqtimizda shaxmat o'ynashni yoqtirganimiz uchun biz har hafta yakshanba kuni uchrashamiz",
+   "t": "Arkadaşımla boş zamanlarımızda satranç oynamayı sevdiğimiz için her pazar günü buluşuruz",
+   "l": "B2"
+  },
+  {
+   "s": "Men yangi loyihani boshlashdan oldin barcha xavflarni diqqat bilan o'rganib chiqdim",
+   "t": "Yeni projeye başlamadan önce tüm riskleri dikkatle inceledim",
+   "l": "B2"
+  },
+  {
+   "s": "Direktor xodimlarning fikrini hisobga olmasdan yangi qoidalarni joriy qilishga qaror qildi",
+   "t": "Müdür, çalışanların fikrini dikkate almadan yeni kuralları uygulamaya karar verdi",
+   "l": "B2"
+  },
+  {
+   "s": "Talabalar imtihonga tayyorgarlik ko'rish uchun kutubxonada ko'p vaqt o'tkazishga majbur bo'ldi",
+   "t": "Öğrenciler sınava hazırlanmak için kütüphanede çok zaman geçirmek zorunda kaldı",
+   "l": "B2"
+  },
+  {
+   "s": "Shifokor menga har kuni kamida yarim soat sayr qilishni qat'iy tavsiya qildi",
+   "t": "Doktor bana her gün en az yarım saat yürüyüş yapmamı kesinlikle önerdi",
+   "l": "B2"
+  },
+  {
+   "s": "U uzoq vaqt ishsiz yurganidan keyin o'z qobiliyatiga bo'lgan ishonchini yo'qotdi",
+   "t": "Uzun süre işsiz kaldıktan sonra yeteneklerine olan güvenini kaybetti",
+   "l": "B2"
+  },
+  {
+   "s": "Men hamkasblarim bilan kelishuvga erishish uchun murosaga kelishga tayyor ekanligimni aytdim",
+   "t": "Meslektaşlarımla anlaşmaya varmak için uzlaşmaya hazır olduğumu söyledim",
+   "l": "B2"
+  },
+  {
+   "s": "Jamiyatdagi ko'plab muammolarning asosiy sababi odamlarning bir-biriga nisbatan befarq bo'lishidir",
+   "t": "Toplumdaki birçok sorunun temel nedeni insanların birbirine karşı kayıtsız olmasıdır",
+   "l": "B2"
+  },
+  {
+   "s": "Biz kelasi yil o'z biznesimizni ochish uchun bankdan kredit olishni rejalashtirmoqdamiz",
+   "t": "Gelecek yıl kendi işimizi açmak için bankadan kredi almayı planlıyoruz",
+   "l": "B2"
+  },
+  {
+   "s": "Meni eng ko'p xafa qilgan narsa do'stimning va'dasini unutib qo'ygani bo'ldi",
+   "t": "Beni en çok üzen şey arkadaşımın verdiği sözü unutmasıydı",
+   "l": "B2"
+  },
+  {
+   "s": "Ish beruvchilar nafaqat bilimli, balki mas'uliyatli va tashabbuskor mutaxassislarni ham qidirmoqda",
+   "t": "İşverenler yalnızca bilgili değil, aynı zamanda sorumluluk sahibi ve girişimci uzmanlar arıyor",
+   "l": "B2"
+  },
+  {
+   "s": "Agar siz sog'lom turmush tarzini davom ettirsangiz, kasalliklar xavfi sezilarli darajada kamayadi",
+   "t": "Sağlıklı yaşam tarzını sürdürürseniz hastalık riski önemli ölçüde azalır",
+   "l": "B2"
+  },
+  {
+   "s": "Men bu masalada sen bilan butunlay rozi emasman, chunki ikkala tomonning ham haqligi bor",
+   "t": "Bu konuda seninle tamamen aynı fikirde değilim, çünkü her iki tarafın da haklı olduğu yönler var",
+   "l": "B2"
+  },
+  {
+   "s": "Universitetni tugatgandan so'ng u chet elda magistraturada o'qishni davom ettirishga qaror qildi",
+   "t": "Üniversiteden mezun olduktan sonra yurt dışında yüksek lisans yapmaya devam etmeye karar verdi",
+   "l": "B2"
+  },
+  {
+   "s": "Yangi qonunning qabul qilinishi fuqarolarning kundalik hayotiga sezilarli ta'sir ko'rsatishi mumkin",
+   "t": "Yeni yasanın kabul edilmesi vatandaşların günlük hayatını önemli ölçüde etkileyebilir",
+   "l": "B2"
+  },
+  {
+   "s": "U doimiy stress tufayli kechalari uxlay olmay, kunduzi esa o'zini charchagan his qilardi",
+   "t": "Sürekli stres yüzünden geceleri uyuyamıyor, gündüzleri ise kendini yorgun hissediyordu",
+   "l": "B2"
+  },
+  {
+   "s": "Rahbariyat mijozlar bilan muzokaralar olib borish uchun tajribali menejerni tayinlashga qaror qildi",
+   "t": "Yönetim, müşterilerle müzakere yürütmek için deneyimli bir yönetici atamaya karar verdi",
+   "l": "B2"
+  },
+  {
+   "s": "Ko'pchilik yoshlar ijtimoiy tarmoqlarda juda ko'p vaqt o'tkazishining oqibatlarini hali to'liq anglamaydi",
+   "t": "Birçok genç, sosyal medyada çok fazla zaman geçirmenin sonuçlarını henüz tam olarak anlamıyor",
+   "l": "B2"
+  },
+  {
+   "s": "Biz o'tgan yili boshlagan ilmiy tadqiqotni keyingi oyda muvaffaqiyatli yakunlashni umid qilamiz",
+   "t": "Geçen yıl başladığımız bilimsel araştırmayı gelecek ay başarıyla tamamlamayı umuyoruz",
+   "l": "B2"
+  },
+  {
+   "s": "Dastlab u bu taklifni qabul qilishga ikkilanib turdi, lekin keyinchalik fikrini o'zgartirdi",
+   "t": "Başlangıçta bu teklifi kabul etmekte tereddüt etti, ama sonradan fikrini değiştirdi",
+   "l": "B2"
+  },
+  {
+   "s": "Jamiyat a'zolari bir-biriga yordam bersa, ko'plab ijtimoiy muammolarni birgalikda hal qilish mumkin bo'ladi",
+   "t": "Toplumun üyeleri birbirine yardım ederse, birçok toplumsal sorun birlikte çözülebilir",
+   "l": "B2"
+  },
+  {
+   "s": "Kechagi kuchli yomg'ir tufayli shaharning ko'plab ko'chalarida suv yig'ilib, transport harakati ancha qiyinlashdi",
+   "t": "Dünkü şiddetli yağmur yüzünden şehrin birçok sokağında su birikti ve trafik epey zorlaştı",
+   "l": "C1"
+  },
+  {
+   "s": "Men har doim yangi mahsulotlarni sotib olishdan oldin ularning tarkibini diqqat bilan o'rganishga odatlanganman",
+   "t": "Yeni ürünleri satın almadan önce içeriklerini dikkatle incelemeye her zaman alışkınım",
+   "l": "C1"
+  },
+  {
+   "s": "Ona bobomizdan qolgan eski oshxona jihozlarini zamonaviy uslubda ta'mirlab, uyimizga yangi ruh bag'ishlashga qaror qildi",
+   "t": "Annem büyükbabamızdan kalan eski mutfak eşyalarını modern bir tarzda yenileyip evimize yeni bir ruh katmaya karar verdi",
+   "l": "C1"
+  },
+  {
+   "s": "Sayohat davomida mahalliy xalqning urf-odatlari va milliy taomlari bilan yaqindan tanishish men uchun katta zavq bo'ldi",
+   "t": "Seyahat sırasında yerel halkın adetleri ve millî yemekleriyle yakından tanışmak benim için büyük bir zevk oldu",
+   "l": "C1"
+  },
+  {
+   "s": "Bahor kelishi bilan bog'imizdagi daraxtlar gullab, butun mahalla xushbo'y hid va rang-barang ranglarga burkandi",
+   "t": "Baharın gelmesiyle bahçemizdeki ağaçlar çiçek açtı ve bütün mahalle hoş bir kokuya ve rengârenk renklere büründü",
+   "l": "C1"
+  },
+  {
+   "s": "Dam olish kunlari oilam bilan tog'ga chiqib, toza havodan nafas olish men uchun eng yaxshi dam olish usulidir",
+   "t": "Hafta sonları ailemle dağa çıkıp temiz hava solumak benim için en iyi dinlenme yoludur",
+   "l": "C1"
+  },
+  {
+   "s": "Bozordagi sotuvchilar mijozlarning e'tiborini jalb qilish uchun mahsulotlarini juda hunarmandlik bilan chiroyli tarzda joylashtirgan edi",
+   "t": "Pazardaki satıcılar müşterilerin dikkatini çekmek için ürünlerini çok ustaca ve güzel bir şekilde yerleştirmişlerdi",
+   "l": "C1"
+  },
+  {
+   "s": "Aeroportda bagajimiz yo'qolib qolgani sababli sayohatimizning dastlabki kunlari kutilmagan tashvish va noqulayliklar bilan o'tdi",
+   "t": "Havalimanında bagajımız kaybolduğu için seyahatimizin ilk günleri beklenmedik bir telaş ve rahatsızlıkla geçti",
+   "l": "C1"
+  },
+  {
+   "s": "Sovuq qish oqshomlarida issiq choy ichib, kitob mutolaa qilish menga cheksiz huzur va xotirjamlik baxsh etadi",
+   "t": "Soğuk kış akşamlarında sıcak çay içip kitap okumak bana sonsuz bir huzur ve dinginlik verir",
+   "l": "C1"
+  },
+  {
+   "s": "Narxlar keskin oshib ketgani uchun ko'pchilik oilalar oziq-ovqatga sarflaydigan xarajatlarini qayta ko'rib chiqishga majbur bo'ldi",
+   "t": "Fiyatlar keskin biçimde arttığı için birçok aile gıdaya harcadığı masrafları yeniden gözden geçirmek zorunda kaldı",
+   "l": "C1"
+  },
+  {
+   "s": "Yangi uyga ko'chib o'tganimizdan keyin qo'shnilarimiz bizga juda samimiy munosabatda bo'lib, har tomonlama yordam berishdi",
+   "t": "Yeni eve taşındıktan sonra komşularımız bize çok samimi davrandı ve her yönden yardımcı oldu",
+   "l": "C1"
+  },
+  {
+   "s": "Shaharlararo poyezdda sayohat qilish samolyotda uchishdan ko'ra ancha qulay va o'ziga xos romantik taassurot qoldiradi",
+   "t": "Şehirlerarası trenle seyahat etmek uçakla uçmaktan çok daha rahattır ve kendine özgü romantik bir izlenim bırakır",
+   "l": "C1"
+  },
+  {
+   "s": "Ob-havo ma'lumotiga ko'ra, kelgusi hafta havo harorati keskin pasayib, ko'plab hududlarda qor yog'ishi kutilmoqda",
+   "t": "Hava durumu bilgisine göre önümüzdeki hafta hava sıcaklığı keskin biçimde düşecek ve birçok bölgede kar yağışı bekleniyor",
+   "l": "C1"
+  },
+  {
+   "s": "Do'stlarim bilan hafta oxirida yangi ochilgan restoranda uchrashib, turli milliy taomlarni tatib ko'rishga kelishib oldik",
+   "t": "Arkadaşlarımla hafta sonunda yeni açılan restoranda buluşup çeşitli millî yemekleri tatmaya karar verdik",
+   "l": "C1"
+  },
+  {
+   "s": "Ko'p yillik tajribaga ega bo'lgan oshpaz an'anaviy retseptlarni zamonaviy usullar bilan uyg'unlashtirib, noyob mazalarni yaratishga muvaffaq bo'ldi",
+   "t": "Uzun yıllara dayanan deneyime sahip aşçı, geleneksel tarifleri modern yöntemlerle harmanlayarak benzersiz lezzetler yaratmayı başardı",
+   "l": "C1"
+  },
+  {
+   "s": "Kundalik ishlar orasida o'zimga vaqt ajratish va sevimli mashg'ulotim bilan shug'ullanish ruhiy salomatligim uchun juda muhimdir",
+   "t": "Günlük işlerin arasında kendime zaman ayırmak ve sevdiğim uğraşla ilgilenmek ruh sağlığım için çok önemlidir",
+   "l": "C1"
+  },
+  {
+   "s": "Mehmonlar kelishidan oldin uyni tartibga keltirib, dasturxonni turli xil shirinliklar va mevalar bilan bezab qo'ydik",
+   "t": "Misafirler gelmeden önce evi toparlayıp sofrayı çeşitli tatlılar ve meyvelerle donattık",
+   "l": "C1"
+  },
+  {
+   "s": "Tog' yonbag'rida joylashgan kichik qishloqqa borish uchun avval avtobusda, so'ng esa piyoda uzoq yo'l bosishga to'g'ri keldi",
+   "t": "Dağ yamacındaki küçük köye varmak için önce otobüsle, sonra da yayan uzun bir yol yürümemiz gerekti",
+   "l": "C1"
+  },
+  {
+   "s": "Intensiv ish jadvaliga qaramay, u har kuni ertalab yugurishni va sog'lom ovqatlanishni qat'iy qoida qilib olgan",
+   "t": "Yoğun iş programına rağmen o, her sabah koşmayı ve sağlıklı beslenmeyi katı bir kural haline getirdi",
+   "l": "C1"
+  },
+  {
+   "s": "Bu loyihani o'z vaqtida yakunlash uchun jamoamiz juda sinchkovlik bilan ishlashi kerak",
+   "t": "Bu projeyi zamanında bitirmek için ekibimizin çok titizlikle çalışması gerekiyor",
+   "l": "C1"
+  },
+  {
+   "s": "Yangi qonunning qabul qilinishi jamiyatda misli ko'rilmagan muhokamalarga sabab bo'ldi",
+   "t": "Yeni yasanın kabul edilmesi toplumda eşi görülmemiş tartışmalara yol açtı",
+   "l": "C1"
+  },
+  {
+   "s": "Doimiy stress inson salomatligiga jiddiy zarar yetkazishi va immunitetni zaiflashtirishi mumkin",
+   "t": "Sürekli stres insan sağlığına ciddi zarar verebilir ve bağışıklığı zayıflatabilir",
+   "l": "C1"
+  },
+  {
+   "s": "U o'z fikrini bildirishdan oldin barcha dalillarni diqqat bilan tahlil qilishni afzal ko'radi",
+   "t": "O, fikrini belirtmeden önce tüm kanıtları dikkatle incelemeyi tercih eder",
+   "l": "C1"
+  },
+  {
+   "s": "Kelgusi yilda xorijda magistratura bo'yicha o'qishni davom ettirishni rejalashtiryapman",
+   "t": "Gelecek yıl yurt dışında yüksek lisans eğitimime devam etmeyi planlıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "Bunday tanqidiy vaziyatda sabr-toqatni yo'qotmaslik rahbarning eng muhim fazilatlaridan biridir",
+   "t": "Böyle kritik bir durumda sabrı kaybetmemek, bir liderin en önemli niteliklerinden biridir",
+   "l": "C1"
+  },
+  {
+   "s": "Ba'zi ommaviy axborot vositalari jamoatchilik fikrini atayin chalg'itishga urinayotgani hech kimga sir emas",
+   "t": "Bazı medya kuruluşlarının kamuoyunu kasıtlı olarak yanıltmaya çalıştığı kimse için sır değil",
+   "l": "C1"
+  },
+  {
+   "s": "Muvaffaqiyatsizlikdan keyin u xafa bo'lish o'rniga xatolaridan xulosa chiqarishga qaror qildi",
+   "t": "Başarısızlıktan sonra üzülmek yerine hatalarından ders çıkarmaya karar verdi",
+   "l": "C1"
+  },
+  {
+   "s": "Kompaniya xodimlarning malakasini oshirish uchun muntazam treninglar o'tkazishni an'anaga aylantirgan",
+   "t": "Şirket, çalışanların niteliklerini artırmak için düzenli eğitimler düzenlemeyi gelenek haline getirmiştir",
+   "l": "C1"
+  },
+  {
+   "s": "Ta'lim sifatini yaxshilamasdan turib iqtisodiy rivojlanishga erishish deyarli imkonsiz ekanini mutaxassislar ta'kidlamoqda",
+   "t": "Uzmanlar, eğitim kalitesini artırmadan ekonomik kalkınmaya ulaşmanın neredeyse imkânsız olduğunu vurguluyor",
+   "l": "C1"
+  },
+  {
+   "s": "Uzoq vaqtdan beri kutilgan bu yangilik meni chinakam quvontirdi va ruhimni ko'tarib yubordi",
+   "t": "Uzun zamandır beklenen bu haber beni gerçekten sevindirdi ve moralimi yükseltti",
+   "l": "C1"
+  },
+  {
+   "s": "Ish beruvchi bilan kelishuvga erishish uchun ikkala tomon ham ma'lum darajada murosaga kelishi lozim",
+   "t": "İşverenle anlaşmaya varmak için her iki tarafın da belirli ölçüde uzlaşması gerekir",
+   "l": "C1"
+  },
+  {
+   "s": "Shifokorlar sog'lom turmush tarzini shakllantirish uchun muvozanatli ovqatlanish va jismoniy faollikni tavsiya qiladi",
+   "t": "Doktorlar sağlıklı bir yaşam tarzı oluşturmak için dengeli beslenmeyi ve fiziksel aktiviteyi tavsiye ediyor",
+   "l": "C1"
+  },
+  {
+   "s": "Yoshlar orasida ishsizlik darajasining oshib borishi jamiyat oldida turgan eng dolzarb muammolardan biriga aylandi",
+   "t": "Gençler arasında işsizlik oranının artması, toplumun karşı karşıya olduğu en güncel sorunlardan birine dönüştü",
+   "l": "C1"
+  },
+  {
+   "s": "Men bu ishni boshlashdan oldin barcha xavf-xatarlarni jiddiy baholab chiqishim kerakligini yaxshi tushunaman",
+   "t": "Bu işe başlamadan önce tüm riskleri ciddi şekilde değerlendirmem gerektiğini iyi anlıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "Birgalikda qabul qilingan qarorlar jamoadagi ishonchni mustahkamlaydi va har bir a'zoning mas'uliyatini oshiradi",
+   "t": "Birlikte alınan kararlar ekipte güveni pekiştirir ve her üyenin sorumluluğunu artırır",
+   "l": "C1"
+  },
+  {
+   "s": "Texnologiyaning jadal rivojlanishi mehnat bozoridagi ko'plab kasblarning kelajagiga jiddiy xavf tug'dirmoqda",
+   "t": "Teknolojinin hızlı gelişimi, iş piyasasındaki birçok mesleğin geleceği için ciddi bir tehdit oluşturuyor",
+   "l": "C1"
+  },
+  {
+   "s": "Talabalar o'z bilimlarini amaliyotda qo'llash imkoniyatiga ega bo'lganda o'rganish jarayoni ancha samaraliroq kechadi",
+   "t": "Öğrenciler bilgilerini uygulamada kullanma imkânına sahip olduklarında öğrenme süreci çok daha verimli geçer",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "QWERTYUIOP|ASDFGHJKL|ZXCVBNM",
+ "daily": [
+  "SAVOL",
+  "KARAM",
+  "TUXUM",
+  "BAHOR",
+  "MOVIY",
+  "BOLTA",
+  "ISSIQ",
+  "SAHAR",
+  "YEMOQ",
+  "KIYIM",
+  "BURUN",
+  "BIRGA",
+  "SOVUQ",
+  "SABZI",
+  "GILAM",
+  "OLMOQ",
+  "DUNYO",
+  "KITOB",
+  "OLMOS",
+  "TOMON",
+  "QALAM",
+  "MASHQ",
+  "POEZD",
+  "DARYO",
+  "TALAB",
+  "ESHIK",
+  "MAZZA",
+  "ARZON",
+  "SEVGI",
+  "SEKIN",
+  "KEYIN",
+  "CHANG",
+  "YURAK",
+  "HAMMA",
+  "TUZLI",
+  "YOMON",
+  "YANGI",
+  "AMAKI",
+  "BULUT",
+  "KATTA",
+  "YOZUV",
+  "YAQIN",
+  "BOZOR",
+  "NOMER",
+  "JAVOB",
+  "PIYOZ",
+  "DEVOR",
+  "SUTLI",
+  "QIZIL",
+  "SARIQ",
+  "KECHA",
+  "HAFTA",
+  "QULOQ",
+  "RAQAM",
+  "QIYIN",
+  "SUYUQ",
+  "HAYOT",
+  "BUGUN",
+  "SABAB",
+  "QOVUN",
+  "SHOLI",
+  "KULGI",
+  "PANIR",
+  "BALIQ"
+ ]
+}

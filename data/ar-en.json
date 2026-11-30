@@ -1,0 +1,3886 @@
+{
+ "lang": "ar",
+ "ui": "en",
+ "words": [
+  {
+   "w": "أب",
+   "t": "father",
+   "e": "👨",
+   "l": "A1",
+   "p": "ab"
+  },
+  {
+   "w": "أم",
+   "t": "mother",
+   "e": "👩",
+   "l": "A1",
+   "p": "umm"
+  },
+  {
+   "w": "أخ",
+   "t": "brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "akh"
+  },
+  {
+   "w": "أخت",
+   "t": "sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "ukht"
+  },
+  {
+   "w": "جد",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A1",
+   "p": "jadd"
+  },
+  {
+   "w": "جدة",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A1",
+   "p": "jadda"
+  },
+  {
+   "w": "ابن",
+   "t": "son",
+   "e": "👦",
+   "l": "A1",
+   "p": "ibn"
+  },
+  {
+   "w": "بنت",
+   "t": "daughter / girl",
+   "e": "👧",
+   "l": "A1",
+   "p": "bint"
+  },
+  {
+   "w": "طفل",
+   "t": "child",
+   "e": "🧒",
+   "l": "A1",
+   "p": "tifl"
+  },
+  {
+   "w": "رجل",
+   "t": "man",
+   "e": "👨",
+   "l": "A1",
+   "p": "rajul"
+  },
+  {
+   "w": "امرأة",
+   "t": "woman",
+   "e": "👩",
+   "l": "A1",
+   "p": "imra'a"
+  },
+  {
+   "w": "صديق",
+   "t": "friend",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "sadiq"
+  },
+  {
+   "w": "عائلة",
+   "t": "family",
+   "e": "👪",
+   "l": "A1",
+   "p": "a'ila"
+  },
+  {
+   "w": "زوج",
+   "t": "husband",
+   "e": "🤵",
+   "l": "A1",
+   "p": "zawj"
+  },
+  {
+   "w": "زوجة",
+   "t": "wife",
+   "e": "👰",
+   "l": "A1",
+   "p": "zawja"
+  },
+  {
+   "w": "رأس",
+   "t": "head",
+   "e": "",
+   "l": "A1",
+   "p": "ra's"
+  },
+  {
+   "w": "عين",
+   "t": "eye",
+   "e": "👁️",
+   "l": "A1",
+   "p": "ayn"
+  },
+  {
+   "w": "أذن",
+   "t": "ear",
+   "e": "👂",
+   "l": "A1",
+   "p": "udhun"
+  },
+  {
+   "w": "أنف",
+   "t": "nose",
+   "e": "👃",
+   "l": "A1",
+   "p": "anf"
+  },
+  {
+   "w": "فم",
+   "t": "mouth",
+   "e": "👄",
+   "l": "A1",
+   "p": "fam"
+  },
+  {
+   "w": "يد",
+   "t": "hand",
+   "e": "✋",
+   "l": "A1",
+   "p": "yad"
+  },
+  {
+   "w": "رجل (قدم)",
+   "t": "leg / foot",
+   "e": "🦶",
+   "l": "A1",
+   "p": "rijl"
+  },
+  {
+   "w": "قلب",
+   "t": "heart",
+   "e": "❤️",
+   "l": "A1",
+   "p": "qalb"
+  },
+  {
+   "w": "شعر",
+   "t": "hair",
+   "e": "💇",
+   "l": "A1",
+   "p": "sha'r"
+  },
+  {
+   "w": "سن",
+   "t": "tooth",
+   "e": "🦷",
+   "l": "A1",
+   "p": "sinn"
+  },
+  {
+   "w": "مريض",
+   "t": "sick",
+   "e": "🤒",
+   "l": "A1",
+   "p": "marid"
+  },
+  {
+   "w": "طبيب",
+   "t": "doctor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "tabib"
+  },
+  {
+   "w": "دواء",
+   "t": "medicine",
+   "e": "💊",
+   "l": "A1",
+   "p": "dawa'"
+  },
+  {
+   "w": "ألم",
+   "t": "pain",
+   "e": "",
+   "l": "A1",
+   "p": "alam"
+  },
+  {
+   "w": "سعيد",
+   "t": "happy",
+   "e": "😊",
+   "l": "A1",
+   "p": "sa'id"
+  },
+  {
+   "w": "حزين",
+   "t": "sad",
+   "e": "😢",
+   "l": "A1",
+   "p": "hazin"
+  },
+  {
+   "w": "غاضب",
+   "t": "angry",
+   "e": "😠",
+   "l": "A1",
+   "p": "ghadib"
+  },
+  {
+   "w": "خائف",
+   "t": "afraid",
+   "e": "😨",
+   "l": "A1",
+   "p": "kha'if"
+  },
+  {
+   "w": "متعب",
+   "t": "tired",
+   "e": "😩",
+   "l": "A1",
+   "p": "muta'ab"
+  },
+  {
+   "w": "جائع",
+   "t": "hungry",
+   "e": "🍽️",
+   "l": "A1",
+   "p": "ja'i'"
+  },
+  {
+   "w": "لطيف",
+   "t": "kind",
+   "e": "",
+   "l": "A1",
+   "p": "latif"
+  },
+  {
+   "w": "كريم",
+   "t": "generous",
+   "e": "",
+   "l": "A1",
+   "p": "karim"
+  },
+  {
+   "w": "ذكي",
+   "t": "smart",
+   "e": "🧠",
+   "l": "A1",
+   "p": "dhaki"
+  },
+  {
+   "w": "جار",
+   "t": "neighbor",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "jar"
+  },
+  {
+   "w": "بيت",
+   "t": "house",
+   "e": "🏠",
+   "l": "A1",
+   "p": "bayt"
+  },
+  {
+   "w": "باب",
+   "t": "door",
+   "e": "🚪",
+   "l": "A1",
+   "p": "bab"
+  },
+  {
+   "w": "نافذة",
+   "t": "window",
+   "e": "🪟",
+   "l": "A1",
+   "p": "nafidha"
+  },
+  {
+   "w": "طاولة",
+   "t": "table",
+   "e": "",
+   "l": "A1",
+   "p": "tawila"
+  },
+  {
+   "w": "كرسي",
+   "t": "chair",
+   "e": "🪑",
+   "l": "A1",
+   "p": "kursi"
+  },
+  {
+   "w": "سرير",
+   "t": "bed",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "sarir"
+  },
+  {
+   "w": "ماء",
+   "t": "water",
+   "e": "💧",
+   "l": "A1",
+   "p": "ma'"
+  },
+  {
+   "w": "خبز",
+   "t": "bread",
+   "e": "🍞",
+   "l": "A1",
+   "p": "khubz"
+  },
+  {
+   "w": "حليب",
+   "t": "milk",
+   "e": "🥛",
+   "l": "A1",
+   "p": "halib"
+  },
+  {
+   "w": "تفاحة",
+   "t": "apple",
+   "e": "🍎",
+   "l": "A1",
+   "p": "tuffaha"
+  },
+  {
+   "w": "لحم",
+   "t": "meat",
+   "e": "🥩",
+   "l": "A1",
+   "p": "lahm"
+  },
+  {
+   "w": "سمك",
+   "t": "fish",
+   "e": "🐟",
+   "l": "A1",
+   "p": "samak"
+  },
+  {
+   "w": "بيضة",
+   "t": "egg",
+   "e": "🥚",
+   "l": "A1",
+   "p": "bayda"
+  },
+  {
+   "w": "شاي",
+   "t": "tea",
+   "e": "🍵",
+   "l": "A1",
+   "p": "shay"
+  },
+  {
+   "w": "قهوة",
+   "t": "coffee",
+   "e": "☕",
+   "l": "A1",
+   "p": "qahwa"
+  },
+  {
+   "w": "قميص",
+   "t": "shirt",
+   "e": "👕",
+   "l": "A1",
+   "p": "qamis"
+  },
+  {
+   "w": "حذاء",
+   "t": "shoe",
+   "e": "👞",
+   "l": "A1",
+   "p": "hidha'"
+  },
+  {
+   "w": "قبعة",
+   "t": "hat",
+   "e": "🧢",
+   "l": "A1",
+   "p": "qubba'a"
+  },
+  {
+   "w": "سوق",
+   "t": "market",
+   "e": "🛒",
+   "l": "A1",
+   "p": "suq"
+  },
+  {
+   "w": "محل",
+   "t": "shop",
+   "e": "🏪",
+   "l": "A1",
+   "p": "mahall"
+  },
+  {
+   "w": "مال",
+   "t": "money",
+   "e": "💰",
+   "l": "A1",
+   "p": "mal"
+  },
+  {
+   "w": "غالٍ",
+   "t": "expensive",
+   "e": "",
+   "l": "A1",
+   "p": "ghali"
+  },
+  {
+   "w": "رخيص",
+   "t": "cheap",
+   "e": "",
+   "l": "A1",
+   "p": "rakhis"
+  },
+  {
+   "w": "مدينة",
+   "t": "city",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "madina"
+  },
+  {
+   "w": "شارع",
+   "t": "street",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "shari'"
+  },
+  {
+   "w": "مدرسة",
+   "t": "school",
+   "e": "🏫",
+   "l": "A1",
+   "p": "madrasa"
+  },
+  {
+   "w": "مستشفى",
+   "t": "hospital",
+   "e": "🏥",
+   "l": "A1",
+   "p": "mustashfa"
+  },
+  {
+   "w": "سيارة",
+   "t": "car",
+   "e": "🚗",
+   "l": "A1",
+   "p": "sayyara"
+  },
+  {
+   "w": "حافلة",
+   "t": "bus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "hafila"
+  },
+  {
+   "w": "قطار",
+   "t": "train",
+   "e": "🚆",
+   "l": "A1",
+   "p": "qitar"
+  },
+  {
+   "w": "طائرة",
+   "t": "airplane",
+   "e": "✈️",
+   "l": "A1",
+   "p": "ta'ira"
+  },
+  {
+   "w": "تذكرة",
+   "t": "ticket",
+   "e": "🎫",
+   "l": "A1",
+   "p": "tadhkira"
+  },
+  {
+   "w": "فندق",
+   "t": "hotel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "funduq"
+  },
+  {
+   "w": "شجرة",
+   "t": "tree",
+   "e": "🌳",
+   "l": "A1",
+   "p": "shajara"
+  },
+  {
+   "w": "زهرة",
+   "t": "flower",
+   "e": "🌸",
+   "l": "A1",
+   "p": "zahra"
+  },
+  {
+   "w": "جبل",
+   "t": "mountain",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "jabal"
+  },
+  {
+   "w": "قطة",
+   "t": "cat",
+   "e": "🐱",
+   "l": "A1",
+   "p": "qitta"
+  },
+  {
+   "w": "كلب",
+   "t": "dog",
+   "e": "🐶",
+   "l": "A1",
+   "p": "kalb"
+  },
+  {
+   "w": "مطر",
+   "t": "rain",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "matar"
+  },
+  {
+   "w": "شمس",
+   "t": "sun",
+   "e": "☀️",
+   "l": "A1",
+   "p": "shams"
+  },
+  {
+   "w": "عمل",
+   "t": "work",
+   "e": "💼",
+   "l": "A1",
+   "p": "amal"
+  },
+  {
+   "w": "مكتب",
+   "t": "office",
+   "e": "🏢",
+   "l": "A1",
+   "p": "maktab"
+  },
+  {
+   "w": "مدير",
+   "t": "manager",
+   "e": "👔",
+   "l": "A1",
+   "p": "mudir"
+  },
+  {
+   "w": "موظف",
+   "t": "employee",
+   "e": "🧑‍💼",
+   "l": "A1",
+   "p": "muwazzaf"
+  },
+  {
+   "w": "معلم",
+   "t": "teacher",
+   "e": "👨‍🏫",
+   "l": "A1",
+   "p": "muallim"
+  },
+  {
+   "w": "طالب",
+   "t": "student",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "talib"
+  },
+  {
+   "w": "جامعة",
+   "t": "university",
+   "e": "🎓",
+   "l": "A1",
+   "p": "jami'a"
+  },
+  {
+   "w": "كتاب",
+   "t": "book",
+   "e": "📖",
+   "l": "A1",
+   "p": "kitab"
+  },
+  {
+   "w": "درس",
+   "t": "lesson",
+   "e": "📚",
+   "l": "A1",
+   "p": "dars"
+  },
+  {
+   "w": "قلم",
+   "t": "pen",
+   "e": "🖊️",
+   "l": "A1",
+   "p": "qalam"
+  },
+  {
+   "w": "حاسوب",
+   "t": "computer",
+   "e": "💻",
+   "l": "A1",
+   "p": "hasub"
+  },
+  {
+   "w": "هاتف",
+   "t": "phone",
+   "e": "📱",
+   "l": "A1",
+   "p": "hatif"
+  },
+  {
+   "w": "انترنت",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "internet"
+  },
+  {
+   "w": "وقت",
+   "t": "time",
+   "e": "⏰",
+   "l": "A1",
+   "p": "waqt"
+  },
+  {
+   "w": "ساعة",
+   "t": "hour; clock",
+   "e": "🕒",
+   "l": "A1",
+   "p": "sa'a"
+  },
+  {
+   "w": "يوم",
+   "t": "day",
+   "e": "📅",
+   "l": "A1",
+   "p": "yawm"
+  },
+  {
+   "w": "أسبوع",
+   "t": "week",
+   "e": "🗓️",
+   "l": "A1",
+   "p": "usbu'"
+  },
+  {
+   "w": "اليوم",
+   "t": "today",
+   "e": "",
+   "l": "A1",
+   "p": "al-yawm"
+  },
+  {
+   "w": "غدا",
+   "t": "tomorrow",
+   "e": "",
+   "l": "A1",
+   "p": "ghadan"
+  },
+  {
+   "w": "سعر",
+   "t": "price",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "si'r"
+  },
+  {
+   "w": "غالي",
+   "t": "expensive",
+   "e": "",
+   "l": "A1",
+   "p": "ghali"
+  },
+  {
+   "w": "بنك",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A1",
+   "p": "bank"
+  },
+  {
+   "w": "كرة القدم",
+   "t": "football",
+   "e": "⚽",
+   "l": "A1",
+   "p": "kurat al-qadam"
+  },
+  {
+   "w": "موسيقى",
+   "t": "music",
+   "e": "🎵",
+   "l": "A1",
+   "p": "musiqa"
+  },
+  {
+   "w": "يعمل",
+   "t": "he works",
+   "e": "",
+   "l": "A1",
+   "p": "ya'mal"
+  },
+  {
+   "w": "يدرس",
+   "t": "he studies",
+   "e": "",
+   "l": "A1",
+   "p": "yadrus"
+  },
+  {
+   "w": "يلعب",
+   "t": "he plays",
+   "e": "",
+   "l": "A1",
+   "p": "yal'ab"
+  },
+  {
+   "w": "يقرأ",
+   "t": "he reads",
+   "e": "",
+   "l": "A1",
+   "p": "yaqra'"
+  },
+  {
+   "w": "يشتري",
+   "t": "he buys",
+   "e": "",
+   "l": "A1",
+   "p": "yashtari"
+  },
+  {
+   "w": "جديد",
+   "t": "new",
+   "e": "",
+   "l": "A1",
+   "p": "jadid"
+  },
+  {
+   "w": "سهل",
+   "t": "easy",
+   "e": "",
+   "l": "A1",
+   "p": "sahl"
+  },
+  {
+   "w": "دائما",
+   "t": "always",
+   "e": "",
+   "l": "A1",
+   "p": "da'iman"
+  },
+  {
+   "w": "جدّ",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A2",
+   "p": "jadd"
+  },
+  {
+   "w": "جدّة",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A2",
+   "p": "jadda"
+  },
+  {
+   "w": "عمّ",
+   "t": "paternal uncle",
+   "e": "",
+   "l": "A2",
+   "p": "amm"
+  },
+  {
+   "w": "خال",
+   "t": "maternal uncle",
+   "e": "",
+   "l": "A2",
+   "p": "khaal"
+  },
+  {
+   "w": "عمّة",
+   "t": "paternal aunt",
+   "e": "",
+   "l": "A2",
+   "p": "amma"
+  },
+  {
+   "w": "خالة",
+   "t": "maternal aunt",
+   "e": "",
+   "l": "A2",
+   "p": "khaala"
+  },
+  {
+   "w": "ابن عمّ",
+   "t": "cousin",
+   "e": "",
+   "l": "A2",
+   "p": "ibn amm"
+  },
+  {
+   "w": "وجه",
+   "t": "face",
+   "e": "🙂",
+   "l": "A2",
+   "p": "wajh"
+  },
+  {
+   "w": "ظهر",
+   "t": "back",
+   "e": "",
+   "l": "A2",
+   "p": "zahr"
+  },
+  {
+   "w": "بطن",
+   "t": "stomach",
+   "e": "",
+   "l": "A2",
+   "p": "batn"
+  },
+  {
+   "w": "حرارة",
+   "t": "fever",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "haraara"
+  },
+  {
+   "w": "زكام",
+   "t": "cold",
+   "e": "🤧",
+   "l": "A2",
+   "p": "zukaam"
+  },
+  {
+   "w": "كسول",
+   "t": "lazy",
+   "e": "😴",
+   "l": "A2",
+   "p": "kasuul"
+  },
+  {
+   "w": "شجاع",
+   "t": "brave",
+   "e": "",
+   "l": "A2",
+   "p": "shujaa'"
+  },
+  {
+   "w": "يحبّ",
+   "t": "to love",
+   "e": "❤️",
+   "l": "A2",
+   "p": "yuhibb"
+  },
+  {
+   "w": "مطبخ",
+   "t": "kitchen",
+   "e": "🍳",
+   "l": "A2",
+   "p": "matbakh"
+  },
+  {
+   "w": "غرفة النوم",
+   "t": "bedroom",
+   "e": "🛏️",
+   "l": "A2",
+   "p": "ghurfat an-nawm"
+  },
+  {
+   "w": "سلالم",
+   "t": "stairs",
+   "e": "",
+   "l": "A2",
+   "p": "salalim"
+  },
+  {
+   "w": "عشاء",
+   "t": "dinner",
+   "e": "🍽️",
+   "l": "A2",
+   "p": "ashaa"
+  },
+  {
+   "w": "فطور",
+   "t": "breakfast",
+   "e": "🥞",
+   "l": "A2",
+   "p": "futur"
+  },
+  {
+   "w": "عصير",
+   "t": "juice",
+   "e": "🧃",
+   "l": "A2",
+   "p": "asir"
+  },
+  {
+   "w": "جبن",
+   "t": "cheese",
+   "e": "🧀",
+   "l": "A2",
+   "p": "jubn"
+  },
+  {
+   "w": "معطف",
+   "t": "coat",
+   "e": "🧥",
+   "l": "A2",
+   "p": "mi'taf"
+  },
+  {
+   "w": "صيدلية",
+   "t": "pharmacy",
+   "e": "💊",
+   "l": "A2",
+   "p": "saydaliyya"
+  },
+  {
+   "w": "جسر",
+   "t": "bridge",
+   "e": "🌉",
+   "l": "A2",
+   "p": "jisr"
+  },
+  {
+   "w": "مطار",
+   "t": "airport",
+   "e": "🛫",
+   "l": "A2",
+   "p": "matar"
+  },
+  {
+   "w": "حقيبة",
+   "t": "suitcase",
+   "e": "🧳",
+   "l": "A2",
+   "p": "haqiba"
+  },
+  {
+   "w": "جواز سفر",
+   "t": "passport",
+   "e": "🛂",
+   "l": "A2",
+   "p": "jawaz safar"
+  },
+  {
+   "w": "رحلة",
+   "t": "trip",
+   "e": "✈️",
+   "l": "A2",
+   "p": "rihla"
+  },
+  {
+   "w": "نهر",
+   "t": "river",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "nahr"
+  },
+  {
+   "w": "غابة",
+   "t": "forest",
+   "e": "🌲",
+   "l": "A2",
+   "p": "ghaba"
+  },
+  {
+   "w": "حصان",
+   "t": "horse",
+   "e": "🐎",
+   "l": "A2",
+   "p": "hisan"
+  },
+  {
+   "w": "بقرة",
+   "t": "cow",
+   "e": "🐄",
+   "l": "A2",
+   "p": "baqara"
+  },
+  {
+   "w": "عصفور",
+   "t": "bird",
+   "e": "🐦",
+   "l": "A2",
+   "p": "usfur"
+  },
+  {
+   "w": "ثلج",
+   "t": "snow",
+   "e": "❄️",
+   "l": "A2",
+   "p": "thalj"
+  },
+  {
+   "w": "شركة",
+   "t": "company",
+   "e": "🏢",
+   "l": "A2",
+   "p": "sharika"
+  },
+  {
+   "w": "راتب",
+   "t": "salary",
+   "e": "💵",
+   "l": "A2",
+   "p": "ratib"
+  },
+  {
+   "w": "اجتماع",
+   "t": "meeting",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A2",
+   "p": "ijtima"
+  },
+  {
+   "w": "وظيفة",
+   "t": "job",
+   "e": "📋",
+   "l": "A2",
+   "p": "wazifa"
+  },
+  {
+   "w": "امتحان",
+   "t": "exam",
+   "e": "📝",
+   "l": "A2",
+   "p": "imtihan"
+  },
+  {
+   "w": "إنترنت",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A2",
+   "p": "internet"
+  },
+  {
+   "w": "رسالة",
+   "t": "message",
+   "e": "✉️",
+   "l": "A2",
+   "p": "risala"
+  },
+  {
+   "w": "مجتمع",
+   "t": "society",
+   "e": "",
+   "l": "A2",
+   "p": "mujtama'"
+  },
+  {
+   "w": "هواية",
+   "t": "hobby",
+   "e": "🎨",
+   "l": "A2",
+   "p": "hiwaya"
+  },
+  {
+   "w": "رياضة",
+   "t": "sport",
+   "e": "⚽",
+   "l": "A2",
+   "p": "riyada"
+  },
+  {
+   "w": "سافر",
+   "t": "he traveled",
+   "e": "✈️",
+   "l": "A2",
+   "p": "safara"
+  },
+  {
+   "w": "اشترى",
+   "t": "he bought",
+   "e": "🛍️",
+   "l": "A2",
+   "p": "ishtara"
+  },
+  {
+   "w": "تعلم",
+   "t": "he learned",
+   "e": "",
+   "l": "A2",
+   "p": "ta'allama"
+  },
+  {
+   "w": "ساعد",
+   "t": "he helped",
+   "e": "🤝",
+   "l": "A2",
+   "p": "sa'ada"
+  },
+  {
+   "w": "مهم",
+   "t": "important",
+   "e": "❗",
+   "l": "A2",
+   "p": "muhim"
+  },
+  {
+   "w": "صعب",
+   "t": "difficult",
+   "e": "",
+   "l": "A2",
+   "p": "sa'b"
+  },
+  {
+   "w": "سريعا",
+   "t": "quickly",
+   "e": "⚡",
+   "l": "A2",
+   "p": "sari'an"
+  },
+  {
+   "w": "علاقة",
+   "t": "relationship",
+   "e": "",
+   "l": "B1",
+   "p": "ilaqa"
+  },
+  {
+   "w": "صداقة",
+   "t": "friendship",
+   "e": "",
+   "l": "B1",
+   "p": "sadaqa"
+  },
+  {
+   "w": "ثقة",
+   "t": "trust",
+   "e": "",
+   "l": "B1",
+   "p": "thiqa"
+  },
+  {
+   "w": "احترام",
+   "t": "respect",
+   "e": "",
+   "l": "B1",
+   "p": "ihtiram"
+  },
+  {
+   "w": "قريب",
+   "t": "relative",
+   "e": "",
+   "l": "B1",
+   "p": "qarib"
+  },
+  {
+   "w": "زميل",
+   "t": "colleague",
+   "e": "",
+   "l": "B1",
+   "p": "zamil"
+  },
+  {
+   "w": "عاطفة",
+   "t": "emotion",
+   "e": "",
+   "l": "B1",
+   "p": "atifa"
+  },
+  {
+   "w": "شعور",
+   "t": "feeling",
+   "e": "",
+   "l": "B1",
+   "p": "shu'ur"
+  },
+  {
+   "w": "قلق",
+   "t": "anxiety",
+   "e": "",
+   "l": "B1",
+   "p": "qalaq"
+  },
+  {
+   "w": "غضب",
+   "t": "anger",
+   "e": "",
+   "l": "B1",
+   "p": "ghadab"
+  },
+  {
+   "w": "حزن",
+   "t": "sadness",
+   "e": "",
+   "l": "B1",
+   "p": "huzn"
+  },
+  {
+   "w": "فرح",
+   "t": "joy",
+   "e": "",
+   "l": "B1",
+   "p": "farah"
+  },
+  {
+   "w": "خجول",
+   "t": "shy",
+   "e": "",
+   "l": "B1",
+   "p": "khajul"
+  },
+  {
+   "w": "صبور",
+   "t": "patient",
+   "e": "",
+   "l": "B1",
+   "p": "sabur"
+  },
+  {
+   "w": "عنيد",
+   "t": "stubborn",
+   "e": "",
+   "l": "B1",
+   "p": "anid"
+  },
+  {
+   "w": "مسؤول",
+   "t": "responsible",
+   "e": "",
+   "l": "B1",
+   "p": "mas'ul"
+  },
+  {
+   "w": "صحة",
+   "t": "health",
+   "e": "",
+   "l": "B1",
+   "p": "sihha"
+  },
+  {
+   "w": "مرض",
+   "t": "illness",
+   "e": "",
+   "l": "B1",
+   "p": "maraD"
+  },
+  {
+   "w": "علاج",
+   "t": "treatment",
+   "e": "",
+   "l": "B1",
+   "p": "ilaj"
+  },
+  {
+   "w": "صداع",
+   "t": "headache",
+   "e": "",
+   "l": "B1",
+   "p": "suda'"
+  },
+  {
+   "w": "عضلة",
+   "t": "muscle",
+   "e": "",
+   "l": "B1",
+   "p": "adala"
+  },
+  {
+   "w": "عظم",
+   "t": "bone",
+   "e": "",
+   "l": "B1",
+   "p": "azm"
+  },
+  {
+   "w": "رقبة",
+   "t": "neck",
+   "e": "",
+   "l": "B1",
+   "p": "raqaba"
+  },
+  {
+   "w": "تعب",
+   "t": "fatigue",
+   "e": "",
+   "l": "B1",
+   "p": "ta'ab"
+  },
+  {
+   "w": "طفولة",
+   "t": "childhood",
+   "e": "",
+   "l": "B1",
+   "p": "tufula"
+  },
+  {
+   "w": "مراهق",
+   "t": "teenager",
+   "e": "",
+   "l": "B1",
+   "p": "murahiq"
+  },
+  {
+   "w": "زواج",
+   "t": "marriage",
+   "e": "",
+   "l": "B1",
+   "p": "zawaj"
+  },
+  {
+   "w": "طلاق",
+   "t": "divorce",
+   "e": "",
+   "l": "B1",
+   "p": "talaq"
+  },
+  {
+   "w": "خلاف",
+   "t": "disagreement",
+   "e": "",
+   "l": "B1",
+   "p": "khilaf"
+  },
+  {
+   "w": "تفاهم",
+   "t": "mutual understanding",
+   "e": "",
+   "l": "B1",
+   "p": "tafahum"
+  },
+  {
+   "w": "غيرة",
+   "t": "jealousy",
+   "e": "",
+   "l": "B1",
+   "p": "ghayra"
+  },
+  {
+   "w": "إيجار",
+   "t": "rent",
+   "e": "",
+   "l": "B1",
+   "p": "iyjar"
+  },
+  {
+   "w": "جيران",
+   "t": "neighbors",
+   "e": "",
+   "l": "B1",
+   "p": "jiran"
+  },
+  {
+   "w": "أثاث",
+   "t": "furniture",
+   "e": "",
+   "l": "B1",
+   "p": "athath"
+  },
+  {
+   "w": "تجديد",
+   "t": "renovation",
+   "e": "",
+   "l": "B1",
+   "p": "tajdid"
+  },
+  {
+   "w": "مكونات",
+   "t": "ingredients",
+   "e": "",
+   "l": "B1",
+   "p": "mukawwinat"
+  },
+  {
+   "w": "وصفة",
+   "t": "recipe",
+   "e": "",
+   "l": "B1",
+   "p": "wasfa"
+  },
+  {
+   "w": "مذاق",
+   "t": "taste",
+   "e": "",
+   "l": "B1",
+   "p": "madhaq"
+  },
+  {
+   "w": "شهية",
+   "t": "appetite",
+   "e": "",
+   "l": "B1",
+   "p": "shahiyya"
+  },
+  {
+   "w": "طبق رئيسي",
+   "t": "main course",
+   "e": "",
+   "l": "B1",
+   "p": "tabaq ra'isi"
+  },
+  {
+   "w": "عصير طازج",
+   "t": "fresh juice",
+   "e": "",
+   "l": "B1",
+   "p": "asir tazij"
+  },
+  {
+   "w": "مقاس",
+   "t": "size",
+   "e": "",
+   "l": "B1",
+   "p": "maqas"
+  },
+  {
+   "w": "قماش",
+   "t": "fabric",
+   "e": "",
+   "l": "B1",
+   "p": "qumash"
+  },
+  {
+   "w": "موضة",
+   "t": "fashion",
+   "e": "",
+   "l": "B1",
+   "p": "mudah"
+  },
+  {
+   "w": "مناسب",
+   "t": "suitable",
+   "e": "",
+   "l": "B1",
+   "p": "munasib"
+  },
+  {
+   "w": "تخفيضات",
+   "t": "discounts",
+   "e": "",
+   "l": "B1",
+   "p": "takhfidat"
+  },
+  {
+   "w": "إيصال",
+   "t": "receipt",
+   "e": "",
+   "l": "B1",
+   "p": "isal"
+  },
+  {
+   "w": "استرجاع",
+   "t": "refund, return",
+   "e": "",
+   "l": "B1",
+   "p": "istirja'"
+  },
+  {
+   "w": "ميزانية",
+   "t": "budget",
+   "e": "",
+   "l": "B1",
+   "p": "mizaniyya"
+  },
+  {
+   "w": "مركز المدينة",
+   "t": "city center",
+   "e": "",
+   "l": "B1",
+   "p": "markaz al-madina"
+  },
+  {
+   "w": "ازدحام",
+   "t": "congestion, crowd",
+   "e": "",
+   "l": "B1",
+   "p": "izdiham"
+  },
+  {
+   "w": "ضوضاء",
+   "t": "noise",
+   "e": "",
+   "l": "B1",
+   "p": "daw'a"
+  },
+  {
+   "w": "حديقة عامة",
+   "t": "public park",
+   "e": "",
+   "l": "B1",
+   "p": "hadiqa amma"
+  },
+  {
+   "w": "موقف",
+   "t": "stop, station",
+   "e": "",
+   "l": "B1",
+   "p": "mawqif"
+  },
+  {
+   "w": "تأخير",
+   "t": "delay",
+   "e": "",
+   "l": "B1",
+   "p": "ta'khir"
+  },
+  {
+   "w": "رصيف",
+   "t": "platform",
+   "e": "",
+   "l": "B1",
+   "p": "rasif"
+  },
+  {
+   "w": "قيادة",
+   "t": "driving",
+   "e": "",
+   "l": "B1",
+   "p": "qiyada"
+  },
+  {
+   "w": "حجز",
+   "t": "reservation",
+   "e": "",
+   "l": "B1",
+   "p": "hajz"
+  },
+  {
+   "w": "أمتعة",
+   "t": "luggage",
+   "e": "",
+   "l": "B1",
+   "p": "amti'a"
+  },
+  {
+   "w": "تأشيرة",
+   "t": "visa",
+   "e": "",
+   "l": "B1",
+   "p": "ta'shira"
+  },
+  {
+   "w": "مغامرة",
+   "t": "adventure",
+   "e": "",
+   "l": "B1",
+   "p": "mughamara"
+  },
+  {
+   "w": "معالم سياحية",
+   "t": "tourist attractions",
+   "e": "",
+   "l": "B1",
+   "p": "ma'alim siyahiyya"
+  },
+  {
+   "w": "طبيعة",
+   "t": "nature",
+   "e": "",
+   "l": "B1",
+   "p": "tabi'a"
+  },
+  {
+   "w": "شلال",
+   "t": "waterfall",
+   "e": "",
+   "l": "B1",
+   "p": "shallal"
+  },
+  {
+   "w": "حماية البيئة",
+   "t": "environmental protection",
+   "e": "",
+   "l": "B1",
+   "p": "himayat al-bi'a"
+  },
+  {
+   "w": "حيوان أليف",
+   "t": "pet",
+   "e": "",
+   "l": "B1",
+   "p": "hayawan alif"
+  },
+  {
+   "w": "مفترس",
+   "t": "predator",
+   "e": "",
+   "l": "B1",
+   "p": "muftaris"
+  },
+  {
+   "w": "منقرض",
+   "t": "extinct",
+   "e": "",
+   "l": "B1",
+   "p": "munqarid"
+  },
+  {
+   "w": "عاصفة",
+   "t": "storm",
+   "e": "",
+   "l": "B1",
+   "p": "asifa"
+  },
+  {
+   "w": "رطوبة",
+   "t": "humidity",
+   "e": "",
+   "l": "B1",
+   "p": "rutuba"
+  },
+  {
+   "w": "مقابلة عمل",
+   "t": "job interview",
+   "e": "",
+   "l": "B1",
+   "p": "muqabalat amal"
+  },
+  {
+   "w": "خبرة",
+   "t": "experience",
+   "e": "",
+   "l": "B1",
+   "p": "khibra"
+  },
+  {
+   "w": "مشروع",
+   "t": "project",
+   "e": "",
+   "l": "B1",
+   "p": "mashru'"
+  },
+  {
+   "w": "منحة دراسية",
+   "t": "scholarship",
+   "e": "",
+   "l": "B1",
+   "p": "minha dirasiya"
+  },
+  {
+   "w": "تخصص",
+   "t": "major, specialization",
+   "e": "",
+   "l": "B1",
+   "p": "takhassus"
+  },
+  {
+   "w": "موضوع",
+   "t": "topic",
+   "e": "",
+   "l": "B1",
+   "p": "mawdu'"
+  },
+  {
+   "w": "يتعلم",
+   "t": "to learn",
+   "e": "",
+   "l": "B1",
+   "p": "yata'allam"
+  },
+  {
+   "w": "تقنية",
+   "t": "technology",
+   "e": "",
+   "l": "B1",
+   "p": "tiqniya"
+  },
+  {
+   "w": "برنامج",
+   "t": "program, software",
+   "e": "",
+   "l": "B1",
+   "p": "barnamaj"
+  },
+  {
+   "w": "شبكة",
+   "t": "network",
+   "e": "",
+   "l": "B1",
+   "p": "shabaka"
+  },
+  {
+   "w": "كلمة المرور",
+   "t": "password",
+   "e": "",
+   "l": "B1",
+   "p": "kalimat al-murur"
+  },
+  {
+   "w": "يحمّل",
+   "t": "to download",
+   "e": "",
+   "l": "B1",
+   "p": "yuhammil"
+  },
+  {
+   "w": "موعد",
+   "t": "appointment, deadline",
+   "e": "",
+   "l": "B1",
+   "p": "mawʿid"
+  },
+  {
+   "w": "مستقبل",
+   "t": "future",
+   "e": "",
+   "l": "B1",
+   "p": "mustaqbal"
+  },
+  {
+   "w": "يدخر",
+   "t": "to save (money)",
+   "e": "",
+   "l": "B1",
+   "p": "yaddakhir"
+  },
+  {
+   "w": "دين",
+   "t": "debt",
+   "e": "",
+   "l": "B1",
+   "p": "dayn"
+  },
+  {
+   "w": "حكومة",
+   "t": "government",
+   "e": "",
+   "l": "B1",
+   "p": "hukuma"
+  },
+  {
+   "w": "مشكلة",
+   "t": "problem",
+   "e": "",
+   "l": "B1",
+   "p": "mushkila"
+  },
+  {
+   "w": "حل",
+   "t": "solution",
+   "e": "",
+   "l": "B1",
+   "p": "hall"
+  },
+  {
+   "w": "يقرر",
+   "t": "to decide",
+   "e": "",
+   "l": "B1",
+   "p": "yuqarrir"
+  },
+  {
+   "w": "يحسّن",
+   "t": "to improve",
+   "e": "",
+   "l": "B1",
+   "p": "yuhassin"
+  },
+  {
+   "w": "يشارك",
+   "t": "to participate",
+   "e": "",
+   "l": "B1",
+   "p": "yushariq"
+  },
+  {
+   "w": "غالبا",
+   "t": "often, mostly",
+   "e": "",
+   "l": "B1",
+   "p": "ghaliban"
+  },
+  {
+   "w": "متردد",
+   "t": "hesitant",
+   "e": "",
+   "l": "B2",
+   "p": "mutaraddid"
+  },
+  {
+   "w": "عواقب",
+   "t": "consequences",
+   "e": "",
+   "l": "B2",
+   "p": "awaqib"
+  },
+  {
+   "w": "تفاوض",
+   "t": "to negotiate",
+   "e": "",
+   "l": "B2",
+   "p": "tafawud"
+  },
+  {
+   "w": "أقارب",
+   "t": "relatives",
+   "e": "",
+   "l": "B2",
+   "p": "aqarib"
+  },
+  {
+   "w": "عشيرة",
+   "t": "clan",
+   "e": "",
+   "l": "B2",
+   "p": "ashira"
+  },
+  {
+   "w": "حضانة",
+   "t": "custody",
+   "e": "",
+   "l": "B2",
+   "p": "hadana"
+  },
+  {
+   "w": "ميراث",
+   "t": "inheritance",
+   "e": "",
+   "l": "B2",
+   "p": "mirath"
+  },
+  {
+   "w": "شقيق",
+   "t": "full brother",
+   "e": "",
+   "l": "B2",
+   "p": "shaqiq"
+  },
+  {
+   "w": "جيل",
+   "t": "generation",
+   "e": "",
+   "l": "B2",
+   "p": "jil"
+  },
+  {
+   "w": "مفصل",
+   "t": "joint",
+   "e": "",
+   "l": "B2",
+   "p": "mafsil"
+  },
+  {
+   "w": "رئة",
+   "t": "lung",
+   "e": "",
+   "l": "B2",
+   "p": "ri'a"
+  },
+  {
+   "w": "كبد",
+   "t": "liver",
+   "e": "",
+   "l": "B2",
+   "p": "kabid"
+  },
+  {
+   "w": "كلية",
+   "t": "kidney",
+   "e": "",
+   "l": "B2",
+   "p": "kulya"
+  },
+  {
+   "w": "عدوى",
+   "t": "infection",
+   "e": "",
+   "l": "B2",
+   "p": "adwa"
+  },
+  {
+   "w": "مناعة",
+   "t": "immunity",
+   "e": "",
+   "l": "B2",
+   "p": "manaa"
+  },
+  {
+   "w": "تعافى",
+   "t": "to recover",
+   "e": "",
+   "l": "B2",
+   "p": "ta'afa"
+  },
+  {
+   "w": "إدمان",
+   "t": "addiction",
+   "e": "",
+   "l": "B2",
+   "p": "idman"
+  },
+  {
+   "w": "إرهاق",
+   "t": "exhaustion",
+   "e": "",
+   "l": "B2",
+   "p": "irhaq"
+  },
+  {
+   "w": "توتر",
+   "t": "tension",
+   "e": "",
+   "l": "B2",
+   "p": "tawattur"
+  },
+  {
+   "w": "اكتئاب",
+   "t": "depression",
+   "e": "",
+   "l": "B2",
+   "p": "ikti'ab"
+  },
+  {
+   "w": "حسد",
+   "t": "envy",
+   "e": "",
+   "l": "B2",
+   "p": "hasad"
+  },
+  {
+   "w": "امتنان",
+   "t": "gratitude",
+   "e": "",
+   "l": "B2",
+   "p": "imtinan"
+  },
+  {
+   "w": "حنين",
+   "t": "nostalgia",
+   "e": "",
+   "l": "B2",
+   "p": "hanin"
+  },
+  {
+   "w": "خجل",
+   "t": "shyness",
+   "e": "",
+   "l": "B2",
+   "p": "khajal"
+  },
+  {
+   "w": "كرم",
+   "t": "generosity",
+   "e": "",
+   "l": "B2",
+   "p": "karam"
+  },
+  {
+   "w": "بخيل",
+   "t": "stingy",
+   "e": "",
+   "l": "B2",
+   "p": "bakhil"
+  },
+  {
+   "w": "متواضع",
+   "t": "humble",
+   "e": "",
+   "l": "B2",
+   "p": "mutawadi"
+  },
+  {
+   "w": "غرور",
+   "t": "arrogance",
+   "e": "",
+   "l": "B2",
+   "p": "ghurur"
+  },
+  {
+   "w": "موثوق",
+   "t": "trustworthy",
+   "e": "",
+   "l": "B2",
+   "p": "mawthuq"
+  },
+  {
+   "w": "خصام",
+   "t": "quarrel",
+   "e": "",
+   "l": "B2",
+   "p": "khisam"
+  },
+  {
+   "w": "مصالحة",
+   "t": "reconciliation",
+   "e": "",
+   "l": "B2",
+   "p": "musalaha"
+  },
+  {
+   "w": "مفروشات",
+   "t": "furnishings",
+   "e": "",
+   "l": "B2",
+   "p": "mafrushat"
+  },
+  {
+   "w": "مستأجر",
+   "t": "tenant",
+   "e": "",
+   "l": "B2",
+   "p": "musta'jir"
+  },
+  {
+   "w": "شرفة",
+   "t": "balcony",
+   "e": "",
+   "l": "B2",
+   "p": "shurfa"
+  },
+  {
+   "w": "مكنسة كهربائية",
+   "t": "vacuum cleaner",
+   "e": "",
+   "l": "B2",
+   "p": "miknasa kahraba'iyya"
+  },
+  {
+   "w": "شهي",
+   "t": "appetizing",
+   "e": "",
+   "l": "B2",
+   "p": "shahiyy"
+  },
+  {
+   "w": "مشروبات غازية",
+   "t": "soft drinks",
+   "e": "",
+   "l": "B2",
+   "p": "mashrubat ghaziyya"
+  },
+  {
+   "w": "حمية",
+   "t": "diet",
+   "e": "",
+   "l": "B2",
+   "p": "himya"
+  },
+  {
+   "w": "حلويات",
+   "t": "sweets",
+   "e": "",
+   "l": "B2",
+   "p": "halawiyyat"
+  },
+  {
+   "w": "أنيق",
+   "t": "elegant",
+   "e": "",
+   "l": "B2",
+   "p": "anıq"
+  },
+  {
+   "w": "ملابس رياضية",
+   "t": "sportswear",
+   "e": "",
+   "l": "B2",
+   "p": "malabis riyadiyya"
+  },
+  {
+   "w": "مساومة",
+   "t": "bargaining",
+   "e": "",
+   "l": "B2",
+   "p": "musawama"
+  },
+  {
+   "w": "مركز تسوق",
+   "t": "shopping center",
+   "e": "",
+   "l": "B2",
+   "p": "markaz tasawwuq"
+  },
+  {
+   "w": "ناطحة سحاب",
+   "t": "skyscraper",
+   "e": "",
+   "l": "B2",
+   "p": "natihat sahab"
+  },
+  {
+   "w": "ضواحي",
+   "t": "suburbs",
+   "e": "",
+   "l": "B2",
+   "p": "dawahi"
+  },
+  {
+   "w": "تقاطع",
+   "t": "intersection",
+   "e": "",
+   "l": "B2",
+   "p": "taqatu'"
+  },
+  {
+   "w": "مترو الأنفاق",
+   "t": "subway",
+   "e": "",
+   "l": "B2",
+   "p": "mitru al-anfaq"
+  },
+  {
+   "w": "موقف حافلات",
+   "t": "bus stop",
+   "e": "",
+   "l": "B2",
+   "p": "mawqif hafilat"
+  },
+  {
+   "w": "رحلة جوية",
+   "t": "flight",
+   "e": "",
+   "l": "B2",
+   "p": "rihla jawwiyya"
+  },
+  {
+   "w": "سياحة",
+   "t": "tourism",
+   "e": "",
+   "l": "B2",
+   "p": "siyaha"
+  },
+  {
+   "w": "صحراء",
+   "t": "desert",
+   "e": "",
+   "l": "B2",
+   "p": "sahra'"
+  },
+  {
+   "w": "حيوانات مفترسة",
+   "t": "predators",
+   "e": "",
+   "l": "B2",
+   "p": "hayawanat muftarisa"
+  },
+  {
+   "w": "صقيع",
+   "t": "frost",
+   "e": "",
+   "l": "B2",
+   "p": "saqi'"
+  },
+  {
+   "w": "عاقبة",
+   "t": "consequence",
+   "e": "",
+   "l": "B2",
+   "p": "aqiba"
+  },
+  {
+   "w": "موعد نهائي",
+   "t": "deadline",
+   "e": "",
+   "l": "B2",
+   "p": "mawid nihai"
+  },
+  {
+   "w": "بحث علمي",
+   "t": "research",
+   "e": "",
+   "l": "B2",
+   "p": "bahth ilmi"
+  },
+  {
+   "w": "اختراع",
+   "t": "invention",
+   "e": "",
+   "l": "B2",
+   "p": "ikhtira"
+  },
+  {
+   "w": "ذكاء اصطناعي",
+   "t": "artificial intelligence",
+   "e": "",
+   "l": "B2",
+   "p": "dhaka istinai"
+  },
+  {
+   "w": "برمجة",
+   "t": "programming",
+   "e": "",
+   "l": "B2",
+   "p": "barmaja"
+  },
+  {
+   "w": "خصوصية",
+   "t": "privacy",
+   "e": "",
+   "l": "B2",
+   "p": "khususiyya"
+  },
+  {
+   "w": "استثمار",
+   "t": "investment",
+   "e": "",
+   "l": "B2",
+   "p": "istithmar"
+  },
+  {
+   "w": "ضريبة",
+   "t": "tax",
+   "e": "",
+   "l": "B2",
+   "p": "dariba"
+  },
+  {
+   "w": "تضخم",
+   "t": "inflation",
+   "e": "",
+   "l": "B2",
+   "p": "tadakhkhum"
+  },
+  {
+   "w": "مساواة",
+   "t": "equality",
+   "e": "",
+   "l": "B2",
+   "p": "musawat"
+  },
+  {
+   "w": "تطوع",
+   "t": "volunteering",
+   "e": "",
+   "l": "B2",
+   "p": "tatawwu"
+  },
+  {
+   "w": "مسؤولية",
+   "t": "responsibility",
+   "e": "",
+   "l": "B2",
+   "p": "masuliyya"
+  },
+  {
+   "w": "تصوير فوتوغرافي",
+   "t": "photography",
+   "e": "",
+   "l": "B2",
+   "p": "tasweer futughrafi"
+  },
+  {
+   "w": "تخييم",
+   "t": "camping",
+   "e": "",
+   "l": "B2",
+   "p": "takhyim"
+  },
+  {
+   "w": "يتغلب على",
+   "t": "to overcome",
+   "e": "",
+   "l": "B2",
+   "p": "yataghallab ala"
+  },
+  {
+   "w": "يلتزم",
+   "t": "to commit to",
+   "e": "",
+   "l": "B2",
+   "p": "yaltazim"
+  },
+  {
+   "w": "يقترح",
+   "t": "to suggest",
+   "e": "",
+   "l": "B2",
+   "p": "yaqtarih"
+  },
+  {
+   "w": "يتجاهل",
+   "t": "to ignore",
+   "e": "",
+   "l": "B2",
+   "p": "yatajahal"
+  },
+  {
+   "w": "يعتمد على",
+   "t": "to depend on",
+   "e": "",
+   "l": "B2",
+   "p": "yatamid ala"
+  },
+  {
+   "w": "يحقق",
+   "t": "to achieve",
+   "e": "",
+   "l": "B2",
+   "p": "yuhaqqiq"
+  },
+  {
+   "w": "يؤجل",
+   "t": "to postpone",
+   "e": "",
+   "l": "B2",
+   "p": "yuajjil"
+  },
+  {
+   "w": "مرهق",
+   "t": "exhausting",
+   "e": "",
+   "l": "B2",
+   "p": "murhiq"
+  },
+  {
+   "w": "مثير للاهتمام",
+   "t": "intriguing",
+   "e": "",
+   "l": "B2",
+   "p": "muthir lil-ihtimam"
+  },
+  {
+   "w": "ضروري",
+   "t": "essential",
+   "e": "",
+   "l": "B2",
+   "p": "daruri"
+  },
+  {
+   "w": "مرن",
+   "t": "flexible",
+   "e": "",
+   "l": "B2",
+   "p": "marin"
+  },
+  {
+   "w": "فعال",
+   "t": "effective",
+   "e": "",
+   "l": "B2",
+   "p": "fa'al"
+  },
+  {
+   "w": "تدريجيا",
+   "t": "gradually",
+   "e": "",
+   "l": "B2",
+   "p": "tadrijiyyan"
+  },
+  {
+   "w": "عادة",
+   "t": "usually",
+   "e": "",
+   "l": "B2",
+   "p": "adatan"
+  },
+  {
+   "w": "بالتأكيد",
+   "t": "certainly",
+   "e": "",
+   "l": "B2",
+   "p": "bil-taakid"
+  },
+  {
+   "w": "على الأرجح",
+   "t": "most likely",
+   "e": "",
+   "l": "B2",
+   "p": "ala al-arjah"
+  },
+  {
+   "w": "عناد",
+   "t": "stubbornness",
+   "e": "",
+   "l": "C1",
+   "p": "inad"
+  },
+  {
+   "w": "تعاطف",
+   "t": "sympathy",
+   "e": "",
+   "l": "C1",
+   "p": "ta'atuf"
+  },
+  {
+   "w": "بخل",
+   "t": "stinginess",
+   "e": "",
+   "l": "C1",
+   "p": "bukhl"
+  },
+  {
+   "w": "تواضع",
+   "t": "humility",
+   "e": "",
+   "l": "C1",
+   "p": "tawadu'"
+  },
+  {
+   "w": "غطرسة",
+   "t": "arrogance",
+   "e": "",
+   "l": "C1",
+   "p": "ghatrasa"
+  },
+  {
+   "w": "شهامة",
+   "t": "gallantry",
+   "e": "",
+   "l": "C1",
+   "p": "shahama"
+  },
+  {
+   "w": "عقم",
+   "t": "infertility",
+   "e": "",
+   "l": "C1",
+   "p": "uqm"
+  },
+  {
+   "w": "شيخوخة",
+   "t": "old age",
+   "e": "",
+   "l": "C1",
+   "p": "shaykhukha"
+  },
+  {
+   "w": "مراهقة",
+   "t": "adolescence",
+   "e": "",
+   "l": "C1",
+   "p": "murahaqa"
+  },
+  {
+   "w": "وصاية",
+   "t": "guardianship",
+   "e": "",
+   "l": "C1",
+   "p": "wisaya"
+  },
+  {
+   "w": "أرملة",
+   "t": "widow",
+   "e": "",
+   "l": "C1",
+   "p": "armala"
+  },
+  {
+   "w": "يتيم",
+   "t": "orphan",
+   "e": "",
+   "l": "C1",
+   "p": "yatim"
+  },
+  {
+   "w": "مصاهرة",
+   "t": "in-law relationship",
+   "e": "",
+   "l": "C1",
+   "p": "musaahara"
+  },
+  {
+   "w": "خطبة",
+   "t": "engagement",
+   "e": "",
+   "l": "C1",
+   "p": "khitba"
+  },
+  {
+   "w": "قطيعة",
+   "t": "estrangement",
+   "e": "",
+   "l": "C1",
+   "p": "qati'a"
+  },
+  {
+   "w": "وفاء",
+   "t": "loyalty",
+   "e": "",
+   "l": "C1",
+   "p": "wafa'"
+  },
+  {
+   "w": "خيانة",
+   "t": "betrayal",
+   "e": "",
+   "l": "C1",
+   "p": "khiyana"
+  },
+  {
+   "w": "عزلة",
+   "t": "isolation",
+   "e": "",
+   "l": "C1",
+   "p": "uzla"
+  },
+  {
+   "w": "نقاهة",
+   "t": "convalescence",
+   "e": "",
+   "l": "C1",
+   "p": "naqaha"
+  },
+  {
+   "w": "عاهة",
+   "t": "disability",
+   "e": "",
+   "l": "C1",
+   "p": "aha"
+  },
+  {
+   "w": "ارتعاش",
+   "t": "trembling",
+   "e": "",
+   "l": "C1",
+   "p": "irti'ash"
+  },
+  {
+   "w": "شحوب",
+   "t": "pallor",
+   "e": "",
+   "l": "C1",
+   "p": "shuhub"
+  },
+  {
+   "w": "عنفوان",
+   "t": "prime of youth",
+   "e": "",
+   "l": "C1",
+   "p": "unfuwan"
+  },
+  {
+   "w": "حدس",
+   "t": "intuition",
+   "e": "",
+   "l": "C1",
+   "p": "hads"
+  },
+  {
+   "w": "ندم",
+   "t": "regret",
+   "e": "",
+   "l": "C1",
+   "p": "nadam"
+  },
+  {
+   "w": "شفقة",
+   "t": "compassion",
+   "e": "",
+   "l": "C1",
+   "p": "shafaqa"
+  },
+  {
+   "w": "مستلزمات",
+   "t": "requisites, supplies",
+   "e": "",
+   "l": "C1",
+   "p": "mustalzamat"
+  },
+  {
+   "w": "مأدبة",
+   "t": "banquet, feast",
+   "e": "",
+   "l": "C1",
+   "p": "ma'duba"
+  },
+  {
+   "w": "مأكولات",
+   "t": "foods, dishes",
+   "e": "",
+   "l": "C1",
+   "p": "ma'kulat"
+  },
+  {
+   "w": "مشروبات",
+   "t": "beverages",
+   "e": "",
+   "l": "C1",
+   "p": "mashrubat"
+  },
+  {
+   "w": "توابل",
+   "t": "spices",
+   "e": "",
+   "l": "C1",
+   "p": "tawabil"
+  },
+  {
+   "w": "نسيج",
+   "t": "fabric, textile",
+   "e": "",
+   "l": "C1",
+   "p": "nasij"
+  },
+  {
+   "w": "أناقة",
+   "t": "elegance",
+   "e": "",
+   "l": "C1",
+   "p": "anaqa"
+  },
+  {
+   "w": "وشاح",
+   "t": "scarf",
+   "e": "",
+   "l": "C1",
+   "p": "wishah"
+  },
+  {
+   "w": "مجوهرات",
+   "t": "jewelry",
+   "e": "",
+   "l": "C1",
+   "p": "mujawharat"
+  },
+  {
+   "w": "أرصفة",
+   "t": "sidewalks, platforms",
+   "e": "",
+   "l": "C1",
+   "p": "arsifa"
+  },
+  {
+   "w": "مواصلات",
+   "t": "transportation",
+   "e": "",
+   "l": "C1",
+   "p": "muwasalat"
+  },
+  {
+   "w": "رصيف المحطة",
+   "t": "station platform",
+   "e": "",
+   "l": "C1",
+   "p": "rasif al-mahatta"
+  },
+  {
+   "w": "عبّارة",
+   "t": "ferry",
+   "e": "",
+   "l": "C1",
+   "p": "abbara"
+  },
+  {
+   "w": "ترحال",
+   "t": "nomadic travel",
+   "e": "",
+   "l": "C1",
+   "p": "tarhal"
+  },
+  {
+   "w": "وجهة",
+   "t": "destination",
+   "e": "",
+   "l": "C1",
+   "p": "wijha"
+  },
+  {
+   "w": "غابة كثيفة",
+   "t": "dense forest",
+   "e": "",
+   "l": "C1",
+   "p": "ghaba kathifa"
+  },
+  {
+   "w": "جدول",
+   "t": "brook, stream",
+   "e": "",
+   "l": "C1",
+   "p": "jadwal"
+  },
+  {
+   "w": "تضاريس",
+   "t": "terrain",
+   "e": "",
+   "l": "C1",
+   "p": "tadarris"
+  },
+  {
+   "w": "منقرضة",
+   "t": "extinct",
+   "e": "",
+   "l": "C1",
+   "p": "munqarida"
+  },
+  {
+   "w": "هجرة الطيور",
+   "t": "bird migration",
+   "e": "",
+   "l": "C1",
+   "p": "hijrat at-tuyur"
+  },
+  {
+   "w": "ضباب",
+   "t": "fog",
+   "e": "",
+   "l": "C1",
+   "p": "dabab"
+  },
+  {
+   "w": "موجة حر",
+   "t": "heat wave",
+   "e": "",
+   "l": "C1",
+   "p": "mawjat harr"
+  },
+  {
+   "w": "تقويض",
+   "t": "to undermine",
+   "e": "",
+   "l": "C1",
+   "p": "taqwid"
+  },
+  {
+   "w": "دقيق",
+   "t": "meticulous",
+   "e": "",
+   "l": "C1",
+   "p": "daqiq"
+  },
+  {
+   "w": "غير مسبوق",
+   "t": "unprecedented",
+   "e": "",
+   "l": "C1",
+   "p": "ghayr masbuq"
+  },
+  {
+   "w": "مهارة",
+   "t": "skill",
+   "e": "",
+   "l": "C1",
+   "p": "mahara"
+  },
+  {
+   "w": "ترقية",
+   "t": "promotion",
+   "e": "",
+   "l": "C1",
+   "p": "tarqiya"
+  },
+  {
+   "w": "أطروحة",
+   "t": "thesis",
+   "e": "",
+   "l": "C1",
+   "p": "utruha"
+  },
+  {
+   "w": "خوارزمية",
+   "t": "algorithm",
+   "e": "",
+   "l": "C1",
+   "p": "khawarizmiyya"
+  },
+  {
+   "w": "اختراق",
+   "t": "breach",
+   "e": "",
+   "l": "C1",
+   "p": "ikhtiraq"
+  },
+  {
+   "w": "تحديث",
+   "t": "update",
+   "e": "",
+   "l": "C1",
+   "p": "tahdith"
+  },
+  {
+   "w": "بيانات",
+   "t": "data",
+   "e": "",
+   "l": "C1",
+   "p": "bayanat"
+  },
+  {
+   "w": "مؤقت",
+   "t": "temporary",
+   "e": "",
+   "l": "C1",
+   "p": "muaqqat"
+  },
+  {
+   "w": "في آن واحد",
+   "t": "simultaneously",
+   "e": "",
+   "l": "C1",
+   "p": "fi an wahid"
+  },
+  {
+   "w": "تفاوت",
+   "t": "disparity",
+   "e": "",
+   "l": "C1",
+   "p": "tafawut"
+  },
+  {
+   "w": "تهميش",
+   "t": "marginalization",
+   "e": "",
+   "l": "C1",
+   "p": "tahmish"
+  },
+  {
+   "w": "تسلق الجبال",
+   "t": "mountain climbing",
+   "e": "",
+   "l": "C1",
+   "p": "tasalluq al-jibal"
+  },
+  {
+   "w": "عزف",
+   "t": "playing music",
+   "e": "",
+   "l": "C1",
+   "p": "azf"
+  },
+  {
+   "w": "يتجاوز",
+   "t": "to exceed",
+   "e": "",
+   "l": "C1",
+   "p": "yatajawaz"
+  },
+  {
+   "w": "يعزز",
+   "t": "to strengthen",
+   "e": "",
+   "l": "C1",
+   "p": "yuazziz"
+  },
+  {
+   "w": "يتجنب",
+   "t": "to avoid",
+   "e": "",
+   "l": "C1",
+   "p": "yatajannab"
+  },
+  {
+   "w": "يستلزم",
+   "t": "to entail",
+   "e": "",
+   "l": "C1",
+   "p": "yastalzim"
+  },
+  {
+   "w": "يتفاقم",
+   "t": "to worsen",
+   "e": "",
+   "l": "C1",
+   "p": "yatafaqam"
+  },
+  {
+   "w": "يتبنى",
+   "t": "to adopt",
+   "e": "",
+   "l": "C1",
+   "p": "yatabanna"
+  },
+  {
+   "w": "عابر",
+   "t": "fleeting",
+   "e": "",
+   "l": "C1",
+   "p": "abir"
+  },
+  {
+   "w": "ملحوظ",
+   "t": "noticeable",
+   "e": "",
+   "l": "C1",
+   "p": "malhuz"
+  },
+  {
+   "w": "مستدام",
+   "t": "sustainable",
+   "e": "",
+   "l": "C1",
+   "p": "mustadam"
+  },
+  {
+   "w": "بالكاد",
+   "t": "barely",
+   "e": "",
+   "l": "C1",
+   "p": "bil-kad"
+  },
+  {
+   "w": "على نحو متزايد",
+   "t": "increasingly",
+   "e": "",
+   "l": "C1",
+   "p": "ala nahw mutazayid"
+  },
+  {
+   "w": "بحذر",
+   "t": "cautiously",
+   "e": "",
+   "l": "C1",
+   "p": "bi-hadhar"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "أنا أشرب الماء كل يوم",
+   "t": "I drink water every day",
+   "l": "A1"
+  },
+  {
+   "s": "هي تأكل التفاح الأحمر",
+   "t": "She eats the red apple",
+   "l": "A1"
+  },
+  {
+   "s": "البيت كبير وجميل",
+   "t": "The house is big and beautiful",
+   "l": "A1"
+  },
+  {
+   "s": "أبي يشرب القهوة صباحا",
+   "t": "My father drinks coffee in the morning",
+   "l": "A1"
+  },
+  {
+   "s": "الجو حار اليوم",
+   "t": "The weather is hot today",
+   "l": "A1"
+  },
+  {
+   "s": "أمي تطبخ الأرز في المطبخ",
+   "t": "My mother cooks rice in the kitchen",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نذهب إلى السوق",
+   "t": "We go to the market",
+   "l": "A1"
+  },
+  {
+   "s": "هو يحب كرة القدم",
+   "t": "He likes football",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أشتري خبزا وحليبا",
+   "t": "I buy bread and milk",
+   "l": "A1"
+  },
+  {
+   "s": "القطة تنام في الغرفة",
+   "t": "The cat sleeps in the room",
+   "l": "A1"
+  },
+  {
+   "s": "الطقس بارد في الشتاء",
+   "t": "The weather is cold in winter",
+   "l": "A1"
+  },
+  {
+   "s": "هي تقرأ كتابا جديدا",
+   "t": "She reads a new book",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نسافر بالقطار غدا",
+   "t": "We travel by train tomorrow",
+   "l": "A1"
+  },
+  {
+   "s": "الولد يلعب في الحديقة",
+   "t": "The boy plays in the garden",
+   "l": "A1"
+  },
+  {
+   "s": "أخي يحب البرتقال كثيرا",
+   "t": "My brother likes oranges a lot",
+   "l": "A1"
+  },
+  {
+   "s": "السماء زرقاء والشمس حارة",
+   "t": "The sky is blue and the sun is hot",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أسكن في شقة صغيرة",
+   "t": "I live in a small apartment",
+   "l": "A1"
+  },
+  {
+   "s": "هو يشتري تذكرة إلى المدينة",
+   "t": "He buys a ticket to the city",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نأكل السمك على العشاء",
+   "t": "We eat fish for dinner",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أعمل في مكتب",
+   "t": "I work in an office",
+   "l": "A1"
+  },
+  {
+   "s": "أبي يعمل في مستشفى",
+   "t": "My father works in a hospital",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أدرس اللغة العربية",
+   "t": "I study the Arabic language",
+   "l": "A1"
+  },
+  {
+   "s": "هي طالبة في الجامعة",
+   "t": "She is a student at the university",
+   "l": "A1"
+  },
+  {
+   "s": "المعلم في المدرسة الآن",
+   "t": "The teacher is at school now",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أقرأ كتابا جديدا",
+   "t": "I read a new book",
+   "l": "A1"
+  },
+  {
+   "s": "أنا مريض اليوم",
+   "t": "I am sick today",
+   "l": "A1"
+  },
+  {
+   "s": "الطبيب في العيادة",
+   "t": "The doctor is in the clinic",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أشرب الماء كثيرا",
+   "t": "I drink a lot of water",
+   "l": "A1"
+  },
+  {
+   "s": "أنا سعيد جدا اليوم",
+   "t": "I am very happy today",
+   "l": "A1"
+  },
+  {
+   "s": "أمي حزينة اليوم",
+   "t": "My mother is sad today",
+   "l": "A1"
+  },
+  {
+   "s": "أنا أحب هذه المدينة",
+   "t": "I like this city",
+   "l": "A1"
+  },
+  {
+   "s": "هذا الكتاب جميل جدا",
+   "t": "This book is very nice",
+   "l": "A1"
+  },
+  {
+   "s": "الطعام هنا لذيذ",
+   "t": "The food here is delicious",
+   "l": "A1"
+  },
+  {
+   "s": "غدا أنا أسافر إلى القاهرة",
+   "t": "Tomorrow I travel to Cairo",
+   "l": "A1"
+  },
+  {
+   "s": "نحن نزور جدي غدا",
+   "t": "We visit my grandfather tomorrow",
+   "l": "A1"
+  },
+  {
+   "s": "أريد أن أتعلم الإنجليزية",
+   "t": "I want to learn English",
+   "l": "A1"
+  },
+  {
+   "s": "الناس في بلدي لطيفون",
+   "t": "The people in my country are kind",
+   "l": "A1"
+  },
+  {
+   "s": "المدرسة قريبة من بيتي",
+   "t": "The school is near my house",
+   "l": "A1"
+  },
+  {
+   "s": "ذهبت إلى السوق أمس مع أمي",
+   "t": "I went to the market yesterday with my mother",
+   "l": "A2"
+  },
+  {
+   "s": "سأسافر إلى القاهرة الأسبوع القادم",
+   "t": "I will travel to Cairo next week",
+   "l": "A2"
+  },
+  {
+   "s": "اشترت أختي فستانا جميلا أمس",
+   "t": "My sister bought a beautiful dress yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "الطقس اليوم حار جدا في المدينة",
+   "t": "The weather today is very hot in the city",
+   "l": "A2"
+  },
+  {
+   "s": "أحب أن ألعب كرة القدم مساء",
+   "t": "I like to play football in the evening",
+   "l": "A2"
+  },
+  {
+   "s": "أكلنا الغداء في المطعم أمس",
+   "t": "We ate lunch at the restaurant yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "سيزورنا جدي في نهاية الأسبوع",
+   "t": "My grandfather will visit us at the weekend",
+   "l": "A2"
+  },
+  {
+   "s": "غرفة نومي صغيرة لكنها مريحة",
+   "t": "My bedroom is small but comfortable",
+   "l": "A2"
+  },
+  {
+   "s": "وصلنا إلى المطار في الصباح",
+   "t": "We arrived at the airport in the morning",
+   "l": "A2"
+  },
+  {
+   "s": "سأطبخ الأرز والدجاج لعشاء الليلة",
+   "t": "I will cook rice and chicken for dinner tonight",
+   "l": "A2"
+  },
+  {
+   "s": "هل ذهبت إلى المدرسة اليوم",
+   "t": "Did you go to school today",
+   "l": "A2"
+  },
+  {
+   "s": "كان الجو ممطرا وباردا أمس",
+   "t": "The weather was rainy and cold yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "يشرب أبي القهوة كل صباح",
+   "t": "My father drinks coffee every morning",
+   "l": "A2"
+  },
+  {
+   "s": "سنذهب إلى الشاطئ يوم الجمعة",
+   "t": "We will go to the beach on Friday",
+   "l": "A2"
+  },
+  {
+   "s": "اشتريت خبزا وحليبا من المتجر",
+   "t": "I bought bread and milk from the store",
+   "l": "A2"
+  },
+  {
+   "s": "تسكن عائلتي في شقة كبيرة",
+   "t": "My family lives in a big apartment",
+   "l": "A2"
+  },
+  {
+   "s": "قرأت كتابا جديدا في عطلة نهاية الأسبوع",
+   "t": "I read a new book during the weekend",
+   "l": "A2"
+  },
+  {
+   "s": "سيأخذ القطار إلى المدينة غدا",
+   "t": "He will take the train to the city tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "أين تحب أن تتناول العشاء",
+   "t": "Where do you like to have dinner",
+   "l": "A2"
+  },
+  {
+   "s": "غسلنا السيارة أمام البيت صباح اليوم",
+   "t": "We washed the car in front of the house this morning",
+   "l": "A2"
+  },
+  {
+   "s": "ذهبت إلى العمل صباح أمس",
+   "t": "I went to work yesterday morning",
+   "l": "A2"
+  },
+  {
+   "s": "سوف أدرس اللغة العربية غدا",
+   "t": "I will study Arabic tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "أشعر بالتعب بعد العمل اليوم",
+   "t": "I feel tired after work today",
+   "l": "A2"
+  },
+  {
+   "s": "ذهبت إلى الطبيب لأنني مريض",
+   "t": "I went to the doctor because I am sick",
+   "l": "A2"
+  },
+  {
+   "s": "أنا سعيد جدا بعملي الجديد",
+   "t": "I am very happy with my new job",
+   "l": "A2"
+  },
+  {
+   "s": "أعتقد أن هذا الكتاب مفيد",
+   "t": "I think this book is useful",
+   "l": "A2"
+  },
+  {
+   "s": "سوف نسافر إلى القاهرة الشهر القادم",
+   "t": "We will travel to Cairo next month",
+   "l": "A2"
+  },
+  {
+   "s": "درست في الجامعة لمدة أربع سنوات",
+   "t": "I studied at the university for four years",
+   "l": "A2"
+  },
+  {
+   "s": "أخي يعمل مهندسا في شركة كبيرة",
+   "t": "My brother works as an engineer in a big company",
+   "l": "A2"
+  },
+  {
+   "s": "يجب أن أنام ساعات أكثر",
+   "t": "I must sleep more hours",
+   "l": "A2"
+  },
+  {
+   "s": "لا أحب الجلوس في الازدحام",
+   "t": "I do not like sitting in traffic",
+   "l": "A2"
+  },
+  {
+   "s": "كان الطقس جميلا في المدينة أمس",
+   "t": "The weather was beautiful in the city yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "أريد أن أتعلم لغة جديدة",
+   "t": "I want to learn a new language",
+   "l": "A2"
+  },
+  {
+   "s": "المعلم شرح الدرس للطلاب أمس",
+   "t": "The teacher explained the lesson to the students yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "هل تشعر بالحزن اليوم",
+   "t": "Do you feel sad today",
+   "l": "A2"
+  },
+  {
+   "s": "سوف أزور جدتي يوم الجمعة",
+   "t": "I will visit my grandmother on Friday",
+   "l": "A2"
+  },
+  {
+   "s": "أعتقد أن الرياضة مهمة للصحة",
+   "t": "I think sport is important for health",
+   "l": "A2"
+  },
+  {
+   "s": "الناس في بلدنا يحبون الضيوف",
+   "t": "People in our country love guests",
+   "l": "A2"
+  },
+  {
+   "s": "اشتريت دواء من الصيدلية أمس",
+   "t": "I bought medicine from the pharmacy yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "سوف نناقش المشروع مع المدير غدا",
+   "t": "We will discuss the project with the manager tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "قررت أن أغير نظامي الغذائي لأحافظ على صحتي",
+   "t": "I decided to change my diet to keep my health",
+   "l": "B1"
+  },
+  {
+   "s": "أعتقد أن السفر بالقطار أفضل من السفر بالسيارة",
+   "t": "I think traveling by train is better than traveling by car",
+   "l": "B1"
+  },
+  {
+   "s": "كان الطقس اليوم جميلا فخرجنا للمشي في الحديقة",
+   "t": "The weather was nice today so we went out for a walk in the park",
+   "l": "B1"
+  },
+  {
+   "s": "أحب أن أقضي وقت فراغي في قراءة الكتب",
+   "t": "I like to spend my free time reading books",
+   "l": "B1"
+  },
+  {
+   "s": "اشترت أمي خضروات طازجة من السوق صباح اليوم",
+   "t": "My mother bought fresh vegetables from the market this morning",
+   "l": "B1"
+  },
+  {
+   "s": "نحتاج إلى تحسين مطبخنا لأنه صغير جدا",
+   "t": "We need to improve our kitchen because it is very small",
+   "l": "B1"
+  },
+  {
+   "s": "سافرت إلى مدينة جديدة وكانت التجربة رائعة جدا",
+   "t": "I traveled to a new city and the experience was wonderful",
+   "l": "B1"
+  },
+  {
+   "s": "لا أحب الطبخ لكنني أستمتع بتناول الطعام اللذيذ",
+   "t": "I do not like cooking but I enjoy eating delicious food",
+   "l": "B1"
+  },
+  {
+   "s": "سيكون الجو ممطرا غدا لذلك سآخذ المظلة معي",
+   "t": "The weather will be rainy tomorrow so I will take the umbrella with me",
+   "l": "B1"
+  },
+  {
+   "s": "يجب علينا أن نوفر المال قبل شراء سيارة جديدة",
+   "t": "We must save money before buying a new car",
+   "l": "B1"
+  },
+  {
+   "s": "شعرت بالسعادة عندما رأيت أصدقائي في المطار",
+   "t": "I felt happy when I saw my friends at the airport",
+   "l": "B1"
+  },
+  {
+   "s": "تسكن عائلتي في شقة قريبة من وسط المدينة",
+   "t": "My family lives in an apartment close to the city center",
+   "l": "B1"
+  },
+  {
+   "s": "أفضل أن أشتري الملابس من المتاجر الصغيرة",
+   "t": "I prefer to buy clothes from small shops",
+   "l": "B1"
+  },
+  {
+   "s": "في رأيي المشي كل يوم يحسن الصحة كثيرا",
+   "t": "In my opinion walking every day improves health a lot",
+   "l": "B1"
+  },
+  {
+   "s": "وصلنا إلى الفندق متأخرين بسبب الازدحام في الطريق",
+   "t": "We arrived at the hotel late because of the traffic on the road",
+   "l": "B1"
+  },
+  {
+   "s": "أخي يحب لعب كرة القدم مع أصدقائه كل أسبوع",
+   "t": "My brother likes to play football with his friends every week",
+   "l": "B1"
+  },
+  {
+   "s": "كان المطعم مزدحما جدا فانتظرنا أكثر من ساعة",
+   "t": "The restaurant was very crowded so we waited more than an hour",
+   "l": "B1"
+  },
+  {
+   "s": "أريد أن أتعلم الطبخ حتى أحضر العشاء لعائلتي",
+   "t": "I want to learn cooking so that I can prepare dinner for my family",
+   "l": "B1"
+  },
+  {
+   "s": "الجو بارد جدا في الشتاء ولذلك ألبس معطفا ثقيلا",
+   "t": "The weather is very cold in winter so I wear a heavy coat",
+   "l": "B1"
+  },
+  {
+   "s": "ندمت على شراء هذا الهاتف لأنه غالي ولا يعمل جيدا",
+   "t": "I regretted buying this phone because it is expensive and does not work well",
+   "l": "B1"
+  },
+  {
+   "s": "أعتقد أن التعليم هو أهم عامل لتطوير المجتمع",
+   "t": "I believe that education is the most important factor for developing society",
+   "l": "B1"
+  },
+  {
+   "s": "قررت أن أغير عملي بعد خمس سنوات من الخبرة",
+   "t": "I decided to change my job after five years of experience",
+   "l": "B1"
+  },
+  {
+   "s": "يجب علينا أن نهتم بصحتنا أكثر في هذه الأيام",
+   "t": "We must pay more attention to our health these days",
+   "l": "B1"
+  },
+  {
+   "s": "شعرت بالفرح عندما سمعت خبر نجاحي في الامتحان",
+   "t": "I felt happy when I heard the news of my success in the exam",
+   "l": "B1"
+  },
+  {
+   "s": "أخطط للسفر إلى الخارج لمواصلة دراستي في الجامعة",
+   "t": "I plan to travel abroad to continue my studies at university",
+   "l": "B1"
+  },
+  {
+   "s": "المشاكل الاجتماعية تزداد بسبب ارتفاع الأسعار وقلة فرص العمل",
+   "t": "Social problems are increasing because of rising prices and few job opportunities",
+   "l": "B1"
+  },
+  {
+   "s": "أحاول كل يوم أن أحسن مستوى لغتي الإنجليزية",
+   "t": "I try every day to improve my level of English",
+   "l": "B1"
+  },
+  {
+   "s": "لا أوافق على رأيك لأن الحقيقة مختلفة تماما",
+   "t": "I do not agree with your opinion because the truth is completely different",
+   "l": "B1"
+  },
+  {
+   "s": "يعمل أخي في شركة كبيرة منذ ثلاث سنوات",
+   "t": "My brother has been working at a big company for three years",
+   "l": "B1"
+  },
+  {
+   "s": "ينبغي للطلاب أن يستعدوا جيدا قبل بداية الامتحانات",
+   "t": "Students should prepare well before the exams begin",
+   "l": "B1"
+  },
+  {
+   "s": "أشعر بالقلق لأن الطبيب طلب مني إجراء فحوصات إضافية",
+   "t": "I feel worried because the doctor asked me to do additional tests",
+   "l": "B1"
+  },
+  {
+   "s": "من المهم أن نحترم آراء الآخرين حتى لو اختلفنا معهم",
+   "t": "It is important to respect the opinions of others even if we disagree with them",
+   "l": "B1"
+  },
+  {
+   "s": "سأبدأ مشروعي الخاص في الصيف القادم إن شاء الله",
+   "t": "I will start my own project next summer, God willing",
+   "l": "B1"
+  },
+  {
+   "s": "تعلمت من تجربتي أن الصبر مفتاح النجاح في الحياة",
+   "t": "I learned from my experience that patience is the key to success in life",
+   "l": "B1"
+  },
+  {
+   "s": "يقضي كثير من الناس ساعات طويلة أمام شاشات الهواتف",
+   "t": "Many people spend long hours in front of phone screens",
+   "l": "B1"
+  },
+  {
+   "s": "أرغب في تحسين مهاراتي حتى أحصل على وظيفة أفضل",
+   "t": "I want to improve my skills so that I can get a better job",
+   "l": "B1"
+  },
+  {
+   "s": "كان الاجتماع طويلا ومملا ولم نصل إلى أي قرار",
+   "t": "The meeting was long and boring and we did not reach any decision",
+   "l": "B1"
+  },
+  {
+   "s": "أنصحك بأن تمارس الرياضة بانتظام لتحافظ على صحتك",
+   "t": "I advise you to exercise regularly to maintain your health",
+   "l": "B1"
+  },
+  {
+   "s": "تلعب وسائل الإعلام دورا كبيرا في تشكيل الرأي العام",
+   "t": "The media plays a major role in shaping public opinion",
+   "l": "B1"
+  },
+  {
+   "s": "كنت مترددا في شراء الشقة لأن الأسعار ارتفعت كثيرا هذا العام",
+   "t": "I was reluctant to buy the apartment because prices rose a lot this year",
+   "l": "B2"
+  },
+  {
+   "s": "حاول الجيران التفاوض مع صاحب العمارة حول رفع الإيجار الشهري",
+   "t": "The neighbors tried to negotiate with the building owner about raising the monthly rent",
+   "l": "B2"
+  },
+  {
+   "s": "لم أتوقع أن تكون عواقب إهمال تنظيف المطبخ بهذه الخطورة",
+   "t": "I did not expect the consequences of neglecting to clean the kitchen to be this serious",
+   "l": "B2"
+  },
+  {
+   "s": "تفضل أختي الطبخ في المنزل بدلا من تناول الطعام في المطاعم الغالية",
+   "t": "My sister prefers cooking at home instead of eating at expensive restaurants",
+   "l": "B2"
+  },
+  {
+   "s": "اضطررنا إلى تأجيل رحلتنا إلى الجبال بسبب العاصفة الثلجية القوية",
+   "t": "We were forced to postpone our trip to the mountains because of the strong snowstorm",
+   "l": "B2"
+  },
+  {
+   "s": "يقضي والدي معظم وقت فراغه في قراءة الكتب التاريخية القديمة",
+   "t": "My father spends most of his free time reading old history books",
+   "l": "B2"
+  },
+  {
+   "s": "بعد أن قارنت الأسعار في عدة متاجر قررت شراء الغسالة الأرخص",
+   "t": "After comparing prices in several stores I decided to buy the cheapest washing machine",
+   "l": "B2"
+  },
+  {
+   "s": "عندما وصلنا إلى المطار اكتشفنا أن حقائبنا ضاعت أثناء الرحلة",
+   "t": "When we arrived at the airport we discovered that our luggage had been lost during the flight",
+   "l": "B2"
+  },
+  {
+   "s": "كان الجو حارا جدا في الصيف الماضي مما جعلنا نبقى في البيت",
+   "t": "The weather was very hot last summer which made us stay at home",
+   "l": "B2"
+  },
+  {
+   "s": "ينبغي عليك أن تحجز تذاكر القطار مبكرا إذا كنت تريد السفر في العطلة",
+   "t": "You should book train tickets early if you want to travel during the holiday",
+   "l": "B2"
+  },
+  {
+   "s": "أحب أن أستيقظ مبكرا في عطلة نهاية الأسبوع لأمارس الرياضة في الحديقة",
+   "t": "I like to wake up early on weekends to exercise in the park",
+   "l": "B2"
+  },
+  {
+   "s": "رفض البائع تخفيض سعر الهاتف رغم أنني أخبرته أن العلبة تالفة",
+   "t": "The seller refused to lower the price of the phone even though I told him the box was damaged",
+   "l": "B2"
+  },
+  {
+   "s": "تعلمت من أمي كيف أحضر العشاء التقليدي لأفراد العائلة في الأعياد",
+   "t": "I learned from my mother how to prepare the traditional dinner for family members on holidays",
+   "l": "B2"
+  },
+  {
+   "s": "سنذهب إلى السوق صباح الغد لشراء الخضروات الطازجة والفواكه الموسمية",
+   "t": "We will go to the market tomorrow morning to buy fresh vegetables and seasonal fruits",
+   "l": "B2"
+  },
+  {
+   "s": "أصبح الطقس بعد الظهر أكثر برودة فارتدى الأطفال معاطفهم الثقيلة",
+   "t": "The weather became colder in the afternoon so the children put on their heavy coats",
+   "l": "B2"
+  },
+  {
+   "s": "يجب علينا أن نوفر المال هذا الشهر لأن فاتورة الكهرباء كانت مرتفعة جدا",
+   "t": "We must save money this month because the electricity bill was very high",
+   "l": "B2"
+  },
+  {
+   "s": "استمتعنا كثيرا برحلتنا إلى الساحل رغم أن الفندق كان بعيدا عن الشاطئ",
+   "t": "We enjoyed our trip to the coast very much even though the hotel was far from the beach",
+   "l": "B2"
+  },
+  {
+   "s": "طلبت من الجارة أن تخفض صوت الموسيقى لأن الأطفال يحاولون النوم",
+   "t": "I asked the neighbor to turn down the music because the children are trying to sleep",
+   "l": "B2"
+  },
+  {
+   "s": "بعد انتهاء العمل أحب أن أشاهد فيلما مع أصدقائي ثم نتناول العشاء معا",
+   "t": "After work I like to watch a movie with my friends and then have dinner together",
+   "l": "B2"
+  },
+  {
+   "s": "يتردد كثير من الشباب في قبول وظيفة بعيدة عن مدينتهم",
+   "t": "Many young people hesitate to accept a job far from their city",
+   "l": "B2"
+  },
+  {
+   "s": "يجب أن نتفاوض مع المدير حول شروط العقد الجديد قبل التوقيع",
+   "t": "We must negotiate the terms of the new contract with the manager before signing",
+   "l": "B2"
+  },
+  {
+   "s": "أدت قلة النوم المستمرة إلى مشاكل صحية خطيرة عند أخي",
+   "t": "Constant lack of sleep led to serious health problems for my brother",
+   "l": "B2"
+  },
+  {
+   "s": "أشعر بالفخر لأنني استطعت إنهاء دراستي رغم الظروف الصعبة",
+   "t": "I feel proud because I was able to finish my studies despite the difficult circumstances",
+   "l": "B2"
+  },
+  {
+   "s": "من وجهة نظري تتحمل الحكومة مسؤولية كبيرة عن ارتفاع الأسعار",
+   "t": "In my opinion the government bears great responsibility for the rise in prices",
+   "l": "B2"
+  },
+  {
+   "s": "نخطط لإطلاق مشروع جديد يساعد الطلاب على إيجاد فرص عمل",
+   "t": "We are planning to launch a new project that helps students find job opportunities",
+   "l": "B2"
+  },
+  {
+   "s": "تعاني المدن الكبيرة من مشكلة الازدحام والتلوث في السنوات الأخيرة",
+   "t": "Big cities have suffered from the problem of congestion and pollution in recent years",
+   "l": "B2"
+  },
+  {
+   "s": "يفضل الأطباء أن يمارس المرضى الرياضة بانتظام بدلا من تناول الأدوية",
+   "t": "Doctors prefer that patients exercise regularly instead of taking medication",
+   "l": "B2"
+  },
+  {
+   "s": "كان الموظفون مترددين في الموافقة على القرار الذي اتخذته الإدارة فجأة",
+   "t": "The employees were reluctant to approve the decision that the management took suddenly",
+   "l": "B2"
+  },
+  {
+   "s": "تعلمت من تجربتي أن الصبر مفتاح النجاح في أي عمل",
+   "t": "I learned from my experience that patience is the key to success in any job",
+   "l": "B2"
+  },
+  {
+   "s": "سيكون لتغير المناخ عواقب وخيمة على الزراعة والاقتصاد في بلادنا",
+   "t": "Climate change will have grave consequences for agriculture and the economy in our country",
+   "l": "B2"
+  },
+  {
+   "s": "اضطررت إلى تأجيل سفري بسبب المرض الذي أصابني الأسبوع الماضي",
+   "t": "I had to postpone my trip because of the illness that struck me last week",
+   "l": "B2"
+  },
+  {
+   "s": "تسعى الجامعة إلى تحسين جودة التعليم من خلال تدريب الأساتذة",
+   "t": "The university seeks to improve the quality of education through training professors",
+   "l": "B2"
+  },
+  {
+   "s": "أشعر بالقلق كلما فكرت في المستقبل الغامض الذي ينتظرنا جميعا",
+   "t": "I feel anxious whenever I think about the uncertain future that awaits us all",
+   "l": "B2"
+  },
+  {
+   "s": "يرى بعض الناس أن وسائل التواصل الاجتماعي تضعف العلاقات الأسرية",
+   "t": "Some people think that social media weakens family relationships",
+   "l": "B2"
+  },
+  {
+   "s": "قررت الشركة توظيف عدد أكبر من الخريجين الجدد هذا العام",
+   "t": "The company decided to hire a larger number of new graduates this year",
+   "l": "B2"
+  },
+  {
+   "s": "تساهم التغذية السليمة في الوقاية من كثير من الأمراض المزمنة",
+   "t": "Healthy nutrition contributes to the prevention of many chronic diseases",
+   "l": "B2"
+  },
+  {
+   "s": "لم أكن أتوقع أن تكون نتيجة الامتحان مخيبة للآمال إلى هذا الحد",
+   "t": "I did not expect the exam result to be this disappointing",
+   "l": "B2"
+  },
+  {
+   "s": "يجب على المجتمع أن يحترم حقوق المسنين ويوفر لهم الرعاية اللازمة",
+   "t": "Society must respect the rights of the elderly and provide them with the necessary care",
+   "l": "B2"
+  },
+  {
+   "s": "لم أتوقع أن تكون الأسعار في هذا السوق مرتفعة إلى هذا الحد",
+   "t": "I did not expect the prices in this market to be this high",
+   "l": "C1"
+  },
+  {
+   "s": "أصرت جدتي على إعداد الطعام بنفسها رغم تقدمها في السن",
+   "t": "My grandmother insisted on preparing the food herself despite her advanced age",
+   "l": "C1"
+  },
+  {
+   "s": "تأخرت الرحلة ساعتين بسبب العاصفة الثلجية التي ضربت المنطقة فجأة",
+   "t": "The flight was delayed by two hours because of the snowstorm that suddenly hit the region",
+   "l": "C1"
+  },
+  {
+   "s": "يفضل كثير من الناس قضاء أوقات فراغهم في القراءة بدلا من مشاهدة التلفاز",
+   "t": "Many people prefer to spend their free time reading instead of watching television",
+   "l": "C1"
+  },
+  {
+   "s": "قررنا إعادة ترتيب أثاث غرفة المعيشة لنستفيد من المساحة المتاحة بشكل أفضل",
+   "t": "We decided to rearrange the living room furniture to make better use of the available space",
+   "l": "C1"
+  },
+  {
+   "s": "كان الطقس متقلبا طوال الأسبوع فلم نتمكن من تنظيم النزهة التي خططنا لها",
+   "t": "The weather was unstable all week so we could not hold the outing we had planned",
+   "l": "C1"
+  },
+  {
+   "s": "اشتريت هذه الحقيبة بسعر مخفض بعدما قارنت العروض في عدة متاجر مختلفة",
+   "t": "I bought this bag at a discounted price after comparing offers in several different stores",
+   "l": "C1"
+  },
+  {
+   "s": "تتميز المطبخ التقليدي في بلادنا بتنوع نكهاته واعتماده على التوابل الطبيعية",
+   "t": "The traditional cuisine of our country is distinguished by its variety of flavors and its reliance on natural spices",
+   "l": "C1"
+  },
+  {
+   "s": "سافرنا إلى الجبال هربا من حرارة الصيف الخانقة التي لا تطاق في المدينة",
+   "t": "We traveled to the mountains to escape the stifling summer heat that is unbearable in the city",
+   "l": "C1"
+  },
+  {
+   "s": "ينبغي عليك أن تتحقق من تاريخ انتهاء الصلاحية قبل شراء أي منتج غذائي",
+   "t": "You should check the expiration date before buying any food product",
+   "l": "C1"
+  },
+  {
+   "s": "أمضينا عطلة نهاية الأسبوع في ترميم المنزل القديم الذي ورثته عن أبي",
+   "t": "We spent the weekend renovating the old house that I inherited from my father",
+   "l": "C1"
+  },
+  {
+   "s": "يعتبر المشي لمسافات طويلة هواية مفيدة تساعد على تصفية الذهن وتجديد النشاط",
+   "t": "Long-distance walking is considered a useful hobby that helps clear the mind and renew energy",
+   "l": "C1"
+  },
+  {
+   "s": "رفض صاحب المتجر استرداد المبلغ بحجة أن الإيصال فقد ولم يعد صالحا",
+   "t": "The shop owner refused to refund the amount on the pretext that the receipt was lost and no longer valid",
+   "l": "C1"
+  },
+  {
+   "s": "تهب رياح باردة منذ الصباح وتشير التوقعات إلى هطول أمطار غزيرة مساء اليوم",
+   "t": "Cold winds have been blowing since morning and forecasts point to heavy rain this evening",
+   "l": "C1"
+  },
+  {
+   "s": "استمتعنا بوجبة عشاء فاخرة في مطعم يطل على البحر ويقدم المأكولات الشهية",
+   "t": "We enjoyed a lavish dinner at a restaurant overlooking the sea that serves delicious dishes",
+   "l": "C1"
+  },
+  {
+   "s": "أحاول جاهدا أن أوازن بين متطلبات العمل وقضاء وقت كاف مع عائلتي",
+   "t": "I am trying hard to balance the demands of work with spending enough time with my family",
+   "l": "C1"
+  },
+  {
+   "s": "تعد الأسواق الشعبية القديمة وجهة مفضلة للسياح الباحثين عن الحرف اليدوية الأصيلة",
+   "t": "The old popular markets are a favorite destination for tourists looking for authentic handicrafts",
+   "l": "C1"
+  },
+  {
+   "s": "أعجبني تصميم الشقة الجديدة لأنها تتمتع بإضاءة طبيعية ممتازة وإطلالة رائعة",
+   "t": "I liked the design of the new apartment because it has excellent natural light and a wonderful view",
+   "l": "C1"
+  },
+  {
+   "s": "لا يمكنني الاستغناء عن فنجان القهوة الصباحي الذي يمنحني الطاقة لمواجهة يومي",
+   "t": "I cannot do without my morning cup of coffee, which gives me the energy to face my day",
+   "l": "C1"
+  },
+  {
+   "s": "أدى التطور التكنولوجي المتسارع إلى تغييرات جذرية في سوق العمل خلال العقد الأخير",
+   "t": "Rapid technological development has led to radical changes in the labor market over the last decade",
+   "l": "C1"
+  },
+  {
+   "s": "يجب على الباحث أن يتحلى بالدقة والموضوعية عند تحليل البيانات المعقدة",
+   "t": "A researcher must be precise and objective when analyzing complex data",
+   "l": "C1"
+  },
+  {
+   "s": "إن الإفراط في العمل دون راحة كافية قد يقوض صحة الإنسان على المدى البعيد",
+   "t": "Overworking without adequate rest may undermine a person's health in the long run",
+   "l": "C1"
+  },
+  {
+   "s": "شعرت بخيبة أمل عميقة عندما اكتشفت أن جهودي المضنية لم تحقق النتيجة المرجوة",
+   "t": "I felt deep disappointment when I discovered that my arduous efforts had not achieved the desired result",
+   "l": "C1"
+  },
+  {
+   "s": "أرى أن الحوار المفتوح بين الأجيال هو السبيل الأمثل لتجاوز الخلافات الاجتماعية",
+   "t": "I believe that open dialogue between generations is the best way to overcome social disagreements",
+   "l": "C1"
+  },
+  {
+   "s": "نخطط لإطلاق مشروع تعليمي طموح يهدف إلى تطوير مهارات الشباب في المناطق النائية",
+   "t": "We plan to launch an ambitious educational project aimed at developing the skills of young people in remote areas",
+   "l": "C1"
+  },
+  {
+   "s": "لم يسبق في تاريخ الجامعة أن شهدنا إقبالا بهذا الحجم على التخصصات العلمية",
+   "t": "Never before in the university's history have we witnessed such a large turnout for the scientific disciplines",
+   "l": "C1"
+  },
+  {
+   "s": "يتعين على الحكومة أن تعالج جذور البطالة بدلا من الاكتفاء بحلول مؤقتة",
+   "t": "The government must address the roots of unemployment instead of settling for temporary solutions",
+   "l": "C1"
+  },
+  {
+   "s": "أصبح الاعتناء بالصحة النفسية أمرا لا يقل أهمية عن الاعتناء بالصحة الجسدية",
+   "t": "Taking care of mental health has become no less important than taking care of physical health",
+   "l": "C1"
+  },
+  {
+   "s": "رغم الصعوبات الكثيرة تمكن الفريق من إنجاز المهمة بدقة متناهية وفي الموعد المحدد",
+   "t": "Despite the many difficulties, the team managed to complete the task with extreme precision and on schedule",
+   "l": "C1"
+  },
+  {
+   "s": "يعتقد كثير من الخبراء أن وسائل التواصل الاجتماعي تؤثر سلبا على تركيز الطلاب",
+   "t": "Many experts believe that social media negatively affects students' concentration",
+   "l": "C1"
+  },
+  {
+   "s": "ينبغي للمجتمع أن يوفر فرصا متكافئة لجميع أفراده بغض النظر عن خلفياتهم",
+   "t": "Society should provide equal opportunities for all its members regardless of their backgrounds",
+   "l": "C1"
+  },
+  {
+   "s": "أشعر بقلق متزايد حيال المستقبل المهني في ظل المنافسة الشرسة بين الخريجين",
+   "t": "I feel increasing anxiety about my professional future amid the fierce competition among graduates",
+   "l": "C1"
+  },
+  {
+   "s": "تسعى الشركة إلى تعزيز ثقافة الابتكار من خلال تشجيع الموظفين على طرح أفكار جديدة",
+   "t": "The company seeks to strengthen a culture of innovation by encouraging employees to put forward new ideas",
+   "l": "C1"
+  },
+  {
+   "s": "من الضروري أن يخضع المرضى لفحوص دورية للكشف المبكر عن الأمراض المزمنة",
+   "t": "It is essential that patients undergo regular check-ups for the early detection of chronic diseases",
+   "l": "C1"
+  },
+  {
+   "s": "اتخذ المجلس قرارا حاسما يهدف إلى الحد من التلوث وحماية البيئة للأجيال القادمة",
+   "t": "The council made a decisive decision aimed at reducing pollution and protecting the environment for future generations",
+   "l": "C1"
+  },
+  {
+   "s": "على الرغم من اختلاف آرائنا فإنني أحترم وجهة نظرك وأقدر صراحتك في النقاش",
+   "t": "Despite our differing opinions, I respect your point of view and appreciate your candor in the discussion",
+   "l": "C1"
+  },
+  {
+   "s": "تتطلب إدارة الوقت بفعالية انضباطا ذاتيا صارما وقدرة على تحديد الأولويات بوضوح",
+   "t": "Managing time effectively requires strict self-discipline and the ability to set priorities clearly",
+   "l": "C1"
+  },
+  {
+   "s": "يرى المحللون أن التفاوت الاقتصادي المتزايد يهدد تماسك المجتمع واستقراره على المدى الطويل",
+   "t": "Analysts believe that growing economic inequality threatens the cohesion and stability of society in the long term",
+   "l": "C1"
+  }
+ ],
+ "rtl": true
+}

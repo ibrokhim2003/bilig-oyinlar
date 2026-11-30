@@ -1,0 +1,3934 @@
+{
+ "lang": "ko",
+ "ui": "en",
+ "words": [
+  {
+   "w": "엄마",
+   "t": "mom",
+   "e": "👩",
+   "l": "A1",
+   "p": "eomma"
+  },
+  {
+   "w": "아빠",
+   "t": "dad",
+   "e": "👨",
+   "l": "A1",
+   "p": "appa"
+  },
+  {
+   "w": "형",
+   "t": "older brother (for a male)",
+   "e": "👦",
+   "l": "A1",
+   "p": "hyeong"
+  },
+  {
+   "w": "누나",
+   "t": "older sister (for a male)",
+   "e": "👧",
+   "l": "A1",
+   "p": "nuna"
+  },
+  {
+   "w": "동생",
+   "t": "younger sibling",
+   "e": "👶",
+   "l": "A1",
+   "p": "dongsaeng"
+  },
+  {
+   "w": "할머니",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A1",
+   "p": "halmeoni"
+  },
+  {
+   "w": "할아버지",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A1",
+   "p": "harabeoji"
+  },
+  {
+   "w": "가족",
+   "t": "family",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "gajok"
+  },
+  {
+   "w": "아기",
+   "t": "baby",
+   "e": "👶",
+   "l": "A1",
+   "p": "agi"
+  },
+  {
+   "w": "친구",
+   "t": "friend",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "chingu"
+  },
+  {
+   "w": "남자",
+   "t": "man",
+   "e": "👨",
+   "l": "A1",
+   "p": "namja"
+  },
+  {
+   "w": "여자",
+   "t": "woman",
+   "e": "👩",
+   "l": "A1",
+   "p": "yeoja"
+  },
+  {
+   "w": "선생님",
+   "t": "teacher",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "seonsaengnim"
+  },
+  {
+   "w": "학생",
+   "t": "student",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "haksaeng"
+  },
+  {
+   "w": "머리",
+   "t": "head",
+   "e": "",
+   "l": "A1",
+   "p": "meori"
+  },
+  {
+   "w": "얼굴",
+   "t": "face",
+   "e": "🙂",
+   "l": "A1",
+   "p": "eolgul"
+  },
+  {
+   "w": "눈",
+   "t": "eye",
+   "e": "👁️",
+   "l": "A1",
+   "p": "nun"
+  },
+  {
+   "w": "코",
+   "t": "nose",
+   "e": "👃",
+   "l": "A1",
+   "p": "ko"
+  },
+  {
+   "w": "입",
+   "t": "mouth",
+   "e": "👄",
+   "l": "A1",
+   "p": "ip"
+  },
+  {
+   "w": "귀",
+   "t": "ear",
+   "e": "👂",
+   "l": "A1",
+   "p": "gwi"
+  },
+  {
+   "w": "손",
+   "t": "hand",
+   "e": "✋",
+   "l": "A1",
+   "p": "son"
+  },
+  {
+   "w": "발",
+   "t": "foot",
+   "e": "🦶",
+   "l": "A1",
+   "p": "bal"
+  },
+  {
+   "w": "다리",
+   "t": "leg",
+   "e": "🦵",
+   "l": "A1",
+   "p": "dari"
+  },
+  {
+   "w": "배",
+   "t": "stomach",
+   "e": "",
+   "l": "A1",
+   "p": "bae"
+  },
+  {
+   "w": "아프다",
+   "t": "to be sick, to hurt",
+   "e": "🤒",
+   "l": "A1",
+   "p": "apeuda"
+  },
+  {
+   "w": "병원",
+   "t": "hospital",
+   "e": "🏥",
+   "l": "A1",
+   "p": "byeongwon"
+  },
+  {
+   "w": "의사",
+   "t": "doctor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "uisa"
+  },
+  {
+   "w": "약",
+   "t": "medicine",
+   "e": "💊",
+   "l": "A1",
+   "p": "yak"
+  },
+  {
+   "w": "감기",
+   "t": "cold (illness)",
+   "e": "🤧",
+   "l": "A1",
+   "p": "gamgi"
+  },
+  {
+   "w": "건강",
+   "t": "health",
+   "e": "💪",
+   "l": "A1",
+   "p": "geongang"
+  },
+  {
+   "w": "기쁘다",
+   "t": "to be glad",
+   "e": "😊",
+   "l": "A1",
+   "p": "gippeuda"
+  },
+  {
+   "w": "슬프다",
+   "t": "to be sad",
+   "e": "😢",
+   "l": "A1",
+   "p": "seulpeuda"
+  },
+  {
+   "w": "행복하다",
+   "t": "to be happy",
+   "e": "😄",
+   "l": "A1",
+   "p": "haengbokhada"
+  },
+  {
+   "w": "화나다",
+   "t": "to be angry",
+   "e": "😠",
+   "l": "A1",
+   "p": "hwanada"
+  },
+  {
+   "w": "무섭다",
+   "t": "to be scared",
+   "e": "😨",
+   "l": "A1",
+   "p": "museopda"
+  },
+  {
+   "w": "피곤하다",
+   "t": "to be tired",
+   "e": "😴",
+   "l": "A1",
+   "p": "pigonhada"
+  },
+  {
+   "w": "착하다",
+   "t": "to be kind",
+   "e": "😇",
+   "l": "A1",
+   "p": "chakhada"
+  },
+  {
+   "w": "사랑",
+   "t": "love",
+   "e": "❤️",
+   "l": "A1",
+   "p": "sarang"
+  },
+  {
+   "w": "좋아하다",
+   "t": "to like",
+   "e": "🥰",
+   "l": "A1",
+   "p": "joahada"
+  },
+  {
+   "w": "집",
+   "t": "house",
+   "e": "🏠",
+   "l": "A1",
+   "p": "jip"
+  },
+  {
+   "w": "방",
+   "t": "room",
+   "e": "",
+   "l": "A1",
+   "p": "bang"
+  },
+  {
+   "w": "문",
+   "t": "door",
+   "e": "🚪",
+   "l": "A1",
+   "p": "mun"
+  },
+  {
+   "w": "창문",
+   "t": "window",
+   "e": "🪟",
+   "l": "A1",
+   "p": "changmun"
+  },
+  {
+   "w": "침대",
+   "t": "bed",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "chimdae"
+  },
+  {
+   "w": "의자",
+   "t": "chair",
+   "e": "🪑",
+   "l": "A1",
+   "p": "uija"
+  },
+  {
+   "w": "밥",
+   "t": "cooked rice, meal",
+   "e": "🍚",
+   "l": "A1",
+   "p": "bap"
+  },
+  {
+   "w": "물",
+   "t": "water",
+   "e": "💧",
+   "l": "A1",
+   "p": "mul"
+  },
+  {
+   "w": "우유",
+   "t": "milk",
+   "e": "🥛",
+   "l": "A1",
+   "p": "uyu"
+  },
+  {
+   "w": "빵",
+   "t": "bread",
+   "e": "🍞",
+   "l": "A1",
+   "p": "ppang"
+  },
+  {
+   "w": "사과",
+   "t": "apple",
+   "e": "🍎",
+   "l": "A1",
+   "p": "sagwa"
+  },
+  {
+   "w": "계란",
+   "t": "egg",
+   "e": "🥚",
+   "l": "A1",
+   "p": "gyeran"
+  },
+  {
+   "w": "고기",
+   "t": "meat",
+   "e": "🥩",
+   "l": "A1",
+   "p": "gogi"
+  },
+  {
+   "w": "커피",
+   "t": "coffee",
+   "e": "☕",
+   "l": "A1",
+   "p": "keopi"
+  },
+  {
+   "w": "바지",
+   "t": "trousers",
+   "e": "👖",
+   "l": "A1",
+   "p": "baji"
+  },
+  {
+   "w": "치마",
+   "t": "skirt",
+   "e": "👗",
+   "l": "A1",
+   "p": "chima"
+  },
+  {
+   "w": "모자",
+   "t": "hat",
+   "e": "🧢",
+   "l": "A1",
+   "p": "moja"
+  },
+  {
+   "w": "신발",
+   "t": "shoes",
+   "e": "👟",
+   "l": "A1",
+   "p": "sinbal"
+  },
+  {
+   "w": "가게",
+   "t": "shop",
+   "e": "🏪",
+   "l": "A1",
+   "p": "gage"
+  },
+  {
+   "w": "시장",
+   "t": "market",
+   "e": "🛒",
+   "l": "A1",
+   "p": "sijang"
+  },
+  {
+   "w": "돈",
+   "t": "money",
+   "e": "💵",
+   "l": "A1",
+   "p": "don"
+  },
+  {
+   "w": "비싸다",
+   "t": "expensive",
+   "e": "",
+   "l": "A1",
+   "p": "bissada"
+  },
+  {
+   "w": "싸다",
+   "t": "cheap",
+   "e": "",
+   "l": "A1",
+   "p": "ssada"
+  },
+  {
+   "w": "도시",
+   "t": "city",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "dosi"
+  },
+  {
+   "w": "길",
+   "t": "road",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "gil"
+  },
+  {
+   "w": "학교",
+   "t": "school",
+   "e": "🏫",
+   "l": "A1",
+   "p": "hakgyo"
+  },
+  {
+   "w": "버스",
+   "t": "bus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "beoseu"
+  },
+  {
+   "w": "지하철",
+   "t": "subway",
+   "e": "🚇",
+   "l": "A1",
+   "p": "jihacheol"
+  },
+  {
+   "w": "택시",
+   "t": "taxi",
+   "e": "🚕",
+   "l": "A1",
+   "p": "taeksi"
+  },
+  {
+   "w": "자전거",
+   "t": "bicycle",
+   "e": "🚲",
+   "l": "A1",
+   "p": "jajeongeo"
+  },
+  {
+   "w": "기차",
+   "t": "train",
+   "e": "🚆",
+   "l": "A1",
+   "p": "gicha"
+  },
+  {
+   "w": "비행기",
+   "t": "airplane",
+   "e": "✈️",
+   "l": "A1",
+   "p": "bihaenggi"
+  },
+  {
+   "w": "가방",
+   "t": "bag",
+   "e": "🎒",
+   "l": "A1",
+   "p": "gabang"
+  },
+  {
+   "w": "산",
+   "t": "mountain",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "san"
+  },
+  {
+   "w": "바다",
+   "t": "sea",
+   "e": "🌊",
+   "l": "A1",
+   "p": "bada"
+  },
+  {
+   "w": "꽃",
+   "t": "flower",
+   "e": "🌸",
+   "l": "A1",
+   "p": "kkot"
+  },
+  {
+   "w": "강아지",
+   "t": "puppy, dog",
+   "e": "🐶",
+   "l": "A1",
+   "p": "gangaji"
+  },
+  {
+   "w": "고양이",
+   "t": "cat",
+   "e": "🐱",
+   "l": "A1",
+   "p": "goyangi"
+  },
+  {
+   "w": "비",
+   "t": "rain",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "bi"
+  },
+  {
+   "w": "회사",
+   "t": "company",
+   "e": "🏢",
+   "l": "A1",
+   "p": "hoesa"
+  },
+  {
+   "w": "일",
+   "t": "work",
+   "e": "💼",
+   "l": "A1",
+   "p": "il"
+  },
+  {
+   "w": "공부",
+   "t": "study",
+   "e": "📚",
+   "l": "A1",
+   "p": "gongbu"
+  },
+  {
+   "w": "책",
+   "t": "book",
+   "e": "📖",
+   "l": "A1",
+   "p": "chaek"
+  },
+  {
+   "w": "컴퓨터",
+   "t": "computer",
+   "e": "💻",
+   "l": "A1",
+   "p": "keompyuteo"
+  },
+  {
+   "w": "전화",
+   "t": "phone call",
+   "e": "📞",
+   "l": "A1",
+   "p": "jeonhwa"
+  },
+  {
+   "w": "휴대폰",
+   "t": "mobile phone",
+   "e": "📱",
+   "l": "A1",
+   "p": "hyudaepon"
+  },
+  {
+   "w": "인터넷",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "inteonet"
+  },
+  {
+   "w": "시간",
+   "t": "time",
+   "e": "⏰",
+   "l": "A1",
+   "p": "sigan"
+  },
+  {
+   "w": "오늘",
+   "t": "today",
+   "e": "📅",
+   "l": "A1",
+   "p": "oneul"
+  },
+  {
+   "w": "내일",
+   "t": "tomorrow",
+   "e": "",
+   "l": "A1",
+   "p": "naeil"
+  },
+  {
+   "w": "어제",
+   "t": "yesterday",
+   "e": "",
+   "l": "A1",
+   "p": "eoje"
+  },
+  {
+   "w": "지금",
+   "t": "now",
+   "e": "",
+   "l": "A1",
+   "p": "jigeum"
+  },
+  {
+   "w": "아침",
+   "t": "morning",
+   "e": "🌅",
+   "l": "A1",
+   "p": "achim"
+  },
+  {
+   "w": "가격",
+   "t": "price",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "gagyeok"
+  },
+  {
+   "w": "은행",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A1",
+   "p": "eunhaeng"
+  },
+  {
+   "w": "사람",
+   "t": "person",
+   "e": "🧍",
+   "l": "A1",
+   "p": "saram"
+  },
+  {
+   "w": "영화",
+   "t": "movie",
+   "e": "🎬",
+   "l": "A1",
+   "p": "yeonghwa"
+  },
+  {
+   "w": "음악",
+   "t": "music",
+   "e": "🎵",
+   "l": "A1",
+   "p": "eumak"
+  },
+  {
+   "w": "운동",
+   "t": "exercise",
+   "e": "🏃",
+   "l": "A1",
+   "p": "undong"
+  },
+  {
+   "w": "축구",
+   "t": "soccer",
+   "e": "⚽",
+   "l": "A1",
+   "p": "chukgu"
+  },
+  {
+   "w": "일하다",
+   "t": "to work",
+   "e": "💼",
+   "l": "A1",
+   "p": "ilhada"
+  },
+  {
+   "w": "공부하다",
+   "t": "to study",
+   "e": "📚",
+   "l": "A1",
+   "p": "gongbuhada"
+  },
+  {
+   "w": "사다",
+   "t": "to buy",
+   "e": "🛒",
+   "l": "A1",
+   "p": "sada"
+  },
+  {
+   "w": "가다",
+   "t": "to go",
+   "e": "🚶",
+   "l": "A1",
+   "p": "gada"
+  },
+  {
+   "w": "오다",
+   "t": "to come",
+   "e": "",
+   "l": "A1",
+   "p": "oda"
+  },
+  {
+   "w": "만나다",
+   "t": "to meet",
+   "e": "🤝",
+   "l": "A1",
+   "p": "mannada"
+  },
+  {
+   "w": "크다",
+   "t": "big",
+   "e": "🐘",
+   "l": "A1",
+   "p": "keuda"
+  },
+  {
+   "w": "작다",
+   "t": "small",
+   "e": "🐜",
+   "l": "A1",
+   "p": "jakda"
+  },
+  {
+   "w": "바쁘다",
+   "t": "busy",
+   "e": "",
+   "l": "A1",
+   "p": "bappeuda"
+  },
+  {
+   "w": "빨리",
+   "t": "quickly",
+   "e": "💨",
+   "l": "A1",
+   "p": "ppalli"
+  },
+  {
+   "w": "매일",
+   "t": "every day",
+   "e": "📆",
+   "l": "A1",
+   "p": "maeil"
+  },
+  {
+   "w": "부모님",
+   "t": "parents",
+   "e": "👫",
+   "l": "A2",
+   "p": "bumonim"
+  },
+  {
+   "w": "형제",
+   "t": "brothers",
+   "e": "👬",
+   "l": "A2",
+   "p": "hyeongje"
+  },
+  {
+   "w": "자매",
+   "t": "sisters",
+   "e": "👭",
+   "l": "A2",
+   "p": "jamae"
+  },
+  {
+   "w": "어른",
+   "t": "adult",
+   "e": "🧑",
+   "l": "A2",
+   "p": "eoreun"
+  },
+  {
+   "w": "이웃",
+   "t": "neighbor",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "iut"
+  },
+  {
+   "w": "동료",
+   "t": "colleague",
+   "e": "💼",
+   "l": "A2",
+   "p": "dongnyo"
+  },
+  {
+   "w": "등",
+   "t": "back",
+   "e": "",
+   "l": "A2",
+   "p": "deung"
+  },
+  {
+   "w": "열",
+   "t": "fever",
+   "e": "🤒",
+   "l": "A2",
+   "p": "yeol"
+  },
+  {
+   "w": "기침",
+   "t": "cough",
+   "e": "😷",
+   "l": "A2",
+   "p": "gichim"
+  },
+  {
+   "w": "기분",
+   "t": "mood, feeling",
+   "e": "",
+   "l": "A2",
+   "p": "gibun"
+  },
+  {
+   "w": "화가 나다",
+   "t": "to get angry",
+   "e": "😠",
+   "l": "A2",
+   "p": "hwaga nada"
+  },
+  {
+   "w": "친절하다",
+   "t": "kind",
+   "e": "🤗",
+   "l": "A2",
+   "p": "chinjeolhada"
+  },
+  {
+   "w": "성격",
+   "t": "personality",
+   "e": "",
+   "l": "A2",
+   "p": "seonggyeok"
+  },
+  {
+   "w": "부지런하다",
+   "t": "diligent",
+   "e": "🐝",
+   "l": "A2",
+   "p": "bujireonhada"
+  },
+  {
+   "w": "사랑하다",
+   "t": "to love",
+   "e": "❤️",
+   "l": "A2",
+   "p": "saranghada"
+  },
+  {
+   "w": "냉장고",
+   "t": "refrigerator",
+   "e": "🧊",
+   "l": "A2",
+   "p": "naengjanggo"
+  },
+  {
+   "w": "부엌",
+   "t": "kitchen",
+   "e": "🍳",
+   "l": "A2",
+   "p": "bueok"
+  },
+  {
+   "w": "계단",
+   "t": "stairs",
+   "e": "🪜",
+   "l": "A2",
+   "p": "gyedan"
+  },
+  {
+   "w": "과일",
+   "t": "fruit",
+   "e": "🍎",
+   "l": "A2",
+   "p": "gwail"
+  },
+  {
+   "w": "야채",
+   "t": "vegetables",
+   "e": "🥦",
+   "l": "A2",
+   "p": "yachae"
+  },
+  {
+   "w": "주스",
+   "t": "juice",
+   "e": "🧃",
+   "l": "A2",
+   "p": "juseu"
+  },
+  {
+   "w": "맛있다",
+   "t": "delicious",
+   "e": "😋",
+   "l": "A2",
+   "p": "masitda"
+  },
+  {
+   "w": "배고프다",
+   "t": "to be hungry",
+   "e": "🤤",
+   "l": "A2",
+   "p": "baegopeuda"
+  },
+  {
+   "w": "공원",
+   "t": "park",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "gongwon"
+  },
+  {
+   "w": "버스 정류장",
+   "t": "bus stop",
+   "e": "🚏",
+   "l": "A2",
+   "p": "beoseu jeongnyujang"
+  },
+  {
+   "w": "공항",
+   "t": "airport",
+   "e": "🛫",
+   "l": "A2",
+   "p": "gonghang"
+  },
+  {
+   "w": "표",
+   "t": "ticket",
+   "e": "🎫",
+   "l": "A2",
+   "p": "pyo"
+  },
+  {
+   "w": "여행",
+   "t": "trip",
+   "e": "🧳",
+   "l": "A2",
+   "p": "yeohaeng"
+  },
+  {
+   "w": "호텔",
+   "t": "hotel",
+   "e": "🏨",
+   "l": "A2",
+   "p": "hotel"
+  },
+  {
+   "w": "강",
+   "t": "river",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "gang"
+  },
+  {
+   "w": "새",
+   "t": "bird",
+   "e": "🐦",
+   "l": "A2",
+   "p": "sae"
+  },
+  {
+   "w": "바람",
+   "t": "wind",
+   "e": "💨",
+   "l": "A2",
+   "p": "baram"
+  },
+  {
+   "w": "흐리다",
+   "t": "cloudy",
+   "e": "☁️",
+   "l": "A2",
+   "p": "heurida"
+  },
+  {
+   "w": "회의",
+   "t": "meeting",
+   "e": "👥",
+   "l": "A2",
+   "p": "hoeui"
+  },
+  {
+   "w": "월급",
+   "t": "monthly salary",
+   "e": "💵",
+   "l": "A2",
+   "p": "wolgeup"
+  },
+  {
+   "w": "시험",
+   "t": "exam",
+   "e": "📝",
+   "l": "A2",
+   "p": "siheom"
+  },
+  {
+   "w": "숙제",
+   "t": "homework",
+   "e": "📚",
+   "l": "A2",
+   "p": "sukje"
+  },
+  {
+   "w": "졸업하다",
+   "t": "to graduate",
+   "e": "🎓",
+   "l": "A2",
+   "p": "joreobhada"
+  },
+  {
+   "w": "문자",
+   "t": "text message",
+   "e": "💬",
+   "l": "A2",
+   "p": "munja"
+  },
+  {
+   "w": "약속",
+   "t": "appointment, promise",
+   "e": "🤝",
+   "l": "A2",
+   "p": "yaksok"
+  },
+  {
+   "w": "늦다",
+   "t": "to be late",
+   "e": "🐢",
+   "l": "A2",
+   "p": "neutda"
+  },
+  {
+   "w": "저축하다",
+   "t": "to save money",
+   "e": "🐷",
+   "l": "A2",
+   "p": "jeochukhada"
+  },
+  {
+   "w": "사회",
+   "t": "society",
+   "e": "",
+   "l": "A2",
+   "p": "sahoe"
+  },
+  {
+   "w": "문화",
+   "t": "culture",
+   "e": "🎭",
+   "l": "A2",
+   "p": "munhwa"
+  },
+  {
+   "w": "뉴스",
+   "t": "news",
+   "e": "📰",
+   "l": "A2",
+   "p": "nyuseu"
+  },
+  {
+   "w": "취미",
+   "t": "hobby",
+   "e": "🎨",
+   "l": "A2",
+   "p": "chwimi"
+  },
+  {
+   "w": "운동하다",
+   "t": "to exercise",
+   "e": "🏃",
+   "l": "A2",
+   "p": "undonghada"
+  },
+  {
+   "w": "노래하다",
+   "t": "to sing",
+   "e": "🎤",
+   "l": "A2",
+   "p": "noraehada"
+  },
+  {
+   "w": "사진",
+   "t": "photo",
+   "e": "📷",
+   "l": "A2",
+   "p": "sajin"
+  },
+  {
+   "w": "여행하다",
+   "t": "to travel",
+   "e": "🧳",
+   "l": "A2",
+   "p": "yeohaenghada"
+  },
+  {
+   "w": "준비하다",
+   "t": "to prepare",
+   "e": "",
+   "l": "A2",
+   "p": "junbihada"
+  },
+  {
+   "w": "시작하다",
+   "t": "to start",
+   "e": "▶️",
+   "l": "A2",
+   "p": "sijakhada"
+  },
+  {
+   "w": "끝나다",
+   "t": "to end",
+   "e": "🏁",
+   "l": "A2",
+   "p": "kkeunnada"
+  },
+  {
+   "w": "중요하다",
+   "t": "to be important",
+   "e": "❗",
+   "l": "A2",
+   "p": "jungyohada"
+  },
+  {
+   "w": "어렵다",
+   "t": "to be difficult",
+   "e": "😣",
+   "l": "A2",
+   "p": "eoryeopda"
+  },
+  {
+   "w": "쉽다",
+   "t": "to be easy",
+   "e": "👍",
+   "l": "A2",
+   "p": "swipda"
+  },
+  {
+   "w": "자주",
+   "t": "often",
+   "e": "",
+   "l": "A2",
+   "p": "jaju"
+  },
+  {
+   "w": "가끔",
+   "t": "sometimes",
+   "e": "",
+   "l": "A2",
+   "p": "gakkeum"
+  },
+  {
+   "w": "벌써",
+   "t": "already",
+   "e": "",
+   "l": "A2",
+   "p": "beolsseo"
+  },
+  {
+   "w": "아직",
+   "t": "still, yet",
+   "e": "",
+   "l": "A2",
+   "p": "ajik"
+  },
+  {
+   "w": "친척",
+   "t": "relative",
+   "e": "",
+   "l": "B1",
+   "p": "chincheok"
+  },
+  {
+   "w": "외모",
+   "t": "appearance",
+   "e": "",
+   "l": "B1",
+   "p": "oemo"
+  },
+  {
+   "w": "증상",
+   "t": "symptom",
+   "e": "",
+   "l": "B1",
+   "p": "jeungsang"
+  },
+  {
+   "w": "치료",
+   "t": "treatment",
+   "e": "",
+   "l": "B1",
+   "p": "chiryo"
+  },
+  {
+   "w": "회복",
+   "t": "recovery",
+   "e": "",
+   "l": "B1",
+   "p": "hoebok"
+  },
+  {
+   "w": "스트레스",
+   "t": "stress",
+   "e": "",
+   "l": "B1",
+   "p": "seuteureseu"
+  },
+  {
+   "w": "감정",
+   "t": "emotion",
+   "e": "",
+   "l": "B1",
+   "p": "gamjeong"
+  },
+  {
+   "w": "외롭다",
+   "t": "lonely",
+   "e": "",
+   "l": "B1",
+   "p": "oeropda"
+  },
+  {
+   "w": "불안하다",
+   "t": "anxious",
+   "e": "",
+   "l": "B1",
+   "p": "buranhada"
+  },
+  {
+   "w": "자랑스럽다",
+   "t": "proud",
+   "e": "",
+   "l": "B1",
+   "p": "jarangseureopda"
+  },
+  {
+   "w": "부끄럽다",
+   "t": "ashamed",
+   "e": "",
+   "l": "B1",
+   "p": "bukkeureopda"
+  },
+  {
+   "w": "실망",
+   "t": "disappointment",
+   "e": "",
+   "l": "B1",
+   "p": "silmang"
+  },
+  {
+   "w": "질투",
+   "t": "jealousy",
+   "e": "",
+   "l": "B1",
+   "p": "jiltu"
+  },
+  {
+   "w": "솔직하다",
+   "t": "honest",
+   "e": "",
+   "l": "B1",
+   "p": "soljikhada"
+  },
+  {
+   "w": "성실하다",
+   "t": "diligent",
+   "e": "",
+   "l": "B1",
+   "p": "seongsilhada"
+  },
+  {
+   "w": "게으르다",
+   "t": "lazy",
+   "e": "",
+   "l": "B1",
+   "p": "geeureuda"
+  },
+  {
+   "w": "예의",
+   "t": "manners",
+   "e": "",
+   "l": "B1",
+   "p": "yeui"
+  },
+  {
+   "w": "고집",
+   "t": "stubbornness",
+   "e": "",
+   "l": "B1",
+   "p": "gojip"
+  },
+  {
+   "w": "관계",
+   "t": "relationship",
+   "e": "",
+   "l": "B1",
+   "p": "gwangye"
+  },
+  {
+   "w": "우정",
+   "t": "friendship",
+   "e": "",
+   "l": "B1",
+   "p": "ujeong"
+  },
+  {
+   "w": "신뢰",
+   "t": "trust",
+   "e": "",
+   "l": "B1",
+   "p": "sillwoe"
+  },
+  {
+   "w": "갈등",
+   "t": "conflict",
+   "e": "",
+   "l": "B1",
+   "p": "galdeung"
+  },
+  {
+   "w": "오해",
+   "t": "misunderstanding",
+   "e": "",
+   "l": "B1",
+   "p": "ohae"
+  },
+  {
+   "w": "화해",
+   "t": "reconciliation",
+   "e": "",
+   "l": "B1",
+   "p": "hwahae"
+  },
+  {
+   "w": "이혼",
+   "t": "divorce",
+   "e": "",
+   "l": "B1",
+   "p": "ihon"
+  },
+  {
+   "w": "결혼",
+   "t": "marriage",
+   "e": "",
+   "l": "B1",
+   "p": "gyeolhon"
+  },
+  {
+   "w": "세대",
+   "t": "generation",
+   "e": "",
+   "l": "B1",
+   "p": "sedae"
+  },
+  {
+   "w": "어깨",
+   "t": "shoulder",
+   "e": "",
+   "l": "B1",
+   "p": "eokkae"
+  },
+  {
+   "w": "허리",
+   "t": "waist",
+   "e": "",
+   "l": "B1",
+   "p": "heori"
+  },
+  {
+   "w": "피부",
+   "t": "skin",
+   "e": "",
+   "l": "B1",
+   "p": "pibu"
+  },
+  {
+   "w": "체력",
+   "t": "stamina",
+   "e": "",
+   "l": "B1",
+   "p": "cheryeok"
+  },
+  {
+   "w": "습관",
+   "t": "habit",
+   "e": "",
+   "l": "B1",
+   "p": "seupgwan"
+  },
+  {
+   "w": "걱정",
+   "t": "worry",
+   "e": "",
+   "l": "B1",
+   "p": "geokjeong"
+  },
+  {
+   "w": "존경하다",
+   "t": "to respect",
+   "e": "",
+   "l": "B1",
+   "p": "jongyeonghada"
+  },
+  {
+   "w": "아파트",
+   "t": "apartment",
+   "e": "",
+   "l": "B1",
+   "p": "apateu"
+  },
+  {
+   "w": "이사",
+   "t": "moving house",
+   "e": "",
+   "l": "B1",
+   "p": "isa"
+  },
+  {
+   "w": "집세",
+   "t": "rent",
+   "e": "",
+   "l": "B1",
+   "p": "jipse"
+  },
+  {
+   "w": "가구",
+   "t": "furniture",
+   "e": "",
+   "l": "B1",
+   "p": "gagu"
+  },
+  {
+   "w": "청소하다",
+   "t": "to clean",
+   "e": "",
+   "l": "B1",
+   "p": "cheongsohada"
+  },
+  {
+   "w": "요리하다",
+   "t": "to cook",
+   "e": "",
+   "l": "B1",
+   "p": "yorihada"
+  },
+  {
+   "w": "재료",
+   "t": "ingredient",
+   "e": "",
+   "l": "B1",
+   "p": "jaeryo"
+  },
+  {
+   "w": "디저트",
+   "t": "dessert",
+   "e": "",
+   "l": "B1",
+   "p": "dijeoteu"
+  },
+  {
+   "w": "음료수",
+   "t": "beverage",
+   "e": "",
+   "l": "B1",
+   "p": "eumnyosu"
+  },
+  {
+   "w": "식당",
+   "t": "restaurant",
+   "e": "",
+   "l": "B1",
+   "p": "sikdang"
+  },
+  {
+   "w": "예약하다",
+   "t": "to reserve",
+   "e": "",
+   "l": "B1",
+   "p": "yeyakada"
+  },
+  {
+   "w": "외투",
+   "t": "overcoat",
+   "e": "",
+   "l": "B1",
+   "p": "oetu"
+  },
+  {
+   "w": "어울리다",
+   "t": "to suit",
+   "e": "",
+   "l": "B1",
+   "p": "eoullida"
+  },
+  {
+   "w": "사이즈",
+   "t": "size",
+   "e": "",
+   "l": "B1",
+   "p": "saijeu"
+  },
+  {
+   "w": "입어 보다",
+   "t": "to try on",
+   "e": "",
+   "l": "B1",
+   "p": "ibeo boda"
+  },
+  {
+   "w": "할인",
+   "t": "discount",
+   "e": "",
+   "l": "B1",
+   "p": "harin"
+  },
+  {
+   "w": "영수증",
+   "t": "receipt",
+   "e": "",
+   "l": "B1",
+   "p": "yeongsujeung"
+  },
+  {
+   "w": "환불",
+   "t": "refund",
+   "e": "",
+   "l": "B1",
+   "p": "hwanbul"
+  },
+  {
+   "w": "교통",
+   "t": "traffic",
+   "e": "",
+   "l": "B1",
+   "p": "gyotong"
+  },
+  {
+   "w": "지하철역",
+   "t": "subway station",
+   "e": "",
+   "l": "B1",
+   "p": "jihacheolyeok"
+  },
+  {
+   "w": "환승하다",
+   "t": "to transfer",
+   "e": "",
+   "l": "B1",
+   "p": "hwanseunghada"
+  },
+  {
+   "w": "정류장",
+   "t": "bus stop",
+   "e": "",
+   "l": "B1",
+   "p": "jeongnyujang"
+  },
+  {
+   "w": "신호등",
+   "t": "traffic light",
+   "e": "",
+   "l": "B1",
+   "p": "sinhodeung"
+  },
+  {
+   "w": "주차장",
+   "t": "parking lot",
+   "e": "",
+   "l": "B1",
+   "p": "juchajang"
+  },
+  {
+   "w": "여권",
+   "t": "passport",
+   "e": "",
+   "l": "B1",
+   "p": "yeogwon"
+  },
+  {
+   "w": "짐",
+   "t": "luggage",
+   "e": "",
+   "l": "B1",
+   "p": "jim"
+  },
+  {
+   "w": "관광지",
+   "t": "tourist spot",
+   "e": "",
+   "l": "B1",
+   "p": "gwangwangji"
+  },
+  {
+   "w": "경험",
+   "t": "experience",
+   "e": "",
+   "l": "B1",
+   "p": "gyeongheom"
+  },
+  {
+   "w": "산책하다",
+   "t": "to take a walk",
+   "e": "",
+   "l": "B1",
+   "p": "sanchaekada"
+  },
+  {
+   "w": "풍경",
+   "t": "scenery",
+   "e": "",
+   "l": "B1",
+   "p": "punggyeong"
+  },
+  {
+   "w": "환경",
+   "t": "environment",
+   "e": "",
+   "l": "B1",
+   "p": "hwangyeong"
+  },
+  {
+   "w": "일기예보",
+   "t": "weather forecast",
+   "e": "",
+   "l": "B1",
+   "p": "ilgiyebo"
+  },
+  {
+   "w": "태풍",
+   "t": "typhoon",
+   "e": "",
+   "l": "B1",
+   "p": "taepung"
+  },
+  {
+   "w": "안개",
+   "t": "fog",
+   "e": "",
+   "l": "B1",
+   "p": "angae"
+  },
+  {
+   "w": "결정",
+   "t": "decision",
+   "e": "",
+   "l": "B1",
+   "p": "gyeoljeong"
+  },
+  {
+   "w": "향상되다",
+   "t": "to improve",
+   "e": "",
+   "l": "B1",
+   "p": "hyangsangdoeda"
+  },
+  {
+   "w": "면접",
+   "t": "job interview",
+   "e": "",
+   "l": "B1",
+   "p": "myeonjeop"
+  },
+  {
+   "w": "승진",
+   "t": "promotion",
+   "e": "",
+   "l": "B1",
+   "p": "seungjin"
+  },
+  {
+   "w": "퇴근하다",
+   "t": "to leave work",
+   "e": "",
+   "l": "B1",
+   "p": "toegeunhada"
+  },
+  {
+   "w": "장학금",
+   "t": "scholarship",
+   "e": "",
+   "l": "B1",
+   "p": "janghakgeum"
+  },
+  {
+   "w": "발표",
+   "t": "presentation",
+   "e": "",
+   "l": "B1",
+   "p": "balpyo"
+  },
+  {
+   "w": "과제",
+   "t": "assignment",
+   "e": "",
+   "l": "B1",
+   "p": "gwaje"
+  },
+  {
+   "w": "기술",
+   "t": "technology",
+   "e": "",
+   "l": "B1",
+   "p": "gisul"
+  },
+  {
+   "w": "비밀번호",
+   "t": "password",
+   "e": "",
+   "l": "B1",
+   "p": "bimilbeonho"
+  },
+  {
+   "w": "다운로드하다",
+   "t": "to download",
+   "e": "",
+   "l": "B1",
+   "p": "daunrodeuhada"
+  },
+  {
+   "w": "마감",
+   "t": "deadline",
+   "e": "",
+   "l": "B1",
+   "p": "magam"
+  },
+  {
+   "w": "일정",
+   "t": "schedule",
+   "e": "",
+   "l": "B1",
+   "p": "iljeong"
+  },
+  {
+   "w": "예산",
+   "t": "budget",
+   "e": "",
+   "l": "B1",
+   "p": "yesan"
+  },
+  {
+   "w": "낭비하다",
+   "t": "to waste",
+   "e": "",
+   "l": "B1",
+   "p": "nangbihada"
+  },
+  {
+   "w": "물가",
+   "t": "cost of living",
+   "e": "",
+   "l": "B1",
+   "p": "mulga"
+  },
+  {
+   "w": "자원봉사",
+   "t": "volunteering",
+   "e": "",
+   "l": "B1",
+   "p": "jawonbongsa"
+  },
+  {
+   "w": "등산",
+   "t": "hiking",
+   "e": "",
+   "l": "B1",
+   "p": "deungsan"
+  },
+  {
+   "w": "요리",
+   "t": "cooking",
+   "e": "",
+   "l": "B1",
+   "p": "yori"
+  },
+  {
+   "w": "사진을 찍다",
+   "t": "to take photos",
+   "e": "",
+   "l": "B1",
+   "p": "sajineul jjikda"
+  },
+  {
+   "w": "고민하다",
+   "t": "to worry over; to agonize",
+   "e": "",
+   "l": "B1",
+   "p": "gominhada"
+  },
+  {
+   "w": "노력하다",
+   "t": "to make an effort",
+   "e": "",
+   "l": "B1",
+   "p": "noryeokada"
+  },
+  {
+   "w": "포기하다",
+   "t": "to give up",
+   "e": "",
+   "l": "B1",
+   "p": "pogihada"
+  },
+  {
+   "w": "비교하다",
+   "t": "to compare",
+   "e": "",
+   "l": "B1",
+   "p": "bigyohada"
+  },
+  {
+   "w": "필요하다",
+   "t": "to be necessary",
+   "e": "",
+   "l": "B1",
+   "p": "piryohada"
+  },
+  {
+   "w": "편리하다",
+   "t": "to be convenient",
+   "e": "",
+   "l": "B1",
+   "p": "pyeollihada"
+  },
+  {
+   "w": "갑자기",
+   "t": "suddenly",
+   "e": "",
+   "l": "B1",
+   "p": "gapjagi"
+  },
+  {
+   "w": "점점",
+   "t": "gradually",
+   "e": "",
+   "l": "B1",
+   "p": "jeomjeom"
+  },
+  {
+   "w": "화해하다",
+   "t": "to reconcile",
+   "e": "",
+   "l": "B2",
+   "p": "hwahaehada"
+  },
+  {
+   "w": "배려",
+   "t": "consideration",
+   "e": "",
+   "l": "B2",
+   "p": "baeryeo"
+  },
+  {
+   "w": "자존심",
+   "t": "pride",
+   "e": "",
+   "l": "B2",
+   "p": "jajonsim"
+  },
+  {
+   "w": "소심하다",
+   "t": "timid",
+   "e": "",
+   "l": "B2",
+   "p": "sosimhada"
+  },
+  {
+   "w": "조카",
+   "t": "nephew or niece",
+   "e": "",
+   "l": "B2",
+   "p": "joka"
+  },
+  {
+   "w": "며느리",
+   "t": "daughter-in-law",
+   "e": "",
+   "l": "B2",
+   "p": "myeoneuri"
+  },
+  {
+   "w": "사위",
+   "t": "son-in-law",
+   "e": "",
+   "l": "B2",
+   "p": "sawi"
+  },
+  {
+   "w": "양육하다",
+   "t": "to raise a child",
+   "e": "",
+   "l": "B2",
+   "p": "yangyukada"
+  },
+  {
+   "w": "관절",
+   "t": "joint",
+   "e": "",
+   "l": "B2",
+   "p": "gwanjeol"
+  },
+  {
+   "w": "혈압",
+   "t": "blood pressure",
+   "e": "",
+   "l": "B2",
+   "p": "hyeorap"
+  },
+  {
+   "w": "면역력",
+   "t": "immunity",
+   "e": "",
+   "l": "B2",
+   "p": "myeonyeongnyeok"
+  },
+  {
+   "w": "회복하다",
+   "t": "to recover",
+   "e": "",
+   "l": "B2",
+   "p": "hoebokada"
+  },
+  {
+   "w": "부작용",
+   "t": "side effect",
+   "e": "",
+   "l": "B2",
+   "p": "bujagyong"
+  },
+  {
+   "w": "우울하다",
+   "t": "to feel depressed",
+   "e": "",
+   "l": "B2",
+   "p": "uulhada"
+  },
+  {
+   "w": "당황하다",
+   "t": "to be flustered",
+   "e": "",
+   "l": "B2",
+   "p": "danghwanghada"
+  },
+  {
+   "w": "서운하다",
+   "t": "to feel hurt",
+   "e": "",
+   "l": "B2",
+   "p": "seounhada"
+  },
+  {
+   "w": "감동하다",
+   "t": "to be moved",
+   "e": "",
+   "l": "B2",
+   "p": "gamdonghada"
+  },
+  {
+   "w": "정직하다",
+   "t": "honest",
+   "e": "",
+   "l": "B2",
+   "p": "jeongjikada"
+  },
+  {
+   "w": "관대하다",
+   "t": "generous; tolerant",
+   "e": "",
+   "l": "B2",
+   "p": "gwandaehada"
+  },
+  {
+   "w": "의지하다",
+   "t": "to rely on",
+   "e": "",
+   "l": "B2",
+   "p": "uijihada"
+  },
+  {
+   "w": "존중하다",
+   "t": "to respect",
+   "e": "",
+   "l": "B2",
+   "p": "jonjunghada"
+  },
+  {
+   "w": "난방",
+   "t": "heating",
+   "e": "",
+   "l": "B2",
+   "p": "nanbang"
+  },
+  {
+   "w": "환기",
+   "t": "ventilation",
+   "e": "",
+   "l": "B2",
+   "p": "hwangi"
+  },
+  {
+   "w": "세탁기",
+   "t": "washing machine",
+   "e": "",
+   "l": "B2",
+   "p": "setakgi"
+  },
+  {
+   "w": "조리법",
+   "t": "recipe",
+   "e": "",
+   "l": "B2",
+   "p": "joribeop"
+  },
+  {
+   "w": "유통기한",
+   "t": "expiration date",
+   "e": "",
+   "l": "B2",
+   "p": "yutonggihan"
+  },
+  {
+   "w": "입맛",
+   "t": "appetite, taste",
+   "e": "",
+   "l": "B2",
+   "p": "immat"
+  },
+  {
+   "w": "간식",
+   "t": "snack",
+   "e": "",
+   "l": "B2",
+   "p": "gansik"
+  },
+  {
+   "w": "주문하다",
+   "t": "to order",
+   "e": "",
+   "l": "B2",
+   "p": "jumunhada"
+  },
+  {
+   "w": "소화",
+   "t": "digestion",
+   "e": "",
+   "l": "B2",
+   "p": "sohwa"
+  },
+  {
+   "w": "소매",
+   "t": "sleeve",
+   "e": "",
+   "l": "B2",
+   "p": "somae"
+  },
+  {
+   "w": "치수",
+   "t": "size, measurement",
+   "e": "",
+   "l": "B2",
+   "p": "chisu"
+  },
+  {
+   "w": "정장",
+   "t": "formal suit",
+   "e": "",
+   "l": "B2",
+   "p": "jeongjang"
+  },
+  {
+   "w": "흄정",
+   "t": "flaw, defect",
+   "e": "",
+   "l": "B2",
+   "p": "heumjeong"
+  },
+  {
+   "w": "흄정하다",
+   "t": "to negotiate, haggle",
+   "e": "",
+   "l": "B2",
+   "p": "heungjeonghada"
+  },
+  {
+   "w": "교통체슝",
+   "t": "traffic jam",
+   "e": "",
+   "l": "B2",
+   "p": "gyotongcheung"
+  },
+  {
+   "w": "환승",
+   "t": "transfer (transit)",
+   "e": "",
+   "l": "B2",
+   "p": "hwanseung"
+  },
+  {
+   "w": "횥닚볎도",
+   "t": "crosswalk",
+   "e": "",
+   "l": "B2",
+   "p": "hoengdanbodo"
+  },
+  {
+   "w": "욎전멎허",
+   "t": "driver's license",
+   "e": "",
+   "l": "B2",
+   "p": "unjeonmyeonheo"
+  },
+  {
+   "w": "예앜",
+   "t": "reservation",
+   "e": "",
+   "l": "B2",
+   "p": "yeyak"
+  },
+  {
+   "w": "숙소",
+   "t": "accommodation",
+   "e": "",
+   "l": "B2",
+   "p": "sukso"
+  },
+  {
+   "w": "삎뱀",
+   "t": "sightseeing",
+   "e": "",
+   "l": "B2",
+   "p": "gwangwang"
+  },
+  {
+   "w": "쎈과",
+   "t": "excess",
+   "e": "",
+   "l": "B2",
+   "p": "chogwa"
+  },
+  {
+   "w": "산사태",
+   "t": "landslide",
+   "e": "",
+   "l": "B2",
+   "p": "sansatae"
+  },
+  {
+   "w": "전Ʞ",
+   "t": "valley",
+   "e": "",
+   "l": "B2",
+   "p": "gyegok"
+  },
+  {
+   "w": "멞종위Ʞ",
+   "t": "endangered",
+   "e": "",
+   "l": "B2",
+   "p": "myeoljongwigi"
+  },
+  {
+   "w": "가묄",
+   "t": "drought",
+   "e": "",
+   "l": "B2",
+   "p": "gamum"
+  },
+  {
+   "w": "Ʞ였찚",
+   "t": "temperature difference",
+   "e": "",
+   "l": "B2",
+   "p": "gionca"
+  },
+  {
+   "w": "협상하다",
+   "t": "to negotiate",
+   "e": "",
+   "l": "B2",
+   "p": "hyeopsanghada"
+  },
+  {
+   "w": "결과",
+   "t": "result, consequence",
+   "e": "",
+   "l": "B2",
+   "p": "gyeolgwa"
+  },
+  {
+   "w": "망설이다",
+   "t": "to hesitate",
+   "e": "",
+   "l": "B2",
+   "p": "mangseorida"
+  },
+  {
+   "w": "경력",
+   "t": "career, work experience",
+   "e": "",
+   "l": "B2",
+   "p": "gyeongnyeok"
+  },
+  {
+   "w": "투자",
+   "t": "investment",
+   "e": "",
+   "l": "B2",
+   "p": "tuja"
+  },
+  {
+   "w": "기한",
+   "t": "deadline",
+   "e": "",
+   "l": "B2",
+   "p": "gihan"
+  },
+  {
+   "w": "제출하다",
+   "t": "to submit",
+   "e": "",
+   "l": "B2",
+   "p": "jechulhada"
+  },
+  {
+   "w": "연구",
+   "t": "research",
+   "e": "",
+   "l": "B2",
+   "p": "yeongu"
+  },
+  {
+   "w": "전공",
+   "t": "major, field of study",
+   "e": "",
+   "l": "B2",
+   "p": "jeongong"
+  },
+  {
+   "w": "개발하다",
+   "t": "to develop",
+   "e": "",
+   "l": "B2",
+   "p": "gaebalhada"
+  },
+  {
+   "w": "개인정보",
+   "t": "personal information",
+   "e": "",
+   "l": "B2",
+   "p": "gaeinjeongbo"
+  },
+  {
+   "w": "업데이트하다",
+   "t": "to update",
+   "e": "",
+   "l": "B2",
+   "p": "eopdeiteuhada"
+  },
+  {
+   "w": "효율적",
+   "t": "efficient",
+   "e": "",
+   "l": "B2",
+   "p": "hyoyuljeok"
+  },
+  {
+   "w": "미루다",
+   "t": "to postpone",
+   "e": "",
+   "l": "B2",
+   "p": "miruda"
+  },
+  {
+   "w": "서두르다",
+   "t": "to hurry",
+   "e": "",
+   "l": "B2",
+   "p": "seodureuda"
+  },
+  {
+   "w": "차별",
+   "t": "discrimination",
+   "e": "",
+   "l": "B2",
+   "p": "chabyeol"
+  },
+  {
+   "w": "참여하다",
+   "t": "to participate",
+   "e": "",
+   "l": "B2",
+   "p": "chamyeohada"
+  },
+  {
+   "w": "수집하다",
+   "t": "to collect",
+   "e": "",
+   "l": "B2",
+   "p": "sujiphada"
+  },
+  {
+   "w": "극복하다",
+   "t": "to overcome",
+   "e": "",
+   "l": "B2",
+   "p": "geukbokhada"
+  },
+  {
+   "w": "고려하다",
+   "t": "to consider",
+   "e": "",
+   "l": "B2",
+   "p": "goryeohada"
+  },
+  {
+   "w": "신중하다",
+   "t": "cautious",
+   "e": "",
+   "l": "B2",
+   "p": "sinjunghada"
+  },
+  {
+   "w": "꾸준히",
+   "t": "steadily",
+   "e": "",
+   "l": "B2",
+   "p": "kkujunhi"
+  },
+  {
+   "w": "드디어",
+   "t": "finally, at last",
+   "e": "",
+   "l": "B2",
+   "p": "deudieo"
+  },
+  {
+   "w": "적극적",
+   "t": "active, proactive",
+   "e": "",
+   "l": "B2",
+   "p": "jeokgeukjeok"
+  },
+  {
+   "w": "책임",
+   "t": "responsibility",
+   "e": "",
+   "l": "B2",
+   "p": "chaegim"
+  },
+  {
+   "w": "경쟁",
+   "t": "competition",
+   "e": "",
+   "l": "B2",
+   "p": "gyeongjaeng"
+  },
+  {
+   "w": "부담스럽다",
+   "t": "burdensome",
+   "e": "",
+   "l": "B2",
+   "p": "budamseureopda"
+  },
+  {
+   "w": "조상",
+   "t": "ancestor",
+   "e": "",
+   "l": "C1",
+   "p": "josang"
+  },
+  {
+   "w": "후손",
+   "t": "descendant",
+   "e": "",
+   "l": "C1",
+   "p": "huson"
+  },
+  {
+   "w": "고아",
+   "t": "orphan",
+   "e": "",
+   "l": "C1",
+   "p": "goa"
+  },
+  {
+   "w": "후유증",
+   "t": "aftereffect",
+   "e": "",
+   "l": "C1",
+   "p": "huyujeung"
+  },
+  {
+   "w": "피로",
+   "t": "fatigue",
+   "e": "",
+   "l": "C1",
+   "p": "piro"
+  },
+  {
+   "w": "불안",
+   "t": "anxiety",
+   "e": "",
+   "l": "C1",
+   "p": "buran"
+  },
+  {
+   "w": "우울",
+   "t": "depression, gloom",
+   "e": "",
+   "l": "C1",
+   "p": "uul"
+  },
+  {
+   "w": "외로움",
+   "t": "loneliness",
+   "e": "",
+   "l": "C1",
+   "p": "oeroum"
+  },
+  {
+   "w": "그리움",
+   "t": "longing",
+   "e": "",
+   "l": "C1",
+   "p": "geurium"
+  },
+  {
+   "w": "뿌듯하다",
+   "t": "to feel proud, fulfilled",
+   "e": "",
+   "l": "C1",
+   "p": "ppeudeutada"
+  },
+  {
+   "w": "원망하다",
+   "t": "to resent",
+   "e": "",
+   "l": "C1",
+   "p": "wonmanghada"
+  },
+  {
+   "w": "겸손하다",
+   "t": "to be humble",
+   "e": "",
+   "l": "C1",
+   "p": "gyeomsonhada"
+  },
+  {
+   "w": "예민하다",
+   "t": "to be sensitive",
+   "e": "",
+   "l": "C1",
+   "p": "yeminhada"
+  },
+  {
+   "w": "털털하다",
+   "t": "to be easygoing",
+   "e": "",
+   "l": "C1",
+   "p": "teolteolhada"
+  },
+  {
+   "w": "유대감",
+   "t": "sense of bond",
+   "e": "",
+   "l": "C1",
+   "p": "yudaegam"
+  },
+  {
+   "w": "헌신",
+   "t": "devotion",
+   "e": "",
+   "l": "C1",
+   "p": "heonsin"
+  },
+  {
+   "w": "이별",
+   "t": "parting, breakup",
+   "e": "",
+   "l": "C1",
+   "p": "ibyeol"
+  },
+  {
+   "w": "유산",
+   "t": "inheritance, legacy",
+   "e": "",
+   "l": "C1",
+   "p": "yusan"
+  },
+  {
+   "w": "아파트 단지",
+   "t": "apartment complex",
+   "e": "",
+   "l": "C1",
+   "p": "apateu danji"
+  },
+  {
+   "w": "인테리어",
+   "t": "interior design",
+   "e": "",
+   "l": "C1",
+   "p": "intelieo"
+  },
+  {
+   "w": "수납공간",
+   "t": "storage space",
+   "e": "",
+   "l": "C1",
+   "p": "sunapgonggan"
+  },
+  {
+   "w": "전세",
+   "t": "jeonse (lump-sum deposit lease)",
+   "e": "",
+   "l": "C1",
+   "p": "jeonse"
+  },
+  {
+   "w": "발효",
+   "t": "fermentation",
+   "e": "",
+   "l": "C1",
+   "p": "balhyo"
+  },
+  {
+   "w": "숙성",
+   "t": "aging, maturing",
+   "e": "",
+   "l": "C1",
+   "p": "sukseong"
+  },
+  {
+   "w": "풍미",
+   "t": "flavor, aroma",
+   "e": "",
+   "l": "C1",
+   "p": "pungmi"
+  },
+  {
+   "w": "과식",
+   "t": "overeating",
+   "e": "",
+   "l": "C1",
+   "p": "gwasik"
+  },
+  {
+   "w": "해장국",
+   "t": "hangover soup",
+   "e": "",
+   "l": "C1",
+   "p": "haejangguk"
+  },
+  {
+   "w": "양념",
+   "t": "seasoning, marinade",
+   "e": "",
+   "l": "C1",
+   "p": "yangnyeom"
+  },
+  {
+   "w": "맞춤복",
+   "t": "tailor-made clothes",
+   "e": "",
+   "l": "C1",
+   "p": "matchumbok"
+  },
+  {
+   "w": "안감",
+   "t": "lining",
+   "e": "",
+   "l": "C1",
+   "p": "angam"
+  },
+  {
+   "w": "유행을 타다",
+   "t": "to follow trends",
+   "e": "",
+   "l": "C1",
+   "p": "yuhaeng-eul tada"
+  },
+  {
+   "w": "충동구매",
+   "t": "impulse buying",
+   "e": "",
+   "l": "C1",
+   "p": "chungdonggume"
+  },
+  {
+   "w": "흥정",
+   "t": "haggling",
+   "e": "",
+   "l": "C1",
+   "p": "heungjeong"
+  },
+  {
+   "w": "재래시장",
+   "t": "traditional market",
+   "e": "",
+   "l": "C1",
+   "p": "jaeraesijang"
+  },
+  {
+   "w": "할인 행사",
+   "t": "sales event",
+   "e": "",
+   "l": "C1",
+   "p": "harin haengsa"
+  },
+  {
+   "w": "번화가",
+   "t": "bustling downtown",
+   "e": "",
+   "l": "C1",
+   "p": "beonhwaga"
+  },
+  {
+   "w": "교통체증",
+   "t": "traffic congestion",
+   "e": "",
+   "l": "C1",
+   "p": "gyotongchejeung"
+  },
+  {
+   "w": "출퇴근 시간",
+   "t": "rush hour",
+   "e": "",
+   "l": "C1",
+   "p": "chultoegeun sigan"
+  },
+  {
+   "w": "횡단보도",
+   "t": "crosswalk",
+   "e": "",
+   "l": "C1",
+   "p": "hoengdanbodo"
+  },
+  {
+   "w": "배낭여행",
+   "t": "backpacking trip",
+   "e": "",
+   "l": "C1",
+   "p": "baenangyeohaeng"
+  },
+  {
+   "w": "일정을 소화하다",
+   "t": "to get through an itinerary",
+   "e": "",
+   "l": "C1",
+   "p": "iljeong-eul sohwahada"
+  },
+  {
+   "w": "기내 반입",
+   "t": "carry-on",
+   "e": "",
+   "l": "C1",
+   "p": "ginae banip"
+  },
+  {
+   "w": "면세점",
+   "t": "duty-free shop",
+   "e": "",
+   "l": "C1",
+   "p": "myeonsejeom"
+  },
+  {
+   "w": "절경",
+   "t": "breathtaking scenery",
+   "e": "",
+   "l": "C1",
+   "p": "jeolgyeong"
+  },
+  {
+   "w": "생태계",
+   "t": "ecosystem",
+   "e": "",
+   "l": "C1",
+   "p": "saengtaegye"
+  },
+  {
+   "w": "멸종 위기",
+   "t": "endangered",
+   "e": "",
+   "l": "C1",
+   "p": "myeoljong wigi"
+  },
+  {
+   "w": "서식지",
+   "t": "habitat",
+   "e": "",
+   "l": "C1",
+   "p": "seosikji"
+  },
+  {
+   "w": "철새",
+   "t": "migratory bird",
+   "e": "",
+   "l": "C1",
+   "p": "cheolsae"
+  },
+  {
+   "w": "폭염",
+   "t": "heat wave",
+   "e": "",
+   "l": "C1",
+   "p": "pogyeom"
+  },
+  {
+   "w": "장마철",
+   "t": "rainy season",
+   "e": "",
+   "l": "C1",
+   "p": "jangmacheol"
+  },
+  {
+   "w": "일교차",
+   "t": "daily temperature range",
+   "e": "",
+   "l": "C1",
+   "p": "ilgyocha"
+  },
+  {
+   "w": "안개가 자욱하다",
+   "t": "to be thick with fog",
+   "e": "",
+   "l": "C1",
+   "p": "angaega jaukada"
+  },
+  {
+   "w": "철저하다",
+   "t": "to be thorough",
+   "e": "",
+   "l": "C1",
+   "p": "cheoljeohada"
+  },
+  {
+   "w": "전례 없는",
+   "t": "unprecedented",
+   "e": "",
+   "l": "C1",
+   "p": "jeollye eomneun"
+  },
+  {
+   "w": "훼손하다",
+   "t": "to undermine",
+   "e": "",
+   "l": "C1",
+   "p": "hwesonhada"
+  },
+  {
+   "w": "효율성",
+   "t": "efficiency",
+   "e": "",
+   "l": "C1",
+   "p": "hyoyulseong"
+  },
+  {
+   "w": "야근",
+   "t": "overtime work at night",
+   "e": "",
+   "l": "C1",
+   "p": "yageun"
+  },
+  {
+   "w": "이직",
+   "t": "changing jobs",
+   "e": "",
+   "l": "C1",
+   "p": "ijik"
+  },
+  {
+   "w": "연봉",
+   "t": "annual salary",
+   "e": "",
+   "l": "C1",
+   "p": "yeonbong"
+  },
+  {
+   "w": "논문",
+   "t": "academic thesis",
+   "e": "",
+   "l": "C1",
+   "p": "nonmun"
+  },
+  {
+   "w": "탐구하다",
+   "t": "to investigate",
+   "e": "",
+   "l": "C1",
+   "p": "tamguhada"
+  },
+  {
+   "w": "학업 성취도",
+   "t": "academic achievement",
+   "e": "",
+   "l": "C1",
+   "p": "hageop seongchwido"
+  },
+  {
+   "w": "알고리즘",
+   "t": "algorithm",
+   "e": "",
+   "l": "C1",
+   "p": "algorijeum"
+  },
+  {
+   "w": "인공지능",
+   "t": "artificial intelligence",
+   "e": "",
+   "l": "C1",
+   "p": "ingongjineung"
+  },
+  {
+   "w": "보안",
+   "t": "security",
+   "e": "",
+   "l": "C1",
+   "p": "boan"
+  },
+  {
+   "w": "혁신적",
+   "t": "innovative",
+   "e": "",
+   "l": "C1",
+   "p": "hyeoksinjeok"
+  },
+  {
+   "w": "시급하다",
+   "t": "to be urgent",
+   "e": "",
+   "l": "C1",
+   "p": "sigeuphada"
+  },
+  {
+   "w": "일시적",
+   "t": "temporary",
+   "e": "",
+   "l": "C1",
+   "p": "ilsijeok"
+  },
+  {
+   "w": "지속 가능하다",
+   "t": "to be sustainable",
+   "e": "",
+   "l": "C1",
+   "p": "jisok ganeunghada"
+  },
+  {
+   "w": "대출",
+   "t": "loan",
+   "e": "",
+   "l": "C1",
+   "p": "daechul"
+  },
+  {
+   "w": "낭비",
+   "t": "waste",
+   "e": "",
+   "l": "C1",
+   "p": "nangbi"
+  },
+  {
+   "w": "양극화",
+   "t": "polarization",
+   "e": "",
+   "l": "C1",
+   "p": "yanggeukhwa"
+  },
+  {
+   "w": "고령화",
+   "t": "population aging",
+   "e": "",
+   "l": "C1",
+   "p": "goryeonghwa"
+  },
+  {
+   "w": "공감하다",
+   "t": "to empathize",
+   "e": "",
+   "l": "C1",
+   "p": "gonggamhada"
+  },
+  {
+   "w": "편견",
+   "t": "prejudice",
+   "e": "",
+   "l": "C1",
+   "p": "pyeongyeon"
+  },
+  {
+   "w": "취미 생활",
+   "t": "leisure pursuits",
+   "e": "",
+   "l": "C1",
+   "p": "chwimi saenghwal"
+  },
+  {
+   "w": "몰두하다",
+   "t": "to be absorbed in",
+   "e": "",
+   "l": "C1",
+   "p": "moldduhada"
+  },
+  {
+   "w": "강조하다",
+   "t": "to emphasize",
+   "e": "",
+   "l": "C1",
+   "p": "gangjohada"
+  },
+  {
+   "w": "초래하다",
+   "t": "to bring about",
+   "e": "",
+   "l": "C1",
+   "p": "chorae-hada"
+  },
+  {
+   "w": "모호하다",
+   "t": "to be ambiguous",
+   "e": "",
+   "l": "C1",
+   "p": "mohohada"
+  },
+  {
+   "w": "현저히",
+   "t": "remarkably",
+   "e": "",
+   "l": "C1",
+   "p": "hyeonjeohi"
+  },
+  {
+   "w": "끊임없이",
+   "t": "incessantly",
+   "e": "",
+   "l": "C1",
+   "p": "kkeunimeopsi"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "저는 매일 아침 일어나요",
+   "t": "I wake up every morning",
+   "l": "A1"
+  },
+  {
+   "s": "우리 집은 아주 커요",
+   "t": "Our house is very big",
+   "l": "A1"
+  },
+  {
+   "s": "저는 사과를 좋아해요",
+   "t": "I like apples",
+   "l": "A1"
+  },
+  {
+   "s": "어머니는 부엌에서 요리해요",
+   "t": "My mother cooks in the kitchen",
+   "l": "A1"
+  },
+  {
+   "s": "오늘 날씨가 아주 좋아요",
+   "t": "The weather is very nice today",
+   "l": "A1"
+  },
+  {
+   "s": "저는 시장에서 우유를 사요",
+   "t": "I buy milk at the market",
+   "l": "A1"
+  },
+  {
+   "s": "아버지는 매일 버스를 타요",
+   "t": "My father takes the bus every day",
+   "l": "A1"
+  },
+  {
+   "s": "저는 주말에 영화를 봐요",
+   "t": "I watch a movie on the weekend",
+   "l": "A1"
+  },
+  {
+   "s": "이 빵은 정말 맛있어요",
+   "t": "This bread is really delicious",
+   "l": "A1"
+  },
+  {
+   "s": "저는 빨간 모자를 사요",
+   "t": "I buy a red hat",
+   "l": "A1"
+  },
+  {
+   "s": "내일은 비가 와요",
+   "t": "It rains tomorrow",
+   "l": "A1"
+  },
+  {
+   "s": "동생은 거실에서 텔레비전을 봐요",
+   "t": "My younger sibling watches TV in the living room",
+   "l": "A1"
+  },
+  {
+   "s": "저는 물을 많이 마셔요",
+   "t": "I drink a lot of water",
+   "l": "A1"
+  },
+  {
+   "s": "우리는 기차로 여행해요",
+   "t": "We travel by train",
+   "l": "A1"
+  },
+  {
+   "s": "저는 공원에서 친구를 만나요",
+   "t": "I meet a friend in the park",
+   "l": "A1"
+  },
+  {
+   "s": "이 가방은 너무 비싸요",
+   "t": "This bag is too expensive",
+   "l": "A1"
+  },
+  {
+   "s": "할머니는 방에서 책을 읽어요",
+   "t": "Grandmother reads a book in the room",
+   "l": "A1"
+  },
+  {
+   "s": "저는 저녁에 밥을 먹어요",
+   "t": "I eat a meal in the evening",
+   "l": "A1"
+  },
+  {
+   "s": "오늘은 날씨가 아주 추워요",
+   "t": "The weather is very cold today",
+   "l": "A1"
+  },
+  {
+   "s": "저는 주말에 친구와 운동해요",
+   "t": "I exercise with a friend on the weekend",
+   "l": "A1"
+  },
+  {
+   "s": "저는 회사에 다녀요",
+   "t": "I work at a company",
+   "l": "A1"
+  },
+  {
+   "s": "저는 한국어를 공부해요",
+   "t": "I study Korean",
+   "l": "A1"
+  },
+  {
+   "s": "저는 오늘 아파요",
+   "t": "I am sick today",
+   "l": "A1"
+  },
+  {
+   "s": "저는 지금 기분이 좋아요",
+   "t": "I feel good now",
+   "l": "A1"
+  },
+  {
+   "s": "저는 이 음식이 좋아요",
+   "t": "I like this food",
+   "l": "A1"
+  },
+  {
+   "s": "내일 저는 친구를 만나요",
+   "t": "Tomorrow I meet my friend",
+   "l": "A1"
+  },
+  {
+   "s": "저는 내일 학교에 가요",
+   "t": "I go to school tomorrow",
+   "l": "A1"
+  },
+  {
+   "s": "우리 아버지는 의사예요",
+   "t": "My father is a doctor",
+   "l": "A1"
+  },
+  {
+   "s": "저는 매일 일찍 일어나요",
+   "t": "I get up early every day",
+   "l": "A1"
+  },
+  {
+   "s": "저는 학교에서 친구를 만나요",
+   "t": "I meet my friend at school",
+   "l": "A1"
+  },
+  {
+   "s": "이 책은 정말 재미있어요",
+   "t": "This book is really interesting",
+   "l": "A1"
+  },
+  {
+   "s": "저는 주말에 집에서 쉬어요",
+   "t": "I rest at home on the weekend",
+   "l": "A1"
+  },
+  {
+   "s": "저는 오늘 머리가 아파요",
+   "t": "I have a headache today",
+   "l": "A1"
+  },
+  {
+   "s": "저는 한국 친구가 있어요",
+   "t": "I have a Korean friend",
+   "l": "A1"
+  },
+  {
+   "s": "저는 선생님을 좋아해요",
+   "t": "I like my teacher",
+   "l": "A1"
+  },
+  {
+   "s": "어머니는 시장에서 일해요",
+   "t": "My mother works at the market",
+   "l": "A1"
+  },
+  {
+   "s": "저는 지금 너무 피곤해요",
+   "t": "I am very tired now",
+   "l": "A1"
+  },
+  {
+   "s": "저는 오늘 병원에 가요",
+   "t": "I go to the hospital today",
+   "l": "A1"
+  },
+  {
+   "s": "저는 이 도시가 좋아요",
+   "t": "I like this city",
+   "l": "A1"
+  },
+  {
+   "s": "우리는 저녁에 영화를 봐요",
+   "t": "We watch a movie in the evening",
+   "l": "A1"
+  },
+  {
+   "s": "저는 어제 시장에서 사과를 샀어요",
+   "t": "I bought apples at the market yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "내일 친구와 같이 영화를 볼 거예요",
+   "t": "Tomorrow I will watch a movie with my friend",
+   "l": "A2"
+  },
+  {
+   "s": "오늘 아침에 빵과 우유를 먹었어요",
+   "t": "This morning I ate bread and milk",
+   "l": "A2"
+  },
+  {
+   "s": "지난 주말에 가족과 함께 부산에 갔어요",
+   "t": "Last weekend I went to Busan with my family",
+   "l": "A2"
+  },
+  {
+   "s": "내일은 비가 올 것 같아요",
+   "t": "It looks like it will rain tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "저는 주말에 보통 집에서 쉬어요",
+   "t": "I usually rest at home on weekends",
+   "l": "A2"
+  },
+  {
+   "s": "어제 저녁에 친구가 우리 집에 왔어요",
+   "t": "Yesterday evening my friend came to our house",
+   "l": "A2"
+  },
+  {
+   "s": "저는 다음 달에 한국으로 여행을 갈 거예요",
+   "t": "I will travel to Korea next month",
+   "l": "A2"
+  },
+  {
+   "s": "오늘 날씨가 너무 더워서 수영을 했어요",
+   "t": "The weather was so hot today that I went swimming",
+   "l": "A2"
+  },
+  {
+   "s": "저는 지난주에 새 옷을 한 벌 샀어요",
+   "t": "Last week I bought a new outfit",
+   "l": "A2"
+  },
+  {
+   "s": "내일 아침에 일찍 일어나서 운동할 거예요",
+   "t": "Tomorrow morning I will get up early and exercise",
+   "l": "A2"
+  },
+  {
+   "s": "어제 저는 도서관에서 책을 세 권 빌렸어요",
+   "t": "Yesterday I borrowed three books from the library",
+   "l": "A2"
+  },
+  {
+   "s": "우리는 저녁에 식당에서 불고기를 먹었어요",
+   "t": "We ate bulgogi at a restaurant in the evening",
+   "l": "A2"
+  },
+  {
+   "s": "저는 내일 오후에 병원에 가야 해요",
+   "t": "I have to go to the hospital tomorrow afternoon",
+   "l": "A2"
+  },
+  {
+   "s": "저는 어제 집에서 한국 드라마를 봤어요",
+   "t": "Yesterday I watched a Korean drama at home",
+   "l": "A2"
+  },
+  {
+   "s": "이번 주말에 우리는 공원에서 자전거를 탈 거예요",
+   "t": "This weekend we will ride bicycles in the park",
+   "l": "A2"
+  },
+  {
+   "s": "어제는 날씨가 추워서 집에 있었어요",
+   "t": "Yesterday it was cold, so I stayed home",
+   "l": "A2"
+  },
+  {
+   "s": "저는 오늘 저녁에 엄마와 같이 요리할 거예요",
+   "t": "This evening I will cook together with my mom",
+   "l": "A2"
+  },
+  {
+   "s": "저는 지하철을 타고 회사에 갔어요",
+   "t": "I went to the office by subway",
+   "l": "A2"
+  },
+  {
+   "s": "저는 어제 회사에서 늦게 일했어요",
+   "t": "I worked late at the company yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "내일 오후에 친구를 만날 거예요",
+   "t": "I will meet a friend tomorrow afternoon",
+   "l": "A2"
+  },
+  {
+   "s": "저는 지난주에 한국어를 공부했어요",
+   "t": "I studied Korean last week",
+   "l": "A2"
+  },
+  {
+   "s": "오늘 머리가 너무 아파요",
+   "t": "I have a bad headache today",
+   "l": "A2"
+  },
+  {
+   "s": "어제 병원에 가서 약을 샀어요",
+   "t": "Yesterday I went to the hospital and bought medicine",
+   "l": "A2"
+  },
+  {
+   "s": "저는 오늘 기분이 아주 좋아요",
+   "t": "I am in a very good mood today",
+   "l": "A2"
+  },
+  {
+   "s": "저는 이 영화가 정말 재미있다고 생각해요",
+   "t": "I think this movie is really interesting",
+   "l": "A2"
+  },
+  {
+   "s": "다음 달에 새 직장을 찾을 거예요",
+   "t": "I will look for a new job next month",
+   "l": "A2"
+  },
+  {
+   "s": "저는 주말마다 도서관에서 책을 읽어요",
+   "t": "I read books at the library every weekend",
+   "l": "A2"
+  },
+  {
+   "s": "우리 반 친구들은 모두 친절해요",
+   "t": "All my classmates are kind",
+   "l": "A2"
+  },
+  {
+   "s": "오늘은 시험 때문에 많이 긴장돼요",
+   "t": "I am very nervous today because of the exam",
+   "l": "A2"
+  },
+  {
+   "s": "저는 매일 아침 운동을 하려고 해요",
+   "t": "I am trying to exercise every morning",
+   "l": "A2"
+  },
+  {
+   "s": "어제는 감기 때문에 집에서 쉬었어요",
+   "t": "Yesterday I rested at home because of a cold",
+   "l": "A2"
+  },
+  {
+   "s": "우리 회사는 다음 주에 회의를 할 거예요",
+   "t": "Our company will hold a meeting next week",
+   "l": "A2"
+  },
+  {
+   "s": "저는 한국 음식이 매우 맛있다고 생각해요",
+   "t": "I think Korean food is very delicious",
+   "l": "A2"
+  },
+  {
+   "s": "요즘 지하철에 사람이 정말 많아요",
+   "t": "These days there are really a lot of people on the subway",
+   "l": "A2"
+  },
+  {
+   "s": "저는 오늘 저녁에 가족과 식사할 거예요",
+   "t": "I will have dinner with my family this evening",
+   "l": "A2"
+  },
+  {
+   "s": "어제 숙제가 많아서 늦게 잤어요",
+   "t": "Yesterday I had a lot of homework, so I slept late",
+   "l": "A2"
+  },
+  {
+   "s": "저는 친구가 아파서 너무 걱정돼요",
+   "t": "I am very worried because my friend is sick",
+   "l": "A2"
+  },
+  {
+   "s": "이번 방학에는 부산으로 여행을 갈 거예요",
+   "t": "I will travel to Busan this vacation",
+   "l": "A2"
+  },
+  {
+   "s": "저는 주말마다 친구들과 함께 영화를 보러 가요",
+   "t": "Every weekend I go to watch a movie with my friends",
+   "l": "B1"
+  },
+  {
+   "s": "오늘은 날씨가 너무 추워서 집에 있고 싶어요",
+   "t": "Today the weather is so cold that I want to stay home",
+   "l": "B1"
+  },
+  {
+   "s": "저는 매일 아침 일곱 시에 일어나서 운동을 해요",
+   "t": "I get up at seven every morning and exercise",
+   "l": "B1"
+  },
+  {
+   "s": "이 식당의 음식은 맛도 좋고 가격도 싸요",
+   "t": "The food at this restaurant is both tasty and cheap",
+   "l": "B1"
+  },
+  {
+   "s": "저는 새 옷을 사기 전에 가격을 꼭 비교해요",
+   "t": "Before buying new clothes I always compare prices",
+   "l": "B1"
+  },
+  {
+   "s": "이번 여름 휴가에는 가족과 함께 제주도에 갈 거예요",
+   "t": "This summer vacation I will go to Jeju Island with my family",
+   "l": "B1"
+  },
+  {
+   "s": "비가 와서 우리는 공원에 가지 못했어요",
+   "t": "Because it rained, we couldn't go to the park",
+   "l": "B1"
+  },
+  {
+   "s": "저는 요즘 한국 요리를 배우는 데 관심이 많아요",
+   "t": "These days I am very interested in learning Korean cooking",
+   "l": "B1"
+  },
+  {
+   "s": "우리 집은 지하철역에서 가까워서 출근하기가 편해요",
+   "t": "Our house is close to the subway station, so commuting is convenient",
+   "l": "B1"
+  },
+  {
+   "s": "저는 책을 읽으면서 커피를 마시는 시간이 제일 좋아요",
+   "t": "I like the time when I drink coffee while reading a book the most",
+   "l": "B1"
+  },
+  {
+   "s": "어제 시장에서 신선한 채소와 과일을 많이 샀어요",
+   "t": "Yesterday I bought a lot of fresh vegetables and fruit at the market",
+   "l": "B1"
+  },
+  {
+   "s": "저는 이 일을 시작한 지 벌써 삼 년이 되었어요",
+   "t": "It has already been three years since I started this job",
+   "l": "B1"
+  },
+  {
+   "s": "주말에는 날씨가 좋으면 가까운 산에 등산하러 가요",
+   "t": "On weekends, if the weather is nice, I go hiking in a nearby mountain",
+   "l": "B1"
+  },
+  {
+   "s": "저는 한국어를 잘하고 싶어서 매일 단어를 외워요",
+   "t": "Because I want to be good at Korean, I memorize words every day",
+   "l": "B1"
+  },
+  {
+   "s": "이 가방은 너무 비싸서 다른 가게에서 사기로 했어요",
+   "t": "This bag is too expensive, so I decided to buy it at another store",
+   "l": "B1"
+  },
+  {
+   "s": "저녁에는 보통 가족과 함께 집에서 요리해서 먹어요",
+   "t": "In the evening I usually cook and eat at home with my family",
+   "l": "B1"
+  },
+  {
+   "s": "버스가 늦게 와서 오늘 회사에 조금 늦게 도착했어요",
+   "t": "The bus came late, so I arrived at the office a little late today",
+   "l": "B1"
+  },
+  {
+   "s": "제 생각에는 건강을 위해 매일 조금씩 걷는 것이 중요해요",
+   "t": "In my opinion, walking a little every day is important for your health",
+   "l": "B1"
+  },
+  {
+   "s": "저는 여행을 가기 전에 항상 호텔과 기차표를 예약해요",
+   "t": "Before going on a trip I always book a hotel and train tickets",
+   "l": "B1"
+  },
+  {
+   "s": "저는 다음 달에 새로운 직장으로 옮기기로 결정했어요",
+   "t": "I decided to move to a new job next month",
+   "l": "B1"
+  },
+  {
+   "s": "요즘 스트레스를 너무 많이 받아서 잠을 잘 못 자요",
+   "t": "I'm under so much stress these days that I can't sleep well",
+   "l": "B1"
+  },
+  {
+   "s": "한국어 실력을 높이려면 매일 꾸준히 연습해야 해요",
+   "t": "To improve your Korean skills you need to practice steadily every day",
+   "l": "B1"
+  },
+  {
+   "s": "저는 이번 일이 좋은 경험이 될 거라고 생각해요",
+   "t": "I think this job will be a good experience",
+   "l": "B1"
+  },
+  {
+   "s": "건강을 지키기 위해서 저는 매주 세 번 운동해요",
+   "t": "To stay healthy I exercise three times every week",
+   "l": "B1"
+  },
+  {
+   "s": "우리 사회에서는 환경 문제가 점점 더 중요해지고 있어요",
+   "t": "Environmental problems are becoming more and more important in our society",
+   "l": "B1"
+  },
+  {
+   "s": "시험이 끝나면 친구들과 함께 여행을 가고 싶어요",
+   "t": "When the exam is over I want to go on a trip with my friends",
+   "l": "B1"
+  },
+  {
+   "s": "저는 어려운 일이 있어도 포기하지 않으려고 노력해요",
+   "t": "I try not to give up even when there are difficulties",
+   "l": "B1"
+  },
+  {
+   "s": "요즘 젊은 사람들은 결혼보다 직업을 더 중요하게 생각해요",
+   "t": "Young people these days think a career is more important than marriage",
+   "l": "B1"
+  },
+  {
+   "s": "어제 회의에서 제 의견을 솔직하게 말해서 기분이 좋았어요",
+   "t": "I felt good because I honestly stated my opinion at yesterday's meeting",
+   "l": "B1"
+  },
+  {
+   "s": "저는 대학교를 졸업한 후에 유학을 가기로 계획했어요",
+   "t": "I planned to study abroad after graduating from university",
+   "l": "B1"
+  },
+  {
+   "s": "감기에 걸렸을 때는 약을 먹고 푹 쉬는 게 좋아요",
+   "t": "When you catch a cold it's good to take medicine and rest well",
+   "l": "B1"
+  },
+  {
+   "s": "저는 팀 프로젝트에서 의견이 다를 때 많이 힘들어요",
+   "t": "I struggle a lot when opinions differ in a team project",
+   "l": "B1"
+  },
+  {
+   "s": "한국의 문화를 더 깊이 이해하기 위해서 책을 읽고 있어요",
+   "t": "I'm reading books to understand Korean culture more deeply",
+   "l": "B1"
+  },
+  {
+   "s": "저는 일과 생활의 균형을 맞추는 것이 가장 중요하다고 믿어요",
+   "t": "I believe that balancing work and life is the most important thing",
+   "l": "B1"
+  },
+  {
+   "s": "오랫동안 준비했던 시험에 합격해서 정말 기쁘고 자랑스러워요",
+   "t": "I passed the exam I prepared for a long time and I'm really happy and proud",
+   "l": "B1"
+  },
+  {
+   "s": "대중교통을 이용하면 환경에도 좋고 돈도 절약할 수 있어요",
+   "t": "Using public transportation is good for the environment and saves money too",
+   "l": "B1"
+  },
+  {
+   "s": "저는 새로운 사람들을 만나는 일이 가끔 부담스럽게 느껴져요",
+   "t": "Meeting new people sometimes feels burdensome to me",
+   "l": "B1"
+  },
+  {
+   "s": "앞으로 십 년 후에 저는 제 가게를 열고 싶어요",
+   "t": "Ten years from now I want to open my own shop",
+   "l": "B1"
+  },
+  {
+   "s": "비가 너무 많이 와서 우리는 주말 여행을 다음 달로 미루기로 했다",
+   "t": "Because it rained so heavily, we decided to postpone our weekend trip until next month",
+   "l": "B2"
+  },
+  {
+   "s": "새로 이사한 집은 교통이 편리하지만 주변이 조금 시끄러운 편이다",
+   "t": "The house we just moved into has convenient transportation, but the surroundings are a bit noisy",
+   "l": "B2"
+  },
+  {
+   "s": "저는 요리하는 것을 좋아해서 주말마다 새로운 요리법에 도전해 본다",
+   "t": "Since I like cooking, I try out new recipes every weekend",
+   "l": "B2"
+  },
+  {
+   "s": "가격을 깎아 달라고 부탁했지만 가게 주인은 끝내 허락하지 않았다",
+   "t": "I asked for a discount, but the shop owner never agreed in the end",
+   "l": "B2"
+  },
+  {
+   "s": "여행을 떠나기 전에 항공권과 숙소를 미리 예약해 두는 것이 좋다",
+   "t": "It is a good idea to book your flight and accommodation in advance before leaving on a trip",
+   "l": "B2"
+  },
+  {
+   "s": "요즘 날씨가 갑자기 추워져서 두꺼운 외투를 꺼내 입을 수밖에 없었다",
+   "t": "The weather suddenly turned cold these days, so I had no choice but to take out a thick coat and wear it",
+   "l": "B2"
+  },
+  {
+   "s": "저는 스트레스를 받을 때마다 가까운 공원에서 한 시간쯤 산책하곤 한다",
+   "t": "Whenever I feel stressed, I usually take a walk for about an hour in a nearby park",
+   "l": "B2"
+  },
+  {
+   "s": "냉장고에 남아 있는 채소로 간단하게 저녁 식사를 준비할 계획이다",
+   "t": "I plan to prepare a simple dinner with the vegetables left in the refrigerator",
+   "l": "B2"
+  },
+  {
+   "s": "온라인 쇼핑은 편리하지만 직접 입어 보지 못해서 실패할 때도 많다",
+   "t": "Online shopping is convenient, but since you can't try things on, it often ends in failure",
+   "l": "B2"
+  },
+  {
+   "s": "공항에 도착하자마자 짐이 다른 도시로 잘못 보내졌다는 사실을 알게 되었다",
+   "t": "As soon as I arrived at the airport, I found out that my luggage had been sent to another city by mistake",
+   "l": "B2"
+  },
+  {
+   "s": "집값이 계속 오르고 있어서 젊은 사람들이 내 집을 마련하기가 어렵다",
+   "t": "Because housing prices keep rising, it is hard for young people to buy a home of their own",
+   "l": "B2"
+  },
+  {
+   "s": "친구와 약속을 잡으려고 했는데 서로 시간이 맞지 않아서 결국 취소했다",
+   "t": "I tried to make plans with a friend, but our schedules didn't match, so we eventually canceled",
+   "l": "B2"
+  },
+  {
+   "s": "이 식당은 음식 맛도 훌륭하지만 직원들이 친절해서 자주 오게 된다",
+   "t": "The food at this restaurant is excellent, but the staff are also friendly, so I end up coming often",
+   "l": "B2"
+  },
+  {
+   "s": "겨울 방학 동안 새로운 취미를 찾기 위해 요가 수업에 등록했다",
+   "t": "I signed up for a yoga class to find a new hobby during winter vacation",
+   "l": "B2"
+  },
+  {
+   "s": "빨래를 널어 놓고 외출했는데 갑자기 소나기가 쏟아져서 서둘러 돌아왔다",
+   "t": "I hung out the laundry and went out, but a sudden shower poured down, so I hurried back",
+   "l": "B2"
+  },
+  {
+   "s": "저는 아침마다 커피를 마시면서 신문을 읽는 습관이 있어서 일찍 일어난다",
+   "t": "I have a habit of reading the newspaper while drinking coffee every morning, so I wake up early",
+   "l": "B2"
+  },
+  {
+   "s": "관광객이 너무 많은 곳보다는 조용하고 한적한 시골 마을을 여행하고 싶다",
+   "t": "I would rather travel to a quiet, secluded country village than a place with too many tourists",
+   "l": "B2"
+  },
+  {
+   "s": "세일 기간에 산 신발이 생각보다 불편해서 환불하러 매장에 다시 갔다",
+   "t": "The shoes I bought during the sale were less comfortable than I expected, so I went back to the store for a refund",
+   "l": "B2"
+  },
+  {
+   "s": "주말 내내 집에서 영화를 보며 쉬었더니 월요일에는 몸이 한결 가벼웠다",
+   "t": "After resting at home watching movies all weekend, my body felt much lighter on Monday",
+   "l": "B2"
+  },
+  {
+   "s": "회사에서 새로운 프로젝트를 맡게 되어서 요즘 야근이 잦아졌어요",
+   "t": "Since I was put in charge of a new project at the company, overtime has become frequent lately",
+   "l": "B2"
+  },
+  {
+   "s": "협상을 시작하기 전에 상대방의 입장을 충분히 이해하는 것이 중요합니다",
+   "t": "It is important to fully understand the other party's position before starting negotiations",
+   "l": "B2"
+  },
+  {
+   "s": "저는 시험 결과가 나올 때까지 계속 불안한 마음이 들었어요",
+   "t": "I kept feeling anxious until the exam results came out",
+   "l": "B2"
+  },
+  {
+   "s": "의사 선생님은 건강을 유지하려면 규칙적으로 운동하라고 조언하셨습니다",
+   "t": "The doctor advised me to exercise regularly in order to stay healthy",
+   "l": "B2"
+  },
+  {
+   "s": "많은 사람들이 환경 문제의 심각성을 아직도 제대로 인식하지 못하고 있어요",
+   "t": "Many people still do not properly recognize the seriousness of environmental problems",
+   "l": "B2"
+  },
+  {
+   "s": "저는 외국에서 석사 학위를 따기 위해 장학금을 신청할 계획입니다",
+   "t": "I plan to apply for a scholarship in order to earn a master's degree abroad",
+   "l": "B2"
+  },
+  {
+   "s": "그는 자신의 실수를 인정하기를 꺼려서 끝까지 변명만 늘어놓았어요",
+   "t": "He was reluctant to admit his mistake and kept making excuses until the end",
+   "l": "B2"
+  },
+  {
+   "s": "물가가 계속 오르면서 서민들의 생활이 점점 어려워지고 있습니다",
+   "t": "As prices keep rising, the lives of ordinary people are becoming increasingly difficult",
+   "l": "B2"
+  },
+  {
+   "s": "이번 회의에서는 팀원들 사이의 의견 차이를 어떻게 좁힐지 논의했어요",
+   "t": "In this meeting we discussed how to narrow the differences of opinion among team members",
+   "l": "B2"
+  },
+  {
+   "s": "스트레스를 너무 많이 받으면 면역력이 떨어져서 쉽게 병에 걸릴 수 있어요",
+   "t": "If you get too much stress, your immunity drops and you can easily fall ill",
+   "l": "B2"
+  },
+  {
+   "s": "저는 이 정책이 장기적으로 사회에 긍정적인 영향을 줄 것이라고 생각해요",
+   "t": "I think this policy will have a positive impact on society in the long run",
+   "l": "B2"
+  },
+  {
+   "s": "면접에서 떨어진 후에도 포기하지 않고 다시 도전하기로 결심했습니다",
+   "t": "Even after failing the interview, I decided not to give up and to try again",
+   "l": "B2"
+  },
+  {
+   "s": "요즘 젊은 세대는 결혼보다 자기 계발에 더 많은 관심을 가지고 있어요",
+   "t": "Young people these days are more interested in self-improvement than in marriage",
+   "l": "B2"
+  },
+  {
+   "s": "교수님께서는 논문을 쓸 때 반드시 출처를 정확하게 밝히라고 강조하셨어요",
+   "t": "The professor stressed that we must clearly cite our sources when writing a paper",
+   "l": "B2"
+  },
+  {
+   "s": "가족과 떨어져 혼자 살다 보니 외로움을 느끼는 순간이 많아졌어요",
+   "t": "Since I started living alone away from my family, moments of loneliness have increased",
+   "l": "B2"
+  },
+  {
+   "s": "정부는 출산율을 높이기 위해 다양한 지원 제도를 마련하고 있습니다",
+   "t": "The government is preparing various support programs in order to raise the birth rate",
+   "l": "B2"
+  },
+  {
+   "s": "그 회사는 직원들의 복지를 개선하겠다고 약속했지만 아직 달라진 게 없어요",
+   "t": "That company promised to improve employee welfare, but nothing has changed yet",
+   "l": "B2"
+  },
+  {
+   "s": "충분한 수면을 취하지 않으면 집중력이 떨어져서 일의 효율도 낮아집니다",
+   "t": "If you do not get enough sleep, your concentration drops and your work efficiency decreases too",
+   "l": "B2"
+  },
+  {
+   "s": "저는 대학을 졸업하면 몇 년 동안 해외에서 일하면서 경험을 쌓고 싶어요",
+   "t": "After graduating from university, I want to work abroad for a few years and gain experience",
+   "l": "B2"
+  },
+  {
+   "s": "장마철이 되면 집안의 습기를 제거하기 위해 제습기를 하루 종일 틀어 놓아야 한다",
+   "t": "When the rainy season comes, you have to keep the dehumidifier running all day to remove moisture from the house",
+   "l": "C1"
+  },
+  {
+   "s": "그는 여행 일정을 꼼꼼하게 짰지만 예상치 못한 폭설 때문에 모든 계획이 틀어졌다",
+   "t": "He planned his travel itinerary meticulously, but all his plans fell apart because of an unexpected heavy snowfall",
+   "l": "C1"
+  },
+  {
+   "s": "요즘 물가가 너무 올라서 장을 볼 때마다 지출을 줄이려고 애쓰게 된다",
+   "t": "Prices have risen so much lately that I find myself trying to cut spending every time I go grocery shopping",
+   "l": "C1"
+  },
+  {
+   "s": "주말에는 느긋하게 늦잠을 자고 나서 동네 카페에서 책을 읽는 것이 나의 낙이다",
+   "t": "My little pleasure is to sleep in leisurely on weekends and then read a book at a neighborhood cafe",
+   "l": "C1"
+  },
+  {
+   "s": "이 식당은 신선한 재료만을 고집하기 때문에 음식의 맛이 예전부터 한결같다",
+   "t": "This restaurant insists on using only fresh ingredients, so the taste of its food has been consistent since long ago",
+   "l": "C1"
+  },
+  {
+   "s": "갑작스러운 한파로 수도관이 얼어붙는 바람에 이웃들이 모두 큰 불편을 겪었다",
+   "t": "Because the water pipes froze in the sudden cold snap, all the neighbors suffered great inconvenience",
+   "l": "C1"
+  },
+  {
+   "s": "그녀는 해외 직구로 산 가구를 조립하느라 주말 내내 진땀을 뺐다",
+   "t": "She sweated through the entire weekend assembling the furniture she had bought through overseas direct purchase",
+   "l": "C1"
+  },
+  {
+   "s": "비행기가 연착되는 바람에 우리는 공항에서 예정보다 세 시간이나 더 기다려야 했다",
+   "t": "Because the flight was delayed, we had to wait at the airport three hours longer than scheduled",
+   "l": "C1"
+  },
+  {
+   "s": "집 안을 정리 정돈하다 보면 어느새 쓸모없는 물건이 산더미처럼 쌓여 있음을 깨닫게 된다",
+   "t": "While tidying up the house, you realize that useless things have piled up like a mountain before you know it",
+   "l": "C1"
+  },
+  {
+   "s": "전통 시장에서는 흥정을 잘하면 같은 물건을 훨씬 저렴한 가격에 살 수 있다",
+   "t": "At a traditional market, if you bargain well, you can buy the same item at a much cheaper price",
+   "l": "C1"
+  },
+  {
+   "s": "소나기가 그치자마자 무지개가 떠올라 거리를 걷던 사람들이 모두 걸음을 멈추었다",
+   "t": "As soon as the downpour stopped, a rainbow appeared and everyone walking along the street stopped in their tracks",
+   "l": "C1"
+  },
+  {
+   "s": "요리 초보인 그는 레시피를 정확히 따라 했는데도 음식이 영 맛이 나지 않았다",
+   "t": "Although the novice cook followed the recipe exactly, the food didn't taste good at all",
+   "l": "C1"
+  },
+  {
+   "s": "관광객이 몰리는 성수기를 피해서 여행하면 비용도 절약하고 한적한 분위기도 즐길 수 있다",
+   "t": "If you travel while avoiding the peak season when tourists flock in, you can save money and enjoy a quiet atmosphere too",
+   "l": "C1"
+  },
+  {
+   "s": "그는 퇴근 후에 동네 공원을 한 바퀴 달리는 것을 일상의 활력소로 삼고 있다",
+   "t": "He treats a lap run around the neighborhood park after work as a source of energy in his daily life",
+   "l": "C1"
+  },
+  {
+   "s": "가전제품을 새로 구입할 때는 에너지 효율 등급을 꼼꼼히 따져 보는 것이 현명하다",
+   "t": "When buying new home appliances, it is wise to carefully check the energy efficiency rating",
+   "l": "C1"
+  },
+  {
+   "s": "어머니는 김장철이 되면 온 가족이 모여 배추를 절이고 양념을 버무리는 전통을 지켜 왔다",
+   "t": "My mother has kept the tradition of the whole family gathering at kimjang season to salt cabbages and mix the seasoning",
+   "l": "C1"
+  },
+  {
+   "s": "눈이 많이 내린 날에는 대중교통이 마비되어 출근길이 그야말로 전쟁터나 다름없다",
+   "t": "On days of heavy snowfall, public transportation is paralyzed and the commute is nothing short of a battlefield",
+   "l": "C1"
+  },
+  {
+   "s": "그들은 오랜 고민 끝에 도심의 아파트를 팔고 한적한 시골로 이사하기로 결심했다",
+   "t": "After long deliberation, they decided to sell their downtown apartment and move to a quiet countryside",
+   "l": "C1"
+  },
+  {
+   "s": "취미로 시작한 도자기 공예가 이제는 내 삶에서 없어서는 안 될 소중한 시간이 되었다",
+   "t": "The pottery craft I started as a hobby has now become a precious time that I cannot do without in my life",
+   "l": "C1"
+  },
+  {
+   "s": "그는 지나치게 꼼꼼한 성격 때문에 작은 실수도 용납하지 못한다",
+   "t": "Because of his excessively meticulous nature, he cannot tolerate even a small mistake",
+   "l": "C1"
+  },
+  {
+   "s": "전례 없는 경제 위기가 사회 전반에 심각한 영향을 미치고 있다",
+   "t": "The unprecedented economic crisis is having a serious impact on society as a whole",
+   "l": "C1"
+  },
+  {
+   "s": "과도한 업무량은 직원들의 건강뿐 아니라 업무 효율까지 해칠 수 있다",
+   "t": "Excessive workload can harm not only employees' health but also their work efficiency",
+   "l": "C1"
+  },
+  {
+   "s": "그의 무책임한 발언은 팀원들 사이의 신뢰를 근본적으로 훼손했다",
+   "t": "His irresponsible remarks fundamentally undermined the trust among the team members",
+   "l": "C1"
+  },
+  {
+   "s": "나는 내년에 대학원에 진학하여 사회학을 본격적으로 연구할 계획이다",
+   "t": "I plan to enter graduate school next year and study sociology in earnest",
+   "l": "C1"
+  },
+  {
+   "s": "그녀는 오랫동안 억눌러 온 감정을 마침내 솔직하게 털어놓기로 결심했다",
+   "t": "She finally decided to openly confess the feelings she had long suppressed",
+   "l": "C1"
+  },
+  {
+   "s": "정부의 새로운 정책이 빈부 격차를 해소할 수 있을지는 의문이다",
+   "t": "It is doubtful whether the government's new policy can resolve the gap between rich and poor",
+   "l": "C1"
+  },
+  {
+   "s": "만성 스트레스를 방치하면 면역력이 떨어져 각종 질병에 걸리기 쉽다",
+   "t": "If chronic stress is neglected, immunity drops and one easily catches various diseases",
+   "l": "C1"
+  },
+  {
+   "s": "그 교수는 학생들의 비판적 사고력을 기르는 데 가장 큰 가치를 둔다",
+   "t": "That professor places the greatest value on developing students' critical thinking skills",
+   "l": "C1"
+  },
+  {
+   "s": "나는 그의 의견에 전적으로 동의하지는 않지만 일리가 있다고 생각한다",
+   "t": "I don't agree with his opinion entirely, but I think it has some merit",
+   "l": "C1"
+  },
+  {
+   "s": "고령화 사회에 대비하기 위해서는 장기적이고 체계적인 복지 정책이 필요하다",
+   "t": "To prepare for an aging society, a long-term and systematic welfare policy is necessary",
+   "l": "C1"
+  },
+  {
+   "s": "그는 팀의 사기를 높이기 위해 모든 노력을 아끼지 않았다",
+   "t": "He spared no effort to boost the team's morale",
+   "l": "C1"
+  },
+  {
+   "s": "충분한 휴식 없이 무리하게 일하다가 결국 건강이 크게 악화되고 말았다",
+   "t": "Working excessively without enough rest, his health ended up deteriorating badly",
+   "l": "C1"
+  },
+  {
+   "s": "언론의 자유는 민주주의를 지탱하는 가장 중요한 기둥 가운데 하나이다",
+   "t": "Freedom of the press is one of the most important pillars supporting democracy",
+   "l": "C1"
+  },
+  {
+   "s": "그녀는 예상치 못한 결과에 당황했지만 침착하게 상황을 수습하려고 노력했다",
+   "t": "She was flustered by the unexpected result but tried to calmly handle the situation",
+   "l": "C1"
+  },
+  {
+   "s": "이번 프로젝트를 성공적으로 마무리하려면 부서 간의 긴밀한 협력이 필수적이다",
+   "t": "Close cooperation between departments is essential to successfully complete this project",
+   "l": "C1"
+  },
+  {
+   "s": "환경 오염 문제를 해결하기 위해서는 개인의 노력뿐 아니라 제도적 뒷받침도 중요하다",
+   "t": "To solve environmental pollution, institutional support matters as well as individual effort",
+   "l": "C1"
+  },
+  {
+   "s": "그는 비록 실패했지만 그 경험을 통해 자신의 한계를 뼈저리게 깨달았다",
+   "t": "Although he failed, through that experience he keenly realized his own limits",
+   "l": "C1"
+  },
+  {
+   "s": "장기적인 안목으로 투자하지 않으면 눈앞의 이익에만 집착하게 되기 쉽다",
+   "t": "If you don't invest with a long-term view, it's easy to become fixated only on immediate profit",
+   "l": "C1"
+  }
+ ]
+}

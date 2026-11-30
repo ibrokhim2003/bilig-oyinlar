@@ -1,0 +1,3796 @@
+{
+ "lang": "uz",
+ "ui": "en",
+ "words": [
+  {
+   "w": "ona",
+   "t": "mother",
+   "e": "👩",
+   "l": "A1",
+   "p": "ona"
+  },
+  {
+   "w": "ota",
+   "t": "father",
+   "e": "👨",
+   "l": "A1",
+   "p": "ota"
+  },
+  {
+   "w": "aka",
+   "t": "older brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "aka"
+  },
+  {
+   "w": "uka",
+   "t": "younger brother",
+   "e": "👦",
+   "l": "A1",
+   "p": "uka"
+  },
+  {
+   "w": "opa",
+   "t": "older sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "opa"
+  },
+  {
+   "w": "singil",
+   "t": "younger sister",
+   "e": "👧",
+   "l": "A1",
+   "p": "singil"
+  },
+  {
+   "w": "bobo",
+   "t": "grandfather",
+   "e": "👴",
+   "l": "A1",
+   "p": "bobo"
+  },
+  {
+   "w": "buvi",
+   "t": "grandmother",
+   "e": "👵",
+   "l": "A1",
+   "p": "buvi"
+  },
+  {
+   "w": "oila",
+   "t": "family",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "oyla"
+  },
+  {
+   "w": "bola",
+   "t": "child",
+   "e": "🧒",
+   "l": "A1",
+   "p": "bola"
+  },
+  {
+   "w": "o'g'il",
+   "t": "son",
+   "e": "👦",
+   "l": "A1",
+   "p": "oʻgʻil"
+  },
+  {
+   "w": "qiz",
+   "t": "daughter, girl",
+   "e": "👧",
+   "l": "A1",
+   "p": "qiz"
+  },
+  {
+   "w": "do'st",
+   "t": "friend",
+   "e": "🤝",
+   "l": "A1",
+   "p": "doʻst"
+  },
+  {
+   "w": "erkak",
+   "t": "man",
+   "e": "👨",
+   "l": "A1",
+   "p": "erkak"
+  },
+  {
+   "w": "ayol",
+   "t": "woman",
+   "e": "👩",
+   "l": "A1",
+   "p": "ayol"
+  },
+  {
+   "w": "bosh",
+   "t": "head",
+   "e": "",
+   "l": "A1",
+   "p": "bosh"
+  },
+  {
+   "w": "ko'z",
+   "t": "eye",
+   "e": "👁️",
+   "l": "A1",
+   "p": "koʻz"
+  },
+  {
+   "w": "quloq",
+   "t": "ear",
+   "e": "👂",
+   "l": "A1",
+   "p": "quloq"
+  },
+  {
+   "w": "burun",
+   "t": "nose",
+   "e": "👃",
+   "l": "A1",
+   "p": "burun"
+  },
+  {
+   "w": "og'iz",
+   "t": "mouth",
+   "e": "👄",
+   "l": "A1",
+   "p": "oʻgʻiz"
+  },
+  {
+   "w": "qo'l",
+   "t": "hand, arm",
+   "e": "✋",
+   "l": "A1",
+   "p": "qoʻl"
+  },
+  {
+   "w": "oyoq",
+   "t": "leg, foot",
+   "e": "🦶",
+   "l": "A1",
+   "p": "oyoq"
+  },
+  {
+   "w": "tish",
+   "t": "tooth",
+   "e": "🦷",
+   "l": "A1",
+   "p": "tish"
+  },
+  {
+   "w": "yurak",
+   "t": "heart",
+   "e": "❤️",
+   "l": "A1",
+   "p": "yurak"
+  },
+  {
+   "w": "sochi",
+   "t": "hair",
+   "e": "💇",
+   "l": "A1",
+   "p": "sochi"
+  },
+  {
+   "w": "kasal",
+   "t": "sick",
+   "e": "🤒",
+   "l": "A1",
+   "p": "kasal"
+  },
+  {
+   "w": "sog'lom",
+   "t": "healthy",
+   "e": "💪",
+   "l": "A1",
+   "p": "soglom"
+  },
+  {
+   "w": "shifokor",
+   "t": "doctor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "shifokor"
+  },
+  {
+   "w": "dori",
+   "t": "medicine",
+   "e": "💊",
+   "l": "A1",
+   "p": "dori"
+  },
+  {
+   "w": "og'riq",
+   "t": "pain",
+   "e": "🤕",
+   "l": "A1",
+   "p": "ogʻriq"
+  },
+  {
+   "w": "xursand",
+   "t": "happy",
+   "e": "😊",
+   "l": "A1",
+   "p": "xursand"
+  },
+  {
+   "w": "xafa",
+   "t": "sad, upset",
+   "e": "😢",
+   "l": "A1",
+   "p": "xafa"
+  },
+  {
+   "w": "charchagan",
+   "t": "tired",
+   "e": "😩",
+   "l": "A1",
+   "p": "charchagan"
+  },
+  {
+   "w": "qo'rqmoq",
+   "t": "to be afraid",
+   "e": "😨",
+   "l": "A1",
+   "p": "qoʻrqmoq"
+  },
+  {
+   "w": "yaxshi",
+   "t": "good",
+   "e": "👍",
+   "l": "A1",
+   "p": "yakhshi"
+  },
+  {
+   "w": "yomon",
+   "t": "bad",
+   "e": "👎",
+   "l": "A1",
+   "p": "yomon"
+  },
+  {
+   "w": "mehribon",
+   "t": "kind",
+   "e": "🥰",
+   "l": "A1",
+   "p": "mehribon"
+  },
+  {
+   "w": "aqlli",
+   "t": "smart",
+   "e": "🧠",
+   "l": "A1",
+   "p": "aqlli"
+  },
+  {
+   "w": "sevmoq",
+   "t": "to love",
+   "e": "💕",
+   "l": "A1",
+   "p": "sevmoq"
+  },
+  {
+   "w": "qo'shni",
+   "t": "neighbor",
+   "e": "🏘️",
+   "l": "A1",
+   "p": "qoʻshni"
+  },
+  {
+   "w": "uy",
+   "t": "house",
+   "e": "🏠",
+   "l": "A1",
+   "p": "uy"
+  },
+  {
+   "w": "xona",
+   "t": "room",
+   "e": "",
+   "l": "A1",
+   "p": "xona"
+  },
+  {
+   "w": "eshik",
+   "t": "door",
+   "e": "🚪",
+   "l": "A1",
+   "p": "eshik"
+  },
+  {
+   "w": "deraza",
+   "t": "window",
+   "e": "🪟",
+   "l": "A1",
+   "p": "deraza"
+  },
+  {
+   "w": "stol",
+   "t": "table",
+   "e": "",
+   "l": "A1",
+   "p": "stol"
+  },
+  {
+   "w": "karavot",
+   "t": "bed",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "karavot"
+  },
+  {
+   "w": "non",
+   "t": "bread",
+   "e": "🍞",
+   "l": "A1",
+   "p": "non"
+  },
+  {
+   "w": "suv",
+   "t": "water",
+   "e": "💧",
+   "l": "A1",
+   "p": "suv"
+  },
+  {
+   "w": "choy",
+   "t": "tea",
+   "e": "🍵",
+   "l": "A1",
+   "p": "choy"
+  },
+  {
+   "w": "sut",
+   "t": "milk",
+   "e": "🥛",
+   "l": "A1",
+   "p": "sut"
+  },
+  {
+   "w": "go'sht",
+   "t": "meat",
+   "e": "🥩",
+   "l": "A1",
+   "p": "gosht"
+  },
+  {
+   "w": "olma",
+   "t": "apple",
+   "e": "🍎",
+   "l": "A1",
+   "p": "olma"
+  },
+  {
+   "w": "tuxum",
+   "t": "egg",
+   "e": "🥚",
+   "l": "A1",
+   "p": "tuxum"
+  },
+  {
+   "w": "ko'ylak",
+   "t": "shirt",
+   "e": "👕",
+   "l": "A1",
+   "p": "koylak"
+  },
+  {
+   "w": "shim",
+   "t": "trousers",
+   "e": "👖",
+   "l": "A1",
+   "p": "shim"
+  },
+  {
+   "w": "poyabzal",
+   "t": "shoes",
+   "e": "👟",
+   "l": "A1",
+   "p": "poyabzal"
+  },
+  {
+   "w": "do'kon",
+   "t": "shop",
+   "e": "🏪",
+   "l": "A1",
+   "p": "dokon"
+  },
+  {
+   "w": "bozor",
+   "t": "market",
+   "e": "🛒",
+   "l": "A1",
+   "p": "bozor"
+  },
+  {
+   "w": "pul",
+   "t": "money",
+   "e": "💵",
+   "l": "A1",
+   "p": "pul"
+  },
+  {
+   "w": "narx",
+   "t": "price",
+   "e": "",
+   "l": "A1",
+   "p": "narx"
+  },
+  {
+   "w": "shahar",
+   "t": "city",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "shahar"
+  },
+  {
+   "w": "ko'cha",
+   "t": "street",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "kocha"
+  },
+  {
+   "w": "maktab",
+   "t": "school",
+   "e": "🏫",
+   "l": "A1",
+   "p": "maktab"
+  },
+  {
+   "w": "kasalxona",
+   "t": "hospital",
+   "e": "🏥",
+   "l": "A1",
+   "p": "kasalxona"
+  },
+  {
+   "w": "avtobus",
+   "t": "bus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "avtobus"
+  },
+  {
+   "w": "mashina",
+   "t": "car",
+   "e": "🚗",
+   "l": "A1",
+   "p": "mashina"
+  },
+  {
+   "w": "poyezd",
+   "t": "train",
+   "e": "🚆",
+   "l": "A1",
+   "p": "poyezd"
+  },
+  {
+   "w": "samolyot",
+   "t": "airplane",
+   "e": "✈️",
+   "l": "A1",
+   "p": "samolyot"
+  },
+  {
+   "w": "velosiped",
+   "t": "bicycle",
+   "e": "🚲",
+   "l": "A1",
+   "p": "velosiped"
+  },
+  {
+   "w": "chipta",
+   "t": "ticket",
+   "e": "🎫",
+   "l": "A1",
+   "p": "chipta"
+  },
+  {
+   "w": "mehmonxona",
+   "t": "hotel",
+   "e": "🏨",
+   "l": "A1",
+   "p": "mehmonxona"
+  },
+  {
+   "w": "tog'",
+   "t": "mountain",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "tog"
+  },
+  {
+   "w": "daryo",
+   "t": "river",
+   "e": "🏞️",
+   "l": "A1",
+   "p": "daryo"
+  },
+  {
+   "w": "daraxt",
+   "t": "tree",
+   "e": "🌳",
+   "l": "A1",
+   "p": "daraxt"
+  },
+  {
+   "w": "gul",
+   "t": "flower",
+   "e": "🌸",
+   "l": "A1",
+   "p": "gul"
+  },
+  {
+   "w": "it",
+   "t": "dog",
+   "e": "🐕",
+   "l": "A1",
+   "p": "it"
+  },
+  {
+   "w": "mushuk",
+   "t": "cat",
+   "e": "🐈",
+   "l": "A1",
+   "p": "mushuk"
+  },
+  {
+   "w": "quyosh",
+   "t": "sun",
+   "e": "☀️",
+   "l": "A1",
+   "p": "quyosh"
+  },
+  {
+   "w": "yomg'ir",
+   "t": "rain",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "yomgir"
+  },
+  {
+   "w": "ish",
+   "t": "work",
+   "e": "",
+   "l": "A1",
+   "p": "ish"
+  },
+  {
+   "w": "o'qituvchi",
+   "t": "teacher",
+   "e": "",
+   "l": "A1",
+   "p": "oqituvchi"
+  },
+  {
+   "w": "talaba",
+   "t": "student",
+   "e": "",
+   "l": "A1",
+   "p": "talaba"
+  },
+  {
+   "w": "kitob",
+   "t": "book",
+   "e": "📖",
+   "l": "A1",
+   "p": "kitob"
+  },
+  {
+   "w": "kompyuter",
+   "t": "computer",
+   "e": "💻",
+   "l": "A1",
+   "p": "kompyuter"
+  },
+  {
+   "w": "telefon",
+   "t": "phone",
+   "e": "📱",
+   "l": "A1",
+   "p": "telefon"
+  },
+  {
+   "w": "internet",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "internet"
+  },
+  {
+   "w": "soat",
+   "t": "hour; clock",
+   "e": "⏰",
+   "l": "A1",
+   "p": "soat"
+  },
+  {
+   "w": "vaqt",
+   "t": "time",
+   "e": "⌛",
+   "l": "A1",
+   "p": "vaqt"
+  },
+  {
+   "w": "bugun",
+   "t": "today",
+   "e": "",
+   "l": "A1",
+   "p": "bugun"
+  },
+  {
+   "w": "ertaga",
+   "t": "tomorrow",
+   "e": "",
+   "l": "A1",
+   "p": "ertaga"
+  },
+  {
+   "w": "kecha",
+   "t": "yesterday",
+   "e": "",
+   "l": "A1",
+   "p": "kecha"
+  },
+  {
+   "w": "odamlar",
+   "t": "people",
+   "e": "👥",
+   "l": "A1",
+   "p": "odamlar"
+  },
+  {
+   "w": "amaki",
+   "t": "uncle (father's brother)",
+   "e": "👨",
+   "l": "A2",
+   "p": "amaki"
+  },
+  {
+   "w": "xola",
+   "t": "aunt (mother's sister)",
+   "e": "👩",
+   "l": "A2",
+   "p": "khola"
+  },
+  {
+   "w": "qarindosh",
+   "t": "relative",
+   "e": "",
+   "l": "A2",
+   "p": "qarindosh"
+  },
+  {
+   "w": "farzand",
+   "t": "child (offspring)",
+   "e": "👶",
+   "l": "A2",
+   "p": "farzand"
+  },
+  {
+   "w": "turmush o'rtoq",
+   "t": "spouse",
+   "e": "💑",
+   "l": "A2",
+   "p": "turmush ortoq"
+  },
+  {
+   "w": "yelka",
+   "t": "shoulder",
+   "e": "",
+   "l": "A2",
+   "p": "yelka"
+  },
+  {
+   "w": "bo'yin",
+   "t": "neck",
+   "e": "",
+   "l": "A2",
+   "p": "boyin"
+  },
+  {
+   "w": "tirsak",
+   "t": "elbow",
+   "e": "",
+   "l": "A2",
+   "p": "tirsak"
+  },
+  {
+   "w": "tizza",
+   "t": "knee",
+   "e": "🦵",
+   "l": "A2",
+   "p": "tizza"
+  },
+  {
+   "w": "barmoq",
+   "t": "finger",
+   "e": "☝️",
+   "l": "A2",
+   "p": "barmoq"
+  },
+  {
+   "w": "qorin",
+   "t": "stomach, belly",
+   "e": "",
+   "l": "A2",
+   "p": "qorin"
+  },
+  {
+   "w": "bosh og'rig'i",
+   "t": "headache",
+   "e": "🤕",
+   "l": "A2",
+   "p": "bosh ogrigi"
+  },
+  {
+   "w": "shamollash",
+   "t": "catching a cold",
+   "e": "🤧",
+   "l": "A2",
+   "p": "shamollash"
+  },
+  {
+   "w": "isitma",
+   "t": "fever",
+   "e": "🤒",
+   "l": "A2",
+   "p": "isitma"
+  },
+  {
+   "w": "yo'tal",
+   "t": "cough",
+   "e": "😷",
+   "l": "A2",
+   "p": "yotal"
+  },
+  {
+   "w": "jahli chiqmoq",
+   "t": "to get angry",
+   "e": "😠",
+   "l": "A2",
+   "p": "jahli chiqmoq"
+  },
+  {
+   "w": "hayron",
+   "t": "surprised",
+   "e": "😲",
+   "l": "A2",
+   "p": "hayron"
+  },
+  {
+   "w": "yaxshi ko'rmoq",
+   "t": "to love, to like",
+   "e": "🥰",
+   "l": "A2",
+   "p": "yakhshi kormoq"
+  },
+  {
+   "w": "sabrli",
+   "t": "patient",
+   "e": "",
+   "l": "A2",
+   "p": "sabrli"
+  },
+  {
+   "w": "dangasa",
+   "t": "lazy",
+   "e": "😴",
+   "l": "A2",
+   "p": "dangasa"
+  },
+  {
+   "w": "mehnatsevar",
+   "t": "hardworking",
+   "e": "",
+   "l": "A2",
+   "p": "mehnatsevar"
+  },
+  {
+   "w": "uyatchan",
+   "t": "shy",
+   "e": "😳",
+   "l": "A2",
+   "p": "uyatchan"
+  },
+  {
+   "w": "xonadon",
+   "t": "apartment",
+   "e": "🏢",
+   "l": "A2",
+   "p": "khonadon"
+  },
+  {
+   "w": "oshxona",
+   "t": "kitchen",
+   "e": "🍳",
+   "l": "A2",
+   "p": "oshkhona"
+  },
+  {
+   "w": "ko'rpa",
+   "t": "blanket",
+   "e": "",
+   "l": "A2",
+   "p": "korpa"
+  },
+  {
+   "w": "sabzavot",
+   "t": "vegetables",
+   "e": "🥕",
+   "l": "A2",
+   "p": "sabzavot"
+  },
+  {
+   "w": "meva",
+   "t": "fruit",
+   "e": "🍎",
+   "l": "A2",
+   "p": "meva"
+  },
+  {
+   "w": "etik",
+   "t": "boots",
+   "e": "👢",
+   "l": "A2",
+   "p": "etik"
+  },
+  {
+   "w": "qalpoq",
+   "t": "cap",
+   "e": "🧢",
+   "l": "A2",
+   "p": "qalpoq"
+  },
+  {
+   "w": "arzon",
+   "t": "cheap",
+   "e": "",
+   "l": "A2",
+   "p": "arzon"
+  },
+  {
+   "w": "qimmat",
+   "t": "expensive",
+   "e": "💰",
+   "l": "A2",
+   "p": "qimmat"
+  },
+  {
+   "w": "ko'prik",
+   "t": "bridge",
+   "e": "🌉",
+   "l": "A2",
+   "p": "koprik"
+  },
+  {
+   "w": "maydon",
+   "t": "square",
+   "e": "",
+   "l": "A2",
+   "p": "maydon"
+  },
+  {
+   "w": "bekat",
+   "t": "stop (bus stop)",
+   "e": "🚏",
+   "l": "A2",
+   "p": "bekat"
+  },
+  {
+   "w": "yo'lovchi",
+   "t": "passenger",
+   "e": "🧳",
+   "l": "A2",
+   "p": "yolovchi"
+  },
+  {
+   "w": "sayohat",
+   "t": "trip",
+   "e": "🧭",
+   "l": "A2",
+   "p": "sayohat"
+  },
+  {
+   "w": "o'rmon",
+   "t": "forest",
+   "e": "🌲",
+   "l": "A2",
+   "p": "ormon"
+  },
+  {
+   "w": "quyon",
+   "t": "rabbit",
+   "e": "🐇",
+   "l": "A2",
+   "p": "quyon"
+  },
+  {
+   "w": "sigir",
+   "t": "cow",
+   "e": "🐄",
+   "l": "A2",
+   "p": "sigir"
+  },
+  {
+   "w": "shamol",
+   "t": "wind",
+   "e": "💨",
+   "l": "A2",
+   "p": "shamol"
+  },
+  {
+   "w": "ishchi",
+   "t": "worker",
+   "e": "👷",
+   "l": "A2",
+   "p": "ishchi"
+  },
+  {
+   "w": "o'quvchi",
+   "t": "pupil",
+   "e": "🧑‍🎓",
+   "l": "A2",
+   "p": "o'kuvchi"
+  },
+  {
+   "w": "imtihon",
+   "t": "exam",
+   "e": "📝",
+   "l": "A2",
+   "p": "imtihon"
+  },
+  {
+   "w": "dars",
+   "t": "lesson",
+   "e": "📚",
+   "l": "A2",
+   "p": "dars"
+  },
+  {
+   "w": "uy vazifasi",
+   "t": "homework",
+   "e": "📓",
+   "l": "A2",
+   "p": "uy vazifasi"
+  },
+  {
+   "w": "dastur",
+   "t": "program",
+   "e": "",
+   "l": "A2",
+   "p": "dastur"
+  },
+  {
+   "w": "daqiqa",
+   "t": "minute",
+   "e": "⏱️",
+   "l": "A2",
+   "p": "dakika"
+  },
+  {
+   "w": "hafta",
+   "t": "week",
+   "e": "📅",
+   "l": "A2",
+   "p": "hafta"
+  },
+  {
+   "w": "maosh",
+   "t": "salary",
+   "e": "💰",
+   "l": "A2",
+   "p": "maosh"
+  },
+  {
+   "w": "qarz",
+   "t": "debt",
+   "e": "",
+   "l": "A2",
+   "p": "karz"
+  },
+  {
+   "w": "bank",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A2",
+   "p": "bank"
+  },
+  {
+   "w": "jamiyat",
+   "t": "society",
+   "e": "",
+   "l": "A2",
+   "p": "jamiyat"
+  },
+  {
+   "w": "sport",
+   "t": "sport",
+   "e": "⚽",
+   "l": "A2",
+   "p": "sport"
+  },
+  {
+   "w": "musiqa",
+   "t": "music",
+   "e": "🎵",
+   "l": "A2",
+   "p": "musika"
+  },
+  {
+   "w": "rasm chizish",
+   "t": "to draw",
+   "e": "🎨",
+   "l": "A2",
+   "p": "rasm chizish"
+  },
+  {
+   "w": "o'ynamoq",
+   "t": "to play",
+   "e": "🎮",
+   "l": "A2",
+   "p": "o'ynamok"
+  },
+  {
+   "w": "o'qimoq",
+   "t": "to read, to study",
+   "e": "",
+   "l": "A2",
+   "p": "o'kimok"
+  },
+  {
+   "w": "yozmoq",
+   "t": "to write",
+   "e": "✍️",
+   "l": "A2",
+   "p": "yozmok"
+  },
+  {
+   "w": "sotib olmoq",
+   "t": "to buy",
+   "e": "🛒",
+   "l": "A2",
+   "p": "sotib olmok"
+  },
+  {
+   "w": "to'lamoq",
+   "t": "to pay",
+   "e": "",
+   "l": "A2",
+   "p": "tulamok"
+  },
+  {
+   "w": "kutmoq",
+   "t": "to wait",
+   "e": "",
+   "l": "A2",
+   "p": "kutmok"
+  },
+  {
+   "w": "yordam bermoq",
+   "t": "to help",
+   "e": "",
+   "l": "A2",
+   "p": "yordam bermok"
+  },
+  {
+   "w": "muhim",
+   "t": "important",
+   "e": "",
+   "l": "A2",
+   "p": "muhim"
+  },
+  {
+   "w": "qiyin",
+   "t": "difficult",
+   "e": "",
+   "l": "A2",
+   "p": "kiyin"
+  },
+  {
+   "w": "oson",
+   "t": "easy",
+   "e": "",
+   "l": "A2",
+   "p": "oson"
+  },
+  {
+   "w": "band",
+   "t": "busy",
+   "e": "",
+   "l": "A2",
+   "p": "band"
+  },
+  {
+   "w": "tez",
+   "t": "fast, quickly",
+   "e": "🏃",
+   "l": "A2",
+   "p": "tez"
+  },
+  {
+   "w": "ko'pincha",
+   "t": "often",
+   "e": "",
+   "l": "A2",
+   "p": "kupincha"
+  },
+  {
+   "w": "nevara",
+   "t": "grandchild",
+   "e": "",
+   "l": "B1",
+   "p": "nevara"
+  },
+  {
+   "w": "quda",
+   "t": "in-law (parent of child's spouse)",
+   "e": "",
+   "l": "B1",
+   "p": "quda"
+  },
+  {
+   "w": "kelin",
+   "t": "daughter-in-law, bride",
+   "e": "",
+   "l": "B1",
+   "p": "kelin"
+  },
+  {
+   "w": "o'gay",
+   "t": "step-",
+   "e": "",
+   "l": "B1",
+   "p": "ogay"
+  },
+  {
+   "w": "tarbiya",
+   "t": "upbringing",
+   "e": "",
+   "l": "B1",
+   "p": "tarbiya"
+  },
+  {
+   "w": "bo'g'im",
+   "t": "joint",
+   "e": "",
+   "l": "B1",
+   "p": "bogim"
+  },
+  {
+   "w": "suyak",
+   "t": "bone",
+   "e": "",
+   "l": "B1",
+   "p": "suyak"
+  },
+  {
+   "w": "jigar",
+   "t": "liver",
+   "e": "",
+   "l": "B1",
+   "p": "jigar"
+  },
+  {
+   "w": "oshqozon",
+   "t": "stomach",
+   "e": "",
+   "l": "B1",
+   "p": "oshqozon"
+  },
+  {
+   "w": "o'pka",
+   "t": "lung",
+   "e": "",
+   "l": "B1",
+   "p": "opka"
+  },
+  {
+   "w": "tomoq",
+   "t": "throat",
+   "e": "",
+   "l": "B1",
+   "p": "tomoq"
+  },
+  {
+   "w": "kasallik",
+   "t": "illness",
+   "e": "",
+   "l": "B1",
+   "p": "kasallik"
+  },
+  {
+   "w": "davolanish",
+   "t": "treatment",
+   "e": "",
+   "l": "B1",
+   "p": "davolanish"
+  },
+  {
+   "w": "charchoq",
+   "t": "tired, weary",
+   "e": "",
+   "l": "B1",
+   "p": "charchoq"
+  },
+  {
+   "w": "xavotir",
+   "t": "anxiety, worry",
+   "e": "",
+   "l": "B1",
+   "p": "xavotir"
+  },
+  {
+   "w": "hayajon",
+   "t": "excitement",
+   "e": "",
+   "l": "B1",
+   "p": "hayajon"
+  },
+  {
+   "w": "g'azab",
+   "t": "anger",
+   "e": "",
+   "l": "B1",
+   "p": "gazab"
+  },
+  {
+   "w": "qayg'u",
+   "t": "grief, sorrow",
+   "e": "",
+   "l": "B1",
+   "p": "qaygu"
+  },
+  {
+   "w": "quvonch",
+   "t": "joy",
+   "e": "",
+   "l": "B1",
+   "p": "quvonch"
+  },
+  {
+   "w": "sabr-toqat",
+   "t": "patience",
+   "e": "",
+   "l": "B1",
+   "p": "sabr-toqat"
+  },
+  {
+   "w": "jizzaki",
+   "t": "irritable, touchy",
+   "e": "",
+   "l": "B1",
+   "p": "jizzaki"
+  },
+  {
+   "w": "xudbin",
+   "t": "selfish",
+   "e": "",
+   "l": "B1",
+   "p": "xudbin"
+  },
+  {
+   "w": "saxiy",
+   "t": "generous",
+   "e": "",
+   "l": "B1",
+   "p": "saxiy"
+  },
+  {
+   "w": "kamtar",
+   "t": "modest",
+   "e": "",
+   "l": "B1",
+   "p": "kamtar"
+  },
+  {
+   "w": "ishonch",
+   "t": "trust",
+   "e": "",
+   "l": "B1",
+   "p": "ishonch"
+  },
+  {
+   "w": "hurmat",
+   "t": "respect",
+   "e": "",
+   "l": "B1",
+   "p": "hurmat"
+  },
+  {
+   "w": "do'stlik",
+   "t": "friendship",
+   "e": "",
+   "l": "B1",
+   "p": "dostlik"
+  },
+  {
+   "w": "nizo",
+   "t": "conflict, dispute",
+   "e": "",
+   "l": "B1",
+   "p": "nizo"
+  },
+  {
+   "w": "kechirmoq",
+   "t": "to forgive",
+   "e": "",
+   "l": "B1",
+   "p": "kechirmoq"
+  },
+  {
+   "w": "hasad",
+   "t": "envy",
+   "e": "",
+   "l": "B1",
+   "p": "hasad"
+  },
+  {
+   "w": "yolg'izlik",
+   "t": "loneliness",
+   "e": "",
+   "l": "B1",
+   "p": "yolgizlik"
+  },
+  {
+   "w": "mas'uliyat",
+   "t": "responsibility",
+   "e": "",
+   "l": "B1",
+   "p": "masuliyat"
+  },
+  {
+   "w": "ijara",
+   "t": "rent",
+   "e": "",
+   "l": "B1",
+   "p": "ijara"
+  },
+  {
+   "w": "ta'mirlash",
+   "t": "to repair",
+   "e": "",
+   "l": "B1",
+   "p": "tamirlash"
+  },
+  {
+   "w": "mebel",
+   "t": "furniture",
+   "e": "",
+   "l": "B1",
+   "p": "mebel"
+  },
+  {
+   "w": "parda",
+   "t": "curtain",
+   "e": "",
+   "l": "B1",
+   "p": "parda"
+  },
+  {
+   "w": "ombor",
+   "t": "storeroom",
+   "e": "",
+   "l": "B1",
+   "p": "ombor"
+  },
+  {
+   "w": "tayyorlash",
+   "t": "to prepare",
+   "e": "",
+   "l": "B1",
+   "p": "tayyorlash"
+  },
+  {
+   "w": "ziravor",
+   "t": "spice",
+   "e": "",
+   "l": "B1",
+   "p": "ziravor"
+  },
+  {
+   "w": "mazali",
+   "t": "tasty",
+   "e": "",
+   "l": "B1",
+   "p": "mazali"
+  },
+  {
+   "w": "nonushta",
+   "t": "breakfast",
+   "e": "",
+   "l": "B1",
+   "p": "nonushta"
+  },
+  {
+   "w": "ichimlik",
+   "t": "beverage",
+   "e": "",
+   "l": "B1",
+   "p": "ichimlik"
+  },
+  {
+   "w": "retsept",
+   "t": "recipe",
+   "e": "",
+   "l": "B1",
+   "p": "retsept"
+  },
+  {
+   "w": "o'lcham",
+   "t": "size",
+   "e": "",
+   "l": "B1",
+   "p": "olcham"
+  },
+  {
+   "w": "kiyib ko'rmoq",
+   "t": "to try on",
+   "e": "",
+   "l": "B1",
+   "p": "kiyib kormoq"
+  },
+  {
+   "w": "chegirma",
+   "t": "discount",
+   "e": "",
+   "l": "B1",
+   "p": "chegirma"
+  },
+  {
+   "w": "hamyon",
+   "t": "wallet",
+   "e": "",
+   "l": "B1",
+   "p": "hamyon"
+  },
+  {
+   "w": "chorraha",
+   "t": "intersection",
+   "e": "",
+   "l": "B1",
+   "p": "chorraha"
+  },
+  {
+   "w": "jamoat transporti",
+   "t": "public transport",
+   "e": "",
+   "l": "B1",
+   "p": "jamoat transporti"
+  },
+  {
+   "w": "tirbandlik",
+   "t": "traffic jam",
+   "e": "",
+   "l": "B1",
+   "p": "tirbandlik"
+  },
+  {
+   "w": "kechikmoq",
+   "t": "to be late",
+   "e": "",
+   "l": "B1",
+   "p": "kechikmoq"
+  },
+  {
+   "w": "xarita",
+   "t": "map",
+   "e": "",
+   "l": "B1",
+   "p": "xarita"
+  },
+  {
+   "w": "cho'l",
+   "t": "desert",
+   "e": "",
+   "l": "B1",
+   "p": "chol"
+  },
+  {
+   "w": "qush",
+   "t": "bird",
+   "e": "",
+   "l": "B1",
+   "p": "qush"
+  },
+  {
+   "w": "bo'ri",
+   "t": "wolf",
+   "e": "",
+   "l": "B1",
+   "p": "bori"
+  },
+  {
+   "w": "bo'ron",
+   "t": "storm",
+   "e": "",
+   "l": "B1",
+   "p": "boron"
+  },
+  {
+   "w": "qaror",
+   "t": "decision",
+   "e": "",
+   "l": "B1",
+   "p": "qaror"
+  },
+  {
+   "w": "tajriba",
+   "t": "experience",
+   "e": "",
+   "l": "B1",
+   "p": "tajriba"
+  },
+  {
+   "w": "yaxshilamoq",
+   "t": "to improve",
+   "e": "",
+   "l": "B1",
+   "p": "yakhshilamoq"
+  },
+  {
+   "w": "ish haqi",
+   "t": "salary",
+   "e": "",
+   "l": "B1",
+   "p": "ish haqi"
+  },
+  {
+   "w": "mutaxassis",
+   "t": "specialist",
+   "e": "",
+   "l": "B1",
+   "p": "mutakhassis"
+  },
+  {
+   "w": "bilim",
+   "t": "knowledge",
+   "e": "",
+   "l": "B1",
+   "p": "bilim"
+  },
+  {
+   "w": "ilova",
+   "t": "app",
+   "e": "",
+   "l": "B1",
+   "p": "ilova"
+  },
+  {
+   "w": "tarmoq",
+   "t": "network",
+   "e": "",
+   "l": "B1",
+   "p": "tarmoq"
+  },
+  {
+   "w": "muddat",
+   "t": "deadline, term",
+   "e": "",
+   "l": "B1",
+   "p": "muddat"
+  },
+  {
+   "w": "tejamoq",
+   "t": "to save",
+   "e": "",
+   "l": "B1",
+   "p": "tejamoq"
+  },
+  {
+   "w": "daromad",
+   "t": "income",
+   "e": "",
+   "l": "B1",
+   "p": "daromad"
+  },
+  {
+   "w": "xarajat",
+   "t": "expense",
+   "e": "",
+   "l": "B1",
+   "p": "kharajat"
+  },
+  {
+   "w": "hamkorlik",
+   "t": "cooperation",
+   "e": "",
+   "l": "B1",
+   "p": "hamkorlik"
+  },
+  {
+   "w": "ko'ngilli",
+   "t": "volunteer",
+   "e": "",
+   "l": "B1",
+   "p": "kongilli"
+  },
+  {
+   "w": "qiziqish",
+   "t": "interest, hobby",
+   "e": "",
+   "l": "B1",
+   "p": "qiziqish"
+  },
+  {
+   "w": "rasm chizmoq",
+   "t": "to draw",
+   "e": "",
+   "l": "B1",
+   "p": "rasm chizmoq"
+  },
+  {
+   "w": "mashq qilmoq",
+   "t": "to practice, exercise",
+   "e": "",
+   "l": "B1",
+   "p": "mashq qilmoq"
+  },
+  {
+   "w": "qaror qilmoq",
+   "t": "to decide",
+   "e": "",
+   "l": "B1",
+   "p": "qaror qilmoq"
+  },
+  {
+   "w": "o'rganmoq",
+   "t": "to learn",
+   "e": "",
+   "l": "B1",
+   "p": "organmoq"
+  },
+  {
+   "w": "rejalashtirmoq",
+   "t": "to plan",
+   "e": "",
+   "l": "B1",
+   "p": "rejalashtirmoq"
+  },
+  {
+   "w": "erishmoq",
+   "t": "to achieve",
+   "e": "",
+   "l": "B1",
+   "p": "erishmoq"
+  },
+  {
+   "w": "taqqoslamoq",
+   "t": "to compare",
+   "e": "",
+   "l": "B1",
+   "p": "taqqoslamoq"
+  },
+  {
+   "w": "foydali",
+   "t": "useful",
+   "e": "",
+   "l": "B1",
+   "p": "foydali"
+  },
+  {
+   "w": "mashhur",
+   "t": "famous, popular",
+   "e": "",
+   "l": "B1",
+   "p": "mashhur"
+  },
+  {
+   "w": "ba'zan",
+   "t": "sometimes",
+   "e": "",
+   "l": "B1",
+   "p": "bazan"
+  },
+  {
+   "w": "odatda",
+   "t": "usually",
+   "e": "",
+   "l": "B1",
+   "p": "odatda"
+  },
+  {
+   "w": "albatta",
+   "t": "of course",
+   "e": "",
+   "l": "B1",
+   "p": "albatta"
+  },
+  {
+   "w": "ikkilanmoq",
+   "t": "to hesitate",
+   "e": "",
+   "l": "B2",
+   "p": "ikkilanmoq"
+  },
+  {
+   "w": "o'jar",
+   "t": "stubborn",
+   "e": "",
+   "l": "B2",
+   "p": "o'jar"
+  },
+  {
+   "w": "xiyonat",
+   "t": "betrayal",
+   "e": "",
+   "l": "B2",
+   "p": "khiyonat"
+  },
+  {
+   "w": "avlod",
+   "t": "generation, descendants",
+   "e": "",
+   "l": "B2",
+   "p": "avlod"
+  },
+  {
+   "w": "merosxo'r",
+   "t": "heir",
+   "e": "",
+   "l": "B2",
+   "p": "merosxo'r"
+  },
+  {
+   "w": "buyrak",
+   "t": "kidney",
+   "e": "",
+   "l": "B2",
+   "p": "buyrak"
+  },
+  {
+   "w": "yurak xuruji",
+   "t": "heart attack",
+   "e": "",
+   "l": "B2",
+   "p": "yurak khuruji"
+  },
+  {
+   "w": "allergiya",
+   "t": "allergy",
+   "e": "",
+   "l": "B2",
+   "p": "allergiya"
+  },
+  {
+   "w": "surunkali",
+   "t": "chronic",
+   "e": "",
+   "l": "B2",
+   "p": "surunkali"
+  },
+  {
+   "w": "tuzalmoq",
+   "t": "to recover",
+   "e": "",
+   "l": "B2",
+   "p": "tuzalmoq"
+  },
+  {
+   "w": "chidamli",
+   "t": "resilient, durable",
+   "e": "",
+   "l": "B2",
+   "p": "chidamli"
+  },
+  {
+   "w": "tashvish",
+   "t": "anxiety, worry",
+   "e": "",
+   "l": "B2",
+   "p": "tashvish"
+  },
+  {
+   "w": "ranjimoq",
+   "t": "to be offended",
+   "e": "",
+   "l": "B2",
+   "p": "ranjimoq"
+  },
+  {
+   "w": "hafsalasi pir bo'lmoq",
+   "t": "to be disappointed",
+   "e": "",
+   "l": "B2",
+   "p": "hafsalasi pir bo'lmoq"
+  },
+  {
+   "w": "pushaymon",
+   "t": "regret",
+   "e": "",
+   "l": "B2",
+   "p": "pushaymon"
+  },
+  {
+   "w": "ibratli",
+   "t": "instructive, exemplary",
+   "e": "",
+   "l": "B2",
+   "p": "ibratli"
+  },
+  {
+   "w": "mag'rur",
+   "t": "proud",
+   "e": "",
+   "l": "B2",
+   "p": "mag'rur"
+  },
+  {
+   "w": "vijdonli",
+   "t": "conscientious",
+   "e": "",
+   "l": "B2",
+   "p": "vijdonli"
+  },
+  {
+   "w": "hamdardlik",
+   "t": "sympathy",
+   "e": "",
+   "l": "B2",
+   "p": "hamdardlik"
+  },
+  {
+   "w": "kelishmovchilik",
+   "t": "disagreement",
+   "e": "",
+   "l": "B2",
+   "p": "kelishmovchilik"
+  },
+  {
+   "w": "yarashmoq",
+   "t": "to reconcile",
+   "e": "",
+   "l": "B2",
+   "p": "yarashmoq"
+  },
+  {
+   "w": "qo'llab-quvvatlamoq",
+   "t": "to support",
+   "e": "",
+   "l": "B2",
+   "p": "qo'llab-quvvatlamoq"
+  },
+  {
+   "w": "befarq",
+   "t": "indifferent",
+   "e": "",
+   "l": "B2",
+   "p": "befarq"
+  },
+  {
+   "w": "nosamimiy",
+   "t": "insincere",
+   "e": "",
+   "l": "B2",
+   "p": "nosamimiy"
+  },
+  {
+   "w": "ko'chmas mulk",
+   "t": "real estate",
+   "e": "",
+   "l": "B2",
+   "p": "kochmas mulk"
+  },
+  {
+   "w": "ijara haqi",
+   "t": "rent",
+   "e": "",
+   "l": "B2",
+   "p": "ijara haqi"
+  },
+  {
+   "w": "jihozlar",
+   "t": "furnishings",
+   "e": "",
+   "l": "B2",
+   "p": "jihozlar"
+  },
+  {
+   "w": "gilam",
+   "t": "carpet",
+   "e": "",
+   "l": "B2",
+   "p": "gilam"
+  },
+  {
+   "w": "muzlatgich",
+   "t": "freezer",
+   "e": "",
+   "l": "B2",
+   "p": "muzlatgich"
+  },
+  {
+   "w": "to'yimli",
+   "t": "nourishing",
+   "e": "",
+   "l": "B2",
+   "p": "toyimli"
+  },
+  {
+   "w": "ta'm",
+   "t": "flavor",
+   "e": "",
+   "l": "B2",
+   "p": "tam"
+  },
+  {
+   "w": "hamyonbop",
+   "t": "affordable",
+   "e": "",
+   "l": "B2",
+   "p": "hamyonbop"
+  },
+  {
+   "w": "kafolat",
+   "t": "warranty",
+   "e": "",
+   "l": "B2",
+   "p": "kafolat"
+  },
+  {
+   "w": "piyodalar o'tish joyi",
+   "t": "pedestrian crossing",
+   "e": "",
+   "l": "B2",
+   "p": "piyodalar otish joyi"
+  },
+  {
+   "w": "turar joy",
+   "t": "residential area",
+   "e": "",
+   "l": "B2",
+   "p": "turar joy"
+  },
+  {
+   "w": "chekka",
+   "t": "outskirts",
+   "e": "",
+   "l": "B2",
+   "p": "chekka"
+  },
+  {
+   "w": "jarima",
+   "t": "fine",
+   "e": "",
+   "l": "B2",
+   "p": "jarima"
+  },
+  {
+   "w": "qatnov",
+   "t": "transit service",
+   "e": "",
+   "l": "B2",
+   "p": "qatnov"
+  },
+  {
+   "w": "kechikish",
+   "t": "delay",
+   "e": "",
+   "l": "B2",
+   "p": "kechikish"
+  },
+  {
+   "w": "bojxona",
+   "t": "customs",
+   "e": "",
+   "l": "B2",
+   "p": "bojxona"
+  },
+  {
+   "w": "yo'nalish",
+   "t": "route",
+   "e": "",
+   "l": "B2",
+   "p": "yonalish"
+  },
+  {
+   "w": "bron qilish",
+   "t": "to book",
+   "e": "",
+   "l": "B2",
+   "p": "bron qilish"
+  },
+  {
+   "w": "cho'qqi",
+   "t": "summit",
+   "e": "",
+   "l": "B2",
+   "p": "choqqi"
+  },
+  {
+   "w": "sharshara",
+   "t": "waterfall",
+   "e": "",
+   "l": "B2",
+   "p": "sharshara"
+  },
+  {
+   "w": "vodiy",
+   "t": "valley",
+   "e": "",
+   "l": "B2",
+   "p": "vodiy"
+  },
+  {
+   "w": "yovvoyi hayvon",
+   "t": "wild animal",
+   "e": "",
+   "l": "B2",
+   "p": "yovvoyi hayvon"
+  },
+  {
+   "w": "qo'riqxona",
+   "t": "nature reserve",
+   "e": "",
+   "l": "B2",
+   "p": "qoriqxona"
+  },
+  {
+   "w": "yo'qolib borayotgan",
+   "t": "endangered",
+   "e": "",
+   "l": "B2",
+   "p": "yoqolib borayotgan"
+  },
+  {
+   "w": "qush uyasi",
+   "t": "bird's nest",
+   "e": "",
+   "l": "B2",
+   "p": "qush uyasi"
+  },
+  {
+   "w": "jala",
+   "t": "downpour",
+   "e": "",
+   "l": "B2",
+   "p": "jala"
+  },
+  {
+   "w": "ob-havo bashorati",
+   "t": "weather forecast",
+   "e": "",
+   "l": "B2",
+   "p": "ob havo bashorati"
+  },
+  {
+   "w": "muvaffaqiyat",
+   "t": "success",
+   "e": "",
+   "l": "B2",
+   "p": "muvaffaqiyat"
+  },
+  {
+   "w": "muzokara qilmoq",
+   "t": "to negotiate",
+   "e": "",
+   "l": "B2",
+   "p": "muzokara qilmoq"
+  },
+  {
+   "w": "kechiktirmoq",
+   "t": "to delay",
+   "e": "",
+   "l": "B2",
+   "p": "kechiktirmoq"
+  },
+  {
+   "w": "malaka",
+   "t": "qualification, skill",
+   "e": "",
+   "l": "B2",
+   "p": "malaka"
+  },
+  {
+   "w": "stipendiya",
+   "t": "scholarship",
+   "e": "",
+   "l": "B2",
+   "p": "stipendiya"
+  },
+  {
+   "w": "dissertatsiya",
+   "t": "dissertation",
+   "e": "",
+   "l": "B2",
+   "p": "dissertatsiya"
+  },
+  {
+   "w": "dasturlash",
+   "t": "programming",
+   "e": "",
+   "l": "B2",
+   "p": "dasturlash"
+  },
+  {
+   "w": "xavfsizlik",
+   "t": "security, safety",
+   "e": "",
+   "l": "B2",
+   "p": "xavfsizlik"
+  },
+  {
+   "w": "yangilanish",
+   "t": "update, renewal",
+   "e": "",
+   "l": "B2",
+   "p": "yangilanish"
+  },
+  {
+   "w": "rivojlanmoq",
+   "t": "to develop",
+   "e": "",
+   "l": "B2",
+   "p": "rivojlanmoq"
+  },
+  {
+   "w": "ixtiro",
+   "t": "invention",
+   "e": "",
+   "l": "B2",
+   "p": "ixtiro"
+  },
+  {
+   "w": "vaqtni boshqarish",
+   "t": "time management",
+   "e": "",
+   "l": "B2",
+   "p": "vaqtni boshqarish"
+  },
+  {
+   "w": "muhlat",
+   "t": "grace period, respite",
+   "e": "",
+   "l": "B2",
+   "p": "muhlat"
+  },
+  {
+   "w": "tejamkor",
+   "t": "thrifty, economical",
+   "e": "",
+   "l": "B2",
+   "p": "tejamkor"
+  },
+  {
+   "w": "soliq",
+   "t": "tax",
+   "e": "",
+   "l": "B2",
+   "p": "soliq"
+  },
+  {
+   "w": "investitsiya",
+   "t": "investment",
+   "e": "",
+   "l": "B2",
+   "p": "investitsiya"
+  },
+  {
+   "w": "tengsizlik",
+   "t": "inequality",
+   "e": "",
+   "l": "B2",
+   "p": "tengsizlik"
+  },
+  {
+   "w": "oqibat",
+   "t": "consequence",
+   "e": "",
+   "l": "B2",
+   "p": "oqibat"
+  },
+  {
+   "w": "istaksiz",
+   "t": "reluctant",
+   "e": "",
+   "l": "B2",
+   "p": "istaksiz"
+  },
+  {
+   "w": "bardoshli",
+   "t": "resilient, durable",
+   "e": "",
+   "l": "B2",
+   "p": "bardoshli"
+  },
+  {
+   "w": "qiziqarli",
+   "t": "interesting",
+   "e": "",
+   "l": "B2",
+   "p": "qiziqarli"
+  },
+  {
+   "w": "muntazam",
+   "t": "regularly",
+   "e": "",
+   "l": "B2",
+   "p": "muntazam"
+  },
+  {
+   "w": "deyarli",
+   "t": "almost",
+   "e": "",
+   "l": "B2",
+   "p": "deyarli"
+  },
+  {
+   "w": "suratga olish",
+   "t": "photography",
+   "e": "",
+   "l": "B2",
+   "p": "suratga olish"
+  },
+  {
+   "w": "kolleksiya",
+   "t": "collection",
+   "e": "",
+   "l": "B2",
+   "p": "kolleksiya"
+  },
+  {
+   "w": "vijdon",
+   "t": "conscience",
+   "e": "",
+   "l": "C1",
+   "p": "vijdon"
+  },
+  {
+   "w": "hamdard",
+   "t": "sympathetic",
+   "e": "",
+   "l": "C1",
+   "p": "hamdard"
+  },
+  {
+   "w": "alam",
+   "t": "anguish, resentment",
+   "e": "",
+   "l": "C1",
+   "p": "alam"
+  },
+  {
+   "w": "xijolat",
+   "t": "embarrassment",
+   "e": "",
+   "l": "C1",
+   "p": "xijolat"
+  },
+  {
+   "w": "g'urur",
+   "t": "pride",
+   "e": "",
+   "l": "C1",
+   "p": "g'urur"
+  },
+  {
+   "w": "nafrat",
+   "t": "hatred",
+   "e": "",
+   "l": "C1",
+   "p": "nafrat"
+  },
+  {
+   "w": "sadoqat",
+   "t": "loyalty",
+   "e": "",
+   "l": "C1",
+   "p": "sadoqat"
+  },
+  {
+   "w": "ota-bobolar",
+   "t": "ancestors",
+   "e": "",
+   "l": "C1",
+   "p": "ota-bobolar"
+  },
+  {
+   "w": "yetim",
+   "t": "orphan",
+   "e": "",
+   "l": "C1",
+   "p": "yetim"
+  },
+  {
+   "w": "bevafo",
+   "t": "unfaithful, disloyal",
+   "e": "",
+   "l": "C1",
+   "p": "bevafo"
+  },
+  {
+   "w": "mehr-oqibat",
+   "t": "compassion, human warmth",
+   "e": "",
+   "l": "C1",
+   "p": "mehr-oqibat"
+  },
+  {
+   "w": "jonkuyar",
+   "t": "caring, devoted",
+   "e": "",
+   "l": "C1",
+   "p": "jonkuyar"
+  },
+  {
+   "w": "bilak",
+   "t": "wrist, forearm",
+   "e": "",
+   "l": "C1",
+   "p": "bilak"
+  },
+  {
+   "w": "tomir",
+   "t": "blood vessel, vein",
+   "e": "",
+   "l": "C1",
+   "p": "tomir"
+  },
+  {
+   "w": "qon bosimi",
+   "t": "blood pressure",
+   "e": "",
+   "l": "C1",
+   "p": "qon bosimi"
+  },
+  {
+   "w": "hushidan ketmoq",
+   "t": "to faint",
+   "e": "",
+   "l": "C1",
+   "p": "hushidan ketmoq"
+  },
+  {
+   "w": "asabiylashmoq",
+   "t": "to get nervous, irritated",
+   "e": "",
+   "l": "C1",
+   "p": "asabiylashmoq"
+  },
+  {
+   "w": "kechirimli",
+   "t": "forgiving",
+   "e": "",
+   "l": "C1",
+   "p": "kechirimli"
+  },
+  {
+   "w": "andisha",
+   "t": "modesty, consideration for others",
+   "e": "",
+   "l": "C1",
+   "p": "andisha"
+  },
+  {
+   "w": "koshona",
+   "t": "cozy home",
+   "e": "",
+   "l": "C1",
+   "p": "koshona"
+  },
+  {
+   "w": "ta'mirlamoq",
+   "t": "to renovate",
+   "e": "",
+   "l": "C1",
+   "p": "tamirlamoq"
+  },
+  {
+   "w": "jihozlamoq",
+   "t": "to furnish",
+   "e": "",
+   "l": "C1",
+   "p": "jihozlamoq"
+  },
+  {
+   "w": "ayvon",
+   "t": "veranda",
+   "e": "",
+   "l": "C1",
+   "p": "ayvon"
+  },
+  {
+   "w": "tomorqa",
+   "t": "vegetable plot",
+   "e": "",
+   "l": "C1",
+   "p": "tomorqa"
+  },
+  {
+   "w": "pishirmoq",
+   "t": "to cook",
+   "e": "",
+   "l": "C1",
+   "p": "pishirmoq"
+  },
+  {
+   "w": "tuz-namak",
+   "t": "seasoning of salt",
+   "e": "",
+   "l": "C1",
+   "p": "tuz-namak"
+  },
+  {
+   "w": "ziyofat",
+   "t": "banquet",
+   "e": "",
+   "l": "C1",
+   "p": "ziyofat"
+  },
+  {
+   "w": "chopon",
+   "t": "traditional robe",
+   "e": "",
+   "l": "C1",
+   "p": "chopon"
+  },
+  {
+   "w": "do'ppi",
+   "t": "skullcap",
+   "e": "",
+   "l": "C1",
+   "p": "doppi"
+  },
+  {
+   "w": "matolar",
+   "t": "fabrics",
+   "e": "",
+   "l": "C1",
+   "p": "matolar"
+  },
+  {
+   "w": "bichim",
+   "t": "cut (of clothing)",
+   "e": "",
+   "l": "C1",
+   "p": "bichim"
+  },
+  {
+   "w": "savdolashmoq",
+   "t": "to haggle",
+   "e": "",
+   "l": "C1",
+   "p": "savdolashmoq"
+  },
+  {
+   "w": "xaridor",
+   "t": "customer",
+   "e": "",
+   "l": "C1",
+   "p": "xaridor"
+  },
+  {
+   "w": "hunarmandchilik",
+   "t": "handicraft",
+   "e": "",
+   "l": "C1",
+   "p": "hunarmandchilik"
+  },
+  {
+   "w": "mahalla",
+   "t": "neighborhood",
+   "e": "",
+   "l": "C1",
+   "p": "mahalla"
+  },
+  {
+   "w": "gavjum",
+   "t": "crowded",
+   "e": "",
+   "l": "C1",
+   "p": "gavjum"
+  },
+  {
+   "w": "obodonlashtirmoq",
+   "t": "to beautify",
+   "e": "",
+   "l": "C1",
+   "p": "obodonlashtirmoq"
+  },
+  {
+   "w": "safarga otlanmoq",
+   "t": "to set off on a trip",
+   "e": "",
+   "l": "C1",
+   "p": "safarga otlanmoq"
+  },
+  {
+   "w": "sarguzasht",
+   "t": "adventure",
+   "e": "",
+   "l": "C1",
+   "p": "sarguzasht"
+  },
+  {
+   "w": "tog' tizmasi",
+   "t": "mountain range",
+   "e": "",
+   "l": "C1",
+   "p": "tog tizmasi"
+  },
+  {
+   "w": "yirtqich",
+   "t": "predator",
+   "e": "",
+   "l": "C1",
+   "p": "yirtqich"
+  },
+  {
+   "w": "ko'chib yuruvchi qush",
+   "t": "migratory bird",
+   "e": "",
+   "l": "C1",
+   "p": "kochib yuruvchi qush"
+  },
+  {
+   "w": "mas'uliyatli",
+   "t": "responsible",
+   "e": "",
+   "l": "C1",
+   "p": "masuliyatli"
+  },
+  {
+   "w": "muvaffaqiyatga erishmoq",
+   "t": "to achieve success",
+   "e": "",
+   "l": "C1",
+   "p": "muvaffaqiyatga erishmoq"
+  },
+  {
+   "w": "kasbiy mahorat",
+   "t": "professional skill",
+   "e": "",
+   "l": "C1",
+   "p": "kasbiy mahorat"
+  },
+  {
+   "w": "raqobatbardosh",
+   "t": "competitive",
+   "e": "",
+   "l": "C1",
+   "p": "raqobatbardosh"
+  },
+  {
+   "w": "muddatni uzaytirmoq",
+   "t": "to extend a deadline",
+   "e": "",
+   "l": "C1",
+   "p": "muddatni uzaytirmoq"
+  },
+  {
+   "w": "ixtisoslashmoq",
+   "t": "to specialize",
+   "e": "",
+   "l": "C1",
+   "p": "ixtisoslashmoq"
+  },
+  {
+   "w": "malaka oshirish",
+   "t": "professional development",
+   "e": "",
+   "l": "C1",
+   "p": "malaka oshirish"
+  },
+  {
+   "w": "tadqiqot",
+   "t": "research",
+   "e": "",
+   "l": "C1",
+   "p": "tadqiqot"
+  },
+  {
+   "w": "bilimdon",
+   "t": "knowledgeable person",
+   "e": "",
+   "l": "C1",
+   "p": "bilimdon"
+  },
+  {
+   "w": "raqamlashtirish",
+   "t": "digitalization",
+   "e": "",
+   "l": "C1",
+   "p": "raqamlashtirish"
+  },
+  {
+   "w": "sun'iy intellekt",
+   "t": "artificial intelligence",
+   "e": "",
+   "l": "C1",
+   "p": "sun'iy intellekt"
+  },
+  {
+   "w": "ma'lumotlar bazasi",
+   "t": "database",
+   "e": "",
+   "l": "C1",
+   "p": "malumotlar bazasi"
+  },
+  {
+   "w": "axborot xavfsizligi",
+   "t": "information security",
+   "e": "",
+   "l": "C1",
+   "p": "axborot xavfsizligi"
+  },
+  {
+   "w": "yangilik kiritmoq",
+   "t": "to innovate",
+   "e": "",
+   "l": "C1",
+   "p": "yangilik kiritmoq"
+  },
+  {
+   "w": "o'tkinchi",
+   "t": "transient",
+   "e": "",
+   "l": "C1",
+   "p": "otkinchi"
+  },
+  {
+   "w": "vaqtni tejamoq",
+   "t": "to save time",
+   "e": "",
+   "l": "C1",
+   "p": "vaqtni tejamoq"
+  },
+  {
+   "w": "bir zumda",
+   "t": "in an instant",
+   "e": "",
+   "l": "C1",
+   "p": "bir zumda"
+  },
+  {
+   "w": "inflyatsiya",
+   "t": "inflation",
+   "e": "",
+   "l": "C1",
+   "p": "inflyatsiya"
+  },
+  {
+   "w": "sarmoya kiritmoq",
+   "t": "to invest",
+   "e": "",
+   "l": "C1",
+   "p": "sarmoya kiritmoq"
+  },
+  {
+   "w": "qarzdor",
+   "t": "debtor",
+   "e": "",
+   "l": "C1",
+   "p": "qarzdor"
+  },
+  {
+   "w": "byudjet",
+   "t": "budget",
+   "e": "",
+   "l": "C1",
+   "p": "byudjet"
+  },
+  {
+   "w": "ijtimoiy adolat",
+   "t": "social justice",
+   "e": "",
+   "l": "C1",
+   "p": "ijtimoiy adolat"
+  },
+  {
+   "w": "fuqarolik",
+   "t": "citizenship",
+   "e": "",
+   "l": "C1",
+   "p": "fuqarolik"
+  },
+  {
+   "w": "sustlashtirmoq",
+   "t": "to weaken, undermine",
+   "e": "",
+   "l": "C1",
+   "p": "sustlashtirmoq"
+  },
+  {
+   "w": "sermazmun",
+   "t": "meaningful, rich in content",
+   "e": "",
+   "l": "C1",
+   "p": "sermazmun"
+  },
+  {
+   "w": "ehtiyotkor",
+   "t": "cautious, meticulous",
+   "e": "",
+   "l": "C1",
+   "p": "ehtiyotkor"
+  },
+  {
+   "w": "misli ko'rilmagan",
+   "t": "unprecedented",
+   "e": "",
+   "l": "C1",
+   "p": "misli korilmagan"
+  },
+  {
+   "w": "kolleksiya yig'ish",
+   "t": "collecting",
+   "e": "",
+   "l": "C1",
+   "p": "kolleksiya yigish"
+  },
+  {
+   "w": "sayohat qilmoq",
+   "t": "to travel",
+   "e": "",
+   "l": "C1",
+   "p": "sayohat qilmoq"
+  },
+  {
+   "w": "shaxmat",
+   "t": "chess",
+   "e": "",
+   "l": "C1",
+   "p": "shaxmat"
+  },
+  {
+   "w": "ishtiyoq",
+   "t": "enthusiasm, passion",
+   "e": "",
+   "l": "C1",
+   "p": "ishtiyoq"
+  },
+  {
+   "w": "astoydil",
+   "t": "wholeheartedly",
+   "e": "",
+   "l": "C1",
+   "p": "astoydil"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Men har kuni non yeyman",
+   "t": "I eat bread every day",
+   "l": "A1"
+  },
+  {
+   "s": "Onam oshxonada ovqat pishiradi",
+   "t": "My mother cooks food in the kitchen",
+   "l": "A1"
+  },
+  {
+   "s": "Bizning uyimiz katta va chiroyli",
+   "t": "Our house is big and beautiful",
+   "l": "A1"
+  },
+  {
+   "s": "Men bozorda olma sotib olaman",
+   "t": "I buy apples at the market",
+   "l": "A1"
+  },
+  {
+   "s": "Bugun havo juda issiq",
+   "t": "The weather is very hot today",
+   "l": "A1"
+  },
+  {
+   "s": "Otam ishga avtobusda boradi",
+   "t": "My father goes to work by bus",
+   "l": "A1"
+  },
+  {
+   "s": "Biz kechqurun televizor ko'ramiz",
+   "t": "We watch television in the evening",
+   "l": "A1"
+  },
+  {
+   "s": "Mening qizil mashinam bor",
+   "t": "I have a red car",
+   "l": "A1"
+  },
+  {
+   "s": "Akam kitob o'qishni yaxshi ko'radi",
+   "t": "My older brother likes reading books",
+   "l": "A1"
+  },
+  {
+   "s": "Men ertalab choy ichaman",
+   "t": "I drink tea in the morning",
+   "l": "A1"
+  },
+  {
+   "s": "Do'konda sut va non bor",
+   "t": "There is milk and bread in the shop",
+   "l": "A1"
+  },
+  {
+   "s": "Opam maktabda o'qiydi",
+   "t": "My older sister studies at school",
+   "l": "A1"
+  },
+  {
+   "s": "Biz shanba kuni parkka boramiz",
+   "t": "We go to the park on Saturday",
+   "l": "A1"
+  },
+  {
+   "s": "Tashqarida yomg'ir yog'yapti",
+   "t": "It is raining outside",
+   "l": "A1"
+  },
+  {
+   "s": "Mening ismim Ali",
+   "t": "My name is Ali",
+   "l": "A1"
+  },
+  {
+   "s": "Biz poyezdda Toshkentga boramiz",
+   "t": "We are going to Tashkent by train",
+   "l": "A1"
+  },
+  {
+   "s": "Men har kuni sabzi yeyman",
+   "t": "I eat carrots every day",
+   "l": "A1"
+  },
+  {
+   "s": "Xonamda yangi stol bor",
+   "t": "There is a new table in my room",
+   "l": "A1"
+  },
+  {
+   "s": "Bolalar bog'da o'ynaydi",
+   "t": "The children play in the garden",
+   "l": "A1"
+  },
+  {
+   "s": "Men kechqurun do'stim bilan futbol o'ynayman",
+   "t": "I play football with my friend in the evening",
+   "l": "A1"
+  },
+  {
+   "s": "Men bugun ishga boraman",
+   "t": "I am going to work today",
+   "l": "A1"
+  },
+  {
+   "s": "Dadam shifokor bo'lib ishlaydi",
+   "t": "My father works as a doctor",
+   "l": "A1"
+  },
+  {
+   "s": "Biz maktabda o'qiymiz",
+   "t": "We study at school",
+   "l": "A1"
+  },
+  {
+   "s": "Men ingliz tilini o'rganaman",
+   "t": "I am learning English",
+   "l": "A1"
+  },
+  {
+   "s": "Mening boshim og'riyapti",
+   "t": "My head hurts",
+   "l": "A1"
+  },
+  {
+   "s": "Akam bugun kasal",
+   "t": "My older brother is sick today",
+   "l": "A1"
+  },
+  {
+   "s": "Men juda xursandman",
+   "t": "I am very happy",
+   "l": "A1"
+  },
+  {
+   "s": "Onam bugun charchagan",
+   "t": "My mother is tired today",
+   "l": "A1"
+  },
+  {
+   "s": "Bu kitob juda yaxshi",
+   "t": "This book is very good",
+   "l": "A1"
+  },
+  {
+   "s": "Menga bu shahar yoqadi",
+   "t": "I like this city",
+   "l": "A1"
+  },
+  {
+   "s": "Ertaga biz bozorga boramiz",
+   "t": "Tomorrow we are going to the market",
+   "l": "A1"
+  },
+  {
+   "s": "Men dam olish kuni uyda qolaman",
+   "t": "I stay at home on my day off",
+   "l": "A1"
+  },
+  {
+   "s": "Opam universitetda o'qiydi",
+   "t": "My older sister studies at university",
+   "l": "A1"
+  },
+  {
+   "s": "O'qituvchi bizga kitob beradi",
+   "t": "The teacher gives us a book",
+   "l": "A1"
+  },
+  {
+   "s": "Men har kuni suv ichaman",
+   "t": "I drink water every day",
+   "l": "A1"
+  },
+  {
+   "s": "Do'stim menga yordam beradi",
+   "t": "My friend helps me",
+   "l": "A1"
+  },
+  {
+   "s": "Biz yangi uyga ko'chamiz",
+   "t": "We are moving to a new house",
+   "l": "A1"
+  },
+  {
+   "s": "Mening oilam juda katta",
+   "t": "My family is very big",
+   "l": "A1"
+  },
+  {
+   "s": "Shifokor menga dori beradi",
+   "t": "The doctor gives me medicine",
+   "l": "A1"
+  },
+  {
+   "s": "Men kechqurun kitob o'qiyman",
+   "t": "I read a book in the evening",
+   "l": "A1"
+  },
+  {
+   "s": "Men kecha bozorga bordim",
+   "t": "I went to the market yesterday",
+   "l": "A2"
+  },
+  {
+   "s": "Biz ertaga Samarqandga boramiz",
+   "t": "We are going to Samarkand tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "Bugun havo juda issiq edi",
+   "t": "The weather was very hot today",
+   "l": "A2"
+  },
+  {
+   "s": "Onam kechqurun osh pishirdi",
+   "t": "My mother cooked plov in the evening",
+   "l": "A2"
+  },
+  {
+   "s": "Men ertaga ishga erta ketaman",
+   "t": "I will leave for work early tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "Biz do'konda non va sut sotib oldik",
+   "t": "We bought bread and milk at the store",
+   "l": "A2"
+  },
+  {
+   "s": "Dugonam bilan kinoga bordik",
+   "t": "I went to the cinema with my friend",
+   "l": "A2"
+  },
+  {
+   "s": "Ertaga yomg'ir yog'adi deb aytishdi",
+   "t": "They said it will rain tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "Mening uyim shahar markazida joylashgan",
+   "t": "My house is located in the city center",
+   "l": "A2"
+  },
+  {
+   "s": "Dam olish kuni biz parkka boramiz",
+   "t": "On the day off we go to the park",
+   "l": "A2"
+  },
+  {
+   "s": "Men bugun ertalab choy ichdim",
+   "t": "I drank tea this morning",
+   "l": "A2"
+  },
+  {
+   "s": "Ukam maktabdan uyga kech qaytdi",
+   "t": "My younger brother came home late from school",
+   "l": "A2"
+  },
+  {
+   "s": "Biz poyezdda Toshkentga sayohat qildik",
+   "t": "We traveled to Tashkent by train",
+   "l": "A2"
+  },
+  {
+   "s": "Bozorda olma va uzum juda arzon",
+   "t": "Apples and grapes are very cheap at the market",
+   "l": "A2"
+  },
+  {
+   "s": "Men ertaga do'stimga telefon qilaman",
+   "t": "I will call my friend tomorrow",
+   "l": "A2"
+  },
+  {
+   "s": "Kecha kechqurun men kitob o'qidim",
+   "t": "Yesterday evening I read a book",
+   "l": "A2"
+  },
+  {
+   "s": "Qishda bizning shaharda juda sovuq bo'ladi",
+   "t": "In winter it gets very cold in our city",
+   "l": "A2"
+  },
+  {
+   "s": "Opam yangi ko'ylak sotib oldi",
+   "t": "My older sister bought a new dress",
+   "l": "A2"
+  },
+  {
+   "s": "Biz yakshanba kuni ziyofatga boramiz",
+   "t": "We are going to a party on Sunday",
+   "l": "A2"
+  },
+  {
+   "s": "Men kechqurun do'stlarim bilan futbol o'ynadim",
+   "t": "In the evening I played football with my friends",
+   "l": "A2"
+  },
+  {
+   "s": "Men kecha kechqurun ishda qoldim",
+   "t": "I stayed at work last evening",
+   "l": "A2"
+  },
+  {
+   "s": "Ertaga biz yangi loyihani boshlaymiz",
+   "t": "Tomorrow we will start a new project",
+   "l": "A2"
+  },
+  {
+   "s": "Men o'tgan yili universitetda o'qidim",
+   "t": "I studied at university last year",
+   "l": "A2"
+  },
+  {
+   "s": "Kecha men juda charchagan edim",
+   "t": "Yesterday I was very tired",
+   "l": "A2"
+  },
+  {
+   "s": "Bugun boshim og'riyapti va men uyda qolaman",
+   "t": "My head hurts today and I will stay at home",
+   "l": "A2"
+  },
+  {
+   "s": "Men shifokorga bordim va dori oldim",
+   "t": "I went to the doctor and got medicine",
+   "l": "A2"
+  },
+  {
+   "s": "Men bu filmni juda yoqtirdim",
+   "t": "I liked this movie a lot",
+   "l": "A2"
+  },
+  {
+   "s": "Menimcha, bu juda yaxshi fikr",
+   "t": "In my opinion, this is a very good idea",
+   "l": "A2"
+  },
+  {
+   "s": "Kelasi oy biz Samarqandga sayohatga boramiz",
+   "t": "Next month we will go on a trip to Samarkand",
+   "l": "A2"
+  },
+  {
+   "s": "Dugonamning tug'ilgan kuni uchun sovg'a sotib oldim",
+   "t": "I bought a gift for my friend's birthday",
+   "l": "A2"
+  },
+  {
+   "s": "Ukam bugun maktabda yangi do'st topdi",
+   "t": "My younger brother made a new friend at school today",
+   "l": "A2"
+  },
+  {
+   "s": "Men imtihondan oldin juda xavotirda edim",
+   "t": "I was very nervous before the exam",
+   "l": "A2"
+  },
+  {
+   "s": "Biz shanba kuni parkda dam olamiz",
+   "t": "We will relax in the park on Saturday",
+   "l": "A2"
+  },
+  {
+   "s": "Mening ukam kasalxonada hamshira bo'lib ishlaydi",
+   "t": "My younger brother works as a nurse in a hospital",
+   "l": "A2"
+  },
+  {
+   "s": "Men ingliz tilini har kuni o'rganaman",
+   "t": "I study English every day",
+   "l": "A2"
+  },
+  {
+   "s": "Shahrimizda yangi kutubxona ochildi",
+   "t": "A new library opened in our city",
+   "l": "A2"
+  },
+  {
+   "s": "Bugun men juda xursand edim",
+   "t": "Today I was very happy",
+   "l": "A2"
+  },
+  {
+   "s": "Men kelasi yili yangi ish topmoqchiman",
+   "t": "I want to find a new job next year",
+   "l": "A2"
+  },
+  {
+   "s": "Hamkasbim menga ishda yordam berdi",
+   "t": "My colleague helped me at work",
+   "l": "A2"
+  },
+  {
+   "s": "Men bugun ishdan keyin do'konga borishga qaror qildim",
+   "t": "I decided to go to the store after work today",
+   "l": "B1"
+  },
+  {
+   "s": "Kecha oilam bilan juda yaxshi vaqt o'tkazdik",
+   "t": "Yesterday my family and I had a really good time",
+   "l": "B1"
+  },
+  {
+   "s": "Bu hafta oxirida havo yomg'irli bo'lishi kutilmoqda",
+   "t": "The weather is expected to be rainy this weekend",
+   "l": "B1"
+  },
+  {
+   "s": "Men yangi kvartirani juda qulay va yorug' deb o'ylayman",
+   "t": "I think the new apartment is very comfortable and bright",
+   "l": "B1"
+  },
+  {
+   "s": "Onam har yakshanba kuni mazali palov pishirishni yaxshi ko'radi",
+   "t": "My mother loves cooking delicious plov every Sunday",
+   "l": "B1"
+  },
+  {
+   "s": "Biz yozgi ta'tilda dengiz bo'yiga borishni rejalashtirmoqdamiz",
+   "t": "We are planning to go to the seaside during the summer vacation",
+   "l": "B1"
+  },
+  {
+   "s": "Bu restoranning taomlari juda mazali, lekin narxlari biroz qimmat",
+   "t": "The food at this restaurant is very tasty, but the prices are a bit expensive",
+   "l": "B1"
+  },
+  {
+   "s": "Men har kuni ertalab soat ettida turishga odatlanganman",
+   "t": "I am used to waking up at seven o'clock every morning",
+   "l": "B1"
+  },
+  {
+   "s": "Do'stim menga yangi kitob sovg'a qilib juda xursand qildi",
+   "t": "My friend made me very happy by giving me a new book as a gift",
+   "l": "B1"
+  },
+  {
+   "s": "Shahar markazida to'xtash joyi topish juda qiyin bo'lib qoldi",
+   "t": "Finding a parking spot in the city center has become very difficult",
+   "l": "B1"
+  },
+  {
+   "s": "Men tajribamdan kelib chiqib sizga bir maslahat bermoqchiman",
+   "t": "Based on my experience, I want to give you a piece of advice",
+   "l": "B1"
+  },
+  {
+   "s": "Bugun havo juda sovuq, shuning uchun issiq kiyim kiyib chiqdim",
+   "t": "It is very cold today, so I put on warm clothes before going out",
+   "l": "B1"
+  },
+  {
+   "s": "Oshxonadagi eski muzlatkichni yangisiga almashtirish vaqti keldi, deb o'ylayman",
+   "t": "I think it is time to replace the old refrigerator in the kitchen with a new one",
+   "l": "B1"
+  },
+  {
+   "s": "Biz poyezdda sayohat qilishni samolyotda uchishdan ko'ra ko'proq yoqtiramiz",
+   "t": "We like traveling by train more than flying by plane",
+   "l": "B1"
+  },
+  {
+   "s": "Kutubxonada o'qish vaqtimni yaxshilashga va bilimimni oshirishga yordam beradi",
+   "t": "Reading in the library helps me use my time better and increase my knowledge",
+   "l": "B1"
+  },
+  {
+   "s": "Bozorda sabzavot va mevalar do'konga qaraganda ancha arzon sotiladi",
+   "t": "Vegetables and fruits are sold much cheaper at the market than in the store",
+   "l": "B1"
+  },
+  {
+   "s": "Dam olish kunlari biz ko'pincha bog'da sayr qilib vaqt o'tkazamiz",
+   "t": "On weekends we often spend our time walking in the park",
+   "l": "B1"
+  },
+  {
+   "s": "Mehmonlar kelishidan oldin uyni yig'ishtirib, stolga ovqat tayyorlab qo'ydik",
+   "t": "Before the guests arrived, we tidied up the house and prepared the food on the table",
+   "l": "B1"
+  },
+  {
+   "s": "Yangi telefon sotib olishdan oldin sharhlarni o'qib chiqish juda muhim",
+   "t": "It is very important to read the reviews before buying a new phone",
+   "l": "B1"
+  },
+  {
+   "s": "Bahorda tabiat uyg'onadi va hamma joy yam-yashil va go'zal bo'ladi",
+   "t": "In spring nature awakens and everywhere becomes green and beautiful",
+   "l": "B1"
+  },
+  {
+   "s": "Men kelasi yili chet elda o'qishga qaror qildim",
+   "t": "I decided to study abroad next year",
+   "l": "B1"
+  },
+  {
+   "s": "Sog'lig'imni yaxshilash uchun har kuni ertalab yuguraman",
+   "t": "I run every morning to improve my health",
+   "l": "B1"
+  },
+  {
+   "s": "Menimcha, har bir inson o'z fikrini erkin aytishi kerak",
+   "t": "In my opinion, every person should be able to express their opinion freely",
+   "l": "B1"
+  },
+  {
+   "s": "Bu ishda katta tajribaga ega bo'lish juda muhim",
+   "t": "Having a lot of experience is very important in this job",
+   "l": "B1"
+  },
+  {
+   "s": "Imtihondan oldin juda xavotirda edim, lekin yaxshi topshirdim",
+   "t": "I was very nervous before the exam, but I passed it well",
+   "l": "B1"
+  },
+  {
+   "s": "Do'stim menga yangi ish topishda katta yordam berdi",
+   "t": "My friend helped me a lot in finding a new job",
+   "l": "B1"
+  },
+  {
+   "s": "Shaharda havo ifloslanishi tobora katta muammoga aylanmoqda",
+   "t": "Air pollution in the city is becoming an ever bigger problem",
+   "l": "B1"
+  },
+  {
+   "s": "Kelgusi hafta men direktor bilan muhim uchrashuvga boraman",
+   "t": "Next week I am going to an important meeting with the director",
+   "l": "B1"
+  },
+  {
+   "s": "Kasal bo'lganimda shifokor menga ko'proq dam olishni maslahat berdi",
+   "t": "When I was sick, the doctor advised me to rest more",
+   "l": "B1"
+  },
+  {
+   "s": "Yangi texnologiyalar bizning hayotimizni ancha osonlashtirdi, deb o'ylayman",
+   "t": "I think new technologies have made our life much easier",
+   "l": "B1"
+  },
+  {
+   "s": "U yangi loyiha ustida ishlashdan juda xursand bo'ldi",
+   "t": "He was very happy to work on the new project",
+   "l": "B1"
+  },
+  {
+   "s": "Talabalar uchun xorijiy tillarni bilish kelajakda katta imkoniyat yaratadi",
+   "t": "For students, knowing foreign languages creates great opportunities in the future",
+   "l": "B1"
+  },
+  {
+   "s": "Biz jamoa bo'lib ishlasak, muammoni tezroq hal qilamiz",
+   "t": "If we work as a team, we will solve the problem faster",
+   "l": "B1"
+  },
+  {
+   "s": "Ota-onam doim mening qarorlarimni hurmat qilishadi va qo'llab-quvvatlashadi",
+   "t": "My parents always respect and support my decisions",
+   "l": "B1"
+  },
+  {
+   "s": "Ish kunining oxirida men odatda juda charchagan bo'laman",
+   "t": "At the end of the working day I am usually very tired",
+   "l": "B1"
+  },
+  {
+   "s": "Jamiyatda yoshlarga ko'proq e'tibor berilishi kerak, deb hisoblayman",
+   "t": "I believe that more attention should be paid to young people in society",
+   "l": "B1"
+  },
+  {
+   "s": "Uzoq vaqt kompyuter oldida o'tirish ko'zlarimning sog'lig'iga zarar yetkazadi",
+   "t": "Sitting in front of a computer for a long time harms my eyes",
+   "l": "B1"
+  },
+  {
+   "s": "Men bu yozda qishloqdagi buvimning uyiga borishni rejalashtiryapman",
+   "t": "This summer I am planning to go to my grandmother's house in the village",
+   "l": "B1"
+  },
+  {
+   "s": "Yaxshi o'qituvchi o'quvchilarga faqat bilim emas, ishonch ham beradi",
+   "t": "A good teacher gives students not only knowledge but also confidence",
+   "l": "B1"
+  },
+  {
+   "s": "Kecha yomg'ir yog'ayotgani uchun biz piknikni boshqa kunga qoldirishga qaror qildik",
+   "t": "Because it was raining yesterday, we decided to postpone the picnic to another day",
+   "l": "B2"
+  },
+  {
+   "s": "Do'kondagi sotuvchi bizga yangi mahsulotning afzalliklari haqida batafsil gapirib berdi",
+   "t": "The shop assistant told us in detail about the advantages of the new product",
+   "l": "B2"
+  },
+  {
+   "s": "Men ish tufayli uyda kam bo'lganim uchun oilam bilan vaqt o'tkazishni juda yaxshi ko'raman",
+   "t": "Since I am rarely at home because of work, I really love spending time with my family",
+   "l": "B2"
+  },
+  {
+   "s": "Ovqat tayyorlashdan oldin barcha masalliqlarni yaxshilab yuvib olish juda muhim hisoblanadi",
+   "t": "Before cooking, it is considered very important to wash all the ingredients thoroughly",
+   "l": "B2"
+  },
+  {
+   "s": "Samolyot kechikkani sababli biz aeroportda uch soat davomida kutishga majbur bo'ldik",
+   "t": "Because the plane was delayed, we were forced to wait at the airport for three hours",
+   "l": "B2"
+  },
+  {
+   "s": "Qo'shnilarimiz yangi kvartiraga ko'chib o'tgani uchun biz ularga sovg'a olib bordik",
+   "t": "Because our neighbors moved into a new apartment, we took them a gift",
+   "l": "B2"
+  },
+  {
+   "s": "Narxlar juda ko'tarilib ketgani sababli ko'pchilik odamlar xaridlarini ancha kamaytirishga majbur bo'lmoqda",
+   "t": "Because prices have risen so much, many people are being forced to cut their purchases considerably",
+   "l": "B2"
+  },
+  {
+   "s": "Dam olish kunlari biz odatda do'stlarimiz bilan tog'ga chiqib, toza havodan bahramand bo'lamiz",
+   "t": "On weekends we usually go to the mountains with our friends and enjoy the fresh air",
+   "l": "B2"
+  },
+  {
+   "s": "Uyimizning ta'mirlash ishlari kutilganidan ko'ra ancha uzoq davom etgani bizni juda charchatdi",
+   "t": "The fact that our home renovation lasted much longer than expected really exhausted us",
+   "l": "B2"
+  },
+  {
+   "s": "Menga yoqadigan kitobni topish uchun men ko'pincha kutubxonada soatlab vaqt o'tkazishga tayyorman",
+   "t": "To find a book I like, I am often ready to spend hours in the library",
+   "l": "B2"
+  },
+  {
+   "s": "Bozorda sotuvchi bilan narx bo'yicha kelishib olish uchun ba'zan ancha sabr talab qilinadi",
+   "t": "Sometimes quite a bit of patience is required to negotiate a price with a seller at the market",
+   "l": "B2"
+  },
+  {
+   "s": "Havo ochiq bo'lishiga qaramay, shamol shunchalik kuchli ediki, biz dengiz bo'yida uzoq turolmadik",
+   "t": "Although the weather was clear, the wind was so strong that we could not stay long by the sea",
+   "l": "B2"
+  },
+  {
+   "s": "Men har kuni ertalab qahva ichib, kun rejasini tuzib olishni o'zimga odat qilib olganman",
+   "t": "I have made it a habit to drink coffee every morning and plan out my day",
+   "l": "B2"
+  },
+  {
+   "s": "Mehmonxonadagi xizmat sifati bizning kutganimizdan ancha past bo'lgani uchun biz shikoyat bildirdik",
+   "t": "Because the service quality at the hotel was much lower than we had expected, we filed a complaint",
+   "l": "B2"
+  },
+  {
+   "s": "Kechki ovqatdan keyin biz odatda hovlida aylanib yurib, kun davomidagi voqealarni muhokama qilamiz",
+   "t": "After dinner we usually stroll around the yard and discuss the events of the day",
+   "l": "B2"
+  },
+  {
+   "s": "Sayohat paytida yo'qotib qo'ygan hujjatlarimizni tiklash uchun biz elchixonaga murojaat qilishga majbur bo'ldik",
+   "t": "To restore the documents we had lost during the trip, we had to apply to the embassy",
+   "l": "B2"
+  },
+  {
+   "s": "Yangi muzlatgich sotib olishdan oldin biz bir nechta do'konlarda narxlarni solishtirib ko'rishga qaror qildik",
+   "t": "Before buying a new refrigerator, we decided to compare prices at several stores",
+   "l": "B2"
+  },
+  {
+   "s": "Qish juda sovuq kelishini bashorat qilishgani uchun biz uyimizni oldindan yaxshilab isitishga tayyorlandik",
+   "t": "Because they forecast that winter would be very cold, we prepared our home well in advance for heating",
+   "l": "B2"
+  },
+  {
+   "s": "Do'stim bilan bo'sh vaqtimizda shaxmat o'ynashni yoqtirganimiz uchun biz har hafta yakshanba kuni uchrashamiz",
+   "t": "Because my friend and I enjoy playing chess in our free time, we meet every Sunday",
+   "l": "B2"
+  },
+  {
+   "s": "Men yangi loyihani boshlashdan oldin barcha xavflarni diqqat bilan o'rganib chiqdim",
+   "t": "Before starting the new project, I carefully studied all the risks",
+   "l": "B2"
+  },
+  {
+   "s": "Direktor xodimlarning fikrini hisobga olmasdan yangi qoidalarni joriy qilishga qaror qildi",
+   "t": "The director decided to introduce new rules without taking the employees' opinions into account",
+   "l": "B2"
+  },
+  {
+   "s": "Talabalar imtihonga tayyorgarlik ko'rish uchun kutubxonada ko'p vaqt o'tkazishga majbur bo'ldi",
+   "t": "The students had to spend a lot of time in the library to prepare for the exam",
+   "l": "B2"
+  },
+  {
+   "s": "Shifokor menga har kuni kamida yarim soat sayr qilishni qat'iy tavsiya qildi",
+   "t": "The doctor strongly recommended that I walk for at least half an hour every day",
+   "l": "B2"
+  },
+  {
+   "s": "U uzoq vaqt ishsiz yurganidan keyin o'z qobiliyatiga bo'lgan ishonchini yo'qotdi",
+   "t": "After being unemployed for a long time, he lost confidence in his abilities",
+   "l": "B2"
+  },
+  {
+   "s": "Men hamkasblarim bilan kelishuvga erishish uchun murosaga kelishga tayyor ekanligimni aytdim",
+   "t": "I said that I was ready to compromise in order to reach an agreement with my colleagues",
+   "l": "B2"
+  },
+  {
+   "s": "Jamiyatdagi ko'plab muammolarning asosiy sababi odamlarning bir-biriga nisbatan befarq bo'lishidir",
+   "t": "The main cause of many problems in society is people being indifferent toward one another",
+   "l": "B2"
+  },
+  {
+   "s": "Biz kelasi yil o'z biznesimizni ochish uchun bankdan kredit olishni rejalashtirmoqdamiz",
+   "t": "We are planning to take out a bank loan next year to open our own business",
+   "l": "B2"
+  },
+  {
+   "s": "Meni eng ko'p xafa qilgan narsa do'stimning va'dasini unutib qo'ygani bo'ldi",
+   "t": "What upset me the most was that my friend forgot his promise",
+   "l": "B2"
+  },
+  {
+   "s": "Ish beruvchilar nafaqat bilimli, balki mas'uliyatli va tashabbuskor mutaxassislarni ham qidirmoqda",
+   "t": "Employers are looking for specialists who are not only knowledgeable but also responsible and proactive",
+   "l": "B2"
+  },
+  {
+   "s": "Agar siz sog'lom turmush tarzini davom ettirsangiz, kasalliklar xavfi sezilarli darajada kamayadi",
+   "t": "If you maintain a healthy lifestyle, the risk of illness decreases significantly",
+   "l": "B2"
+  },
+  {
+   "s": "Men bu masalada sen bilan butunlay rozi emasman, chunki ikkala tomonning ham haqligi bor",
+   "t": "I don't completely agree with you on this issue, because both sides have a point",
+   "l": "B2"
+  },
+  {
+   "s": "Universitetni tugatgandan so'ng u chet elda magistraturada o'qishni davom ettirishga qaror qildi",
+   "t": "After graduating from university, he decided to continue his master's studies abroad",
+   "l": "B2"
+  },
+  {
+   "s": "Yangi qonunning qabul qilinishi fuqarolarning kundalik hayotiga sezilarli ta'sir ko'rsatishi mumkin",
+   "t": "The adoption of the new law may have a significant impact on citizens' daily lives",
+   "l": "B2"
+  },
+  {
+   "s": "U doimiy stress tufayli kechalari uxlay olmay, kunduzi esa o'zini charchagan his qilardi",
+   "t": "Because of constant stress he couldn't sleep at night and felt tired during the day",
+   "l": "B2"
+  },
+  {
+   "s": "Rahbariyat mijozlar bilan muzokaralar olib borish uchun tajribali menejerni tayinlashga qaror qildi",
+   "t": "Management decided to appoint an experienced manager to negotiate with the clients",
+   "l": "B2"
+  },
+  {
+   "s": "Ko'pchilik yoshlar ijtimoiy tarmoqlarda juda ko'p vaqt o'tkazishining oqibatlarini hali to'liq anglamaydi",
+   "t": "Many young people do not yet fully understand the consequences of spending so much time on social media",
+   "l": "B2"
+  },
+  {
+   "s": "Biz o'tgan yili boshlagan ilmiy tadqiqotni keyingi oyda muvaffaqiyatli yakunlashni umid qilamiz",
+   "t": "We hope to successfully complete next month the research we started last year",
+   "l": "B2"
+  },
+  {
+   "s": "Dastlab u bu taklifni qabul qilishga ikkilanib turdi, lekin keyinchalik fikrini o'zgartirdi",
+   "t": "At first he was reluctant to accept this offer, but later he changed his mind",
+   "l": "B2"
+  },
+  {
+   "s": "Jamiyat a'zolari bir-biriga yordam bersa, ko'plab ijtimoiy muammolarni birgalikda hal qilish mumkin bo'ladi",
+   "t": "If members of society help one another, many social problems can be solved together",
+   "l": "B2"
+  },
+  {
+   "s": "Kechagi kuchli yomg'ir tufayli shaharning ko'plab ko'chalarida suv yig'ilib, transport harakati ancha qiyinlashdi",
+   "t": "Because of yesterday's heavy rain, water collected on many of the city's streets and traffic became considerably difficult",
+   "l": "C1"
+  },
+  {
+   "s": "Men har doim yangi mahsulotlarni sotib olishdan oldin ularning tarkibini diqqat bilan o'rganishga odatlanganman",
+   "t": "I am always accustomed to carefully studying the ingredients of new products before buying them",
+   "l": "C1"
+  },
+  {
+   "s": "Ona bobomizdan qolgan eski oshxona jihozlarini zamonaviy uslubda ta'mirlab, uyimizga yangi ruh bag'ishlashga qaror qildi",
+   "t": "Mother decided to renovate the old kitchen furnishings left by our grandfather in a modern style and give our home a new spirit",
+   "l": "C1"
+  },
+  {
+   "s": "Sayohat davomida mahalliy xalqning urf-odatlari va milliy taomlari bilan yaqindan tanishish men uchun katta zavq bo'ldi",
+   "t": "Getting closely acquainted with the local people's customs and national dishes during the trip was a great pleasure for me",
+   "l": "C1"
+  },
+  {
+   "s": "Bahor kelishi bilan bog'imizdagi daraxtlar gullab, butun mahalla xushbo'y hid va rang-barang ranglarga burkandi",
+   "t": "With the arrival of spring, the trees in our garden blossomed, and the whole neighborhood was enveloped in a fragrant scent and vivid colors",
+   "l": "C1"
+  },
+  {
+   "s": "Dam olish kunlari oilam bilan tog'ga chiqib, toza havodan nafas olish men uchun eng yaxshi dam olish usulidir",
+   "t": "Going to the mountains with my family on weekends and breathing the fresh air is the best way to relax for me",
+   "l": "C1"
+  },
+  {
+   "s": "Bozordagi sotuvchilar mijozlarning e'tiborini jalb qilish uchun mahsulotlarini juda hunarmandlik bilan chiroyli tarzda joylashtirgan edi",
+   "t": "The vendors at the market had arranged their goods very skillfully and beautifully in order to attract customers' attention",
+   "l": "C1"
+  },
+  {
+   "s": "Aeroportda bagajimiz yo'qolib qolgani sababli sayohatimizning dastlabki kunlari kutilmagan tashvish va noqulayliklar bilan o'tdi",
+   "t": "Because our luggage got lost at the airport, the first days of our trip passed with unexpected worry and inconvenience",
+   "l": "C1"
+  },
+  {
+   "s": "Sovuq qish oqshomlarida issiq choy ichib, kitob mutolaa qilish menga cheksiz huzur va xotirjamlik baxsh etadi",
+   "t": "Drinking hot tea and reading a book on cold winter evenings gives me endless pleasure and tranquility",
+   "l": "C1"
+  },
+  {
+   "s": "Narxlar keskin oshib ketgani uchun ko'pchilik oilalar oziq-ovqatga sarflaydigan xarajatlarini qayta ko'rib chiqishga majbur bo'ldi",
+   "t": "Since prices rose sharply, many families were forced to reconsider their spending on food",
+   "l": "C1"
+  },
+  {
+   "s": "Yangi uyga ko'chib o'tganimizdan keyin qo'shnilarimiz bizga juda samimiy munosabatda bo'lib, har tomonlama yordam berishdi",
+   "t": "After we moved into the new house, our neighbors treated us very warmly and helped us in every way",
+   "l": "C1"
+  },
+  {
+   "s": "Shaharlararo poyezdda sayohat qilish samolyotda uchishdan ko'ra ancha qulay va o'ziga xos romantik taassurot qoldiradi",
+   "t": "Traveling by intercity train is considerably more comfortable than flying and leaves a uniquely romantic impression",
+   "l": "C1"
+  },
+  {
+   "s": "Ob-havo ma'lumotiga ko'ra, kelgusi hafta havo harorati keskin pasayib, ko'plab hududlarda qor yog'ishi kutilmoqda",
+   "t": "According to the weather forecast, next week the air temperature will drop sharply and snowfall is expected in many regions",
+   "l": "C1"
+  },
+  {
+   "s": "Do'stlarim bilan hafta oxirida yangi ochilgan restoranda uchrashib, turli milliy taomlarni tatib ko'rishga kelishib oldik",
+   "t": "My friends and I agreed to meet at the newly opened restaurant at the end of the week and try various national dishes",
+   "l": "C1"
+  },
+  {
+   "s": "Ko'p yillik tajribaga ega bo'lgan oshpaz an'anaviy retseptlarni zamonaviy usullar bilan uyg'unlashtirib, noyob mazalarni yaratishga muvaffaq bo'ldi",
+   "t": "The chef, who has many years of experience, managed to create unique flavors by blending traditional recipes with modern methods",
+   "l": "C1"
+  },
+  {
+   "s": "Kundalik ishlar orasida o'zimga vaqt ajratish va sevimli mashg'ulotim bilan shug'ullanish ruhiy salomatligim uchun juda muhimdir",
+   "t": "Setting aside time for myself and pursuing my favorite hobby amid daily chores is very important for my mental health",
+   "l": "C1"
+  },
+  {
+   "s": "Mehmonlar kelishidan oldin uyni tartibga keltirib, dasturxonni turli xil shirinliklar va mevalar bilan bezab qo'ydik",
+   "t": "Before the guests arrived, we tidied up the house and adorned the tablecloth with various sweets and fruits",
+   "l": "C1"
+  },
+  {
+   "s": "Tog' yonbag'rida joylashgan kichik qishloqqa borish uchun avval avtobusda, so'ng esa piyoda uzoq yo'l bosishga to'g'ri keldi",
+   "t": "To get to the small village on the mountainside, we first had to take a bus and then walk a long way on foot",
+   "l": "C1"
+  },
+  {
+   "s": "Intensiv ish jadvaliga qaramay, u har kuni ertalab yugurishni va sog'lom ovqatlanishni qat'iy qoida qilib olgan",
+   "t": "Despite an intense work schedule, he has made morning jogging and healthy eating a strict rule every day",
+   "l": "C1"
+  },
+  {
+   "s": "Bu loyihani o'z vaqtida yakunlash uchun jamoamiz juda sinchkovlik bilan ishlashi kerak",
+   "t": "To complete this project on time, our team has to work very meticulously",
+   "l": "C1"
+  },
+  {
+   "s": "Yangi qonunning qabul qilinishi jamiyatda misli ko'rilmagan muhokamalarga sabab bo'ldi",
+   "t": "The adoption of the new law sparked unprecedented debates in society",
+   "l": "C1"
+  },
+  {
+   "s": "Doimiy stress inson salomatligiga jiddiy zarar yetkazishi va immunitetni zaiflashtirishi mumkin",
+   "t": "Constant stress can seriously harm a person's health and weaken the immune system",
+   "l": "C1"
+  },
+  {
+   "s": "U o'z fikrini bildirishdan oldin barcha dalillarni diqqat bilan tahlil qilishni afzal ko'radi",
+   "t": "He prefers to analyze all the evidence carefully before expressing his opinion",
+   "l": "C1"
+  },
+  {
+   "s": "Kelgusi yilda xorijda magistratura bo'yicha o'qishni davom ettirishni rejalashtiryapman",
+   "t": "I am planning to continue my master's studies abroad next year",
+   "l": "C1"
+  },
+  {
+   "s": "Bunday tanqidiy vaziyatda sabr-toqatni yo'qotmaslik rahbarning eng muhim fazilatlaridan biridir",
+   "t": "Not losing patience in such a critical situation is one of a leader's most important qualities",
+   "l": "C1"
+  },
+  {
+   "s": "Ba'zi ommaviy axborot vositalari jamoatchilik fikrini atayin chalg'itishga urinayotgani hech kimga sir emas",
+   "t": "It is no secret to anyone that some media outlets deliberately try to mislead public opinion",
+   "l": "C1"
+  },
+  {
+   "s": "Muvaffaqiyatsizlikdan keyin u xafa bo'lish o'rniga xatolaridan xulosa chiqarishga qaror qildi",
+   "t": "After the failure, he decided to draw conclusions from his mistakes instead of being upset",
+   "l": "C1"
+  },
+  {
+   "s": "Kompaniya xodimlarning malakasini oshirish uchun muntazam treninglar o'tkazishni an'anaga aylantirgan",
+   "t": "The company has made it a tradition to hold regular trainings to improve employees' qualifications",
+   "l": "C1"
+  },
+  {
+   "s": "Ta'lim sifatini yaxshilamasdan turib iqtisodiy rivojlanishga erishish deyarli imkonsiz ekanini mutaxassislar ta'kidlamoqda",
+   "t": "Experts emphasize that achieving economic development without improving the quality of education is almost impossible",
+   "l": "C1"
+  },
+  {
+   "s": "Uzoq vaqtdan beri kutilgan bu yangilik meni chinakam quvontirdi va ruhimni ko'tarib yubordi",
+   "t": "This long-awaited news truly delighted me and lifted my spirits",
+   "l": "C1"
+  },
+  {
+   "s": "Ish beruvchi bilan kelishuvga erishish uchun ikkala tomon ham ma'lum darajada murosaga kelishi lozim",
+   "t": "To reach an agreement with the employer, both sides need to compromise to a certain extent",
+   "l": "C1"
+  },
+  {
+   "s": "Shifokorlar sog'lom turmush tarzini shakllantirish uchun muvozanatli ovqatlanish va jismoniy faollikni tavsiya qiladi",
+   "t": "Doctors recommend balanced nutrition and physical activity to build a healthy lifestyle",
+   "l": "C1"
+  },
+  {
+   "s": "Yoshlar orasida ishsizlik darajasining oshib borishi jamiyat oldida turgan eng dolzarb muammolardan biriga aylandi",
+   "t": "The rising unemployment rate among young people has become one of the most pressing problems facing society",
+   "l": "C1"
+  },
+  {
+   "s": "Men bu ishni boshlashdan oldin barcha xavf-xatarlarni jiddiy baholab chiqishim kerakligini yaxshi tushunaman",
+   "t": "I understand well that I must seriously assess all the risks before starting this work",
+   "l": "C1"
+  },
+  {
+   "s": "Birgalikda qabul qilingan qarorlar jamoadagi ishonchni mustahkamlaydi va har bir a'zoning mas'uliyatini oshiradi",
+   "t": "Decisions made together strengthen trust in the team and increase each member's sense of responsibility",
+   "l": "C1"
+  },
+  {
+   "s": "Texnologiyaning jadal rivojlanishi mehnat bozoridagi ko'plab kasblarning kelajagiga jiddiy xavf tug'dirmoqda",
+   "t": "The rapid development of technology poses a serious threat to the future of many professions in the labor market",
+   "l": "C1"
+  },
+  {
+   "s": "Talabalar o'z bilimlarini amaliyotda qo'llash imkoniyatiga ega bo'lganda o'rganish jarayoni ancha samaraliroq kechadi",
+   "t": "The learning process is much more effective when students have the opportunity to apply their knowledge in practice",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "QWERTYUIOP|ASDFGHJKL|ZXCVBNM",
+ "daily": [
+  "SAVOL",
+  "KARAM",
+  "TUXUM",
+  "BAHOR",
+  "MOVIY",
+  "BOLTA",
+  "ISSIQ",
+  "SAHAR",
+  "YEMOQ",
+  "KIYIM",
+  "BURUN",
+  "BIRGA",
+  "SOVUQ",
+  "SABZI",
+  "GILAM",
+  "OLMOQ",
+  "DUNYO",
+  "KITOB",
+  "OLMOS",
+  "TOMON",
+  "QALAM",
+  "MASHQ",
+  "POEZD",
+  "DARYO",
+  "TALAB",
+  "ESHIK",
+  "MAZZA",
+  "ARZON",
+  "SEVGI",
+  "SEKIN",
+  "KEYIN",
+  "CHANG",
+  "YURAK",
+  "HAMMA",
+  "TUZLI",
+  "YOMON",
+  "YANGI",
+  "AMAKI",
+  "BULUT",
+  "KATTA",
+  "YOZUV",
+  "YAQIN",
+  "BOZOR",
+  "NOMER",
+  "JAVOB",
+  "PIYOZ",
+  "DEVOR",
+  "SUTLI",
+  "QIZIL",
+  "SARIQ",
+  "KECHA",
+  "HAFTA",
+  "QULOQ",
+  "RAQAM",
+  "QIYIN",
+  "SUYUQ",
+  "HAYOT",
+  "BUGUN",
+  "SABAB",
+  "QOVUN",
+  "SHOLI",
+  "KULGI",
+  "PANIR",
+  "BALIQ"
+ ]
+}

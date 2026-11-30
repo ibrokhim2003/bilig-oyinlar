@@ -1,0 +1,4567 @@
+{
+ "lang": "de",
+ "ui": "uz",
+ "words": [
+  {
+   "w": "die Mutter",
+   "t": "ona",
+   "e": "👩",
+   "l": "A1",
+   "p": "di mutter"
+  },
+  {
+   "w": "der Vater",
+   "t": "ota",
+   "e": "👨",
+   "l": "A1",
+   "p": "der fater"
+  },
+  {
+   "w": "der Bruder",
+   "t": "aka/uka",
+   "e": "👦",
+   "l": "A1",
+   "p": "der bruder"
+  },
+  {
+   "w": "die Schwester",
+   "t": "opa/singil",
+   "e": "👧",
+   "l": "A1",
+   "p": "di shvester"
+  },
+  {
+   "w": "die Großmutter",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A1",
+   "p": "di gros-mutter"
+  },
+  {
+   "w": "der Großvater",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A1",
+   "p": "der gros-fater"
+  },
+  {
+   "w": "das Kind",
+   "t": "bola",
+   "e": "🧒",
+   "l": "A1",
+   "p": "das kint"
+  },
+  {
+   "w": "die Eltern",
+   "t": "ota-ona",
+   "e": "👨‍👩‍👧",
+   "l": "A1",
+   "p": "di eltern"
+  },
+  {
+   "w": "die Familie",
+   "t": "oila",
+   "e": "👪",
+   "l": "A1",
+   "p": "di familie"
+  },
+  {
+   "w": "der Freund",
+   "t": "do'st",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "der froynt"
+  },
+  {
+   "w": "die Frau",
+   "t": "ayol",
+   "e": "👩",
+   "l": "A1",
+   "p": "di frau"
+  },
+  {
+   "w": "der Mann",
+   "t": "erkak",
+   "e": "👨",
+   "l": "A1",
+   "p": "der man"
+  },
+  {
+   "w": "das Baby",
+   "t": "chaqaloq",
+   "e": "👶",
+   "l": "A1",
+   "p": "das beybi"
+  },
+  {
+   "w": "der Kopf",
+   "t": "bosh",
+   "e": "",
+   "l": "A1",
+   "p": "der kopf"
+  },
+  {
+   "w": "die Hand",
+   "t": "qo'l",
+   "e": "✋",
+   "l": "A1",
+   "p": "di hant"
+  },
+  {
+   "w": "das Auge",
+   "t": "ko'z",
+   "e": "👁️",
+   "l": "A1",
+   "p": "das auge"
+  },
+  {
+   "w": "die Nase",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "di naze"
+  },
+  {
+   "w": "der Mund",
+   "t": "og'iz",
+   "e": "👄",
+   "l": "A1",
+   "p": "der munt"
+  },
+  {
+   "w": "das Ohr",
+   "t": "quloq",
+   "e": "👂",
+   "l": "A1",
+   "p": "das or"
+  },
+  {
+   "w": "der Fuß",
+   "t": "oyoq",
+   "e": "🦶",
+   "l": "A1",
+   "p": "der fus"
+  },
+  {
+   "w": "das Bein",
+   "t": "oyoq (son)",
+   "e": "🦵",
+   "l": "A1",
+   "p": "das bayn"
+  },
+  {
+   "w": "der Arm",
+   "t": "qo'l (bilak)",
+   "e": "💪",
+   "l": "A1",
+   "p": "der arm"
+  },
+  {
+   "w": "der Bauch",
+   "t": "qorin",
+   "e": "",
+   "l": "A1",
+   "p": "der baukh"
+  },
+  {
+   "w": "der Zahn",
+   "t": "tish",
+   "e": "🦷",
+   "l": "A1",
+   "p": "der tsan"
+  },
+  {
+   "w": "das Haar",
+   "t": "soch",
+   "e": "",
+   "l": "A1",
+   "p": "das har"
+  },
+  {
+   "w": "gesund",
+   "t": "sog'lom",
+   "e": "💪",
+   "l": "A1",
+   "p": "gezunt"
+  },
+  {
+   "w": "krank",
+   "t": "kasal",
+   "e": "🤒",
+   "l": "A1",
+   "p": "krank"
+  },
+  {
+   "w": "der Arzt",
+   "t": "shifokor",
+   "e": "🧑‍⚕️",
+   "l": "A1",
+   "p": "der artst"
+  },
+  {
+   "w": "die Schmerzen",
+   "t": "og'riq",
+   "e": "🤕",
+   "l": "A1",
+   "p": "di shmertsen"
+  },
+  {
+   "w": "müde",
+   "t": "charchagan",
+   "e": "😴",
+   "l": "A1",
+   "p": "müde"
+  },
+  {
+   "w": "glücklich",
+   "t": "baxtli",
+   "e": "😊",
+   "l": "A1",
+   "p": ""
+  },
+  {
+   "w": "traurig",
+   "t": "xafa",
+   "e": "😢",
+   "l": "A1",
+   "p": "traurikh"
+  },
+  {
+   "w": "wütend",
+   "t": "jahldor",
+   "e": "😠",
+   "l": "A1",
+   "p": "vütent"
+  },
+  {
+   "w": "hungrig",
+   "t": "och",
+   "e": "🍽️",
+   "l": "A1",
+   "p": "hungrikh"
+  },
+  {
+   "w": "durstig",
+   "t": "chanqagan",
+   "e": "🥤",
+   "l": "A1",
+   "p": "durstikh"
+  },
+  {
+   "w": "nett",
+   "t": "yoqimli",
+   "e": "🙂",
+   "l": "A1",
+   "p": "net"
+  },
+  {
+   "w": "freundlich",
+   "t": "samimiy",
+   "e": "😄",
+   "l": "A1",
+   "p": "froyntlikh"
+  },
+  {
+   "w": "lieben",
+   "t": "sevmoq",
+   "e": "❤️",
+   "l": "A1",
+   "p": "liben"
+  },
+  {
+   "w": "verheiratet",
+   "t": "uylangan",
+   "e": "💍",
+   "l": "A1",
+   "p": "ferhayratet"
+  },
+  {
+   "w": "das Haus",
+   "t": "uy",
+   "e": "🏠",
+   "l": "A1",
+   "p": "das haus"
+  },
+  {
+   "w": "der Tisch",
+   "t": "stol",
+   "e": "",
+   "l": "A1",
+   "p": "der tisch"
+  },
+  {
+   "w": "das Fenster",
+   "t": "deraza",
+   "e": "",
+   "l": "A1",
+   "p": "das fenster"
+  },
+  {
+   "w": "das Brot",
+   "t": "non",
+   "e": "🍞",
+   "l": "A1",
+   "p": "das brot"
+  },
+  {
+   "w": "das Wasser",
+   "t": "suv",
+   "e": "💧",
+   "l": "A1",
+   "p": "das vasser"
+  },
+  {
+   "w": "die Milch",
+   "t": "sut",
+   "e": "🥛",
+   "l": "A1",
+   "p": "di milch"
+  },
+  {
+   "w": "der Apfel",
+   "t": "olma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "der apfel"
+  },
+  {
+   "w": "der Käse",
+   "t": "pishloq",
+   "e": "🧀",
+   "l": "A1",
+   "p": "der keze"
+  },
+  {
+   "w": "das Ei",
+   "t": "tuxum",
+   "e": "🥚",
+   "l": "A1",
+   "p": "das ai"
+  },
+  {
+   "w": "der Kaffee",
+   "t": "qahva",
+   "e": "☕",
+   "l": "A1",
+   "p": "der kafe"
+  },
+  {
+   "w": "die Hose",
+   "t": "shim",
+   "e": "👖",
+   "l": "A1",
+   "p": "di hoze"
+  },
+  {
+   "w": "das Kleid",
+   "t": "ko'ylak",
+   "e": "👗",
+   "l": "A1",
+   "p": "das klait"
+  },
+  {
+   "w": "der Schuh",
+   "t": "poyabzal",
+   "e": "👟",
+   "l": "A1",
+   "p": "der shu"
+  },
+  {
+   "w": "die Jacke",
+   "t": "kurtka",
+   "e": "🧥",
+   "l": "A1",
+   "p": "di yake"
+  },
+  {
+   "w": "der Hut",
+   "t": "shlyapa",
+   "e": "👒",
+   "l": "A1",
+   "p": "der hut"
+  },
+  {
+   "w": "kaufen",
+   "t": "sotib olmoq",
+   "e": "🛒",
+   "l": "A1",
+   "p": "kaufen"
+  },
+  {
+   "w": "teuer",
+   "t": "qimmat",
+   "e": "💰",
+   "l": "A1",
+   "p": "toyer"
+  },
+  {
+   "w": "billig",
+   "t": "arzon",
+   "e": "",
+   "l": "A1",
+   "p": "billig"
+  },
+  {
+   "w": "der Supermarkt",
+   "t": "supermarket",
+   "e": "🏪",
+   "l": "A1",
+   "p": "der supermarkt"
+  },
+  {
+   "w": "die Stadt",
+   "t": "shahar",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "di shtat"
+  },
+  {
+   "w": "die Straße",
+   "t": "ko'cha",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "di shtrase"
+  },
+  {
+   "w": "die Schule",
+   "t": "maktab",
+   "e": "🏫",
+   "l": "A1",
+   "p": "di shule"
+  },
+  {
+   "w": "der Bus",
+   "t": "avtobus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "der bus"
+  },
+  {
+   "w": "der Zug",
+   "t": "poyezd",
+   "e": "🚆",
+   "l": "A1",
+   "p": "der tsug"
+  },
+  {
+   "w": "das Auto",
+   "t": "mashina",
+   "e": "🚗",
+   "l": "A1",
+   "p": "das auto"
+  },
+  {
+   "w": "das Fahrrad",
+   "t": "velosiped",
+   "e": "🚲",
+   "l": "A1",
+   "p": "das farat"
+  },
+  {
+   "w": "das Flugzeug",
+   "t": "samolyot",
+   "e": "✈️",
+   "l": "A1",
+   "p": "das flugtsoyk"
+  },
+  {
+   "w": "der Bahnhof",
+   "t": "vokzal",
+   "e": "🚉",
+   "l": "A1",
+   "p": "der banhof"
+  },
+  {
+   "w": "das Hotel",
+   "t": "mehmonxona",
+   "e": "🏨",
+   "l": "A1",
+   "p": "das hotel"
+  },
+  {
+   "w": "der Koffer",
+   "t": "chamadon",
+   "e": "🧳",
+   "l": "A1",
+   "p": "der koffer"
+  },
+  {
+   "w": "die Reise",
+   "t": "sayohat",
+   "e": "🧳",
+   "l": "A1",
+   "p": "di raize"
+  },
+  {
+   "w": "der Baum",
+   "t": "daraxt",
+   "e": "🌳",
+   "l": "A1",
+   "p": "der baum"
+  },
+  {
+   "w": "die Blume",
+   "t": "gul",
+   "e": "🌸",
+   "l": "A1",
+   "p": "di blume"
+  },
+  {
+   "w": "der Berg",
+   "t": "tog'",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "der berk"
+  },
+  {
+   "w": "der Hund",
+   "t": "it",
+   "e": "🐶",
+   "l": "A1",
+   "p": "der hunt"
+  },
+  {
+   "w": "die Katze",
+   "t": "mushuk",
+   "e": "🐱",
+   "l": "A1",
+   "p": "di katse"
+  },
+  {
+   "w": "der Vogel",
+   "t": "qush",
+   "e": "🐦",
+   "l": "A1",
+   "p": "der fogel"
+  },
+  {
+   "w": "die Sonne",
+   "t": "quyosh",
+   "e": "☀️",
+   "l": "A1",
+   "p": "di zone"
+  },
+  {
+   "w": "der Regen",
+   "t": "yomg'ir",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "der regen"
+  },
+  {
+   "w": "der Schnee",
+   "t": "qor",
+   "e": "❄️",
+   "l": "A1",
+   "p": "der shnee"
+  },
+  {
+   "w": "die Arbeit",
+   "t": "ish",
+   "e": "💼",
+   "l": "A1",
+   "p": "di arbait"
+  },
+  {
+   "w": "der Beruf",
+   "t": "kasb",
+   "e": "",
+   "l": "A1",
+   "p": "der beruhf"
+  },
+  {
+   "w": "das Büro",
+   "t": "ofis",
+   "e": "🏢",
+   "l": "A1",
+   "p": "das büroh"
+  },
+  {
+   "w": "der Kollege",
+   "t": "hamkasb",
+   "e": "🧑‍💼",
+   "l": "A1",
+   "p": "der kolege"
+  },
+  {
+   "w": "der Lehrer",
+   "t": "o'qituvchi",
+   "e": "👨‍🏫",
+   "l": "A1",
+   "p": "der lehrer"
+  },
+  {
+   "w": "der Student",
+   "t": "talaba",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "der shtudent"
+  },
+  {
+   "w": "lernen",
+   "t": "o'rganmoq",
+   "e": "📖",
+   "l": "A1",
+   "p": "lernen"
+  },
+  {
+   "w": "die Prüfung",
+   "t": "imtihon",
+   "e": "📝",
+   "l": "A1",
+   "p": "di prüfung"
+  },
+  {
+   "w": "der Computer",
+   "t": "kompyuter",
+   "e": "💻",
+   "l": "A1",
+   "p": "der kompjuter"
+  },
+  {
+   "w": "das Handy",
+   "t": "mobil telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "das hendi"
+  },
+  {
+   "w": "das Internet",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "das internet"
+  },
+  {
+   "w": "die E-Mail",
+   "t": "elektron pochta",
+   "e": "📧",
+   "l": "A1",
+   "p": "di ihmeil"
+  },
+  {
+   "w": "die Zeit",
+   "t": "vaqt",
+   "e": "⏰",
+   "l": "A1",
+   "p": "di tsait"
+  },
+  {
+   "w": "die Uhr",
+   "t": "soat",
+   "e": "🕐",
+   "l": "A1",
+   "p": "di uhr"
+  },
+  {
+   "w": "die Woche",
+   "t": "hafta",
+   "e": "📅",
+   "l": "A1",
+   "p": "di voche"
+  },
+  {
+   "w": "heute",
+   "t": "bugun",
+   "e": "",
+   "l": "A1",
+   "p": "hoite"
+  },
+  {
+   "w": "morgen",
+   "t": "ertaga",
+   "e": "",
+   "l": "A1",
+   "p": "morgen"
+  },
+  {
+   "w": "das Geld",
+   "t": "pul",
+   "e": "💶",
+   "l": "A1",
+   "p": "das gelt"
+  },
+  {
+   "w": "der Euro",
+   "t": "yevro",
+   "e": "💶",
+   "l": "A1",
+   "p": "der oiro"
+  },
+  {
+   "w": "bezahlen",
+   "t": "to'lamoq",
+   "e": "💳",
+   "l": "A1",
+   "p": "betsahlen"
+  },
+  {
+   "w": "die Bank",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A1",
+   "p": "di bank"
+  },
+  {
+   "w": "die Freunde",
+   "t": "do'stlar",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "di froinde"
+  },
+  {
+   "w": "das Hobby",
+   "t": "sevimli mashg'ulot",
+   "e": "🎨",
+   "l": "A1",
+   "p": "das hobi"
+  },
+  {
+   "w": "die Musik",
+   "t": "musiqa",
+   "e": "🎵",
+   "l": "A1",
+   "p": "di muzik"
+  },
+  {
+   "w": "der Sport",
+   "t": "sport",
+   "e": "⚽",
+   "l": "A1",
+   "p": "der shport"
+  },
+  {
+   "w": "schwimmen",
+   "t": "suzmoq",
+   "e": "🏊",
+   "l": "A1",
+   "p": "shvimmen"
+  },
+  {
+   "w": "lesen",
+   "t": "o'qimoq",
+   "e": "📚",
+   "l": "A1",
+   "p": "lehzen"
+  },
+  {
+   "w": "arbeiten",
+   "t": "ishlamoq",
+   "e": "🛠️",
+   "l": "A1",
+   "p": "arbaiten"
+  },
+  {
+   "w": "spielen",
+   "t": "o'ynamoq",
+   "e": "🎮",
+   "l": "A1",
+   "p": "shpilen"
+  },
+  {
+   "w": "schnell",
+   "t": "tez",
+   "e": "🏃",
+   "l": "A1",
+   "p": "shnell"
+  },
+  {
+   "w": "langsam",
+   "t": "sekin",
+   "e": "🐢",
+   "l": "A1",
+   "p": "langzam"
+  },
+  {
+   "w": "wichtig",
+   "t": "muhim",
+   "e": "",
+   "l": "A1",
+   "p": "vichtig"
+  },
+  {
+   "w": "oft",
+   "t": "tez-tez",
+   "e": "",
+   "l": "A1",
+   "p": "oft"
+  },
+  {
+   "w": "immer",
+   "t": "doim",
+   "e": "",
+   "l": "A1",
+   "p": "immer"
+  },
+  {
+   "w": "nie",
+   "t": "hech qachon",
+   "e": "",
+   "l": "A1",
+   "p": "nih"
+  },
+  {
+   "w": "der Onkel",
+   "t": "amaki, tog'a",
+   "e": "",
+   "l": "A2",
+   "p": "der onkel"
+  },
+  {
+   "w": "die Tante",
+   "t": "xola, amma",
+   "e": "",
+   "l": "A2",
+   "p": "di tante"
+  },
+  {
+   "w": "der Cousin",
+   "t": "amakivachcha",
+   "e": "",
+   "l": "A2",
+   "p": "der kuzen"
+  },
+  {
+   "w": "der Nachbar",
+   "t": "qo'shni",
+   "e": "",
+   "l": "A2",
+   "p": "der nahbar"
+  },
+  {
+   "w": "der Rücken",
+   "t": "orqa",
+   "e": "",
+   "l": "A2",
+   "p": "der ryuken"
+  },
+  {
+   "w": "der Hals",
+   "t": "bo'yin, tomoq",
+   "e": "",
+   "l": "A2",
+   "p": "der hals"
+  },
+  {
+   "w": "der Finger",
+   "t": "barmoq",
+   "e": "☝️",
+   "l": "A2",
+   "p": "der finger"
+  },
+  {
+   "w": "das Herz",
+   "t": "yurak",
+   "e": "❤️",
+   "l": "A2",
+   "p": "das herts"
+  },
+  {
+   "w": "das Fieber",
+   "t": "isitma",
+   "e": "🌡️",
+   "l": "A2",
+   "p": "das fiber"
+  },
+  {
+   "w": "die Erkältung",
+   "t": "shamollash",
+   "e": "🤧",
+   "l": "A2",
+   "p": "di erkeltung"
+  },
+  {
+   "w": "der Husten",
+   "t": "yo'tal",
+   "e": "",
+   "l": "A2",
+   "p": "der husten"
+  },
+  {
+   "w": "die Medizin",
+   "t": "dori",
+   "e": "💊",
+   "l": "A2",
+   "p": "di meditsin"
+  },
+  {
+   "w": "nervös",
+   "t": "asabiy",
+   "e": "",
+   "l": "A2",
+   "p": "nervoes"
+  },
+  {
+   "w": "ehrlich",
+   "t": "halol",
+   "e": "",
+   "l": "A2",
+   "p": "erlih"
+  },
+  {
+   "w": "faul",
+   "t": "dangasa",
+   "e": "🦥",
+   "l": "A2",
+   "p": "faul"
+  },
+  {
+   "w": "sich streiten",
+   "t": "janjallashmoq, tortishmoq",
+   "e": "",
+   "l": "A2",
+   "p": "zih shtraiten"
+  },
+  {
+   "w": "die Wohnung",
+   "t": "kvartira",
+   "e": "🏢",
+   "l": "A2",
+   "p": "di wohnung"
+  },
+  {
+   "w": "das Zimmer",
+   "t": "xona",
+   "e": "",
+   "l": "A2",
+   "p": "das tsimmer"
+  },
+  {
+   "w": "die KĂŒche",
+   "t": "oshxona",
+   "e": "",
+   "l": "A2",
+   "p": "di kuche"
+  },
+  {
+   "w": "der Schrank",
+   "t": "shkaf",
+   "e": "",
+   "l": "A2",
+   "p": "der shrank"
+  },
+  {
+   "w": "der KĂ€se",
+   "t": "pishloq",
+   "e": "🧀",
+   "l": "A2",
+   "p": "der kaze"
+  },
+  {
+   "w": "das Gemuese",
+   "t": "sabzavot",
+   "e": "🥦",
+   "l": "A2",
+   "p": "das gemueze"
+  },
+  {
+   "w": "das Obst",
+   "t": "meva",
+   "e": "🍎",
+   "l": "A2",
+   "p": "das ohpst"
+  },
+  {
+   "w": "der Saft",
+   "t": "sharbat",
+   "e": "🧃",
+   "l": "A2",
+   "p": "der zaft"
+  },
+  {
+   "w": "das FrĂŒhstĂŒck",
+   "t": "nonushta",
+   "e": "🥐",
+   "l": "A2",
+   "p": "das fruhshtuk"
+  },
+  {
+   "w": "der Laden",
+   "t": "doĘ»kon",
+   "e": "🏪",
+   "l": "A2",
+   "p": "der lahden"
+  },
+  {
+   "w": "der Preis",
+   "t": "narx",
+   "e": "🏷️",
+   "l": "A2",
+   "p": "der prais"
+  },
+  {
+   "w": "die Kasse",
+   "t": "kassa",
+   "e": "",
+   "l": "A2",
+   "p": "di kasse"
+  },
+  {
+   "w": "die Kirche",
+   "t": "cherkov",
+   "e": "⛪",
+   "l": "A2",
+   "p": "di kirhe"
+  },
+  {
+   "w": "die Bruecke",
+   "t": "koĘ»prik",
+   "e": "🌉",
+   "l": "A2",
+   "p": "di brueke"
+  },
+  {
+   "w": "die Fahrkarte",
+   "t": "chipta",
+   "e": "🎫",
+   "l": "A2",
+   "p": "di farkarte"
+  },
+  {
+   "w": "der Wald",
+   "t": "oĘ»rmon",
+   "e": "🌲",
+   "l": "A2",
+   "p": "der valt"
+  },
+  {
+   "w": "der See",
+   "t": "koĘ»l",
+   "e": "",
+   "l": "A2",
+   "p": "der ze"
+  },
+  {
+   "w": "der Chef",
+   "t": "boshliq",
+   "e": "",
+   "l": "A2",
+   "p": "der shef"
+  },
+  {
+   "w": "der Kurs",
+   "t": "kurs",
+   "e": "",
+   "l": "A2",
+   "p": "der kurs"
+  },
+  {
+   "w": "studieren",
+   "t": "universitetda o'qimoq",
+   "e": "🎓",
+   "l": "A2",
+   "p": "shtudiren"
+  },
+  {
+   "w": "der Termin",
+   "t": "uchrashuv vaqti",
+   "e": "📅",
+   "l": "A2",
+   "p": "der termin"
+  },
+  {
+   "w": "pünktlich",
+   "t": "o'z vaqtida",
+   "e": "",
+   "l": "A2",
+   "p": "pünktlich"
+  },
+  {
+   "w": "sparen",
+   "t": "tejamoq",
+   "e": "🐷",
+   "l": "A2",
+   "p": "shparen"
+  },
+  {
+   "w": "das Konto",
+   "t": "hisob raqam",
+   "e": "🏦",
+   "l": "A2",
+   "p": "das konto"
+  },
+  {
+   "w": "die Gesellschaft",
+   "t": "jamiyat",
+   "e": "",
+   "l": "A2",
+   "p": "di gezelshaft"
+  },
+  {
+   "w": "die Meinung",
+   "t": "fikr",
+   "e": "💭",
+   "l": "A2",
+   "p": "di mainung"
+  },
+  {
+   "w": "die Freizeit",
+   "t": "bo'sh vaqt",
+   "e": "",
+   "l": "A2",
+   "p": "di fraitsait"
+  },
+  {
+   "w": "wandern",
+   "t": "piyoda sayr qilmoq",
+   "e": "🥾",
+   "l": "A2",
+   "p": "vandern"
+  },
+  {
+   "w": "das Konzert",
+   "t": "konsert",
+   "e": "🎶",
+   "l": "A2",
+   "p": "das kontsert"
+  },
+  {
+   "w": "treffen",
+   "t": "uchrashmoq",
+   "e": "🤝",
+   "l": "A2",
+   "p": "trefen"
+  },
+  {
+   "w": "einladen",
+   "t": "taklif qilmoq",
+   "e": "💌",
+   "l": "A2",
+   "p": "ainladen"
+  },
+  {
+   "w": "vergessen",
+   "t": "unutmoq",
+   "e": "",
+   "l": "A2",
+   "p": "fergesen"
+  },
+  {
+   "w": "bekommen",
+   "t": "olmoq",
+   "e": "🎁",
+   "l": "A2",
+   "p": "bekomen"
+  },
+  {
+   "w": "schwierig",
+   "t": "qiyin",
+   "e": "",
+   "l": "A2",
+   "p": "shvirich"
+  },
+  {
+   "w": "manchmal",
+   "t": "ba'zan",
+   "e": "",
+   "l": "A2",
+   "p": "manhmal"
+  },
+  {
+   "w": "bald",
+   "t": "tez orada",
+   "e": "",
+   "l": "A2",
+   "p": "bald"
+  },
+  {
+   "w": "gestern",
+   "t": "kecha",
+   "e": "",
+   "l": "A2",
+   "p": "gestern"
+  },
+  {
+   "w": "die Verwandten",
+   "t": "qarindoshlar",
+   "e": "",
+   "l": "B1",
+   "p": "di ferwandten"
+  },
+  {
+   "w": "die Erziehung",
+   "t": "tarbiya",
+   "e": "",
+   "l": "B1",
+   "p": "di ertsiung"
+  },
+  {
+   "w": "der Zwilling",
+   "t": "egizak",
+   "e": "",
+   "l": "B1",
+   "p": "der tsviling"
+  },
+  {
+   "w": "der Schwiegervater",
+   "t": "qayn ota",
+   "e": "",
+   "l": "B1",
+   "p": "der shviger-fater"
+  },
+  {
+   "w": "die Schwiegermutter",
+   "t": "qayn ona",
+   "e": "",
+   "l": "B1",
+   "p": "di shviger-muter"
+  },
+  {
+   "w": "der Ellenbogen",
+   "t": "tirsak",
+   "e": "",
+   "l": "B1",
+   "p": "der ellenbogen"
+  },
+  {
+   "w": "der Knöchel",
+   "t": "to'piq",
+   "e": "",
+   "l": "B1",
+   "p": "der knoechel"
+  },
+  {
+   "w": "die Schulter",
+   "t": "yelka",
+   "e": "",
+   "l": "B1",
+   "p": "di shulter"
+  },
+  {
+   "w": "die Haut",
+   "t": "teri",
+   "e": "",
+   "l": "B1",
+   "p": "di haut"
+  },
+  {
+   "w": "die Verletzung",
+   "t": "jarohat",
+   "e": "",
+   "l": "B1",
+   "p": "di ferletsung"
+  },
+  {
+   "w": "die Allergie",
+   "t": "allergiya",
+   "e": "",
+   "l": "B1",
+   "p": "di alergi"
+  },
+  {
+   "w": "das Rezept",
+   "t": "retsept",
+   "e": "",
+   "l": "B1",
+   "p": "das retsept"
+  },
+  {
+   "w": "die Behandlung",
+   "t": "davolash",
+   "e": "",
+   "l": "B1",
+   "p": "di behandlung"
+  },
+  {
+   "w": "sich erholen",
+   "t": "tuzalmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zich erholen"
+  },
+  {
+   "w": "die Gesundheit",
+   "t": "salomatlik",
+   "e": "",
+   "l": "B1",
+   "p": "di gesundhait"
+  },
+  {
+   "w": "der Stress",
+   "t": "stress",
+   "e": "",
+   "l": "B1",
+   "p": "der shtres"
+  },
+  {
+   "w": "die Angst",
+   "t": "qo'rquv",
+   "e": "",
+   "l": "B1",
+   "p": "di angst"
+  },
+  {
+   "w": "die Eifersucht",
+   "t": "rashk",
+   "e": "",
+   "l": "B1",
+   "p": "di aifer-zucht"
+  },
+  {
+   "w": "die Enttäuschung",
+   "t": "hafsalasi pir bo'lish",
+   "e": "",
+   "l": "B1",
+   "p": "di enttoyshung"
+  },
+  {
+   "w": "die Erleichterung",
+   "t": "yengillik",
+   "e": "",
+   "l": "B1",
+   "p": "di erlaichterung"
+  },
+  {
+   "w": "die Freude",
+   "t": "quvonch",
+   "e": "",
+   "l": "B1",
+   "p": "di froyde"
+  },
+  {
+   "w": "die Trauer",
+   "t": "qayg'u",
+   "e": "",
+   "l": "B1",
+   "p": "di trauer"
+  },
+  {
+   "w": "verlegen",
+   "t": "xijolatli",
+   "e": "",
+   "l": "B1",
+   "p": "ferlegen"
+  },
+  {
+   "w": "zuverlässig",
+   "t": "ishonchli",
+   "e": "",
+   "l": "B1",
+   "p": "tsufer-lessig"
+  },
+  {
+   "w": "großzügig",
+   "t": "saxiy",
+   "e": "",
+   "l": "B1",
+   "p": "gros-tsyugig"
+  },
+  {
+   "w": "geduldig",
+   "t": "sabrli",
+   "e": "",
+   "l": "B1",
+   "p": "geduldig"
+  },
+  {
+   "w": "eifersüchtig",
+   "t": "rashkchi",
+   "e": "",
+   "l": "B1",
+   "p": "aifer-zuechtig"
+  },
+  {
+   "w": "schüchtern",
+   "t": "uyatchan",
+   "e": "",
+   "l": "B1",
+   "p": "shuechtern"
+  },
+  {
+   "w": "hilfsbereit",
+   "t": "yordamga tayyor",
+   "e": "",
+   "l": "B1",
+   "p": ""
+  },
+  {
+   "w": "die Freundschaft",
+   "t": "do'stlik",
+   "e": "",
+   "l": "B1",
+   "p": "di froynt-shaft"
+  },
+  {
+   "w": "die Beziehung",
+   "t": "munosabat",
+   "e": "",
+   "l": "B1",
+   "p": "di betsiung"
+  },
+  {
+   "w": "sich versöhnen",
+   "t": "yarashmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zich ferzoenen"
+  },
+  {
+   "w": "sich verloben",
+   "t": "unashtirilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zich ferloben"
+  },
+  {
+   "w": "die Miete",
+   "t": "ijara haqi",
+   "e": "",
+   "l": "B1",
+   "p": "dee MEE-te"
+  },
+  {
+   "w": "der Vermieter",
+   "t": "uy egasi",
+   "e": "",
+   "l": "B1",
+   "p": "dehr fer-MEE-ter"
+  },
+  {
+   "w": "umziehen",
+   "t": "ko'chib o'tmoq",
+   "e": "",
+   "l": "B1",
+   "p": "UM-tsee-en"
+  },
+  {
+   "w": "die Zutaten",
+   "t": "ingredientlar",
+   "e": "",
+   "l": "B1",
+   "p": "dee TSOO-tah-ten"
+  },
+  {
+   "w": "würzen",
+   "t": "ziravorlamoq",
+   "e": "",
+   "l": "B1",
+   "p": "VÜR-tsen"
+  },
+  {
+   "w": "die Vorspeise",
+   "t": "birinchi taom",
+   "e": "",
+   "l": "B1",
+   "p": "dee FOR-shpai-ze"
+  },
+  {
+   "w": "der Durst",
+   "t": "chanqoq",
+   "e": "",
+   "l": "B1",
+   "p": "dehr DURST"
+  },
+  {
+   "w": "vegetarisch",
+   "t": "vegetarian",
+   "e": "",
+   "l": "B1",
+   "p": "ve-ge-TAH-rish"
+  },
+  {
+   "w": "der Ärmel",
+   "t": "yeng",
+   "e": "",
+   "l": "B1",
+   "p": "dehr ER-mel"
+  },
+  {
+   "w": "anprobieren",
+   "t": "kiyib ko'rmoq",
+   "e": "",
+   "l": "B1",
+   "p": "AN-pro-bee-ren"
+  },
+  {
+   "w": "passen",
+   "t": "to'g'ri kelmoq",
+   "e": "",
+   "l": "B1",
+   "p": "PA-sen"
+  },
+  {
+   "w": "der Reißverschluss",
+   "t": "zanjir (kiyimda)",
+   "e": "",
+   "l": "B1",
+   "p": "dehr RAIS-fer-shlus"
+  },
+  {
+   "w": "der Schal",
+   "t": "sharf",
+   "e": "",
+   "l": "B1",
+   "p": "dehr SHAHL"
+  },
+  {
+   "w": "das Angebot",
+   "t": "taklif, chegirma",
+   "e": "",
+   "l": "B1",
+   "p": "das AN-ge-boht"
+  },
+  {
+   "w": "umtauschen",
+   "t": "almashtirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "UM-tau-shen"
+  },
+  {
+   "w": "der Kassenzettel",
+   "t": "chek",
+   "e": "",
+   "l": "B1",
+   "p": "dehr KA-sen-tse-tel"
+  },
+  {
+   "w": "das Schaufenster",
+   "t": "vitrina",
+   "e": "",
+   "l": "B1",
+   "p": "das SHAU-fen-ster"
+  },
+  {
+   "w": "die Fußgängerzone",
+   "t": "piyodalar zonasi",
+   "e": "",
+   "l": "B1",
+   "p": "dee FOOS-geng-er-tsoh-ne"
+  },
+  {
+   "w": "die Sehenswürdigkeit",
+   "t": "diqqatga sazovor joy",
+   "e": "",
+   "l": "B1",
+   "p": "dee ZEH-ens-vür-dig-kait"
+  },
+  {
+   "w": "die Ampel",
+   "t": "svetofor",
+   "e": "",
+   "l": "B1",
+   "p": "dee AM-pel"
+  },
+  {
+   "w": "die Kreuzung",
+   "t": "chorraha",
+   "e": "",
+   "l": "B1",
+   "p": "dee KROY-tsung"
+  },
+  {
+   "w": "der Stau",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "B1",
+   "p": "dehr SHTAU"
+  },
+  {
+   "w": "die Verspätung",
+   "t": "kechikish",
+   "e": "",
+   "l": "B1",
+   "p": "dee fer-SHPEH-tung"
+  },
+  {
+   "w": "umsteigen",
+   "t": "almashib minmoq",
+   "e": "",
+   "l": "B1",
+   "p": "UM-shtai-gen"
+  },
+  {
+   "w": "der Bahnsteig",
+   "t": "platforma",
+   "e": "",
+   "l": "B1",
+   "p": "dehr BAHN-shtaik"
+  },
+  {
+   "w": "der Fahrplan",
+   "t": "qatnov jadvali",
+   "e": "",
+   "l": "B1",
+   "p": "dehr FAHR-plahn"
+  },
+  {
+   "w": "verreisen",
+   "t": "sayohatga ketmoq",
+   "e": "",
+   "l": "B1",
+   "p": "fer-RAI-zen"
+  },
+  {
+   "w": "die Unterkunft",
+   "t": "turar joy",
+   "e": "",
+   "l": "B1",
+   "p": "dee UN-ter-kunft"
+  },
+  {
+   "w": "das Gepäck",
+   "t": "yuk",
+   "e": "",
+   "l": "B1",
+   "p": "das ge-PEK"
+  },
+  {
+   "w": "die Landschaft",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "dee LANT-shaft"
+  },
+  {
+   "w": "der Wasserfall",
+   "t": "sharshara",
+   "e": "",
+   "l": "B1",
+   "p": "dehr VA-ser-fal"
+  },
+  {
+   "w": "der Gipfel",
+   "t": "cho'qqi",
+   "e": "",
+   "l": "B1",
+   "p": "dehr GIP-fel"
+  },
+  {
+   "w": "die Umwelt",
+   "t": "atrof-muhit",
+   "e": "",
+   "l": "B1",
+   "p": "dee UM-velt"
+  },
+  {
+   "w": "das Haustier",
+   "t": "uy hayvoni",
+   "e": "",
+   "l": "B1",
+   "p": "das HAUS-teer"
+  },
+  {
+   "w": "das Gewitter",
+   "t": "momaqaldiroq",
+   "e": "",
+   "l": "B1",
+   "p": "das ge-VI-ter"
+  },
+  {
+   "w": "die Wettervorhersage",
+   "t": "ob-havo bashorati",
+   "e": "",
+   "l": "B1",
+   "p": "dee VE-ter-for-hair-za-ge"
+  },
+  {
+   "w": "der Nebel",
+   "t": "tuman",
+   "e": "",
+   "l": "B1",
+   "p": "dehr NEH-bel"
+  },
+  {
+   "w": "die Entscheidung",
+   "t": "qaror",
+   "e": "",
+   "l": "B1",
+   "p": "di entSHAIdung"
+  },
+  {
+   "w": "die Erfahrung",
+   "t": "tajriba",
+   "e": "",
+   "l": "B1",
+   "p": "di erFAArung"
+  },
+  {
+   "w": "verbessern",
+   "t": "yaxshilamoq",
+   "e": "",
+   "l": "B1",
+   "p": "ferBESsern"
+  },
+  {
+   "w": "die Bewerbung",
+   "t": "ish uchun ariza",
+   "e": "",
+   "l": "B1",
+   "p": "di beVERbung"
+  },
+  {
+   "w": "das Vorstellungsgespräch",
+   "t": "ishga suhbat",
+   "e": "",
+   "l": "B1",
+   "p": "das FOORshtellungsgeshprehch"
+  },
+  {
+   "w": "der Lebenslauf",
+   "t": "rezyume",
+   "e": "",
+   "l": "B1",
+   "p": "der LEEbensslauf"
+  },
+  {
+   "w": "das Gehalt",
+   "t": "maosh",
+   "e": "",
+   "l": "B1",
+   "p": "das geHALT"
+  },
+  {
+   "w": "das Studium",
+   "t": "universitetda o'qish",
+   "e": "",
+   "l": "B1",
+   "p": "das SHTUUdium"
+  },
+  {
+   "w": "das Stipendium",
+   "t": "stipendiya",
+   "e": "",
+   "l": "B1",
+   "p": "das shtiPENdium"
+  },
+  {
+   "w": "sich bewerben",
+   "t": "ariza topshirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zikh beVERben"
+  },
+  {
+   "w": "die Fähigkeit",
+   "t": "qobiliyat",
+   "e": "",
+   "l": "B1",
+   "p": "di FEEikhkait"
+  },
+  {
+   "w": "die Aufgabe",
+   "t": "vazifa",
+   "e": "",
+   "l": "B1",
+   "p": "di AUFgaabe"
+  },
+  {
+   "w": "die Technik",
+   "t": "texnika",
+   "e": "",
+   "l": "B1",
+   "p": "di TEKHnik"
+  },
+  {
+   "w": "herunterladen",
+   "t": "yuklab olmoq",
+   "e": "",
+   "l": "B1",
+   "p": "heRUNterlaaden"
+  },
+  {
+   "w": "das Passwort",
+   "t": "parol",
+   "e": "",
+   "l": "B1",
+   "p": "das PASvort"
+  },
+  {
+   "w": "die Verbindung",
+   "t": "aloqa",
+   "e": "",
+   "l": "B1",
+   "p": "di ferBINdung"
+  },
+  {
+   "w": "der Bildschirm",
+   "t": "ekran",
+   "e": "",
+   "l": "B1",
+   "p": "der BILTshirm"
+  },
+  {
+   "w": "die Zukunft",
+   "t": "kelajak",
+   "e": "",
+   "l": "B1",
+   "p": "di TSUUkunft"
+  },
+  {
+   "w": "die Vergangenheit",
+   "t": "o'tmish",
+   "e": "",
+   "l": "B1",
+   "p": "di ferGANgenhait"
+  },
+  {
+   "w": "verschieben",
+   "t": "kechiktirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "ferSHEEben"
+  },
+  {
+   "w": "die Rechnung",
+   "t": "hisob-kitob",
+   "e": "",
+   "l": "B1",
+   "p": "di REKHnung"
+  },
+  {
+   "w": "die Schulden",
+   "t": "qarz",
+   "e": "",
+   "l": "B1",
+   "p": "di SHULden"
+  },
+  {
+   "w": "der Vertrag",
+   "t": "shartnoma",
+   "e": "",
+   "l": "B1",
+   "p": "der ferTRAAK"
+  },
+  {
+   "w": "der Unterschied",
+   "t": "farq",
+   "e": "",
+   "l": "B1",
+   "p": "der UNtershiit"
+  },
+  {
+   "w": "sich entspannen",
+   "t": "dam olmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zikh entSHPAnnen"
+  },
+  {
+   "w": "sich entscheiden",
+   "t": "qaror qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zikh entSHAIden"
+  },
+  {
+   "w": "vorschlagen",
+   "t": "taklif qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "FOORshlaagen"
+  },
+  {
+   "w": "anstrengend",
+   "t": "charchatadigan",
+   "e": "",
+   "l": "B1",
+   "p": "ANshtrengent"
+  },
+  {
+   "w": "offensichtlich",
+   "t": "aniq, ravshan",
+   "e": "",
+   "l": "B1",
+   "p": "OFfenzikhtlikh"
+  },
+  {
+   "w": "außerdem",
+   "t": "bundan tashqari",
+   "e": "",
+   "l": "B1",
+   "p": "AUsserdeem"
+  },
+  {
+   "w": "die Verwandtschaft",
+   "t": "qarindosh-urug'lar",
+   "e": "",
+   "l": "B2",
+   "p": "di fer-VANT-shaft"
+  },
+  {
+   "w": "der Nachwuchs",
+   "t": "avlod, yosh avlod",
+   "e": "",
+   "l": "B2",
+   "p": "der NAKH-vuks"
+  },
+  {
+   "w": "die Geschwister",
+   "t": "aka-uka va opa-singillar",
+   "e": "",
+   "l": "B2",
+   "p": "di ge-SHVIS-ter"
+  },
+  {
+   "w": "das Gelenk",
+   "t": "bo'g'im",
+   "e": "",
+   "l": "B2",
+   "p": "das ge-LENK"
+  },
+  {
+   "w": "die Wirbelsäule",
+   "t": "umurtqa pog'onasi",
+   "e": "",
+   "l": "B2",
+   "p": "di VIR-bel-zoy-le"
+  },
+  {
+   "w": "der Kreislauf",
+   "t": "qon aylanishi",
+   "e": "",
+   "l": "B2",
+   "p": "der KRYS-lauf"
+  },
+  {
+   "w": "die Entzündung",
+   "t": "yallig'lanish",
+   "e": "",
+   "l": "B2",
+   "p": "di ent-TSUEN-dung"
+  },
+  {
+   "w": "die Genesung",
+   "t": "sog'ayish",
+   "e": "",
+   "l": "B2",
+   "p": "di ge-NEH-zung"
+  },
+  {
+   "w": "die Ansteckung",
+   "t": "yuqish",
+   "e": "",
+   "l": "B2",
+   "p": "di AN-shte-kung"
+  },
+  {
+   "w": "die Impfung",
+   "t": "emlash",
+   "e": "",
+   "l": "B2",
+   "p": "di IMP-fung"
+  },
+  {
+   "w": "der Blutdruck",
+   "t": "qon bosimi",
+   "e": "",
+   "l": "B2",
+   "p": "der BLOOT-druk"
+  },
+  {
+   "w": "die Erschöpfung",
+   "t": "charchoq",
+   "e": "",
+   "l": "B2",
+   "p": "di er-SHOEP-fung"
+  },
+  {
+   "w": "die Rücksicht",
+   "t": "e'tiborli munosabat",
+   "e": "",
+   "l": "B2",
+   "p": "di RUEK-zikht"
+  },
+  {
+   "w": "die Verzweiflung",
+   "t": "umidsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "di fer-TSVY-flung"
+  },
+  {
+   "w": "die Dankbarkeit",
+   "t": "minnatdorchilik",
+   "e": "",
+   "l": "B2",
+   "p": "di DANK-bar-kyt"
+  },
+  {
+   "w": "der Kummer",
+   "t": "g'am-tashvish",
+   "e": "",
+   "l": "B2",
+   "p": "der KOO-mer"
+  },
+  {
+   "w": "die Scham",
+   "t": "uyat",
+   "e": "",
+   "l": "B2",
+   "p": "di SHAHM"
+  },
+  {
+   "w": "gelassen",
+   "t": "xotirjam",
+   "e": "",
+   "l": "B2",
+   "p": "ge-LAS-sen"
+  },
+  {
+   "w": "launisch",
+   "t": "injiq, kayfiyati o'zgaruvchan",
+   "e": "",
+   "l": "B2",
+   "p": "LOW-nish"
+  },
+  {
+   "w": "hartnäckig",
+   "t": "qaysar",
+   "e": "",
+   "l": "B2",
+   "p": "HART-nek-kikh"
+  },
+  {
+   "w": "bescheiden",
+   "t": "kamtar",
+   "e": "",
+   "l": "B2",
+   "p": "be-SHY-den"
+  },
+  {
+   "w": "ehrgeizig",
+   "t": "shuhratparast, intiluvchan",
+   "e": "",
+   "l": "B2",
+   "p": "EHR-gy-tsikh"
+  },
+  {
+   "w": "rücksichtsvoll",
+   "t": "e'tiborli",
+   "e": "",
+   "l": "B2",
+   "p": "RUEK-zikhts-fol"
+  },
+  {
+   "w": "nachtragend",
+   "t": "kek saqlovchi",
+   "e": "",
+   "l": "B2",
+   "p": "NAKH-trah-gent"
+  },
+  {
+   "w": "die Vertrautheit",
+   "t": "yaqinlik, ishonchli munosabat",
+   "e": "",
+   "l": "B2",
+   "p": "di fer-TROWT-hyt"
+  },
+  {
+   "w": "der Streit",
+   "t": "janjal",
+   "e": "",
+   "l": "B2",
+   "p": "der SHTRYT"
+  },
+  {
+   "w": "sich trennen",
+   "t": "ajrashmoq",
+   "e": "",
+   "l": "B2",
+   "p": "zikh TREN-nen"
+  },
+  {
+   "w": "die Scheidung",
+   "t": "ajrashish",
+   "e": "",
+   "l": "B2",
+   "p": "di SHY-dung"
+  },
+  {
+   "w": "die Nachbarschaft",
+   "t": "qo'shnichilik",
+   "e": "",
+   "l": "B2",
+   "p": "di NAKH-bar-shaft"
+  },
+  {
+   "w": "jemanden vermissen",
+   "t": "birovni sog'inmoq",
+   "e": "",
+   "l": "B2",
+   "p": "YAY-man-den fer-MIS-sen"
+  },
+  {
+   "w": "die Zuneigung",
+   "t": "mehr, hurmat",
+   "e": "",
+   "l": "B2",
+   "p": "di TSOO-ny-gung"
+  },
+  {
+   "w": "die Mietwohnung",
+   "t": "ijara kvartira",
+   "e": "",
+   "l": "B2",
+   "p": "di MEET-vo-nung"
+  },
+  {
+   "w": "die Heizung",
+   "t": "isitish tizimi",
+   "e": "",
+   "l": "B2",
+   "p": "di HAY-tsung"
+  },
+  {
+   "w": "der Umzug",
+   "t": "ko'chish",
+   "e": "",
+   "l": "B2",
+   "p": "der UM-tsook"
+  },
+  {
+   "w": "die Abstellkammer",
+   "t": "omborxona",
+   "e": "",
+   "l": "B2",
+   "p": "di AP-shtel-ka-mer"
+  },
+  {
+   "w": "der Nachtisch",
+   "t": "shirinlik",
+   "e": "",
+   "l": "B2",
+   "p": "der NAKH-tish"
+  },
+  {
+   "w": "vollwertig",
+   "t": "to'liq qimmatli",
+   "e": "",
+   "l": "B2",
+   "p": "FOL-vair-tikh"
+  },
+  {
+   "w": "die Speisekarte",
+   "t": "menyu",
+   "e": "",
+   "l": "B2",
+   "p": "di SHPAY-ze-kar-te"
+  },
+  {
+   "w": "der Ausschnitt",
+   "t": "yoqa o'yig'i",
+   "e": "",
+   "l": "B2",
+   "p": "der OWS-shnit"
+  },
+  {
+   "w": "maßgeschneidert",
+   "t": "buyurtma asosida tikilgan",
+   "e": "",
+   "l": "B2",
+   "p": "MAS-ge-shnay-dert"
+  },
+  {
+   "w": "das Sonderangebot",
+   "t": "maxsus taklif",
+   "e": "",
+   "l": "B2",
+   "p": "das ZON-der-an-ge-boht"
+  },
+  {
+   "w": "die Quittung",
+   "t": "kvitansiya",
+   "e": "",
+   "l": "B2",
+   "p": "di KVI-tung"
+  },
+  {
+   "w": "der Einkaufswagen",
+   "t": "xarid aravachasi",
+   "e": "",
+   "l": "B2",
+   "p": "der AYN-kowfs-vah-gen"
+  },
+  {
+   "w": "die Rabattaktion",
+   "t": "chegirma aksiyasi",
+   "e": "",
+   "l": "B2",
+   "p": "di ra-BAT-ak-tsyohn"
+  },
+  {
+   "w": "das Stadtviertel",
+   "t": "shahar mahallasi",
+   "e": "",
+   "l": "B2",
+   "p": "das SHTAT-feer-tel"
+  },
+  {
+   "w": "das Hochhaus",
+   "t": "ko'p qavatli bino",
+   "e": "",
+   "l": "B2",
+   "p": "das HOHKH-hows"
+  },
+  {
+   "w": "der Berufsverkehr",
+   "t": "tirbandlik soati",
+   "e": "",
+   "l": "B2",
+   "p": "der be-ROOFS-fer-kair"
+  },
+  {
+   "w": "buchen",
+   "t": "band qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "BOO-khen"
+  },
+  {
+   "w": "der Ausflug",
+   "t": "sayohat (qisqa)",
+   "e": "",
+   "l": "B2",
+   "p": "der OWS-flook"
+  },
+  {
+   "w": "der Wanderweg",
+   "t": "piyoda yurish yo'li",
+   "e": "",
+   "l": "B2",
+   "p": "der VAN-der-vayk"
+  },
+  {
+   "w": "das Raubtier",
+   "t": "yirtqich hayvon",
+   "e": "",
+   "l": "B2",
+   "p": "das ROWP-teer"
+  },
+  {
+   "w": "der Schwarm",
+   "t": "to'da (baliq, qush)",
+   "e": "",
+   "l": "B2",
+   "p": "der shvarm"
+  },
+  {
+   "w": "der Gewitter",
+   "t": "momaqaldiroq",
+   "e": "",
+   "l": "B2",
+   "p": "das ge-VI-ter"
+  },
+  {
+   "w": "die Hitzewelle",
+   "t": "issiqlik to'lqini",
+   "e": "",
+   "l": "B2",
+   "p": "di HI-tse-ve-le"
+  },
+  {
+   "w": "die Herausforderung",
+   "t": "qiyinchilik, sinov",
+   "e": "",
+   "l": "B2",
+   "p": "di heraus-forderung"
+  },
+  {
+   "w": "verhandeln",
+   "t": "muzokara olib bormoq",
+   "e": "",
+   "l": "B2",
+   "p": "fer-handeln"
+  },
+  {
+   "w": "die Verantwortung",
+   "t": "mas'uliyat",
+   "e": "",
+   "l": "B2",
+   "p": "di fer-antwortung"
+  },
+  {
+   "w": "die Fortbildung",
+   "t": "malaka oshirish",
+   "e": "",
+   "l": "B2",
+   "p": "di fort-bildung"
+  },
+  {
+   "w": "der Abschluss",
+   "t": "bitiruv, yakun",
+   "e": "",
+   "l": "B2",
+   "p": "der ab-schluss"
+  },
+  {
+   "w": "die Entwicklung",
+   "t": "rivojlanish",
+   "e": "",
+   "l": "B2",
+   "p": "di ent-wicklung"
+  },
+  {
+   "w": "die Datenbank",
+   "t": "ma'lumotlar bazasi",
+   "e": "",
+   "l": "B2",
+   "p": "di daten-bank"
+  },
+  {
+   "w": "die Sicherheit",
+   "t": "xavfsizlik",
+   "e": "",
+   "l": "B2",
+   "p": "di sicher-hait"
+  },
+  {
+   "w": "die Frist",
+   "t": "muddat",
+   "e": "",
+   "l": "B2",
+   "p": "di frist"
+  },
+  {
+   "w": "die Gegenwart",
+   "t": "hozirgi zamon",
+   "e": "",
+   "l": "B2",
+   "p": "di gegen-wart"
+  },
+  {
+   "w": "die Steuer",
+   "t": "soliq",
+   "e": "",
+   "l": "B2",
+   "p": "di shtoyer"
+  },
+  {
+   "w": "das Vermögen",
+   "t": "boylik, mol-mulk",
+   "e": "",
+   "l": "B2",
+   "p": "das fer-mögen"
+  },
+  {
+   "w": "die Gleichberechtigung",
+   "t": "tenglik",
+   "e": "",
+   "l": "B2",
+   "p": "di glaich-be-rech-ti-gung"
+  },
+  {
+   "w": "die Auswirkung",
+   "t": "ta'sir, oqibat",
+   "e": "",
+   "l": "B2",
+   "p": "di aus-wir-kung"
+  },
+  {
+   "w": "das Ehrenamt",
+   "t": "ixtiyoriy xizmat",
+   "e": "",
+   "l": "B2",
+   "p": "das ehren-amt"
+  },
+  {
+   "w": "basteln",
+   "t": "qo'lda yasamoq",
+   "e": "",
+   "l": "B2",
+   "p": "basteln"
+  },
+  {
+   "w": "die Sammlung",
+   "t": "kolleksiya",
+   "e": "",
+   "l": "B2",
+   "p": "di zam-lung"
+  },
+  {
+   "w": "zögern",
+   "t": "ikkilanmoq",
+   "e": "",
+   "l": "B2",
+   "p": "tsö-gern"
+  },
+  {
+   "w": "bewältigen",
+   "t": "engmoq, uddalamoq",
+   "e": "",
+   "l": "B2",
+   "p": "be-wel-ti-gen"
+  },
+  {
+   "w": "vermeiden",
+   "t": "qochmoq, oldini olmoq",
+   "e": "",
+   "l": "B2",
+   "p": "fer-mai-den"
+  },
+  {
+   "w": "erwähnen",
+   "t": "eslatib o'tmoq",
+   "e": "",
+   "l": "B2",
+   "p": "er-vä-nen"
+  },
+  {
+   "w": "unterstützen",
+   "t": "qo'llab-quvvatlamoq",
+   "e": "",
+   "l": "B2",
+   "p": "un-ter-shtüt-sen"
+  },
+  {
+   "w": "zurückhaltend",
+   "t": "tortinchoq",
+   "e": "",
+   "l": "B2",
+   "p": "tsu-rück-hal-tend"
+  },
+  {
+   "w": "bereits",
+   "t": "allaqachon",
+   "e": "",
+   "l": "B2",
+   "p": "be-raits"
+  },
+  {
+   "w": "allmählich",
+   "t": "asta-sekin",
+   "e": "",
+   "l": "B2",
+   "p": "al-mäh-lich"
+  },
+  {
+   "w": "ausreichend",
+   "t": "yetarli",
+   "e": "",
+   "l": "B2",
+   "p": "aus-rai-chend"
+  },
+  {
+   "w": "beziehungsweise",
+   "t": "yoki, aniqrog'i",
+   "e": "",
+   "l": "B2",
+   "p": "be-tsi-ungs-vai-ze"
+  },
+  {
+   "w": "vorübergehend",
+   "t": "vaqtincha",
+   "e": "",
+   "l": "B2",
+   "p": "for-ü-ber-ge-hend"
+  },
+  {
+   "w": "die Genehmigung",
+   "t": "ruxsat",
+   "e": "",
+   "l": "B2",
+   "p": "di ge-ne-mi-gung"
+  },
+  {
+   "w": "der Vorfahr",
+   "t": "ajdod",
+   "e": "",
+   "l": "C1",
+   "p": "der forfahr"
+  },
+  {
+   "w": "der Nachkomme",
+   "t": "avlod, nasl",
+   "e": "",
+   "l": "C1",
+   "p": "der nachkome"
+  },
+  {
+   "w": "der Ehepartner",
+   "t": "turmush o'rtog'i",
+   "e": "",
+   "l": "C1",
+   "p": "der eepartner"
+  },
+  {
+   "w": "das Geschwister",
+   "t": "aka-uka, opa-singil",
+   "e": "",
+   "l": "C1",
+   "p": "das geschwister"
+  },
+  {
+   "w": "die Gelenke",
+   "t": "bo'g'imlar",
+   "e": "",
+   "l": "C1",
+   "p": "di gelenke"
+  },
+  {
+   "w": "die Haltung",
+   "t": "qomat, turish holati",
+   "e": "",
+   "l": "C1",
+   "p": "di haltung"
+  },
+  {
+   "w": "die Beschwerden",
+   "t": "shikoyatlar, noqulayliklar",
+   "e": "",
+   "l": "C1",
+   "p": "di beschwerden"
+  },
+  {
+   "w": "die Vorsorge",
+   "t": "profilaktika, oldini olish",
+   "e": "",
+   "l": "C1",
+   "p": "di forzorge"
+  },
+  {
+   "w": "die Genugtuung",
+   "t": "qoniqish",
+   "e": "",
+   "l": "C1",
+   "p": "di genugtuung"
+  },
+  {
+   "w": "die Sehnsucht",
+   "t": "intizorlik, sog'inch",
+   "e": "",
+   "l": "C1",
+   "p": "di zeensucht"
+  },
+  {
+   "w": "die Wehmut",
+   "t": "g'amginlik",
+   "e": "",
+   "l": "C1",
+   "p": "di weemut"
+  },
+  {
+   "w": "aufrichtig",
+   "t": "samimiy",
+   "e": "",
+   "l": "C1",
+   "p": "aufrichtig"
+  },
+  {
+   "w": "gewissenhaft",
+   "t": "vijdonli, puxta",
+   "e": "",
+   "l": "C1",
+   "p": "gewissenhaft"
+  },
+  {
+   "w": "einfühlsam",
+   "t": "hamdard, sezgir",
+   "e": "",
+   "l": "C1",
+   "p": "ainfühlzam"
+  },
+  {
+   "w": "verschlossen",
+   "t": "yopiq, kamgap",
+   "e": "",
+   "l": "C1",
+   "p": "fershlossen"
+  },
+  {
+   "w": "rücksichtslos",
+   "t": "shafqatsiz, e'tiborsiz",
+   "e": "",
+   "l": "C1",
+   "p": "rükzichtslos"
+  },
+  {
+   "w": "die Versöhnung",
+   "t": "yarashish",
+   "e": "",
+   "l": "C1",
+   "p": "di ferzöhnung"
+  },
+  {
+   "w": "das Vertrauen",
+   "t": "ishonch",
+   "e": "",
+   "l": "C1",
+   "p": "das fertrauen"
+  },
+  {
+   "w": "die Verbundenheit",
+   "t": "yaqinlik, bog'liqlik",
+   "e": "",
+   "l": "C1",
+   "p": "di ferbundenhait"
+  },
+  {
+   "w": "sich entfremden",
+   "t": "begonalashmoq",
+   "e": "",
+   "l": "C1",
+   "p": "zich entfremden"
+  },
+  {
+   "w": "die Bleibe",
+   "t": "turar joy",
+   "e": "",
+   "l": "C1",
+   "p": "die BLAI-be"
+  },
+  {
+   "w": "der Hausrat",
+   "t": "uy-ro'zg'or buyumlari",
+   "e": "",
+   "l": "C1",
+   "p": "der HAUS-raat"
+  },
+  {
+   "w": "die Nische",
+   "t": "tokcha",
+   "e": "",
+   "l": "C1",
+   "p": "die NI-sche"
+  },
+  {
+   "w": "der Schimmel",
+   "t": "mog'or",
+   "e": "",
+   "l": "C1",
+   "p": "der SHIM-mel"
+  },
+  {
+   "w": "die Zutat",
+   "t": "ingredient",
+   "e": "",
+   "l": "C1",
+   "p": "die TSUU-taat"
+  },
+  {
+   "w": "köcheln",
+   "t": "sekin qaynamoq",
+   "e": "",
+   "l": "C1",
+   "p": "KOE-sheln"
+  },
+  {
+   "w": "der Leckerbissen",
+   "t": "noz-ne'mat",
+   "e": "",
+   "l": "C1",
+   "p": "der LEK-ker-bis-sen"
+  },
+  {
+   "w": "bekömmlich",
+   "t": "hazm qilishga oson",
+   "e": "",
+   "l": "C1",
+   "p": "be-KOEM-lish"
+  },
+  {
+   "w": "der Gaumen",
+   "t": "tanglay",
+   "e": "",
+   "l": "C1",
+   "p": "der GAU-men"
+  },
+  {
+   "w": "der Schankwirt",
+   "t": "ichkilik sotuvchi",
+   "e": "",
+   "l": "C1",
+   "p": "der SHANK-virt"
+  },
+  {
+   "w": "der Ausschank",
+   "t": "ichimlik quyish",
+   "e": "",
+   "l": "C1",
+   "p": "der AUS-shank"
+  },
+  {
+   "w": "der Saum",
+   "t": "etak",
+   "e": "",
+   "l": "C1",
+   "p": "der ZAUM"
+  },
+  {
+   "w": "verschlissen",
+   "t": "eskirgan",
+   "e": "",
+   "l": "C1",
+   "p": "fer-SHLIS-sen"
+  },
+  {
+   "w": "der Schnitt",
+   "t": "fason",
+   "e": "",
+   "l": "C1",
+   "p": "der SHNIT"
+  },
+  {
+   "w": "das Schnäppchen",
+   "t": "arzon xarid",
+   "e": "",
+   "l": "C1",
+   "p": "das SHNEP-shen"
+  },
+  {
+   "w": "feilschen",
+   "t": "savdolashmoq",
+   "e": "",
+   "l": "C1",
+   "p": "FAIL-shen"
+  },
+  {
+   "w": "die Ladenhüterware",
+   "t": "sotilmay yotgan tovar",
+   "e": "",
+   "l": "C1",
+   "p": "die LAA-den-hue-ter-vaa-re"
+  },
+  {
+   "w": "der Kassenbon",
+   "t": "kassa cheki",
+   "e": "",
+   "l": "C1",
+   "p": "der KAS-sen-bon"
+  },
+  {
+   "w": "die Rückerstattung",
+   "t": "pulni qaytarish",
+   "e": "",
+   "l": "C1",
+   "p": "die RUEK-er-shta-tung"
+  },
+  {
+   "w": "die Innenstadt",
+   "t": "shahar markazi",
+   "e": "",
+   "l": "C1",
+   "p": "die IN-nen-shtat"
+  },
+  {
+   "w": "der Stadtteil",
+   "t": "shahar mahallasi",
+   "e": "",
+   "l": "C1",
+   "p": "der SHTAT-tail"
+  },
+  {
+   "w": "die Unterführung",
+   "t": "yer osti o'tish joyi",
+   "e": "",
+   "l": "C1",
+   "p": "die un-ter-FUE-rung"
+  },
+  {
+   "w": "die Fahrgemeinschaft",
+   "t": "birgalikda yo'l yurish",
+   "e": "",
+   "l": "C1",
+   "p": "die FAAR-ge-main-shaft"
+  },
+  {
+   "w": "das Gepäckstück",
+   "t": "yuk dona",
+   "e": "",
+   "l": "C1",
+   "p": "das ge-PEK-shtuek"
+  },
+  {
+   "w": "abgelegen",
+   "t": "chekka",
+   "e": "",
+   "l": "C1",
+   "p": "AP-ge-lee-gen"
+  },
+  {
+   "w": "das Dickicht",
+   "t": "chakalakzor",
+   "e": "",
+   "l": "C1",
+   "p": "das DIK-kisht"
+  },
+  {
+   "w": "die Lichtung",
+   "t": "o'rmon bo'shlig'i",
+   "e": "",
+   "l": "C1",
+   "p": "die LISH-tung"
+  },
+  {
+   "w": "der Bach",
+   "t": "soy",
+   "e": "",
+   "l": "C1",
+   "p": "der BAKH"
+  },
+  {
+   "w": "der Fuchs",
+   "t": "tulki",
+   "e": "",
+   "l": "C1",
+   "p": "der FUKS"
+  },
+  {
+   "w": "der Dachs",
+   "t": "bo'rsiq",
+   "e": "",
+   "l": "C1",
+   "p": "der DAKS"
+  },
+  {
+   "w": "nieseln",
+   "t": "mayda yomg'ir yog'moq",
+   "e": "",
+   "l": "C1",
+   "p": "NEE-zeln"
+  },
+  {
+   "w": "der Wolkenbruch",
+   "t": "jala",
+   "e": "",
+   "l": "C1",
+   "p": "der VOL-ken-brukh"
+  },
+  {
+   "w": "die Kündigung",
+   "t": "ishdan bo'shatish",
+   "e": "",
+   "l": "C1",
+   "p": "di kyundigung"
+  },
+  {
+   "w": "die Abschlussarbeit",
+   "t": "bitiruv ishi",
+   "e": "",
+   "l": "C1",
+   "p": "di apshlusarbayt"
+  },
+  {
+   "w": "die Vorlesung",
+   "t": "ma'ruza",
+   "e": "",
+   "l": "C1",
+   "p": "di forlezung"
+  },
+  {
+   "w": "die Forschung",
+   "t": "tadqiqot",
+   "e": "",
+   "l": "C1",
+   "p": "di forshung"
+  },
+  {
+   "w": "der Fortschritt",
+   "t": "taraqqiyot",
+   "e": "",
+   "l": "C1",
+   "p": "der fortshrit"
+  },
+  {
+   "w": "die Verschlüsselung",
+   "t": "shifrlash",
+   "e": "",
+   "l": "C1",
+   "p": "di fershlüsselung"
+  },
+  {
+   "w": "der Datenschutz",
+   "t": "ma'lumotlarni himoya qilish",
+   "e": "",
+   "l": "C1",
+   "p": "der datenshuts"
+  },
+  {
+   "w": "der Zeitdruck",
+   "t": "vaqt tig'izligi",
+   "e": "",
+   "l": "C1",
+   "p": "der tsaytdruk"
+  },
+  {
+   "w": "die Rücklage",
+   "t": "jamg'arma",
+   "e": "",
+   "l": "C1",
+   "p": "di rüklage"
+  },
+  {
+   "w": "die Ehrenamt",
+   "t": "ixtiyoriy ijtimoiy ish",
+   "e": "",
+   "l": "C1",
+   "p": "das eren-amt"
+  },
+  {
+   "w": "das Brettspiel",
+   "t": "stol o'yini",
+   "e": "",
+   "l": "C1",
+   "p": "das bretshpil"
+  },
+  {
+   "w": "das Handwerk",
+   "t": "hunarmandchilik",
+   "e": "",
+   "l": "C1",
+   "p": "das hantverk"
+  },
+  {
+   "w": "untergraben",
+   "t": "obro'sini tushirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "untergraben"
+  },
+  {
+   "w": "vorantreiben",
+   "t": "ilgari surmoq",
+   "e": "",
+   "l": "C1",
+   "p": "forantraybn"
+  },
+  {
+   "w": "beantragen",
+   "t": "so'rab ariza bermoq",
+   "e": "",
+   "l": "C1",
+   "p": "beantragen"
+  },
+  {
+   "w": "verzichten",
+   "t": "voz kechmoq",
+   "e": "",
+   "l": "C1",
+   "p": "fertsikhtn"
+  },
+  {
+   "w": "unvermeidlich",
+   "t": "muqarrar",
+   "e": "",
+   "l": "C1",
+   "p": "unfermaytlikh"
+  },
+  {
+   "w": "beispiellos",
+   "t": "misli ko'rilmagan",
+   "e": "",
+   "l": "C1",
+   "p": "bayshpillos"
+  },
+  {
+   "w": "nachhaltig",
+   "t": "barqaror",
+   "e": "",
+   "l": "C1",
+   "p": "nakhhaltikh"
+  },
+  {
+   "w": "erheblich",
+   "t": "sezilarli",
+   "e": "",
+   "l": "C1",
+   "p": "erheblikh"
+  },
+  {
+   "w": "ohnehin",
+   "t": "baribir",
+   "e": "",
+   "l": "C1",
+   "p": "onehin"
+  },
+  {
+   "w": "gründlich",
+   "t": "puxta",
+   "e": "",
+   "l": "C1",
+   "p": "gryundlikh"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "Ich trinke jeden Morgen Kaffee",
+   "t": "Men har kuni ertalab kofe ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "Die Mutter kocht heute Suppe",
+   "t": "Ona bugun sho'rva pishiradi",
+   "l": "A1"
+  },
+  {
+   "s": "Mein Bruder spielt gern Fußball",
+   "t": "Akam futbol o'ynashni yaxshi ko'radi",
+   "l": "A1"
+  },
+  {
+   "s": "Wir wohnen in einer Wohnung",
+   "t": "Biz kvartirada yashaymiz",
+   "l": "A1"
+  },
+  {
+   "s": "Das Wetter ist heute schön",
+   "t": "Bugun ob-havo yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "Ich kaufe Brot und Milch",
+   "t": "Men non va sut sotib olaman",
+   "l": "A1"
+  },
+  {
+   "s": "Der Zug fährt um acht Uhr",
+   "t": "Poyezd soat sakkizda jo'naydi",
+   "l": "A1"
+  },
+  {
+   "s": "Die Katze schläft auf dem Sofa",
+   "t": "Mushuk divanda uxlayapti",
+   "l": "A1"
+  },
+  {
+   "s": "Ich lese abends ein Buch",
+   "t": "Men kechqurun kitob o'qiyman",
+   "l": "A1"
+  },
+  {
+   "s": "Der Apfel ist rot und süß",
+   "t": "Olma qizil va shirin",
+   "l": "A1"
+  },
+  {
+   "s": "Wir essen zusammen zu Mittag",
+   "t": "Biz birga tushlik qilamiz",
+   "l": "A1"
+  },
+  {
+   "s": "Mein Vater arbeitet im Büro",
+   "t": "Dadam ofisda ishlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Es regnet heute den ganzen Tag",
+   "t": "Bugun kun bo'yi yomg'ir yog'adi",
+   "l": "A1"
+  },
+  {
+   "s": "Ich gehe jetzt in den Supermarkt",
+   "t": "Men hozir supermarketga ketyapman",
+   "l": "A1"
+  },
+  {
+   "s": "Die Kinder spielen im Garten",
+   "t": "Bolalar bog'da o'ynayapti",
+   "l": "A1"
+  },
+  {
+   "s": "Ich möchte ein Glas Wasser",
+   "t": "Men bir stakan suv xohlayman",
+   "l": "A1"
+  },
+  {
+   "s": "Unser Haus hat drei Zimmer",
+   "t": "Bizning uyimizda uchta xona bor",
+   "l": "A1"
+  },
+  {
+   "s": "Am Wochenende fahren wir Fahrrad",
+   "t": "Hafta oxirida biz velosiped haydaymiz",
+   "l": "A1"
+  },
+  {
+   "s": "Die Jacke ist leider zu teuer",
+   "t": "Kurtka afsuski juda qimmat",
+   "l": "A1"
+  },
+  {
+   "s": "Ich arbeite im Büro",
+   "t": "Men ofisda ishlayman",
+   "l": "A1"
+  },
+  {
+   "s": "Er lernt jeden Tag Deutsch",
+   "t": "U har kuni nemis tilini o'rganadi",
+   "l": "A1"
+  },
+  {
+   "s": "Meine Mutter ist Lehrerin",
+   "t": "Mening onam o'qituvchi",
+   "l": "A1"
+  },
+  {
+   "s": "Ich bin heute sehr müde",
+   "t": "Men bugun juda charchaganman",
+   "l": "A1"
+  },
+  {
+   "s": "Mein Kopf tut weh",
+   "t": "Boshim og'riyapti",
+   "l": "A1"
+  },
+  {
+   "s": "Wir gehen morgen ins Kino",
+   "t": "Biz ertaga kinoga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "Ich finde den Film gut",
+   "t": "Menimcha, film yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "Der Arzt hilft dem Kind",
+   "t": "Shifokor bolaga yordam beradi",
+   "l": "A1"
+  },
+  {
+   "s": "Ich bin heute sehr glücklich",
+   "t": "Men bugun juda baxtliman",
+   "l": "A1"
+  },
+  {
+   "s": "Meine Schwester studiert in Berlin",
+   "t": "Opam Berlinda o'qiydi",
+   "l": "A1"
+  },
+  {
+   "s": "Wir haben heute keine Schule",
+   "t": "Bugun bizda maktab yo'q",
+   "l": "A1"
+  },
+  {
+   "s": "Ich trinke viel Wasser",
+   "t": "Men ko'p suv ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "Mein Vater arbeitet in einer Fabrik",
+   "t": "Dadam zavodda ishlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Ich bin heute leider krank",
+   "t": "Afsuski, bugun kasalman",
+   "l": "A1"
+  },
+  {
+   "s": "Sie wohnt in einer Stadt",
+   "t": "U shaharda yashaydi",
+   "l": "A1"
+  },
+  {
+   "s": "Wir spielen am Wochenende Fußball",
+   "t": "Biz dam olish kunlari futbol o'ynaymiz",
+   "l": "A1"
+  },
+  {
+   "s": "Ich habe heute Hunger",
+   "t": "Bugun qornim och",
+   "l": "A1"
+  },
+  {
+   "s": "Die Lehrerin ist sehr nett",
+   "t": "O'qituvchi juda yoqimli",
+   "l": "A1"
+  },
+  {
+   "s": "Wir lernen heute Abend zusammen",
+   "t": "Biz bugun kechqurun birga o'qiymiz",
+   "l": "A1"
+  },
+  {
+   "s": "Ich möchte morgen zum Arzt gehen",
+   "t": "Men ertaga shifokorga bormoqchiman",
+   "l": "A1"
+  },
+  {
+   "s": "Gestern habe ich einen Kuchen gebacken",
+   "t": "Kecha men tort pishirdim",
+   "l": "A2"
+  },
+  {
+   "s": "Am Wochenende fahren wir nach Berlin",
+   "t": "Dam olish kunlari biz Berlinga boramiz",
+   "l": "A2"
+  },
+  {
+   "s": "Morgen wird es wahrscheinlich regnen",
+   "t": "Ertaga ehtimol yomg'ir yog'adi",
+   "l": "A2"
+  },
+  {
+   "s": "Ich habe im Supermarkt Brot gekauft",
+   "t": "Men supermarketdan non sotib oldim",
+   "l": "A2"
+  },
+  {
+   "s": "Meine Schwester hat gestern lange geschlafen",
+   "t": "Singlim kecha uzoq uxladi",
+   "l": "A2"
+  },
+  {
+   "s": "Nächste Woche besuchen wir unsere Großeltern",
+   "t": "Kelasi hafta biz bobo va buvimizni ziyorat qilamiz",
+   "l": "A2"
+  },
+  {
+   "s": "Im Sommer gehen wir oft schwimmen",
+   "t": "Yozda biz tez-tez suzgani boramiz",
+   "l": "A2"
+  },
+  {
+   "s": "Wir haben die Wohnung gestern geputzt",
+   "t": "Biz kecha kvartirani tozaladik",
+   "l": "A2"
+  },
+  {
+   "s": "Heute Abend koche ich Nudeln mit Tomatensoße",
+   "t": "Bugun kechqurun men pomidor sousli makaron pishiraman",
+   "l": "A2"
+  },
+  {
+   "s": "Der Zug nach München hat Verspätung",
+   "t": "Myunxenga ketadigan poyezd kechikmoqda",
+   "l": "A2"
+  },
+  {
+   "s": "Ich möchte bitte zwei Kilo Äpfel",
+   "t": "Iltimos, menga ikki kilo olma kerak",
+   "l": "A2"
+  },
+  {
+   "s": "Am Sonntag haben wir lange gefrühstückt",
+   "t": "Yakshanba kuni biz uzoq nonushta qildik",
+   "l": "A2"
+  },
+  {
+   "s": "Hast du heute Nachmittag Zeit",
+   "t": "Bugun tushdan keyin vaqting bormi",
+   "l": "A2"
+  },
+  {
+   "s": "Im Winter ist es hier sehr kalt",
+   "t": "Qishda bu yerda juda sovuq",
+   "l": "A2"
+  },
+  {
+   "s": "Wir sind letztes Jahr nach Spanien geflogen",
+   "t": "Biz o'tgan yili Ispaniyaga uchib bordik",
+   "l": "A2"
+  },
+  {
+   "s": "Mein Bruder spielt jeden Samstag Fußball",
+   "t": "Akam har shanba kuni futbol o'ynaydi",
+   "l": "A2"
+  },
+  {
+   "s": "Ich muss noch Milch und Eier kaufen",
+   "t": "Men yana sut va tuxum sotib olishim kerak",
+   "l": "A2"
+  },
+  {
+   "s": "Gestern hat es den ganzen Tag geschneit",
+   "t": "Kecha kun bo'yi qor yog'di",
+   "l": "A2"
+  },
+  {
+   "s": "Nach der Arbeit gehe ich einkaufen",
+   "t": "Ishdan keyin men xarid qilgani boraman",
+   "l": "A2"
+  },
+  {
+   "s": "Ich habe gestern lange im Büro gearbeitet",
+   "t": "Men kecha ofisda uzoq ishladim",
+   "l": "A2"
+  },
+  {
+   "s": "Morgen fahre ich mit dem Bus zur Arbeit",
+   "t": "Ertaga men avtobusda ishga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "Meine Schwester studiert seit zwei Jahren Medizin",
+   "t": "Opam ikki yildan beri tibbiyotni o'qiyapti",
+   "l": "A2"
+  },
+  {
+   "s": "Ich habe seit gestern starke Kopfschmerzen",
+   "t": "Men kechadan beri qattiq bosh og'rig'idan azoblanyapman",
+   "l": "A2"
+  },
+  {
+   "s": "Nach dem Unterricht gehe ich zum Arzt",
+   "t": "Darsdan keyin men shifokorga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "Heute bin ich sehr müde und traurig",
+   "t": "Bugun men juda charchagan va xafaman",
+   "l": "A2"
+  },
+  {
+   "s": "Ich finde den neuen Chef sehr nett",
+   "t": "Menimcha, yangi boshliq juda yoqimli",
+   "l": "A2"
+  },
+  {
+   "s": "Im nächsten Sommer machen wir eine Reise",
+   "t": "Kelgusi yozda biz sayohatga chiqamiz",
+   "l": "A2"
+  },
+  {
+   "s": "Ich möchte später in einer Bank arbeiten",
+   "t": "Men keyinchalik bankda ishlashni xohlayman",
+   "l": "A2"
+  },
+  {
+   "s": "Viele Menschen sind mit dem Verkehr unzufrieden",
+   "t": "Ko'p odamlar transport holatidan norozi",
+   "l": "A2"
+  },
+  {
+   "s": "Wir haben gestern eine wichtige Prüfung geschrieben",
+   "t": "Biz kecha muhim imtihon topshirdik",
+   "l": "A2"
+  },
+  {
+   "s": "Mein Vater ist heute zu Hause geblieben",
+   "t": "Dadam bugun uyda qoldi",
+   "l": "A2"
+  },
+  {
+   "s": "Ich habe leider keine Zeit für Sport",
+   "t": "Afsuski, menda sport uchun vaqt yo'q",
+   "l": "A2"
+  },
+  {
+   "s": "Nächste Woche beginnt mein neuer Deutschkurs",
+   "t": "Keyingi hafta mening yangi nemis tili kursim boshlanadi",
+   "l": "A2"
+  },
+  {
+   "s": "Die Lehrerin hat uns viele Hausaufgaben gegeben",
+   "t": "O'qituvchi bizga ko'p uy vazifasi berdi",
+   "l": "A2"
+  },
+  {
+   "s": "Ich bin heute sehr froh und glücklich",
+   "t": "Bugun men juda xursand va baxtliman",
+   "l": "A2"
+  },
+  {
+   "s": "Der Arzt sagt, ich soll mehr schlafen",
+   "t": "Shifokor ko'proq uxlashim kerakligini aytdi",
+   "l": "A2"
+  },
+  {
+   "s": "Meiner Meinung nach ist Bildung sehr wichtig",
+   "t": "Mening fikrimcha, ta'lim juda muhim",
+   "l": "A2"
+  },
+  {
+   "s": "Wir wollen am Wochenende die Nachbarn besuchen",
+   "t": "Biz dam olish kunlari qo'shnilarni ziyorat qilmoqchimiz",
+   "l": "A2"
+  },
+  {
+   "s": "Ich habe mich entschieden, im nächsten Jahr eine neue Wohnung zu suchen",
+   "t": "Men keyingi yili yangi kvartira izlashga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "Wenn das Wetter morgen schön ist, machen wir einen Ausflug",
+   "t": "Agar ertaga ob-havo yaxshi bo'lsa, biz sayohatga chiqamiz",
+   "l": "B1"
+  },
+  {
+   "s": "Ich finde, dass das Essen in diesem Restaurant sehr gut schmeckt",
+   "t": "Menimcha, bu restoranda ovqat juda mazali",
+   "l": "B1"
+  },
+  {
+   "s": "Meine Schwester hat gestern ein neues Kleid für die Party gekauft",
+   "t": "Opam kecha ziyofat uchun yangi ko'ylak sotib oldi",
+   "l": "B1"
+  },
+  {
+   "s": "Am Wochenende möchte ich mich richtig gut von der Arbeit erholen",
+   "t": "Dam olish kunlari men ishdan yaxshilab dam olmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "Der Zug nach München hatte leider wieder eine halbe Stunde Verspätung",
+   "t": "Myunxenga ketadigan poyezd afsuski yana yarim soat kechikdi",
+   "l": "B1"
+  },
+  {
+   "s": "Ich hätte gern ein Zimmer mit Blick auf das Meer",
+   "t": "Men dengizga qaragan xona olmoqchi edim",
+   "l": "B1"
+  },
+  {
+   "s": "Obwohl es stark regnet, gehen wir heute Abend ins Kino",
+   "t": "Qattiq yomg'ir yog'ayotgan bo'lsa ham, biz bugun kechqurun kinoga boramiz",
+   "l": "B1"
+  },
+  {
+   "s": "Meine Erfahrung mit dem neuen Handy war leider nicht besonders gut",
+   "t": "Yangi telefon bilan tajribam afsuski unchalik yaxshi bo'lmadi",
+   "l": "B1"
+  },
+  {
+   "s": "Du solltest mehr Gemüse essen, wenn du gesund bleiben willst",
+   "t": "Agar sog' bo'lib qolmoqchi bo'lsang, ko'proq sabzavot yeyishing kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Wir müssen unbedingt noch Milch und Brot im Supermarkt kaufen",
+   "t": "Biz supermarketdan yana sut va non sotib olishimiz shart",
+   "l": "B1"
+  },
+  {
+   "s": "Im Sommer fahren wir normalerweise für zwei Wochen ans Meer",
+   "t": "Yozda biz odatda ikki haftaga dengizga boramiz",
+   "l": "B1"
+  },
+  {
+   "s": "Ich habe vor, meine Wohnung bald ein bisschen schöner einzurichten",
+   "t": "Men yaqinda kvartiramni sal chiroyliroq jihozlashni rejalashtiryapman",
+   "l": "B1"
+  },
+  {
+   "s": "Es ist sehr wichtig, dass man jeden Tag genug Wasser trinkt",
+   "t": "Har kuni yetarlicha suv ichish juda muhim",
+   "l": "B1"
+  },
+  {
+   "s": "Nach dem Abendessen spazieren wir meistens noch eine Stunde durch den Park",
+   "t": "Kechki ovqatdan keyin biz ko'pincha yana bir soat bog'da sayr qilamiz",
+   "l": "B1"
+  },
+  {
+   "s": "Mein Bruder verbessert sein Deutsch, indem er jeden Tag Zeitung liest",
+   "t": "Akam har kuni gazeta o'qish orqali nemis tilini yaxshilaydi",
+   "l": "B1"
+  },
+  {
+   "s": "Leider habe ich in letzter Zeit nur sehr wenig Freizeit",
+   "t": "Afsuski, so'nggi paytlarda bo'sh vaqtim juda kam",
+   "l": "B1"
+  },
+  {
+   "s": "Wegen des starken Windes mussten wir unser Picknick leider absagen",
+   "t": "Kuchli shamol tufayli biz piknikimizni afsuski bekor qilishga majbur bo'ldik",
+   "l": "B1"
+  },
+  {
+   "s": "Könnten Sie mir bitte sagen, wo der nächste Bahnhof ist",
+   "t": "Iltimos, eng yaqin vokzal qayerdaligini ayta olasizmi",
+   "l": "B1"
+  },
+  {
+   "s": "Ich habe mich entschieden, im nächsten Jahr eine Weiterbildung zu machen",
+   "t": "Men kelgusi yili malaka oshirish kursidan o'tishga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "Mein Chef hat mir gestern ein interessantes Angebot gemacht",
+   "t": "Boshlig'im kecha menga qiziqarli taklif qildi",
+   "l": "B1"
+  },
+  {
+   "s": "Nach dem Studium möchte ich unbedingt im Ausland arbeiten",
+   "t": "O'qishni tugatgach, albatta chet elda ishlashni xohlayman",
+   "l": "B1"
+  },
+  {
+   "s": "Es ist wichtig, regelmäßig Sport zu treiben und gesund zu essen",
+   "t": "Muntazam sport bilan shug'ullanish va sog'lom ovqatlanish muhim",
+   "l": "B1"
+  },
+  {
+   "s": "Ich fühle mich in letzter Zeit ziemlich müde und gestresst",
+   "t": "So'nggi paytlarda o'zimni ancha charchagan va stressda his qilyapman",
+   "l": "B1"
+  },
+  {
+   "s": "Meiner Meinung nach sollte die Stadt mehr Fahrradwege bauen",
+   "t": "Mening fikrimcha, shahar ko'proq velosiped yo'llari qurishi kerak",
+   "l": "B1"
+  },
+  {
+   "s": "Die Prüfung war schwieriger, als ich es mir vorgestellt hatte",
+   "t": "Imtihon men tasavvur qilganimdan ham qiyinroq edi",
+   "l": "B1"
+  },
+  {
+   "s": "Wir wollen am Wochenende zusammen einen Ausflug in die Berge machen",
+   "t": "Biz dam olish kunlari birga tog'larga sayohat qilmoqchimiz",
+   "l": "B1"
+  },
+  {
+   "s": "Viele junge Menschen finden es schwer, eine passende Wohnung zu finden",
+   "t": "Ko'p yoshlar mos uy topishni qiyin deb hisoblaydi",
+   "l": "B1"
+  },
+  {
+   "s": "Ich habe gestern beim Arzt einen Termin für nächste Woche vereinbart",
+   "t": "Kecha shifokorda kelasi hafta uchun qabul belgilab oldim",
+   "l": "B1"
+  },
+  {
+   "s": "Die Erfahrung im Ausland hat mir sehr geholfen, selbstständiger zu werden",
+   "t": "Chet eldagi tajriba menga mustaqilroq bo'lishimda juda yordam berdi",
+   "l": "B1"
+  },
+  {
+   "s": "Ich bin sehr froh, dass wir das Problem endlich gelöst haben",
+   "t": "Muammoni nihoyat hal qilganimizdan juda xursandman",
+   "l": "B1"
+  },
+  {
+   "s": "Wenn ich mehr Zeit hätte, würde ich eine neue Sprache lernen",
+   "t": "Agar vaqtim ko'proq bo'lganida, yangi til o'rgangan bo'lardim",
+   "l": "B1"
+  },
+  {
+   "s": "Die Mitarbeiter sind unzufrieden, weil die Arbeitszeiten zu lang sind",
+   "t": "Xodimlar norozi, chunki ish soatlari juda uzun",
+   "l": "B1"
+  },
+  {
+   "s": "Ich versuche jeden Tag, meine Deutschkenntnisse ein bisschen zu verbessern",
+   "t": "Men har kuni nemis tili bilimimni biroz yaxshilashga harakat qilaman",
+   "l": "B1"
+  },
+  {
+   "s": "Es wäre schön, wenn die Politiker mehr für die Umwelt tun würden",
+   "t": "Siyosatchilar atrof-muhit uchun ko'proq ish qilsa, yaxshi bo'lardi",
+   "l": "B1"
+  },
+  {
+   "s": "Meine Schwester hat sich entschlossen, Medizin an der Universität zu studieren",
+   "t": "Singlim universitetda tibbiyotni o'rganishga qaror qildi",
+   "l": "B1"
+  },
+  {
+   "s": "Nach der Arbeit gehe ich gern spazieren, um den Kopf freizubekommen",
+   "t": "Ishdan keyin xayolimni tozalash uchun sayr qilishni yaxshi ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "Viele Menschen glauben, dass soziale Medien unsere Gesellschaft stark verändern",
+   "t": "Ko'p odamlar ijtimoiy tarmoqlar jamiyatimizni keskin o'zgartiradi, deb o'ylaydi",
+   "l": "B1"
+  },
+  {
+   "s": "Obwohl es den ganzen Tag regnete, gingen wir abends noch spazieren",
+   "t": "Kun bo'yi yomg'ir yog'ib turganiga qaramay, kechqurun yana sayr qilgani chiqdik",
+   "l": "B2"
+  },
+  {
+   "s": "Er zögerte lange, bevor er das teure Angebot der Vermieterin annahm",
+   "t": "U uy egasining qimmat taklifini qabul qilishdan oldin uzoq ikkilandi",
+   "l": "B2"
+  },
+  {
+   "s": "Wenn das Wetter am Wochenende schön bleibt, grillen wir im Garten",
+   "t": "Agar dam olish kunlari ob-havo yaxshi bo'lib qolsa, biz bog'da kabob qilamiz",
+   "l": "B2"
+  },
+  {
+   "s": "Die neue Waschmaschine, die wir gestern gekauft haben, ist erstaunlich leise",
+   "t": "Kecha sotib olgan yangi kir yuvish mashinamiz hayratlanarli darajada sokin ishlaydi",
+   "l": "B2"
+  },
+  {
+   "s": "Da der Zug erheblich Verspätung hatte, verpassten wir leider unseren Anschluss",
+   "t": "Poyezd sezilarli darajada kechikkani uchun afsuski biz ulanadigan reysga ulgurmadik",
+   "l": "B2"
+  },
+  {
+   "s": "Ich bin zwar nicht besonders hungrig, aber ein Stück Kuchen nehme ich",
+   "t": "Men unchalik och emasman, lekin bir bo'lak tort olaman",
+   "l": "B2"
+  },
+  {
+   "s": "Meine Schwester ist immer noch unschlüssig, welches Sofa sie kaufen soll",
+   "t": "Singlim hali ham qaysi divanni sotib olishni bilmay turibdi",
+   "l": "B2"
+  },
+  {
+   "s": "Nach einem anstrengenden Arbeitstag entspanne ich mich am liebsten mit einem guten Buch",
+   "t": "Mashaqqatli ish kunidan keyin men eng yaxshi yaxshi kitob bilan dam olaman",
+   "l": "B2"
+  },
+  {
+   "s": "Die Nachbarn beschwerten sich darüber, dass unsere Musik viel zu laut war",
+   "t": "Qo'shnilar bizning musiqamiz juda baland bo'lgani haqida shikoyat qilishdi",
+   "l": "B2"
+  },
+  {
+   "s": "Bevor wir in den Urlaub fahren, müssen wir noch die Blumen gießen",
+   "t": "Ta'tilga ketishimizdan oldin gullarni sug'orishimiz kerak",
+   "l": "B2"
+  },
+  {
+   "s": "Der Verkäufer versprach uns, die beschädigte Ware umgehend kostenlos zu ersetzen",
+   "t": "Sotuvchi bizga shikastlangan tovarni zudlik bilan bepul almashtirishga va'da berdi",
+   "l": "B2"
+  },
+  {
+   "s": "Es dauert noch eine Weile, bis das Essen endlich fertig auf dem Tisch steht",
+   "t": "Ovqat nihoyat tayyor bo'lib dasturxonga qo'yilguncha yana biroz vaqt ketadi",
+   "l": "B2"
+  },
+  {
+   "s": "Wir haben beschlossen, nächsten Sommer eine lange Reise durch Skandinavien zu unternehmen",
+   "t": "Biz kelasi yozda Skandinaviya bo'ylab uzoq sayohat qilishga qaror qildik",
+   "l": "B2"
+  },
+  {
+   "s": "Obwohl die Wohnung ziemlich klein ist, fühlen wir uns dort sehr wohl",
+   "t": "Kvartira ancha kichik bo'lsa ham, biz u yerda o'zimizni juda qulay his qilamiz",
+   "l": "B2"
+  },
+  {
+   "s": "Statt ins Kino zu gehen, blieben wir lieber zu Hause und kochten",
+   "t": "Kinoga borish o'rniga biz uyda qolib ovqat pishirishni afzal ko'rdik",
+   "l": "B2"
+  },
+  {
+   "s": "Die Preise für Obst und Gemüse sind in diesem Jahr deutlich gestiegen",
+   "t": "Mevalar va sabzavotlar narxi bu yil sezilarli darajada oshdi",
+   "l": "B2"
+  },
+  {
+   "s": "Ich würde gerne wissen, ob dieses Restaurant auch vegetarische Gerichte anbietet",
+   "t": "Bu restoran vegetarian taomlar ham taklif qilishini bilmoqchi edim",
+   "l": "B2"
+  },
+  {
+   "s": "Falls es morgen schneit, bleiben wir lieber zu Hause und spielen Karten",
+   "t": "Agar ertaga qor yog'sa, biz uyda qolib qarta o'ynashni afzal ko'ramiz",
+   "l": "B2"
+  },
+  {
+   "s": "Obwohl er sehr müde war, arbeitete er bis spät in die Nacht",
+   "t": "U juda charchagan bo'lsa-da, kechgacha ishladi",
+   "l": "B2"
+  },
+  {
+   "s": "Die Firma hat beschlossen, im nächsten Jahr neue Mitarbeiter einzustellen",
+   "t": "Kompaniya kelgusi yili yangi xodimlarni ishga olishga qaror qildi",
+   "l": "B2"
+  },
+  {
+   "s": "Ich bin davon überzeugt, dass regelmäßiger Sport die Gesundheit langfristig verbessert",
+   "t": "Men muntazam sport salomatlikni uzoq muddatda yaxshilashiga amin man",
+   "l": "B2"
+  },
+  {
+   "s": "Viele Studenten sind besorgt, weil die Mieten in der Stadt ständig steigen",
+   "t": "Ko'plab talabalar xavotirda, chunki shaharda ijara haqi doimo oshib bormoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Nach langen Verhandlungen einigten sich beide Seiten schließlich auf einen Kompromiss",
+   "t": "Uzoq muzokaralardan so'ng ikkala tomon nihoyat murosaga kelishdi",
+   "l": "B2"
+  },
+  {
+   "s": "Sie zögerte lange, bevor sie das Angebot ihres Chefs annahm",
+   "t": "U boshlig'ining taklifini qabul qilishdan oldin uzoq ikkilandi",
+   "l": "B2"
+  },
+  {
+   "s": "Die Regierung plant, die Steuern für kleine Unternehmen deutlich zu senken",
+   "t": "Hukumat kichik korxonalar uchun soliqlarni sezilarli kamaytirishni rejalashtirmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "Es fällt mir schwer, über meine Gefühle mit Fremden zu sprechen",
+   "t": "Begonalar bilan his-tuyg'ularim haqida gaplashish menga qiyin",
+   "l": "B2"
+  },
+  {
+   "s": "Der Arzt empfahl ihm, mehr Gemüse zu essen und weniger Zucker zu konsumieren",
+   "t": "Shifokor unga ko'proq sabzavot iste'mol qilishni va kamroq shakar yeyishni tavsiya qildi",
+   "l": "B2"
+  },
+  {
+   "s": "Wenn ich mehr Zeit hätte, würde ich eine zweite Fremdsprache lernen",
+   "t": "Agar vaqtim ko'proq bo'lganida, men ikkinchi chet tilini o'rgangan bo'lardim",
+   "l": "B2"
+  },
+  {
+   "s": "Die Teilnehmer diskutierten leidenschaftlich über die Folgen des Klimawandels für die Gesellschaft",
+   "t": "Ishtirokchilar iqlim o'zgarishining jamiyat uchun oqibatlari haqida qizg'in bahslashdilar",
+   "l": "B2"
+  },
+  {
+   "s": "Ich bin immer noch unsicher, ob ich die Stelle wirklich annehmen soll",
+   "t": "Men hali ham bu lavozimni haqiqatan qabul qilishim kerakmi, bilmayman",
+   "l": "B2"
+  },
+  {
+   "s": "Dank der neuen Technologie können wir viele Aufgaben schneller und effizienter erledigen",
+   "t": "Yangi texnologiya tufayli biz ko'plab vazifalarni tezroq va samaraliroq bajara olamiz",
+   "l": "B2"
+  },
+  {
+   "s": "Sie war enttäuscht, weil ihre Bewerbung trotz guter Qualifikationen abgelehnt wurde",
+   "t": "U xafa bo'ldi, chunki yaxshi malakasiga qaramay uning arizasi rad etildi",
+   "l": "B2"
+  },
+  {
+   "s": "Meiner Meinung nach sollten Schulen mehr Wert auf praktische Fähigkeiten legen",
+   "t": "Mening fikrimcha, maktablar amaliy ko'nikmalarga ko'proq ahamiyat berishi kerak",
+   "l": "B2"
+  },
+  {
+   "s": "Der Politiker versprach, sich für bezahlbaren Wohnraum in der Region einzusetzen",
+   "t": "Siyosatchi mintaqada arzon turar joy uchun kurashishga va'da berdi",
+   "l": "B2"
+  },
+  {
+   "s": "Nachdem sie lange nachgedacht hatte, entschied sie sich für ein Auslandssemester",
+   "t": "U uzoq o'ylagandan so'ng chet elda bir semestr o'qishga qaror qildi",
+   "l": "B2"
+  },
+  {
+   "s": "Stress am Arbeitsplatz kann auf Dauer ernsthafte gesundheitliche Probleme verursachen",
+   "t": "Ish joyidagi stress uzoq muddatda jiddiy sog'liq muammolarini keltirib chiqarishi mumkin",
+   "l": "B2"
+  },
+  {
+   "s": "Obwohl die Prüfung schwierig war, haben fast alle Studenten sie bestanden",
+   "t": "Imtihon qiyin bo'lsa-da, deyarli barcha talabalar uni topshirishdi",
+   "l": "B2"
+  },
+  {
+   "s": "Trotz des unbeständigen Wetters haben wir beschlossen, den geplanten Ausflug an die Küste zu unternehmen",
+   "t": "Beqaror ob-havoga qaramay, biz qirg'oqqa rejalashtirilgan sayohatni amalga oshirishga qaror qildik",
+   "l": "C1"
+  },
+  {
+   "s": "Die Renovierung der Wohnung hat sich als wesentlich aufwendiger erwiesen, als wir ursprünglich angenommen hatten",
+   "t": "Kvartirani ta'mirlash biz dastlab o'ylaganimizdan ancha murakkabroq bo'lib chiqdi",
+   "l": "C1"
+  },
+  {
+   "s": "Auf dem Wochenmarkt bekommt man frisches Gemüse, das meistens aus der Region stammt",
+   "t": "Haftalik bozorda asosan mintaqadan keladigan yangi sabzavotlarni olish mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "Nachdem wir stundenlang im Stau gestanden hatten, erreichten wir endlich völlig erschöpft unser Hotel",
+   "t": "Soatlab tirbandlikda turganimizdan keyin, nihoyat butunlay horg'in holda mehmonxonamizga yetib keldik",
+   "l": "C1"
+  },
+  {
+   "s": "Wer seine Freizeit sinnvoll gestalten möchte, sollte sich ein Hobby suchen, das wirklich begeistert",
+   "t": "Bo'sh vaqtini mazmunli o'tkazmoqchi bo'lgan kishi haqiqatan ham ilhomlantiradigan mashg'ulot topishi kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Obwohl das Angebot im Supermarkt riesig ist, kaufe ich lieber direkt beim Bauern ein",
+   "t": "Supermarketdagi tanlov juda katta bo'lsa-da, men to'g'ridan-to'g'ri dehqondan xarid qilishni afzal ko'raman",
+   "l": "C1"
+  },
+  {
+   "s": "Die ständigen Preissteigerungen untergraben allmählich das Vertrauen der Verbraucher in die Wirtschaftspolitik der Regierung",
+   "t": "Doimiy narx o'sishi iste'molchilarning hukumat iqtisodiy siyosatiga bo'lgan ishonchini asta-sekin susaytirmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Meine Nachbarn haben sich über den Lärm der Baustelle beschwert, der bereits seit Wochen anhält",
+   "t": "Qo'shnilarim haftalardan beri davom etayotgan qurilish shovqinidan shikoyat qilishdi",
+   "l": "C1"
+  },
+  {
+   "s": "Es empfiehlt sich, die Zutaten sorgfältig abzuwiegen, damit das Rezept auch wirklich gelingt",
+   "t": "Retsept haqiqatan ham muvaffaqiyatli chiqishi uchun masalliqlarni sinchiklab tortish tavsiya etiladi",
+   "l": "C1"
+  },
+  {
+   "s": "Angesichts der drückenden Hitze haben viele Menschen ihren Urlaub in die kühleren Berge verlegt",
+   "t": "Bo'g'uvchi issiqni hisobga olib, ko'p odamlar ta'tillarini salqinroq tog'larga ko'chirishdi",
+   "l": "C1"
+  },
+  {
+   "s": "Das Ehepaar hat sich entschieden, das alte Fachwerkhaus behutsam zu sanieren, anstatt es abzureißen",
+   "t": "Er-xotin eski yog'och karkasli uyni buzib tashlash o'rniga, uni ehtiyotkorlik bilan qayta tiklashga qaror qildi",
+   "l": "C1"
+  },
+  {
+   "s": "Bei der Wahl des Reiseziels spielt für mich vor allem die Möglichkeit zur Erholung eine Rolle",
+   "t": "Sayohat manzilini tanlashda men uchun eng avvalo dam olish imkoniyati muhim rol o'ynaydi",
+   "l": "C1"
+  },
+  {
+   "s": "Der Kaffee in diesem kleinen Café ist so ausgezeichnet, dass man dafür gern längere Wartezeiten in Kauf nimmt",
+   "t": "Bu kichik kafedagi qahva shunchalik a'lo darajadaki, buning uchun uzoqroq kutishga ham rozi bo'lasiz",
+   "l": "C1"
+  },
+  {
+   "s": "Obwohl ich äußerst vorsichtig mit meinem Geld umgehe, bleibt am Monatsende selten etwas übrig",
+   "t": "Pulim bilan juda ehtiyotkorlik bilan munosabatda bo'lsam ham, oy oxirida kamdan-kam narsa qoladi",
+   "l": "C1"
+  },
+  {
+   "s": "Die Fluggesellschaft hat unser Gepäck nicht rechtzeitig geliefert, weshalb wir einen Teil unseres Urlaubs in Reisekleidung verbrachten",
+   "t": "Aviakompaniya yukimizni o'z vaqtida yetkazmadi, shuning uchun ta'tilimizning bir qismini yo'l kiyimida o'tkazdik",
+   "l": "C1"
+  },
+  {
+   "s": "Ein ausgewogener Speiseplan, der reichlich Obst und Gemüse enthält, trägt wesentlich zum Wohlbefinden bei",
+   "t": "Ko'p miqdorda meva va sabzavotlarni o'z ichiga olgan muvozanatli ovqatlanish rejasi farovonlikka sezilarli hissa qo'shadi",
+   "l": "C1"
+  },
+  {
+   "s": "Bevor wir die Küche neu einrichten, müssen wir genau abwägen, welche Geräte wirklich unverzichtbar sind",
+   "t": "Oshxonani qayta jihozlashdan oldin, qaysi texnikalar haqiqatan ham zarurligini puxta o'ylab ko'rishimiz kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Während des Wochenendes haben wir uns vorgenommen, endlich einmal völlig abzuschalten und den Alltag zu vergessen",
+   "t": "Dam olish kunlarida biz nihoyat bir marta butunlay uzilib, kundalik hayotni unutishni maqsad qildik",
+   "l": "C1"
+  },
+  {
+   "s": "Das Unwetter, das gestern Abend über die Stadt gezogen ist, hat zahlreiche Bäume entwurzelt und Straßen überflutet",
+   "t": "Kecha kechqurun shahar ustidan o'tgan bo'ron ko'plab daraxtlarni ildizi bilan qo'porib, ko'chalarni suv bosdi",
+   "l": "C1"
+  },
+  {
+   "s": "Die Geschäftsführung hat beschlossen, die Arbeitszeiten künftig noch flexibler zu gestalten",
+   "t": "Rahbariyat kelajakda ish vaqtini yanada moslashuvchan qilishga qaror qildi",
+   "l": "C1"
+  },
+  {
+   "s": "Ohne gründliche Vorbereitung wird es kaum gelingen, die Prüfung mit Bestnote zu bestehen",
+   "t": "Puxta tayyorgarliksiz imtihondan eng yuqori baho bilan o'tish deyarli mumkin bo'lmaydi",
+   "l": "C1"
+  },
+  {
+   "s": "Viele Menschen unterschätzen, wie stark Dauerstress langfristig die körperliche Gesundheit beeinträchtigen kann",
+   "t": "Ko'p odamlar doimiy stress uzoq muddatda jismoniy salomatlikka qanchalik zarar yetkazishi mumkinligini kam baholaydi",
+   "l": "C1"
+  },
+  {
+   "s": "Obwohl ich mich auf den Urlaub freue, macht mir die bevorstehende Reise auch ein wenig Sorgen",
+   "t": "Ta'tilni intiqlik bilan kutayotgan bo'lsam ham, oldinda turgan sayohat meni biroz tashvishga solmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Meiner Meinung nach sollte der Staat mehr in Bildung und Forschung investieren",
+   "t": "Mening fikrimcha, davlat ta'lim va ilmiy tadqiqotlarga ko'proq mablag' sarflashi kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Nach Abschluss des Studiums möchte ich zunächst Berufserfahrung im Ausland sammeln",
+   "t": "O'qishni tugatgach, avval chet elda ish tajribasi orttirmoqchiman",
+   "l": "C1"
+  },
+  {
+   "s": "Die zunehmende Digitalisierung verändert nicht nur die Arbeitswelt, sondern auch das gesellschaftliche Zusammenleben grundlegend",
+   "t": "Ortib borayotgan raqamlashtirish nafaqat mehnat olamini, balki jamiyatdagi hamjihatlikni ham tubdan o'zgartirmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Es ist unverzichtbar, dass Mitarbeiter ihre Fähigkeiten durch regelmäßige Weiterbildung stetig auf dem neuesten Stand halten",
+   "t": "Xodimlar muntazam malaka oshirish orqali o'z ko'nikmalarini doimo yangilab turishi shart",
+   "l": "C1"
+  },
+  {
+   "s": "Die Ärztin riet ihm dringend, seinen Lebensstil umzustellen und sich ausgewogener zu ernähren",
+   "t": "Shifokor unga turmush tarzini o'zgartirishni va muvozanatliroq ovqatlanishni qat'iy maslahat berdi",
+   "l": "C1"
+  },
+  {
+   "s": "Trotz aller Bemühungen konnte das Unternehmen den drastischen Umsatzrückgang nicht rechtzeitig aufhalten",
+   "t": "Barcha urinishlarga qaramay, kompaniya savdoning keskin pasayishini o'z vaqtida to'xtata olmadi",
+   "l": "C1"
+  },
+  {
+   "s": "Ich empfinde es als äußerst belastend, ständig unter Zeitdruck arbeiten zu müssen",
+   "t": "Doimo vaqt bosimi ostida ishlashga majbur bo'lish men uchun nihoyatda og'ir",
+   "l": "C1"
+  },
+  {
+   "s": "Die Regierung plant umfassende Reformen, um die soziale Ungleichheit im Land nachhaltig zu verringern",
+   "t": "Hukumat mamlakatdagi ijtimoiy tengsizlikni barqaror kamaytirish uchun keng qamrovli islohotlarni rejalashtirmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Wer sich bewusst Zeit für Erholung nimmt, steigert langfristig auch die eigene Leistungsfähigkeit",
+   "t": "Ongli ravishda dam olishga vaqt ajratgan kishi uzoq muddatda o'z samaradorligini ham oshiradi",
+   "l": "C1"
+  },
+  {
+   "s": "Die Bewerberin überzeugte das Auswahlgremium durch ihre fachliche Kompetenz und ihr selbstsicheres Auftreten",
+   "t": "Nomzod o'zining kasbiy mahorati va ishonchli xulq-atvori bilan tanlov hay'atini ishontirdi",
+   "l": "C1"
+  },
+  {
+   "s": "Es bleibt abzuwarten, ob die neuen Maßnahmen tatsächlich zu einer spürbaren Verbesserung der Lage führen",
+   "t": "Yangi choralar vaziyatning sezilarli yaxshilanishiga haqiqatan ham olib kelishi yoki kelmasligini kutib ko'rish kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Seit Jahren engagiert sie sich ehrenamtlich für die Integration von Geflüchteten in ihrer Stadt",
+   "t": "U bir necha yildan beri shahrida qochoqlarning integratsiyasi uchun ixtiyoriy ravishda faol ishtirok etib kelmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Angesichts der steigenden Lebenshaltungskosten fällt es vielen Familien zunehmend schwer, finanziell über die Runden zu kommen",
+   "t": "Yashash xarajatlarining oshishi sababli ko'plab oilalar uchun moliyaviy jihatdan ro'zg'orni tebratish tobora qiyinlashmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "Statt voreilige Schlüsse zu ziehen, sollten wir zunächst alle verfügbaren Informationen sorgfältig prüfen",
+   "t": "Shoshma-shosharlik bilan xulosa chiqarmasdan, avval mavjud barcha ma'lumotlarni sinchiklab tekshirishimiz kerak",
+   "l": "C1"
+  },
+  {
+   "s": "Die langjährige Zusammenarbeit zwischen beiden Ländern hat das gegenseitige Vertrauen erheblich gestärkt und vertieft",
+   "t": "Ikki mamlakat o'rtasidagi uzoq yillik hamkorlik o'zaro ishonchni sezilarli darajada mustahkamladi va chuqurlashtirdi",
+   "l": "C1"
+  }
+ ],
+ "alphabet": "QWERTZUIOPÜ|ASDFGHJKLÖÄ|YXCVBNM",
+ "daily": [
+  "RUNDE",
+  "PREIS",
+  "REICH",
+  "JACKE",
+  "HEISS",
+  "TRAUM",
+  "PLATZ",
+  "REDEN",
+  "STROM",
+  "GEBEN",
+  "BLUME",
+  "FLUSS",
+  "KLEIN",
+  "GROSS",
+  "LICHT",
+  "NACHT",
+  "ABEND",
+  "REISE",
+  "TASSE",
+  "LINKS",
+  "STEIN",
+  "VATER",
+  "LEERE",
+  "SAGEN",
+  "SPIEL",
+  "EIMER",
+  "LEISE",
+  "WEISS",
+  "INSEL",
+  "BADEN",
+  "PFERD",
+  "WOLKE",
+  "WAGEN",
+  "GABEL",
+  "STERN",
+  "MUEDE",
+  "MONAT",
+  "UNTEN",
+  "KRANK",
+  "MARKT",
+  "MUSIK",
+  "SCHON",
+  "BRIEF",
+  "BLATT",
+  "KATZE",
+  "LAMPE",
+  "STUHL",
+  "FRAGE",
+  "SUESS",
+  "FEIER",
+  "WENIG",
+  "REGEN",
+  "BAUCH",
+  "JUNGE",
+  "ZWEIG",
+  "LEBEN",
+  "BAUER",
+  "FARBE",
+  "TISCH",
+  "WIESE",
+  "LANGE",
+  "DICHT",
+  "RECHT",
+  "OFFEN",
+  "SAUER",
+  "SUPPE",
+  "MILCH",
+  "RUFEN",
+  "SPORT",
+  "VOGEL",
+  "ESSEN",
+  "SCHAF",
+  "STADT",
+  "RUHIG",
+  "TEUER",
+  "FEUER",
+  "TANTE",
+  "APFEL",
+  "BIRNE",
+  "FEIND",
+  "HEUTE",
+  "SCHUH",
+  "NUDEL",
+  "LESEN",
+  "FISCH",
+  "TIEFE",
+  "DACHS",
+  "KARTE",
+  "NEBEL",
+  "BRAUN",
+  "SONNE",
+  "GEHEN",
+  "SEITE",
+  "WEGEN",
+  "WOCHE",
+  "LADEN",
+  "HOLEN",
+  "KLEID",
+  "LIEBE",
+  "SEHEN"
+ ],
+ "levels": [
+  {
+   "letters": "HAUS",
+   "rows": 3,
+   "cols": 5,
+   "bonus": [],
+   "words": [
+    {
+     "w": "HAUS",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "uy",
+     "p": "haus"
+    },
+    {
+     "w": "AUS",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "dan, -dan chiqib",
+     "p": "aus"
+    },
+    {
+     "w": "SAU",
+     "r": 0,
+     "c": 2,
+     "d": "h",
+     "t": "cho'chqa",
+     "p": "zau"
+    }
+   ]
+  },
+  {
+   "letters": "BROT",
+   "rows": 5,
+   "cols": 4,
+   "bonus": [],
+   "words": [
+    {
+     "w": "BROT",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "non",
+     "p": "brot"
+    },
+    {
+     "w": "ROT",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "qizil",
+     "p": "rot"
+    },
+    {
+     "w": "TOR",
+     "r": 0,
+     "c": 1,
+     "d": "v",
+     "t": "darvoza",
+     "p": "tor"
+    },
+    {
+     "w": "ORT",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "joy",
+     "p": "ort"
+    }
+   ]
+  },
+  {
+   "letters": "LAMPE",
+   "rows": 5,
+   "cols": 5,
+   "bonus": [],
+   "words": [
+    {
+     "w": "LAMPE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "chiroq",
+     "p": "lampe"
+    },
+    {
+     "w": "PALME",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "palma",
+     "p": "palme"
+    },
+    {
+     "w": "MAL",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "marta",
+     "p": "mal"
+    }
+   ]
+  },
+  {
+   "letters": "NACHT",
+   "rows": 5,
+   "cols": 5,
+   "bonus": [],
+   "words": [
+    {
+     "w": "NACHT",
+     "r": 1,
+     "c": 0,
+     "d": "h",
+     "t": "tun",
+     "p": "naht"
+    },
+    {
+     "w": "ACHT",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "sakkiz",
+     "p": "axt"
+    },
+    {
+     "w": "NACH",
+     "r": 1,
+     "c": 0,
+     "d": "v",
+     "t": "keyin",
+     "p": "nah"
+    }
+   ]
+  },
+  {
+   "letters": "TISCH",
+   "rows": 5,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "TISCH",
+     "r": 1,
+     "c": 2,
+     "d": "h",
+     "t": "stol",
+     "p": "tish"
+    },
+    {
+     "w": "STICH",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "sanchiq",
+     "p": "shtih"
+    },
+    {
+     "w": "ICH",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "men",
+     "p": "ix"
+    }
+   ]
+  },
+  {
+   "letters": "LESEN",
+   "rows": 4,
+   "cols": 5,
+   "bonus": [],
+   "words": [
+    {
+     "w": "LESEN",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "o'qimoq",
+     "p": "lezen"
+    },
+    {
+     "w": "ESEL",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "eshak",
+     "p": "ezel"
+    },
+    {
+     "w": "SEE",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "ko'l",
+     "p": "ze"
+    }
+   ]
+  },
+  {
+   "letters": "SCHULE",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "SCHULE",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "maktab",
+     "p": "shule"
+    },
+    {
+     "w": "LUCHS",
+     "r": 0,
+     "c": 0,
+     "d": "v",
+     "t": "silovsin",
+     "p": "luks"
+    },
+    {
+     "w": "SUCHE",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "qidiruv",
+     "p": "zuhe"
+    }
+   ]
+  },
+  {
+   "letters": "FREUND",
+   "rows": 4,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "FREUND",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "do'st",
+     "p": "froind"
+    },
+    {
+     "w": "RUND",
+     "r": 0,
+     "c": 5,
+     "d": "v",
+     "t": "yumaloq",
+     "p": "runt"
+    },
+    {
+     "w": "UND",
+     "r": 1,
+     "c": 5,
+     "d": "h",
+     "t": "va",
+     "p": "unt"
+    }
+   ]
+  },
+  {
+   "letters": "GARTEN",
+   "rows": 4,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "GARTEN",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "bog'",
+     "p": "garten"
+    },
+    {
+     "w": "RAT",
+     "r": 1,
+     "c": 1,
+     "d": "v",
+     "t": "maslahat",
+     "p": "rat"
+    },
+    {
+     "w": "ART",
+     "r": 0,
+     "c": 3,
+     "d": "v",
+     "t": "tur",
+     "p": "art"
+    }
+   ]
+  },
+  {
+   "letters": "TISCHE",
+   "rows": 5,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "ETISCH",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "axloqiy",
+     "p": "etish"
+    },
+    {
+     "w": "TISCH",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "stol",
+     "p": "tish"
+    },
+    {
+     "w": "EIS",
+     "r": 1,
+     "c": 3,
+     "d": "h",
+     "t": "muz",
+     "p": "ays"
+    }
+   ]
+  },
+  {
+   "letters": "SONNEN",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "SONNEN",
+     "r": 4,
+     "c": 0,
+     "d": "h",
+     "t": "quyoshda toblanmoq",
+     "p": "sonnen"
+    },
+    {
+     "w": "SONNE",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "quyosh",
+     "p": "zonne"
+    },
+    {
+     "w": "NONNE",
+     "r": 1,
+     "c": 2,
+     "d": "v",
+     "t": "rohiba",
+     "p": "nonne"
+    }
+   ]
+  },
+  {
+   "letters": "WASSER",
+   "rows": 6,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "WASSER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "suv",
+     "p": "vasser"
+    },
+    {
+     "w": "RASSE",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "irq",
+     "p": "rase"
+    },
+    {
+     "w": "WAS",
+     "r": 3,
+     "c": 0,
+     "d": "v",
+     "t": "nima",
+     "p": "vas"
+    }
+   ]
+  },
+  {
+   "letters": "WINTER",
+   "rows": 5,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "WINTER",
+     "r": 2,
+     "c": 0,
+     "d": "h",
+     "t": "qish",
+     "p": "vinter"
+    },
+    {
+     "w": "TIER",
+     "r": 0,
+     "c": 4,
+     "d": "v",
+     "t": "hayvon",
+     "p": "tir"
+    },
+    {
+     "w": "WIR",
+     "r": 2,
+     "c": 0,
+     "d": "v",
+     "t": "biz",
+     "p": "vir"
+    },
+    {
+     "w": "NIE",
+     "r": 2,
+     "c": 2,
+     "d": "v",
+     "t": "hech qachon",
+     "p": "ni"
+    }
+   ]
+  },
+  {
+   "letters": "STRASSE",
+   "rows": 5,
+   "cols": 8,
+   "bonus": [],
+   "words": [
+    {
+     "w": "STRASSE",
+     "r": 0,
+     "c": 1,
+     "d": "h",
+     "t": "ko'cha",
+     "p": "shtrasse"
+    },
+    {
+     "w": "TASSE",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "chashka",
+     "p": "tase"
+    },
+    {
+     "w": "RASSE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "irq",
+     "p": "rase"
+    }
+   ]
+  },
+  {
+   "letters": "FREUNDE",
+   "rows": 5,
+   "cols": 6,
+   "bonus": [],
+   "words": [
+    {
+     "w": "FREUDE",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "quvonch",
+     "p": "froyde"
+    },
+    {
+     "w": "FEUER",
+     "r": 0,
+     "c": 2,
+     "d": "v",
+     "t": "olov",
+     "p": "fouer"
+    },
+    {
+     "w": "NEU",
+     "r": 1,
+     "c": 1,
+     "d": "h",
+     "t": "yangi",
+     "p": "noy"
+    }
+   ]
+  },
+  {
+   "letters": "FENSTER",
+   "rows": 6,
+   "cols": 7,
+   "bonus": [],
+   "words": [
+    {
+     "w": "FENSTER",
+     "r": 3,
+     "c": 0,
+     "d": "h",
+     "t": "deraza",
+     "p": "fenster"
+    },
+    {
+     "w": "STERN",
+     "r": 0,
+     "c": 6,
+     "d": "v",
+     "t": "yulduz",
+     "p": "shtern"
+    },
+    {
+     "w": "FEST",
+     "r": 1,
+     "c": 3,
+     "d": "v",
+     "t": "mustahkam",
+     "p": "fest"
+    },
+    {
+     "w": "NEST",
+     "r": 2,
+     "c": 1,
+     "d": "v",
+     "t": "uya",
+     "p": "nest"
+    }
+   ]
+  }
+ ]
+}

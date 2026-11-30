@@ -1,0 +1,3934 @@
+{
+ "lang": "ko",
+ "ui": "tr",
+ "words": [
+  {
+   "w": "엄마",
+   "t": "anne",
+   "e": "👩",
+   "l": "A1",
+   "p": "eomma"
+  },
+  {
+   "w": "아빠",
+   "t": "baba",
+   "e": "👨",
+   "l": "A1",
+   "p": "appa"
+  },
+  {
+   "w": "형",
+   "t": "abi (erkekten)",
+   "e": "👦",
+   "l": "A1",
+   "p": "hyeong"
+  },
+  {
+   "w": "누나",
+   "t": "abla (erkekten)",
+   "e": "👧",
+   "l": "A1",
+   "p": "nuna"
+  },
+  {
+   "w": "동생",
+   "t": "kardeş (küçük)",
+   "e": "👶",
+   "l": "A1",
+   "p": "dongsaeng"
+  },
+  {
+   "w": "할머니",
+   "t": "büyükanne",
+   "e": "👵",
+   "l": "A1",
+   "p": "halmeoni"
+  },
+  {
+   "w": "할아버지",
+   "t": "büyükbaba",
+   "e": "👴",
+   "l": "A1",
+   "p": "harabeoji"
+  },
+  {
+   "w": "가족",
+   "t": "aile",
+   "e": "👨‍👩‍👧‍👦",
+   "l": "A1",
+   "p": "gajok"
+  },
+  {
+   "w": "아기",
+   "t": "bebek",
+   "e": "👶",
+   "l": "A1",
+   "p": "agi"
+  },
+  {
+   "w": "친구",
+   "t": "arkadaş",
+   "e": "🧑‍🤝‍🧑",
+   "l": "A1",
+   "p": "chingu"
+  },
+  {
+   "w": "남자",
+   "t": "erkek",
+   "e": "👨",
+   "l": "A1",
+   "p": "namja"
+  },
+  {
+   "w": "여자",
+   "t": "kadın",
+   "e": "👩",
+   "l": "A1",
+   "p": "yeoja"
+  },
+  {
+   "w": "선생님",
+   "t": "öğretmen",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "seonsaengnim"
+  },
+  {
+   "w": "학생",
+   "t": "öğrenci",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "haksaeng"
+  },
+  {
+   "w": "머리",
+   "t": "kafa",
+   "e": "",
+   "l": "A1",
+   "p": "meori"
+  },
+  {
+   "w": "얼굴",
+   "t": "yüz",
+   "e": "🙂",
+   "l": "A1",
+   "p": "eolgul"
+  },
+  {
+   "w": "눈",
+   "t": "göz",
+   "e": "👁️",
+   "l": "A1",
+   "p": "nun"
+  },
+  {
+   "w": "코",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "ko"
+  },
+  {
+   "w": "입",
+   "t": "ağız",
+   "e": "👄",
+   "l": "A1",
+   "p": "ip"
+  },
+  {
+   "w": "귀",
+   "t": "kulak",
+   "e": "👂",
+   "l": "A1",
+   "p": "gwi"
+  },
+  {
+   "w": "손",
+   "t": "el",
+   "e": "✋",
+   "l": "A1",
+   "p": "son"
+  },
+  {
+   "w": "발",
+   "t": "ayak",
+   "e": "🦶",
+   "l": "A1",
+   "p": "bal"
+  },
+  {
+   "w": "다리",
+   "t": "bacak",
+   "e": "🦵",
+   "l": "A1",
+   "p": "dari"
+  },
+  {
+   "w": "배",
+   "t": "karın",
+   "e": "",
+   "l": "A1",
+   "p": "bae"
+  },
+  {
+   "w": "아프다",
+   "t": "hasta olmak, acımak",
+   "e": "🤒",
+   "l": "A1",
+   "p": "apeuda"
+  },
+  {
+   "w": "병원",
+   "t": "hastane",
+   "e": "🏥",
+   "l": "A1",
+   "p": "byeongwon"
+  },
+  {
+   "w": "의사",
+   "t": "doktor",
+   "e": "👨‍⚕️",
+   "l": "A1",
+   "p": "uisa"
+  },
+  {
+   "w": "약",
+   "t": "ilaç",
+   "e": "💊",
+   "l": "A1",
+   "p": "yak"
+  },
+  {
+   "w": "감기",
+   "t": "soğuk algınlığı",
+   "e": "🤧",
+   "l": "A1",
+   "p": "gamgi"
+  },
+  {
+   "w": "건강",
+   "t": "sağlık",
+   "e": "💪",
+   "l": "A1",
+   "p": "geongang"
+  },
+  {
+   "w": "기쁘다",
+   "t": "sevinmek",
+   "e": "😊",
+   "l": "A1",
+   "p": "gippeuda"
+  },
+  {
+   "w": "슬프다",
+   "t": "üzgün olmak",
+   "e": "😢",
+   "l": "A1",
+   "p": "seulpeuda"
+  },
+  {
+   "w": "행복하다",
+   "t": "mutlu olmak",
+   "e": "😄",
+   "l": "A1",
+   "p": "haengbokhada"
+  },
+  {
+   "w": "화나다",
+   "t": "kızmak",
+   "e": "😠",
+   "l": "A1",
+   "p": "hwanada"
+  },
+  {
+   "w": "무섭다",
+   "t": "korkmak",
+   "e": "😨",
+   "l": "A1",
+   "p": "museopda"
+  },
+  {
+   "w": "피곤하다",
+   "t": "yorgun olmak",
+   "e": "😴",
+   "l": "A1",
+   "p": "pigonhada"
+  },
+  {
+   "w": "착하다",
+   "t": "iyi kalpli olmak",
+   "e": "😇",
+   "l": "A1",
+   "p": "chakhada"
+  },
+  {
+   "w": "사랑",
+   "t": "aşk, sevgi",
+   "e": "❤️",
+   "l": "A1",
+   "p": "sarang"
+  },
+  {
+   "w": "좋아하다",
+   "t": "sevmek, hoşlanmak",
+   "e": "🥰",
+   "l": "A1",
+   "p": "joahada"
+  },
+  {
+   "w": "집",
+   "t": "ev",
+   "e": "🏠",
+   "l": "A1",
+   "p": "jip"
+  },
+  {
+   "w": "방",
+   "t": "oda",
+   "e": "",
+   "l": "A1",
+   "p": "bang"
+  },
+  {
+   "w": "문",
+   "t": "kapı",
+   "e": "🚪",
+   "l": "A1",
+   "p": "mun"
+  },
+  {
+   "w": "창문",
+   "t": "pencere",
+   "e": "🪟",
+   "l": "A1",
+   "p": "changmun"
+  },
+  {
+   "w": "침대",
+   "t": "yatak",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "chimdae"
+  },
+  {
+   "w": "의자",
+   "t": "sandalye",
+   "e": "🪑",
+   "l": "A1",
+   "p": "uija"
+  },
+  {
+   "w": "밥",
+   "t": "pilav, yemek",
+   "e": "🍚",
+   "l": "A1",
+   "p": "bap"
+  },
+  {
+   "w": "물",
+   "t": "su",
+   "e": "💧",
+   "l": "A1",
+   "p": "mul"
+  },
+  {
+   "w": "우유",
+   "t": "süt",
+   "e": "🥛",
+   "l": "A1",
+   "p": "uyu"
+  },
+  {
+   "w": "빵",
+   "t": "ekmek",
+   "e": "🍞",
+   "l": "A1",
+   "p": "ppang"
+  },
+  {
+   "w": "사과",
+   "t": "elma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "sagwa"
+  },
+  {
+   "w": "계란",
+   "t": "yumurta",
+   "e": "🥚",
+   "l": "A1",
+   "p": "gyeran"
+  },
+  {
+   "w": "고기",
+   "t": "et",
+   "e": "🥩",
+   "l": "A1",
+   "p": "gogi"
+  },
+  {
+   "w": "커피",
+   "t": "kahve",
+   "e": "☕",
+   "l": "A1",
+   "p": "keopi"
+  },
+  {
+   "w": "바지",
+   "t": "pantolon",
+   "e": "👖",
+   "l": "A1",
+   "p": "baji"
+  },
+  {
+   "w": "치마",
+   "t": "etek",
+   "e": "👗",
+   "l": "A1",
+   "p": "chima"
+  },
+  {
+   "w": "모자",
+   "t": "şapka",
+   "e": "🧢",
+   "l": "A1",
+   "p": "moja"
+  },
+  {
+   "w": "신발",
+   "t": "ayakkabı",
+   "e": "👟",
+   "l": "A1",
+   "p": "sinbal"
+  },
+  {
+   "w": "가게",
+   "t": "dükkan",
+   "e": "🏪",
+   "l": "A1",
+   "p": "gage"
+  },
+  {
+   "w": "시장",
+   "t": "pazar",
+   "e": "🛒",
+   "l": "A1",
+   "p": "sijang"
+  },
+  {
+   "w": "돈",
+   "t": "para",
+   "e": "💵",
+   "l": "A1",
+   "p": "don"
+  },
+  {
+   "w": "비싸다",
+   "t": "pahalı",
+   "e": "",
+   "l": "A1",
+   "p": "bissada"
+  },
+  {
+   "w": "싸다",
+   "t": "ucuz",
+   "e": "",
+   "l": "A1",
+   "p": "ssada"
+  },
+  {
+   "w": "도시",
+   "t": "şehir",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "dosi"
+  },
+  {
+   "w": "길",
+   "t": "yol",
+   "e": "🛣️",
+   "l": "A1",
+   "p": "gil"
+  },
+  {
+   "w": "학교",
+   "t": "okul",
+   "e": "🏫",
+   "l": "A1",
+   "p": "hakgyo"
+  },
+  {
+   "w": "버스",
+   "t": "otobüs",
+   "e": "🚌",
+   "l": "A1",
+   "p": "beoseu"
+  },
+  {
+   "w": "지하철",
+   "t": "metro",
+   "e": "🚇",
+   "l": "A1",
+   "p": "jihacheol"
+  },
+  {
+   "w": "택시",
+   "t": "taksi",
+   "e": "🚕",
+   "l": "A1",
+   "p": "taeksi"
+  },
+  {
+   "w": "자전거",
+   "t": "bisiklet",
+   "e": "🚲",
+   "l": "A1",
+   "p": "jajeongeo"
+  },
+  {
+   "w": "기차",
+   "t": "tren",
+   "e": "🚆",
+   "l": "A1",
+   "p": "gicha"
+  },
+  {
+   "w": "비행기",
+   "t": "uçak",
+   "e": "✈️",
+   "l": "A1",
+   "p": "bihaenggi"
+  },
+  {
+   "w": "가방",
+   "t": "çanta",
+   "e": "🎒",
+   "l": "A1",
+   "p": "gabang"
+  },
+  {
+   "w": "산",
+   "t": "dağ",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "san"
+  },
+  {
+   "w": "바다",
+   "t": "deniz",
+   "e": "🌊",
+   "l": "A1",
+   "p": "bada"
+  },
+  {
+   "w": "꽃",
+   "t": "çiçek",
+   "e": "🌸",
+   "l": "A1",
+   "p": "kkot"
+  },
+  {
+   "w": "강아지",
+   "t": "köpek yavrusu",
+   "e": "🐶",
+   "l": "A1",
+   "p": "gangaji"
+  },
+  {
+   "w": "고양이",
+   "t": "kedi",
+   "e": "🐱",
+   "l": "A1",
+   "p": "goyangi"
+  },
+  {
+   "w": "비",
+   "t": "yağmur",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "bi"
+  },
+  {
+   "w": "회사",
+   "t": "şirket",
+   "e": "🏢",
+   "l": "A1",
+   "p": "hoesa"
+  },
+  {
+   "w": "일",
+   "t": "iş",
+   "e": "💼",
+   "l": "A1",
+   "p": "il"
+  },
+  {
+   "w": "공부",
+   "t": "ders çalışma",
+   "e": "📚",
+   "l": "A1",
+   "p": "gongbu"
+  },
+  {
+   "w": "책",
+   "t": "kitap",
+   "e": "📖",
+   "l": "A1",
+   "p": "chaek"
+  },
+  {
+   "w": "컴퓨터",
+   "t": "bilgisayar",
+   "e": "💻",
+   "l": "A1",
+   "p": "keompyuteo"
+  },
+  {
+   "w": "전화",
+   "t": "telefon",
+   "e": "📞",
+   "l": "A1",
+   "p": "jeonhwa"
+  },
+  {
+   "w": "휴대폰",
+   "t": "cep telefonu",
+   "e": "📱",
+   "l": "A1",
+   "p": "hyudaepon"
+  },
+  {
+   "w": "인터넷",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A1",
+   "p": "inteonet"
+  },
+  {
+   "w": "시간",
+   "t": "zaman",
+   "e": "⏰",
+   "l": "A1",
+   "p": "sigan"
+  },
+  {
+   "w": "오늘",
+   "t": "bugün",
+   "e": "📅",
+   "l": "A1",
+   "p": "oneul"
+  },
+  {
+   "w": "내일",
+   "t": "yarın",
+   "e": "",
+   "l": "A1",
+   "p": "naeil"
+  },
+  {
+   "w": "어제",
+   "t": "dün",
+   "e": "",
+   "l": "A1",
+   "p": "eoje"
+  },
+  {
+   "w": "지금",
+   "t": "şimdi",
+   "e": "",
+   "l": "A1",
+   "p": "jigeum"
+  },
+  {
+   "w": "아침",
+   "t": "sabah",
+   "e": "🌅",
+   "l": "A1",
+   "p": "achim"
+  },
+  {
+   "w": "가격",
+   "t": "fiyat",
+   "e": "🏷️",
+   "l": "A1",
+   "p": "gagyeok"
+  },
+  {
+   "w": "은행",
+   "t": "banka",
+   "e": "🏦",
+   "l": "A1",
+   "p": "eunhaeng"
+  },
+  {
+   "w": "사람",
+   "t": "insan",
+   "e": "🧍",
+   "l": "A1",
+   "p": "saram"
+  },
+  {
+   "w": "영화",
+   "t": "film",
+   "e": "🎬",
+   "l": "A1",
+   "p": "yeonghwa"
+  },
+  {
+   "w": "음악",
+   "t": "müzik",
+   "e": "🎵",
+   "l": "A1",
+   "p": "eumak"
+  },
+  {
+   "w": "운동",
+   "t": "spor",
+   "e": "🏃",
+   "l": "A1",
+   "p": "undong"
+  },
+  {
+   "w": "축구",
+   "t": "futbol",
+   "e": "⚽",
+   "l": "A1",
+   "p": "chukgu"
+  },
+  {
+   "w": "일하다",
+   "t": "çalışmak",
+   "e": "💼",
+   "l": "A1",
+   "p": "ilhada"
+  },
+  {
+   "w": "공부하다",
+   "t": "ders çalışmak",
+   "e": "📚",
+   "l": "A1",
+   "p": "gongbuhada"
+  },
+  {
+   "w": "사다",
+   "t": "satın almak",
+   "e": "🛒",
+   "l": "A1",
+   "p": "sada"
+  },
+  {
+   "w": "가다",
+   "t": "gitmek",
+   "e": "🚶",
+   "l": "A1",
+   "p": "gada"
+  },
+  {
+   "w": "오다",
+   "t": "gelmek",
+   "e": "",
+   "l": "A1",
+   "p": "oda"
+  },
+  {
+   "w": "만나다",
+   "t": "buluşmak",
+   "e": "🤝",
+   "l": "A1",
+   "p": "mannada"
+  },
+  {
+   "w": "크다",
+   "t": "büyük",
+   "e": "🐘",
+   "l": "A1",
+   "p": "keuda"
+  },
+  {
+   "w": "작다",
+   "t": "küçük",
+   "e": "🐜",
+   "l": "A1",
+   "p": "jakda"
+  },
+  {
+   "w": "바쁘다",
+   "t": "meşgul",
+   "e": "",
+   "l": "A1",
+   "p": "bappeuda"
+  },
+  {
+   "w": "빨리",
+   "t": "çabuk",
+   "e": "💨",
+   "l": "A1",
+   "p": "ppalli"
+  },
+  {
+   "w": "매일",
+   "t": "her gün",
+   "e": "📆",
+   "l": "A1",
+   "p": "maeil"
+  },
+  {
+   "w": "부모님",
+   "t": "anne baba",
+   "e": "👫",
+   "l": "A2",
+   "p": "bumonim"
+  },
+  {
+   "w": "형제",
+   "t": "erkek kardeşler",
+   "e": "👬",
+   "l": "A2",
+   "p": "hyeongje"
+  },
+  {
+   "w": "자매",
+   "t": "kız kardeşler",
+   "e": "👭",
+   "l": "A2",
+   "p": "jamae"
+  },
+  {
+   "w": "어른",
+   "t": "yetişkin",
+   "e": "🧑",
+   "l": "A2",
+   "p": "eoreun"
+  },
+  {
+   "w": "이웃",
+   "t": "komşu",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "iut"
+  },
+  {
+   "w": "동료",
+   "t": "iş arkadaşı",
+   "e": "💼",
+   "l": "A2",
+   "p": "dongnyo"
+  },
+  {
+   "w": "등",
+   "t": "sırt",
+   "e": "",
+   "l": "A2",
+   "p": "deung"
+  },
+  {
+   "w": "열",
+   "t": "ateş",
+   "e": "🤒",
+   "l": "A2",
+   "p": "yeol"
+  },
+  {
+   "w": "기침",
+   "t": "öksürük",
+   "e": "😷",
+   "l": "A2",
+   "p": "gichim"
+  },
+  {
+   "w": "기분",
+   "t": "ruh hali",
+   "e": "",
+   "l": "A2",
+   "p": "gibun"
+  },
+  {
+   "w": "화가 나다",
+   "t": "sinirlenmek",
+   "e": "😠",
+   "l": "A2",
+   "p": "hwaga nada"
+  },
+  {
+   "w": "친절하다",
+   "t": "nazik",
+   "e": "🤗",
+   "l": "A2",
+   "p": "chinjeolhada"
+  },
+  {
+   "w": "성격",
+   "t": "karakter",
+   "e": "",
+   "l": "A2",
+   "p": "seonggyeok"
+  },
+  {
+   "w": "부지런하다",
+   "t": "çalışkan",
+   "e": "🐝",
+   "l": "A2",
+   "p": "bujireonhada"
+  },
+  {
+   "w": "사랑하다",
+   "t": "sevmek",
+   "e": "❤️",
+   "l": "A2",
+   "p": "saranghada"
+  },
+  {
+   "w": "냉장고",
+   "t": "buzdolabı",
+   "e": "🧊",
+   "l": "A2",
+   "p": "naengjanggo"
+  },
+  {
+   "w": "부엌",
+   "t": "mutfak",
+   "e": "🍳",
+   "l": "A2",
+   "p": "bueok"
+  },
+  {
+   "w": "계단",
+   "t": "merdiven",
+   "e": "🪜",
+   "l": "A2",
+   "p": "gyedan"
+  },
+  {
+   "w": "과일",
+   "t": "meyve",
+   "e": "🍎",
+   "l": "A2",
+   "p": "gwail"
+  },
+  {
+   "w": "야채",
+   "t": "sebze",
+   "e": "🥦",
+   "l": "A2",
+   "p": "yachae"
+  },
+  {
+   "w": "주스",
+   "t": "meyve suyu",
+   "e": "🧃",
+   "l": "A2",
+   "p": "juseu"
+  },
+  {
+   "w": "맛있다",
+   "t": "lezzetli",
+   "e": "😋",
+   "l": "A2",
+   "p": "masitda"
+  },
+  {
+   "w": "배고프다",
+   "t": "aç olmak",
+   "e": "🤤",
+   "l": "A2",
+   "p": "baegopeuda"
+  },
+  {
+   "w": "공원",
+   "t": "park",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "gongwon"
+  },
+  {
+   "w": "버스 정류장",
+   "t": "otobüs durağı",
+   "e": "🚏",
+   "l": "A2",
+   "p": "beoseu jeongnyujang"
+  },
+  {
+   "w": "공항",
+   "t": "havalimanı",
+   "e": "🛫",
+   "l": "A2",
+   "p": "gonghang"
+  },
+  {
+   "w": "표",
+   "t": "bilet",
+   "e": "🎫",
+   "l": "A2",
+   "p": "pyo"
+  },
+  {
+   "w": "여행",
+   "t": "seyahat",
+   "e": "🧳",
+   "l": "A2",
+   "p": "yeohaeng"
+  },
+  {
+   "w": "호텔",
+   "t": "otel",
+   "e": "🏨",
+   "l": "A2",
+   "p": "hotel"
+  },
+  {
+   "w": "강",
+   "t": "nehir",
+   "e": "🏞️",
+   "l": "A2",
+   "p": "gang"
+  },
+  {
+   "w": "새",
+   "t": "kuş",
+   "e": "🐦",
+   "l": "A2",
+   "p": "sae"
+  },
+  {
+   "w": "바람",
+   "t": "rüzgar",
+   "e": "💨",
+   "l": "A2",
+   "p": "baram"
+  },
+  {
+   "w": "흐리다",
+   "t": "bulutlu",
+   "e": "☁️",
+   "l": "A2",
+   "p": "heurida"
+  },
+  {
+   "w": "회의",
+   "t": "toplantı",
+   "e": "👥",
+   "l": "A2",
+   "p": "hoeui"
+  },
+  {
+   "w": "월급",
+   "t": "aylık maaş",
+   "e": "💵",
+   "l": "A2",
+   "p": "wolgeup"
+  },
+  {
+   "w": "시험",
+   "t": "sınav",
+   "e": "📝",
+   "l": "A2",
+   "p": "siheom"
+  },
+  {
+   "w": "숙제",
+   "t": "ödev",
+   "e": "📚",
+   "l": "A2",
+   "p": "sukje"
+  },
+  {
+   "w": "졸업하다",
+   "t": "mezun olmak",
+   "e": "🎓",
+   "l": "A2",
+   "p": "joreobhada"
+  },
+  {
+   "w": "문자",
+   "t": "mesaj",
+   "e": "💬",
+   "l": "A2",
+   "p": "munja"
+  },
+  {
+   "w": "약속",
+   "t": "randevu, söz",
+   "e": "🤝",
+   "l": "A2",
+   "p": "yaksok"
+  },
+  {
+   "w": "늦다",
+   "t": "geç kalmak",
+   "e": "🐢",
+   "l": "A2",
+   "p": "neutda"
+  },
+  {
+   "w": "저축하다",
+   "t": "biriktirmek",
+   "e": "🐷",
+   "l": "A2",
+   "p": "jeochukhada"
+  },
+  {
+   "w": "사회",
+   "t": "toplum",
+   "e": "",
+   "l": "A2",
+   "p": "sahoe"
+  },
+  {
+   "w": "문화",
+   "t": "kültür",
+   "e": "🎭",
+   "l": "A2",
+   "p": "munhwa"
+  },
+  {
+   "w": "뉴스",
+   "t": "haberler",
+   "e": "📰",
+   "l": "A2",
+   "p": "nyuseu"
+  },
+  {
+   "w": "취미",
+   "t": "hobi",
+   "e": "🎨",
+   "l": "A2",
+   "p": "chwimi"
+  },
+  {
+   "w": "운동하다",
+   "t": "spor yapmak",
+   "e": "🏃",
+   "l": "A2",
+   "p": "undonghada"
+  },
+  {
+   "w": "노래하다",
+   "t": "şarkı söylemek",
+   "e": "🎤",
+   "l": "A2",
+   "p": "noraehada"
+  },
+  {
+   "w": "사진",
+   "t": "fotoğraf",
+   "e": "📷",
+   "l": "A2",
+   "p": "sajin"
+  },
+  {
+   "w": "여행하다",
+   "t": "seyahat etmek",
+   "e": "🧳",
+   "l": "A2",
+   "p": "yeohaenghada"
+  },
+  {
+   "w": "준비하다",
+   "t": "hazırlamak",
+   "e": "",
+   "l": "A2",
+   "p": "junbihada"
+  },
+  {
+   "w": "시작하다",
+   "t": "başlamak",
+   "e": "▶️",
+   "l": "A2",
+   "p": "sijakhada"
+  },
+  {
+   "w": "끝나다",
+   "t": "bitmek",
+   "e": "🏁",
+   "l": "A2",
+   "p": "kkeunnada"
+  },
+  {
+   "w": "중요하다",
+   "t": "önemli olmak",
+   "e": "❗",
+   "l": "A2",
+   "p": "jungyohada"
+  },
+  {
+   "w": "어렵다",
+   "t": "zor olmak",
+   "e": "😣",
+   "l": "A2",
+   "p": "eoryeopda"
+  },
+  {
+   "w": "쉽다",
+   "t": "kolay olmak",
+   "e": "👍",
+   "l": "A2",
+   "p": "swipda"
+  },
+  {
+   "w": "자주",
+   "t": "sık sık",
+   "e": "",
+   "l": "A2",
+   "p": "jaju"
+  },
+  {
+   "w": "가끔",
+   "t": "bazen",
+   "e": "",
+   "l": "A2",
+   "p": "gakkeum"
+  },
+  {
+   "w": "벌써",
+   "t": "çoktan",
+   "e": "",
+   "l": "A2",
+   "p": "beolsseo"
+  },
+  {
+   "w": "아직",
+   "t": "henüz",
+   "e": "",
+   "l": "A2",
+   "p": "ajik"
+  },
+  {
+   "w": "친척",
+   "t": "akraba",
+   "e": "",
+   "l": "B1",
+   "p": "chincheok"
+  },
+  {
+   "w": "외모",
+   "t": "görünüş",
+   "e": "",
+   "l": "B1",
+   "p": "oemo"
+  },
+  {
+   "w": "증상",
+   "t": "belirti",
+   "e": "",
+   "l": "B1",
+   "p": "jeungsang"
+  },
+  {
+   "w": "치료",
+   "t": "tedavi",
+   "e": "",
+   "l": "B1",
+   "p": "chiryo"
+  },
+  {
+   "w": "회복",
+   "t": "iyileşme",
+   "e": "",
+   "l": "B1",
+   "p": "hoebok"
+  },
+  {
+   "w": "스트레스",
+   "t": "stres",
+   "e": "",
+   "l": "B1",
+   "p": "seuteureseu"
+  },
+  {
+   "w": "감정",
+   "t": "duygu",
+   "e": "",
+   "l": "B1",
+   "p": "gamjeong"
+  },
+  {
+   "w": "외롭다",
+   "t": "yalnız hissetmek",
+   "e": "",
+   "l": "B1",
+   "p": "oeropda"
+  },
+  {
+   "w": "불안하다",
+   "t": "endişeli",
+   "e": "",
+   "l": "B1",
+   "p": "buranhada"
+  },
+  {
+   "w": "자랑스럽다",
+   "t": "gururlu",
+   "e": "",
+   "l": "B1",
+   "p": "jarangseureopda"
+  },
+  {
+   "w": "부끄럽다",
+   "t": "utanmak",
+   "e": "",
+   "l": "B1",
+   "p": "bukkeureopda"
+  },
+  {
+   "w": "실망",
+   "t": "hayal kırıklığı",
+   "e": "",
+   "l": "B1",
+   "p": "silmang"
+  },
+  {
+   "w": "질투",
+   "t": "kıskançlık",
+   "e": "",
+   "l": "B1",
+   "p": "jiltu"
+  },
+  {
+   "w": "솔직하다",
+   "t": "dürüst",
+   "e": "",
+   "l": "B1",
+   "p": "soljikhada"
+  },
+  {
+   "w": "성실하다",
+   "t": "çalışkan",
+   "e": "",
+   "l": "B1",
+   "p": "seongsilhada"
+  },
+  {
+   "w": "게으르다",
+   "t": "tembel",
+   "e": "",
+   "l": "B1",
+   "p": "geeureuda"
+  },
+  {
+   "w": "예의",
+   "t": "görgü",
+   "e": "",
+   "l": "B1",
+   "p": "yeui"
+  },
+  {
+   "w": "고집",
+   "t": "inatçılık",
+   "e": "",
+   "l": "B1",
+   "p": "gojip"
+  },
+  {
+   "w": "관계",
+   "t": "ilişki",
+   "e": "",
+   "l": "B1",
+   "p": "gwangye"
+  },
+  {
+   "w": "우정",
+   "t": "arkadaşlık",
+   "e": "",
+   "l": "B1",
+   "p": "ujeong"
+  },
+  {
+   "w": "신뢰",
+   "t": "güven",
+   "e": "",
+   "l": "B1",
+   "p": "sillwoe"
+  },
+  {
+   "w": "갈등",
+   "t": "çatışma",
+   "e": "",
+   "l": "B1",
+   "p": "galdeung"
+  },
+  {
+   "w": "오해",
+   "t": "yanlış anlama",
+   "e": "",
+   "l": "B1",
+   "p": "ohae"
+  },
+  {
+   "w": "화해",
+   "t": "barışma",
+   "e": "",
+   "l": "B1",
+   "p": "hwahae"
+  },
+  {
+   "w": "이혼",
+   "t": "boşanma",
+   "e": "",
+   "l": "B1",
+   "p": "ihon"
+  },
+  {
+   "w": "결혼",
+   "t": "evlilik",
+   "e": "",
+   "l": "B1",
+   "p": "gyeolhon"
+  },
+  {
+   "w": "세대",
+   "t": "nesil",
+   "e": "",
+   "l": "B1",
+   "p": "sedae"
+  },
+  {
+   "w": "어깨",
+   "t": "omuz",
+   "e": "",
+   "l": "B1",
+   "p": "eokkae"
+  },
+  {
+   "w": "허리",
+   "t": "bel",
+   "e": "",
+   "l": "B1",
+   "p": "heori"
+  },
+  {
+   "w": "피부",
+   "t": "cilt",
+   "e": "",
+   "l": "B1",
+   "p": "pibu"
+  },
+  {
+   "w": "체력",
+   "t": "dayanıklılık",
+   "e": "",
+   "l": "B1",
+   "p": "cheryeok"
+  },
+  {
+   "w": "습관",
+   "t": "alışkanlık",
+   "e": "",
+   "l": "B1",
+   "p": "seupgwan"
+  },
+  {
+   "w": "걱정",
+   "t": "endişe",
+   "e": "",
+   "l": "B1",
+   "p": "geokjeong"
+  },
+  {
+   "w": "존경하다",
+   "t": "saygı duymak",
+   "e": "",
+   "l": "B1",
+   "p": "jongyeonghada"
+  },
+  {
+   "w": "아파트",
+   "t": "daire",
+   "e": "",
+   "l": "B1",
+   "p": "apateu"
+  },
+  {
+   "w": "이사",
+   "t": "taşınma",
+   "e": "",
+   "l": "B1",
+   "p": "isa"
+  },
+  {
+   "w": "집세",
+   "t": "kira",
+   "e": "",
+   "l": "B1",
+   "p": "jipse"
+  },
+  {
+   "w": "가구",
+   "t": "mobilya",
+   "e": "",
+   "l": "B1",
+   "p": "gagu"
+  },
+  {
+   "w": "청소하다",
+   "t": "temizlemek",
+   "e": "",
+   "l": "B1",
+   "p": "cheongsohada"
+  },
+  {
+   "w": "요리하다",
+   "t": "yemek yapmak",
+   "e": "",
+   "l": "B1",
+   "p": "yorihada"
+  },
+  {
+   "w": "재료",
+   "t": "malzeme",
+   "e": "",
+   "l": "B1",
+   "p": "jaeryo"
+  },
+  {
+   "w": "디저트",
+   "t": "tatlı",
+   "e": "",
+   "l": "B1",
+   "p": "dijeoteu"
+  },
+  {
+   "w": "음료수",
+   "t": "içecek",
+   "e": "",
+   "l": "B1",
+   "p": "eumnyosu"
+  },
+  {
+   "w": "식당",
+   "t": "restoran",
+   "e": "",
+   "l": "B1",
+   "p": "sikdang"
+  },
+  {
+   "w": "예약하다",
+   "t": "rezervasyon yapmak",
+   "e": "",
+   "l": "B1",
+   "p": "yeyakada"
+  },
+  {
+   "w": "외투",
+   "t": "palto",
+   "e": "",
+   "l": "B1",
+   "p": "oetu"
+  },
+  {
+   "w": "어울리다",
+   "t": "yakışmak",
+   "e": "",
+   "l": "B1",
+   "p": "eoullida"
+  },
+  {
+   "w": "사이즈",
+   "t": "beden",
+   "e": "",
+   "l": "B1",
+   "p": "saijeu"
+  },
+  {
+   "w": "입어 보다",
+   "t": "denemek",
+   "e": "",
+   "l": "B1",
+   "p": "ibeo boda"
+  },
+  {
+   "w": "할인",
+   "t": "indirim",
+   "e": "",
+   "l": "B1",
+   "p": "harin"
+  },
+  {
+   "w": "영수증",
+   "t": "fiş",
+   "e": "",
+   "l": "B1",
+   "p": "yeongsujeung"
+  },
+  {
+   "w": "환불",
+   "t": "iade",
+   "e": "",
+   "l": "B1",
+   "p": "hwanbul"
+  },
+  {
+   "w": "교통",
+   "t": "trafik",
+   "e": "",
+   "l": "B1",
+   "p": "gyotong"
+  },
+  {
+   "w": "지하철역",
+   "t": "metro istasyonu",
+   "e": "",
+   "l": "B1",
+   "p": "jihacheolyeok"
+  },
+  {
+   "w": "환승하다",
+   "t": "aktarma yapmak",
+   "e": "",
+   "l": "B1",
+   "p": "hwanseunghada"
+  },
+  {
+   "w": "정류장",
+   "t": "durak",
+   "e": "",
+   "l": "B1",
+   "p": "jeongnyujang"
+  },
+  {
+   "w": "신호등",
+   "t": "trafik ışığı",
+   "e": "",
+   "l": "B1",
+   "p": "sinhodeung"
+  },
+  {
+   "w": "주차장",
+   "t": "otopark",
+   "e": "",
+   "l": "B1",
+   "p": "juchajang"
+  },
+  {
+   "w": "여권",
+   "t": "pasaport",
+   "e": "",
+   "l": "B1",
+   "p": "yeogwon"
+  },
+  {
+   "w": "짐",
+   "t": "bagaj",
+   "e": "",
+   "l": "B1",
+   "p": "jim"
+  },
+  {
+   "w": "관광지",
+   "t": "turistik yer",
+   "e": "",
+   "l": "B1",
+   "p": "gwangwangji"
+  },
+  {
+   "w": "경험",
+   "t": "deneyim",
+   "e": "",
+   "l": "B1",
+   "p": "gyeongheom"
+  },
+  {
+   "w": "산책하다",
+   "t": "yürüyüşe çıkmak",
+   "e": "",
+   "l": "B1",
+   "p": "sanchaekada"
+  },
+  {
+   "w": "풍경",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "punggyeong"
+  },
+  {
+   "w": "환경",
+   "t": "çevre",
+   "e": "",
+   "l": "B1",
+   "p": "hwangyeong"
+  },
+  {
+   "w": "일기예보",
+   "t": "hava tahmini",
+   "e": "",
+   "l": "B1",
+   "p": "ilgiyebo"
+  },
+  {
+   "w": "태풍",
+   "t": "tayfun",
+   "e": "",
+   "l": "B1",
+   "p": "taepung"
+  },
+  {
+   "w": "안개",
+   "t": "sis",
+   "e": "",
+   "l": "B1",
+   "p": "angae"
+  },
+  {
+   "w": "결정",
+   "t": "karar",
+   "e": "",
+   "l": "B1",
+   "p": "gyeoljeong"
+  },
+  {
+   "w": "향상되다",
+   "t": "gelişmek",
+   "e": "",
+   "l": "B1",
+   "p": "hyangsangdoeda"
+  },
+  {
+   "w": "면접",
+   "t": "iş görüşmesi",
+   "e": "",
+   "l": "B1",
+   "p": "myeonjeop"
+  },
+  {
+   "w": "승진",
+   "t": "terfi",
+   "e": "",
+   "l": "B1",
+   "p": "seungjin"
+  },
+  {
+   "w": "퇴근하다",
+   "t": "işten çıkmak",
+   "e": "",
+   "l": "B1",
+   "p": "toegeunhada"
+  },
+  {
+   "w": "장학금",
+   "t": "burs",
+   "e": "",
+   "l": "B1",
+   "p": "janghakgeum"
+  },
+  {
+   "w": "발표",
+   "t": "sunum",
+   "e": "",
+   "l": "B1",
+   "p": "balpyo"
+  },
+  {
+   "w": "과제",
+   "t": "ödev",
+   "e": "",
+   "l": "B1",
+   "p": "gwaje"
+  },
+  {
+   "w": "기술",
+   "t": "teknoloji",
+   "e": "",
+   "l": "B1",
+   "p": "gisul"
+  },
+  {
+   "w": "비밀번호",
+   "t": "şifre",
+   "e": "",
+   "l": "B1",
+   "p": "bimilbeonho"
+  },
+  {
+   "w": "다운로드하다",
+   "t": "indirmek",
+   "e": "",
+   "l": "B1",
+   "p": "daunrodeuhada"
+  },
+  {
+   "w": "마감",
+   "t": "son teslim tarihi",
+   "e": "",
+   "l": "B1",
+   "p": "magam"
+  },
+  {
+   "w": "일정",
+   "t": "program",
+   "e": "",
+   "l": "B1",
+   "p": "iljeong"
+  },
+  {
+   "w": "예산",
+   "t": "bütçe",
+   "e": "",
+   "l": "B1",
+   "p": "yesan"
+  },
+  {
+   "w": "낭비하다",
+   "t": "israf etmek",
+   "e": "",
+   "l": "B1",
+   "p": "nangbihada"
+  },
+  {
+   "w": "물가",
+   "t": "fiyat seviyesi",
+   "e": "",
+   "l": "B1",
+   "p": "mulga"
+  },
+  {
+   "w": "자원봉사",
+   "t": "gönüllülük",
+   "e": "",
+   "l": "B1",
+   "p": "jawonbongsa"
+  },
+  {
+   "w": "등산",
+   "t": "dağ yürüyüşü",
+   "e": "",
+   "l": "B1",
+   "p": "deungsan"
+  },
+  {
+   "w": "요리",
+   "t": "yemek yapma",
+   "e": "",
+   "l": "B1",
+   "p": "yori"
+  },
+  {
+   "w": "사진을 찍다",
+   "t": "fotoğraf çekmek",
+   "e": "",
+   "l": "B1",
+   "p": "sajineul jjikda"
+  },
+  {
+   "w": "고민하다",
+   "t": "dertlenmek",
+   "e": "",
+   "l": "B1",
+   "p": "gominhada"
+  },
+  {
+   "w": "노력하다",
+   "t": "çabalamak",
+   "e": "",
+   "l": "B1",
+   "p": "noryeokada"
+  },
+  {
+   "w": "포기하다",
+   "t": "vazgeçmek",
+   "e": "",
+   "l": "B1",
+   "p": "pogihada"
+  },
+  {
+   "w": "비교하다",
+   "t": "karşılaştırmak",
+   "e": "",
+   "l": "B1",
+   "p": "bigyohada"
+  },
+  {
+   "w": "필요하다",
+   "t": "gerekli olmak",
+   "e": "",
+   "l": "B1",
+   "p": "piryohada"
+  },
+  {
+   "w": "편리하다",
+   "t": "kullanışlı olmak",
+   "e": "",
+   "l": "B1",
+   "p": "pyeollihada"
+  },
+  {
+   "w": "갑자기",
+   "t": "birdenbire",
+   "e": "",
+   "l": "B1",
+   "p": "gapjagi"
+  },
+  {
+   "w": "점점",
+   "t": "giderek",
+   "e": "",
+   "l": "B1",
+   "p": "jeomjeom"
+  },
+  {
+   "w": "화해하다",
+   "t": "barışmak",
+   "e": "",
+   "l": "B2",
+   "p": "hwahaehada"
+  },
+  {
+   "w": "배려",
+   "t": "saygı ve düşünceli olma",
+   "e": "",
+   "l": "B2",
+   "p": "baeryeo"
+  },
+  {
+   "w": "자존심",
+   "t": "gurur",
+   "e": "",
+   "l": "B2",
+   "p": "jajonsim"
+  },
+  {
+   "w": "소심하다",
+   "t": "çekingen",
+   "e": "",
+   "l": "B2",
+   "p": "sosimhada"
+  },
+  {
+   "w": "조카",
+   "t": "yeğen",
+   "e": "",
+   "l": "B2",
+   "p": "joka"
+  },
+  {
+   "w": "며느리",
+   "t": "gelin",
+   "e": "",
+   "l": "B2",
+   "p": "myeoneuri"
+  },
+  {
+   "w": "사위",
+   "t": "damat",
+   "e": "",
+   "l": "B2",
+   "p": "sawi"
+  },
+  {
+   "w": "양육하다",
+   "t": "büyütmek",
+   "e": "",
+   "l": "B2",
+   "p": "yangyukada"
+  },
+  {
+   "w": "관절",
+   "t": "eklem",
+   "e": "",
+   "l": "B2",
+   "p": "gwanjeol"
+  },
+  {
+   "w": "혈압",
+   "t": "tansiyon",
+   "e": "",
+   "l": "B2",
+   "p": "hyeorap"
+  },
+  {
+   "w": "면역력",
+   "t": "bağışıklık",
+   "e": "",
+   "l": "B2",
+   "p": "myeonyeongnyeok"
+  },
+  {
+   "w": "회복하다",
+   "t": "iyileşmek",
+   "e": "",
+   "l": "B2",
+   "p": "hoebokada"
+  },
+  {
+   "w": "부작용",
+   "t": "yan etki",
+   "e": "",
+   "l": "B2",
+   "p": "bujagyong"
+  },
+  {
+   "w": "우울하다",
+   "t": "depresif olmak",
+   "e": "",
+   "l": "B2",
+   "p": "uulhada"
+  },
+  {
+   "w": "당황하다",
+   "t": "şaşırmak",
+   "e": "",
+   "l": "B2",
+   "p": "danghwanghada"
+  },
+  {
+   "w": "서운하다",
+   "t": "alınmak",
+   "e": "",
+   "l": "B2",
+   "p": "seounhada"
+  },
+  {
+   "w": "감동하다",
+   "t": "duygulanmak",
+   "e": "",
+   "l": "B2",
+   "p": "gamdonghada"
+  },
+  {
+   "w": "정직하다",
+   "t": "dürüst",
+   "e": "",
+   "l": "B2",
+   "p": "jeongjikada"
+  },
+  {
+   "w": "관대하다",
+   "t": "hoşgörülü",
+   "e": "",
+   "l": "B2",
+   "p": "gwandaehada"
+  },
+  {
+   "w": "의지하다",
+   "t": "güvenmek",
+   "e": "",
+   "l": "B2",
+   "p": "uijihada"
+  },
+  {
+   "w": "존중하다",
+   "t": "saygı duymak",
+   "e": "",
+   "l": "B2",
+   "p": "jonjunghada"
+  },
+  {
+   "w": "난방",
+   "t": "ısıtma",
+   "e": "",
+   "l": "B2",
+   "p": "nanbang"
+  },
+  {
+   "w": "환기",
+   "t": "havalandırma",
+   "e": "",
+   "l": "B2",
+   "p": "hwangi"
+  },
+  {
+   "w": "세탁기",
+   "t": "çamaƟır makinesi",
+   "e": "",
+   "l": "B2",
+   "p": "setakgi"
+  },
+  {
+   "w": "조리법",
+   "t": "yemek tarifi",
+   "e": "",
+   "l": "B2",
+   "p": "joribeop"
+  },
+  {
+   "w": "유통기한",
+   "t": "son kullanma tarihi",
+   "e": "",
+   "l": "B2",
+   "p": "yutonggihan"
+  },
+  {
+   "w": "입맛",
+   "t": "iƟtah, damak tadı",
+   "e": "",
+   "l": "B2",
+   "p": "immat"
+  },
+  {
+   "w": "간식",
+   "t": "atıƟtırmalık",
+   "e": "",
+   "l": "B2",
+   "p": "gansik"
+  },
+  {
+   "w": "주문하다",
+   "t": "sipariƟ vermek",
+   "e": "",
+   "l": "B2",
+   "p": "jumunhada"
+  },
+  {
+   "w": "소화",
+   "t": "sindirim",
+   "e": "",
+   "l": "B2",
+   "p": "sohwa"
+  },
+  {
+   "w": "소매",
+   "t": "kol",
+   "e": "",
+   "l": "B2",
+   "p": "somae"
+  },
+  {
+   "w": "치수",
+   "t": "beden, ölçü",
+   "e": "",
+   "l": "B2",
+   "p": "chisu"
+  },
+  {
+   "w": "정장",
+   "t": "takım elbise",
+   "e": "",
+   "l": "B2",
+   "p": "jeongjang"
+  },
+  {
+   "w": "흄정",
+   "t": "kusur",
+   "e": "",
+   "l": "B2",
+   "p": "heumjeong"
+  },
+  {
+   "w": "흄정하다",
+   "t": "pazarlık etmek",
+   "e": "",
+   "l": "B2",
+   "p": "heungjeonghada"
+  },
+  {
+   "w": "교통체슝",
+   "t": "trafik sıkıƟıklığı",
+   "e": "",
+   "l": "B2",
+   "p": "gyotongcheung"
+  },
+  {
+   "w": "환승",
+   "t": "aktarma",
+   "e": "",
+   "l": "B2",
+   "p": "hwanseung"
+  },
+  {
+   "w": "횥닚볎도",
+   "t": "yaya geçidi",
+   "e": "",
+   "l": "B2",
+   "p": "hoengdanbodo"
+  },
+  {
+   "w": "욎전멎허",
+   "t": "ehliyet",
+   "e": "",
+   "l": "B2",
+   "p": "unjeonmyeonheo"
+  },
+  {
+   "w": "예앜",
+   "t": "rezervasyon",
+   "e": "",
+   "l": "B2",
+   "p": "yeyak"
+  },
+  {
+   "w": "숙소",
+   "t": "konaklama yeri",
+   "e": "",
+   "l": "B2",
+   "p": "sukso"
+  },
+  {
+   "w": "삎뱀",
+   "t": "gezi, turizm",
+   "e": "",
+   "l": "B2",
+   "p": "gwangwang"
+  },
+  {
+   "w": "쎈과",
+   "t": "aƟım",
+   "e": "",
+   "l": "B2",
+   "p": "chogwa"
+  },
+  {
+   "w": "산사태",
+   "t": "heyelan",
+   "e": "",
+   "l": "B2",
+   "p": "sansatae"
+  },
+  {
+   "w": "전Ʞ",
+   "t": "vadi",
+   "e": "",
+   "l": "B2",
+   "p": "gyegok"
+  },
+  {
+   "w": "멞종위Ʞ",
+   "t": "nesli tükenmekte olan",
+   "e": "",
+   "l": "B2",
+   "p": "myeoljongwigi"
+  },
+  {
+   "w": "가묄",
+   "t": "kuraklık",
+   "e": "",
+   "l": "B2",
+   "p": "gamum"
+  },
+  {
+   "w": "Ʞ였찚",
+   "t": "sıcaklık farkı",
+   "e": "",
+   "l": "B2",
+   "p": "gionca"
+  },
+  {
+   "w": "협상하다",
+   "t": "müzakere etmek",
+   "e": "",
+   "l": "B2",
+   "p": "hyeopsanghada"
+  },
+  {
+   "w": "결과",
+   "t": "sonuç",
+   "e": "",
+   "l": "B2",
+   "p": "gyeolgwa"
+  },
+  {
+   "w": "망설이다",
+   "t": "tereddüt etmek",
+   "e": "",
+   "l": "B2",
+   "p": "mangseorida"
+  },
+  {
+   "w": "경력",
+   "t": "iş deneyimi",
+   "e": "",
+   "l": "B2",
+   "p": "gyeongnyeok"
+  },
+  {
+   "w": "투자",
+   "t": "yatırım",
+   "e": "",
+   "l": "B2",
+   "p": "tuja"
+  },
+  {
+   "w": "기한",
+   "t": "son tarih",
+   "e": "",
+   "l": "B2",
+   "p": "gihan"
+  },
+  {
+   "w": "제출하다",
+   "t": "teslim etmek",
+   "e": "",
+   "l": "B2",
+   "p": "jechulhada"
+  },
+  {
+   "w": "연구",
+   "t": "araştırma",
+   "e": "",
+   "l": "B2",
+   "p": "yeongu"
+  },
+  {
+   "w": "전공",
+   "t": "ana dal",
+   "e": "",
+   "l": "B2",
+   "p": "jeongong"
+  },
+  {
+   "w": "개발하다",
+   "t": "geliştirmek",
+   "e": "",
+   "l": "B2",
+   "p": "gaebalhada"
+  },
+  {
+   "w": "개인정보",
+   "t": "kişisel bilgiler",
+   "e": "",
+   "l": "B2",
+   "p": "gaeinjeongbo"
+  },
+  {
+   "w": "업데이트하다",
+   "t": "güncellemek",
+   "e": "",
+   "l": "B2",
+   "p": "eopdeiteuhada"
+  },
+  {
+   "w": "효율적",
+   "t": "verimli",
+   "e": "",
+   "l": "B2",
+   "p": "hyoyuljeok"
+  },
+  {
+   "w": "미루다",
+   "t": "ertelemek",
+   "e": "",
+   "l": "B2",
+   "p": "miruda"
+  },
+  {
+   "w": "서두르다",
+   "t": "acele etmek",
+   "e": "",
+   "l": "B2",
+   "p": "seodureuda"
+  },
+  {
+   "w": "차별",
+   "t": "ayrımcılık",
+   "e": "",
+   "l": "B2",
+   "p": "chabyeol"
+  },
+  {
+   "w": "참여하다",
+   "t": "katılmak",
+   "e": "",
+   "l": "B2",
+   "p": "chamyeohada"
+  },
+  {
+   "w": "수집하다",
+   "t": "biriktirmek, toplamak",
+   "e": "",
+   "l": "B2",
+   "p": "sujiphada"
+  },
+  {
+   "w": "극복하다",
+   "t": "üstesinden gelmek",
+   "e": "",
+   "l": "B2",
+   "p": "geukbokhada"
+  },
+  {
+   "w": "고려하다",
+   "t": "göz önünde bulundurmak",
+   "e": "",
+   "l": "B2",
+   "p": "goryeohada"
+  },
+  {
+   "w": "신중하다",
+   "t": "ihtiyatlı",
+   "e": "",
+   "l": "B2",
+   "p": "sinjunghada"
+  },
+  {
+   "w": "꾸준히",
+   "t": "istikrarlı bir şekilde",
+   "e": "",
+   "l": "B2",
+   "p": "kkujunhi"
+  },
+  {
+   "w": "드디어",
+   "t": "nihayet",
+   "e": "",
+   "l": "B2",
+   "p": "deudieo"
+  },
+  {
+   "w": "적극적",
+   "t": "aktif, istekli",
+   "e": "",
+   "l": "B2",
+   "p": "jeokgeukjeok"
+  },
+  {
+   "w": "책임",
+   "t": "sorumluluk",
+   "e": "",
+   "l": "B2",
+   "p": "chaegim"
+  },
+  {
+   "w": "경쟁",
+   "t": "rekabet",
+   "e": "",
+   "l": "B2",
+   "p": "gyeongjaeng"
+  },
+  {
+   "w": "부담스럽다",
+   "t": "yük olan, külfetli",
+   "e": "",
+   "l": "B2",
+   "p": "budamseureopda"
+  },
+  {
+   "w": "조상",
+   "t": "ata",
+   "e": "",
+   "l": "C1",
+   "p": "josang"
+  },
+  {
+   "w": "후손",
+   "t": "torun",
+   "e": "",
+   "l": "C1",
+   "p": "huson"
+  },
+  {
+   "w": "고아",
+   "t": "yetim",
+   "e": "",
+   "l": "C1",
+   "p": "goa"
+  },
+  {
+   "w": "후유증",
+   "t": "yan etki, sekel",
+   "e": "",
+   "l": "C1",
+   "p": "huyujeung"
+  },
+  {
+   "w": "피로",
+   "t": "yorgunluk",
+   "e": "",
+   "l": "C1",
+   "p": "piro"
+  },
+  {
+   "w": "불안",
+   "t": "kaygı",
+   "e": "",
+   "l": "C1",
+   "p": "buran"
+  },
+  {
+   "w": "우울",
+   "t": "depresyon",
+   "e": "",
+   "l": "C1",
+   "p": "uul"
+  },
+  {
+   "w": "외로움",
+   "t": "yalnızlık",
+   "e": "",
+   "l": "C1",
+   "p": "oeroum"
+  },
+  {
+   "w": "그리움",
+   "t": "özlem",
+   "e": "",
+   "l": "C1",
+   "p": "geurium"
+  },
+  {
+   "w": "뿌듯하다",
+   "t": "gurur duymak",
+   "e": "",
+   "l": "C1",
+   "p": "ppeudeutada"
+  },
+  {
+   "w": "원망하다",
+   "t": "sitem etmek",
+   "e": "",
+   "l": "C1",
+   "p": "wonmanghada"
+  },
+  {
+   "w": "겸손하다",
+   "t": "alçakgönüllü olmak",
+   "e": "",
+   "l": "C1",
+   "p": "gyeomsonhada"
+  },
+  {
+   "w": "예민하다",
+   "t": "hassas olmak",
+   "e": "",
+   "l": "C1",
+   "p": "yeminhada"
+  },
+  {
+   "w": "털털하다",
+   "t": "rahat ve doğal olmak",
+   "e": "",
+   "l": "C1",
+   "p": "teolteolhada"
+  },
+  {
+   "w": "유대감",
+   "t": "bağ hissi",
+   "e": "",
+   "l": "C1",
+   "p": "yudaegam"
+  },
+  {
+   "w": "헌신",
+   "t": "adanmışlık",
+   "e": "",
+   "l": "C1",
+   "p": "heonsin"
+  },
+  {
+   "w": "이별",
+   "t": "ayrılık",
+   "e": "",
+   "l": "C1",
+   "p": "ibyeol"
+  },
+  {
+   "w": "유산",
+   "t": "miras",
+   "e": "",
+   "l": "C1",
+   "p": "yusan"
+  },
+  {
+   "w": "아파트 단지",
+   "t": "apartman sitesi",
+   "e": "",
+   "l": "C1",
+   "p": "apateu danji"
+  },
+  {
+   "w": "인테리어",
+   "t": "iç mekan tasarımı",
+   "e": "",
+   "l": "C1",
+   "p": "intelieo"
+  },
+  {
+   "w": "수납공간",
+   "t": "depolama alanı",
+   "e": "",
+   "l": "C1",
+   "p": "sunapgonggan"
+  },
+  {
+   "w": "전세",
+   "t": "jeonse (depozitolu kira sistemi)",
+   "e": "",
+   "l": "C1",
+   "p": "jeonse"
+  },
+  {
+   "w": "발효",
+   "t": "fermantasyon",
+   "e": "",
+   "l": "C1",
+   "p": "balhyo"
+  },
+  {
+   "w": "숙성",
+   "t": "olgunlaştırma",
+   "e": "",
+   "l": "C1",
+   "p": "sukseong"
+  },
+  {
+   "w": "풍미",
+   "t": "lezzet, aroma",
+   "e": "",
+   "l": "C1",
+   "p": "pungmi"
+  },
+  {
+   "w": "과식",
+   "t": "aşırı yeme",
+   "e": "",
+   "l": "C1",
+   "p": "gwasik"
+  },
+  {
+   "w": "해장국",
+   "t": "akşamdan kalma çorbası",
+   "e": "",
+   "l": "C1",
+   "p": "haejangguk"
+  },
+  {
+   "w": "양념",
+   "t": "baharat, sos",
+   "e": "",
+   "l": "C1",
+   "p": "yangnyeom"
+  },
+  {
+   "w": "맞춤복",
+   "t": "ısmarlama giysi",
+   "e": "",
+   "l": "C1",
+   "p": "matchumbok"
+  },
+  {
+   "w": "안감",
+   "t": "astar",
+   "e": "",
+   "l": "C1",
+   "p": "angam"
+  },
+  {
+   "w": "유행을 타다",
+   "t": "modaya uymak",
+   "e": "",
+   "l": "C1",
+   "p": "yuhaeng-eul tada"
+  },
+  {
+   "w": "충동구매",
+   "t": "anlık alışveriş",
+   "e": "",
+   "l": "C1",
+   "p": "chungdonggume"
+  },
+  {
+   "w": "흥정",
+   "t": "pazarlık",
+   "e": "",
+   "l": "C1",
+   "p": "heungjeong"
+  },
+  {
+   "w": "재래시장",
+   "t": "geleneksel pazar",
+   "e": "",
+   "l": "C1",
+   "p": "jaeraesijang"
+  },
+  {
+   "w": "할인 행사",
+   "t": "indirim kampanyası",
+   "e": "",
+   "l": "C1",
+   "p": "harin haengsa"
+  },
+  {
+   "w": "번화가",
+   "t": "işlek cadde",
+   "e": "",
+   "l": "C1",
+   "p": "beonhwaga"
+  },
+  {
+   "w": "교통체증",
+   "t": "trafik sıkışıklığı",
+   "e": "",
+   "l": "C1",
+   "p": "gyotongchejeung"
+  },
+  {
+   "w": "출퇴근 시간",
+   "t": "yoğun saat",
+   "e": "",
+   "l": "C1",
+   "p": "chultoegeun sigan"
+  },
+  {
+   "w": "횡단보도",
+   "t": "yaya geçidi",
+   "e": "",
+   "l": "C1",
+   "p": "hoengdanbodo"
+  },
+  {
+   "w": "배낭여행",
+   "t": "sırt çantalı gezi",
+   "e": "",
+   "l": "C1",
+   "p": "baenangyeohaeng"
+  },
+  {
+   "w": "일정을 소화하다",
+   "t": "programı tamamlamak",
+   "e": "",
+   "l": "C1",
+   "p": "iljeong-eul sohwahada"
+  },
+  {
+   "w": "기내 반입",
+   "t": "kabin bagajı",
+   "e": "",
+   "l": "C1",
+   "p": "ginae banip"
+  },
+  {
+   "w": "면세점",
+   "t": "duty free mağazası",
+   "e": "",
+   "l": "C1",
+   "p": "myeonsejeom"
+  },
+  {
+   "w": "절경",
+   "t": "göz alıcı manzara",
+   "e": "",
+   "l": "C1",
+   "p": "jeolgyeong"
+  },
+  {
+   "w": "생태계",
+   "t": "ekosistem",
+   "e": "",
+   "l": "C1",
+   "p": "saengtaegye"
+  },
+  {
+   "w": "멸종 위기",
+   "t": "nesli tükenme tehlikesi",
+   "e": "",
+   "l": "C1",
+   "p": "myeoljong wigi"
+  },
+  {
+   "w": "서식지",
+   "t": "yaşam alanı",
+   "e": "",
+   "l": "C1",
+   "p": "seosikji"
+  },
+  {
+   "w": "철새",
+   "t": "göçmen kuş",
+   "e": "",
+   "l": "C1",
+   "p": "cheolsae"
+  },
+  {
+   "w": "폭염",
+   "t": "aşırı sıcak",
+   "e": "",
+   "l": "C1",
+   "p": "pogyeom"
+  },
+  {
+   "w": "장마철",
+   "t": "yağmur mevsimi",
+   "e": "",
+   "l": "C1",
+   "p": "jangmacheol"
+  },
+  {
+   "w": "일교차",
+   "t": "günlük sıcaklık farkı",
+   "e": "",
+   "l": "C1",
+   "p": "ilgyocha"
+  },
+  {
+   "w": "안개가 자욱하다",
+   "t": "yoğun sis var",
+   "e": "",
+   "l": "C1",
+   "p": "angaega jaukada"
+  },
+  {
+   "w": "철저하다",
+   "t": "titiz olmak",
+   "e": "",
+   "l": "C1",
+   "p": "cheoljeohada"
+  },
+  {
+   "w": "전례 없는",
+   "t": "eşi görülmemiş",
+   "e": "",
+   "l": "C1",
+   "p": "jeollye eomneun"
+  },
+  {
+   "w": "훼손하다",
+   "t": "zedelemek",
+   "e": "",
+   "l": "C1",
+   "p": "hwesonhada"
+  },
+  {
+   "w": "효율성",
+   "t": "verimlilik",
+   "e": "",
+   "l": "C1",
+   "p": "hyoyulseong"
+  },
+  {
+   "w": "야근",
+   "t": "fazla mesai",
+   "e": "",
+   "l": "C1",
+   "p": "yageun"
+  },
+  {
+   "w": "이직",
+   "t": "iş değiştirme",
+   "e": "",
+   "l": "C1",
+   "p": "ijik"
+  },
+  {
+   "w": "연봉",
+   "t": "yıllık maaş",
+   "e": "",
+   "l": "C1",
+   "p": "yeonbong"
+  },
+  {
+   "w": "논문",
+   "t": "tez",
+   "e": "",
+   "l": "C1",
+   "p": "nonmun"
+  },
+  {
+   "w": "탐구하다",
+   "t": "araştırmak",
+   "e": "",
+   "l": "C1",
+   "p": "tamguhada"
+  },
+  {
+   "w": "학업 성취도",
+   "t": "akademik başarı",
+   "e": "",
+   "l": "C1",
+   "p": "hageop seongchwido"
+  },
+  {
+   "w": "알고리즘",
+   "t": "algoritma",
+   "e": "",
+   "l": "C1",
+   "p": "algorijeum"
+  },
+  {
+   "w": "인공지능",
+   "t": "yapay zekâ",
+   "e": "",
+   "l": "C1",
+   "p": "ingongjineung"
+  },
+  {
+   "w": "보안",
+   "t": "güvenlik",
+   "e": "",
+   "l": "C1",
+   "p": "boan"
+  },
+  {
+   "w": "혁신적",
+   "t": "yenilikçi",
+   "e": "",
+   "l": "C1",
+   "p": "hyeoksinjeok"
+  },
+  {
+   "w": "시급하다",
+   "t": "acil olmak",
+   "e": "",
+   "l": "C1",
+   "p": "sigeuphada"
+  },
+  {
+   "w": "일시적",
+   "t": "geçici",
+   "e": "",
+   "l": "C1",
+   "p": "ilsijeok"
+  },
+  {
+   "w": "지속 가능하다",
+   "t": "sürdürülebilir olmak",
+   "e": "",
+   "l": "C1",
+   "p": "jisok ganeunghada"
+  },
+  {
+   "w": "대출",
+   "t": "kredi",
+   "e": "",
+   "l": "C1",
+   "p": "daechul"
+  },
+  {
+   "w": "낭비",
+   "t": "israf",
+   "e": "",
+   "l": "C1",
+   "p": "nangbi"
+  },
+  {
+   "w": "양극화",
+   "t": "kutuplaşma",
+   "e": "",
+   "l": "C1",
+   "p": "yanggeukhwa"
+  },
+  {
+   "w": "고령화",
+   "t": "nüfusun yaşlanması",
+   "e": "",
+   "l": "C1",
+   "p": "goryeonghwa"
+  },
+  {
+   "w": "공감하다",
+   "t": "empati kurmak",
+   "e": "",
+   "l": "C1",
+   "p": "gonggamhada"
+  },
+  {
+   "w": "편견",
+   "t": "önyargı",
+   "e": "",
+   "l": "C1",
+   "p": "pyeongyeon"
+  },
+  {
+   "w": "취미 생활",
+   "t": "hobi faaliyetleri",
+   "e": "",
+   "l": "C1",
+   "p": "chwimi saenghwal"
+  },
+  {
+   "w": "몰두하다",
+   "t": "kendini vermek",
+   "e": "",
+   "l": "C1",
+   "p": "moldduhada"
+  },
+  {
+   "w": "강조하다",
+   "t": "vurgulamak",
+   "e": "",
+   "l": "C1",
+   "p": "gangjohada"
+  },
+  {
+   "w": "초래하다",
+   "t": "yol açmak",
+   "e": "",
+   "l": "C1",
+   "p": "chorae-hada"
+  },
+  {
+   "w": "모호하다",
+   "t": "belirsiz olmak",
+   "e": "",
+   "l": "C1",
+   "p": "mohohada"
+  },
+  {
+   "w": "현저히",
+   "t": "belirgin biçimde",
+   "e": "",
+   "l": "C1",
+   "p": "hyeonjeohi"
+  },
+  {
+   "w": "끊임없이",
+   "t": "durmadan",
+   "e": "",
+   "l": "C1",
+   "p": "kkeunimeopsi"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "저는 매일 아침 일어나요",
+   "t": "Ben her sabah uyanırım",
+   "l": "A1"
+  },
+  {
+   "s": "우리 집은 아주 커요",
+   "t": "Bizim evimiz çok büyük",
+   "l": "A1"
+  },
+  {
+   "s": "저는 사과를 좋아해요",
+   "t": "Ben elmayı severim",
+   "l": "A1"
+  },
+  {
+   "s": "어머니는 부엌에서 요리해요",
+   "t": "Annem mutfakta yemek yapar",
+   "l": "A1"
+  },
+  {
+   "s": "오늘 날씨가 아주 좋아요",
+   "t": "Bugün hava çok güzel",
+   "l": "A1"
+  },
+  {
+   "s": "저는 시장에서 우유를 사요",
+   "t": "Ben pazarda süt alırım",
+   "l": "A1"
+  },
+  {
+   "s": "아버지는 매일 버스를 타요",
+   "t": "Babam her gün otobüse biner",
+   "l": "A1"
+  },
+  {
+   "s": "저는 주말에 영화를 봐요",
+   "t": "Hafta sonu film izlerim",
+   "l": "A1"
+  },
+  {
+   "s": "이 빵은 정말 맛있어요",
+   "t": "Bu ekmek gerçekten lezzetli",
+   "l": "A1"
+  },
+  {
+   "s": "저는 빨간 모자를 사요",
+   "t": "Ben kırmızı bir şapka alırım",
+   "l": "A1"
+  },
+  {
+   "s": "내일은 비가 와요",
+   "t": "Yarın yağmur yağar",
+   "l": "A1"
+  },
+  {
+   "s": "동생은 거실에서 텔레비전을 봐요",
+   "t": "Kardeşim oturma odasında televizyon izler",
+   "l": "A1"
+  },
+  {
+   "s": "저는 물을 많이 마셔요",
+   "t": "Ben çok su içerim",
+   "l": "A1"
+  },
+  {
+   "s": "우리는 기차로 여행해요",
+   "t": "Biz trenle seyahat ederiz",
+   "l": "A1"
+  },
+  {
+   "s": "저는 공원에서 친구를 만나요",
+   "t": "Ben parkta arkadaşımla buluşurum",
+   "l": "A1"
+  },
+  {
+   "s": "이 가방은 너무 비싸요",
+   "t": "Bu çanta çok pahalı",
+   "l": "A1"
+  },
+  {
+   "s": "할머니는 방에서 책을 읽어요",
+   "t": "Büyükannem odada kitap okur",
+   "l": "A1"
+  },
+  {
+   "s": "저는 저녁에 밥을 먹어요",
+   "t": "Akşam yemek yerim",
+   "l": "A1"
+  },
+  {
+   "s": "오늘은 날씨가 아주 추워요",
+   "t": "Bugün hava çok soğuk",
+   "l": "A1"
+  },
+  {
+   "s": "저는 주말에 친구와 운동해요",
+   "t": "Hafta sonu arkadaşımla spor yaparım",
+   "l": "A1"
+  },
+  {
+   "s": "저는 회사에 다녀요",
+   "t": "Ben bir şirkette çalışıyorum",
+   "l": "A1"
+  },
+  {
+   "s": "저는 한국어를 공부해요",
+   "t": "Ben Korece öğreniyorum",
+   "l": "A1"
+  },
+  {
+   "s": "저는 오늘 아파요",
+   "t": "Bugün hastayım",
+   "l": "A1"
+  },
+  {
+   "s": "저는 지금 기분이 좋아요",
+   "t": "Şimdi keyfim yerinde",
+   "l": "A1"
+  },
+  {
+   "s": "저는 이 음식이 좋아요",
+   "t": "Bu yemeği seviyorum",
+   "l": "A1"
+  },
+  {
+   "s": "내일 저는 친구를 만나요",
+   "t": "Yarın arkadaşımla buluşuyorum",
+   "l": "A1"
+  },
+  {
+   "s": "저는 내일 학교에 가요",
+   "t": "Yarın okula gidiyorum",
+   "l": "A1"
+  },
+  {
+   "s": "우리 아버지는 의사예요",
+   "t": "Babam doktor",
+   "l": "A1"
+  },
+  {
+   "s": "저는 매일 일찍 일어나요",
+   "t": "Her gün erken kalkarım",
+   "l": "A1"
+  },
+  {
+   "s": "저는 학교에서 친구를 만나요",
+   "t": "Okulda arkadaşımla buluşuyorum",
+   "l": "A1"
+  },
+  {
+   "s": "이 책은 정말 재미있어요",
+   "t": "Bu kitap gerçekten ilginç",
+   "l": "A1"
+  },
+  {
+   "s": "저는 주말에 집에서 쉬어요",
+   "t": "Hafta sonu evde dinlenirim",
+   "l": "A1"
+  },
+  {
+   "s": "저는 오늘 머리가 아파요",
+   "t": "Bugün başım ağrıyor",
+   "l": "A1"
+  },
+  {
+   "s": "저는 한국 친구가 있어요",
+   "t": "Bir Koreli arkadaşım var",
+   "l": "A1"
+  },
+  {
+   "s": "저는 선생님을 좋아해요",
+   "t": "Öğretmenimi seviyorum",
+   "l": "A1"
+  },
+  {
+   "s": "어머니는 시장에서 일해요",
+   "t": "Annem pazarda çalışıyor",
+   "l": "A1"
+  },
+  {
+   "s": "저는 지금 너무 피곤해요",
+   "t": "Şimdi çok yorgunum",
+   "l": "A1"
+  },
+  {
+   "s": "저는 오늘 병원에 가요",
+   "t": "Bugün hastaneye gidiyorum",
+   "l": "A1"
+  },
+  {
+   "s": "저는 이 도시가 좋아요",
+   "t": "Bu şehri seviyorum",
+   "l": "A1"
+  },
+  {
+   "s": "우리는 저녁에 영화를 봐요",
+   "t": "Akşam film izliyoruz",
+   "l": "A1"
+  },
+  {
+   "s": "저는 어제 시장에서 사과를 샀어요",
+   "t": "Dün pazardan elma aldım",
+   "l": "A2"
+  },
+  {
+   "s": "내일 친구와 같이 영화를 볼 거예요",
+   "t": "Yarın arkadaşımla birlikte film izleyeceğim",
+   "l": "A2"
+  },
+  {
+   "s": "오늘 아침에 빵과 우유를 먹었어요",
+   "t": "Bu sabah ekmek ve süt yedim",
+   "l": "A2"
+  },
+  {
+   "s": "지난 주말에 가족과 함께 부산에 갔어요",
+   "t": "Geçen hafta sonu ailemle Busan'a gittim",
+   "l": "A2"
+  },
+  {
+   "s": "내일은 비가 올 것 같아요",
+   "t": "Yarın yağmur yağacak gibi",
+   "l": "A2"
+  },
+  {
+   "s": "저는 주말에 보통 집에서 쉬어요",
+   "t": "Hafta sonları genellikle evde dinlenirim",
+   "l": "A2"
+  },
+  {
+   "s": "어제 저녁에 친구가 우리 집에 왔어요",
+   "t": "Dün akşam arkadaşım bize geldi",
+   "l": "A2"
+  },
+  {
+   "s": "저는 다음 달에 한국으로 여행을 갈 거예요",
+   "t": "Gelecek ay Kore'ye seyahate gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "오늘 날씨가 너무 더워서 수영을 했어요",
+   "t": "Bugün hava çok sıcak olduğu için yüzdüm",
+   "l": "A2"
+  },
+  {
+   "s": "저는 지난주에 새 옷을 한 벌 샀어요",
+   "t": "Geçen hafta yeni bir takım elbise aldım",
+   "l": "A2"
+  },
+  {
+   "s": "내일 아침에 일찍 일어나서 운동할 거예요",
+   "t": "Yarın sabah erken kalkıp spor yapacağım",
+   "l": "A2"
+  },
+  {
+   "s": "어제 저는 도서관에서 책을 세 권 빌렸어요",
+   "t": "Dün kütüphaneden üç kitap ödünç aldım",
+   "l": "A2"
+  },
+  {
+   "s": "우리는 저녁에 식당에서 불고기를 먹었어요",
+   "t": "Akşam restoranda bulgogi yedik",
+   "l": "A2"
+  },
+  {
+   "s": "저는 내일 오후에 병원에 가야 해요",
+   "t": "Yarın öğleden sonra hastaneye gitmem gerekiyor",
+   "l": "A2"
+  },
+  {
+   "s": "저는 어제 집에서 한국 드라마를 봤어요",
+   "t": "Dün evde bir Kore dizisi izledim",
+   "l": "A2"
+  },
+  {
+   "s": "이번 주말에 우리는 공원에서 자전거를 탈 거예요",
+   "t": "Bu hafta sonu parkta bisiklete bineceğiz",
+   "l": "A2"
+  },
+  {
+   "s": "어제는 날씨가 추워서 집에 있었어요",
+   "t": "Dün hava soğuk olduğu için evde kaldım",
+   "l": "A2"
+  },
+  {
+   "s": "저는 오늘 저녁에 엄마와 같이 요리할 거예요",
+   "t": "Bu akşam annemle birlikte yemek yapacağım",
+   "l": "A2"
+  },
+  {
+   "s": "저는 지하철을 타고 회사에 갔어요",
+   "t": "Metroyla işe gittim",
+   "l": "A2"
+  },
+  {
+   "s": "저는 어제 회사에서 늦게 일했어요",
+   "t": "Dün şirkette geç saate kadar çalıştım",
+   "l": "A2"
+  },
+  {
+   "s": "내일 오후에 친구를 만날 거예요",
+   "t": "Yarın öğleden sonra bir arkadaşla buluşacağım",
+   "l": "A2"
+  },
+  {
+   "s": "저는 지난주에 한국어를 공부했어요",
+   "t": "Geçen hafta Korece çalıştım",
+   "l": "A2"
+  },
+  {
+   "s": "오늘 머리가 너무 아파요",
+   "t": "Bugün başım çok ağrıyor",
+   "l": "A2"
+  },
+  {
+   "s": "어제 병원에 가서 약을 샀어요",
+   "t": "Dün hastaneye gidip ilaç aldım",
+   "l": "A2"
+  },
+  {
+   "s": "저는 오늘 기분이 아주 좋아요",
+   "t": "Bugün ruh halim çok iyi",
+   "l": "A2"
+  },
+  {
+   "s": "저는 이 영화가 정말 재미있다고 생각해요",
+   "t": "Bence bu film gerçekten ilginç",
+   "l": "A2"
+  },
+  {
+   "s": "다음 달에 새 직장을 찾을 거예요",
+   "t": "Gelecek ay yeni bir iş arayacağım",
+   "l": "A2"
+  },
+  {
+   "s": "저는 주말마다 도서관에서 책을 읽어요",
+   "t": "Her hafta sonu kütüphanede kitap okurum",
+   "l": "A2"
+  },
+  {
+   "s": "우리 반 친구들은 모두 친절해요",
+   "t": "Sınıf arkadaşlarımın hepsi nazik",
+   "l": "A2"
+  },
+  {
+   "s": "오늘은 시험 때문에 많이 긴장돼요",
+   "t": "Bugün sınav yüzünden çok geriliyorum",
+   "l": "A2"
+  },
+  {
+   "s": "저는 매일 아침 운동을 하려고 해요",
+   "t": "Her sabah spor yapmaya çalışıyorum",
+   "l": "A2"
+  },
+  {
+   "s": "어제는 감기 때문에 집에서 쉬었어요",
+   "t": "Dün soğuk algınlığı yüzünden evde dinlendim",
+   "l": "A2"
+  },
+  {
+   "s": "우리 회사는 다음 주에 회의를 할 거예요",
+   "t": "Şirketimiz gelecek hafta bir toplantı yapacak",
+   "l": "A2"
+  },
+  {
+   "s": "저는 한국 음식이 매우 맛있다고 생각해요",
+   "t": "Bence Kore yemekleri çok lezzetli",
+   "l": "A2"
+  },
+  {
+   "s": "요즘 지하철에 사람이 정말 많아요",
+   "t": "Bu günlerde metroda gerçekten çok insan var",
+   "l": "A2"
+  },
+  {
+   "s": "저는 오늘 저녁에 가족과 식사할 거예요",
+   "t": "Bu akşam ailemle yemek yiyeceğim",
+   "l": "A2"
+  },
+  {
+   "s": "어제 숙제가 많아서 늦게 잤어요",
+   "t": "Dün çok ödevim olduğu için geç yattım",
+   "l": "A2"
+  },
+  {
+   "s": "저는 친구가 아파서 너무 걱정돼요",
+   "t": "Arkadaşım hasta olduğu için çok endişeliyim",
+   "l": "A2"
+  },
+  {
+   "s": "이번 방학에는 부산으로 여행을 갈 거예요",
+   "t": "Bu tatilde Busan'a seyahate gideceğim",
+   "l": "A2"
+  },
+  {
+   "s": "저는 주말마다 친구들과 함께 영화를 보러 가요",
+   "t": "Her hafta sonu arkadaşlarımla film izlemeye giderim",
+   "l": "B1"
+  },
+  {
+   "s": "오늘은 날씨가 너무 추워서 집에 있고 싶어요",
+   "t": "Bugün hava çok soğuk olduğu için evde kalmak istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "저는 매일 아침 일곱 시에 일어나서 운동을 해요",
+   "t": "Her sabah saat yedide kalkıp spor yaparım",
+   "l": "B1"
+  },
+  {
+   "s": "이 식당의 음식은 맛도 좋고 가격도 싸요",
+   "t": "Bu restoranın yemekleri hem lezzetli hem de ucuz",
+   "l": "B1"
+  },
+  {
+   "s": "저는 새 옷을 사기 전에 가격을 꼭 비교해요",
+   "t": "Yeni kıyafet almadan önce fiyatları mutlaka karşılaştırırım",
+   "l": "B1"
+  },
+  {
+   "s": "이번 여름 휴가에는 가족과 함께 제주도에 갈 거예요",
+   "t": "Bu yaz tatilinde ailemle birlikte Jeju Adası'na gideceğim",
+   "l": "B1"
+  },
+  {
+   "s": "비가 와서 우리는 공원에 가지 못했어요",
+   "t": "Yağmur yağdığı için parka gidemedik",
+   "l": "B1"
+  },
+  {
+   "s": "저는 요즘 한국 요리를 배우는 데 관심이 많아요",
+   "t": "Bu günlerde Kore yemekleri öğrenmeye çok ilgi duyuyorum",
+   "l": "B1"
+  },
+  {
+   "s": "우리 집은 지하철역에서 가까워서 출근하기가 편해요",
+   "t": "Evimiz metro istasyonuna yakın olduğu için işe gitmek rahat",
+   "l": "B1"
+  },
+  {
+   "s": "저는 책을 읽으면서 커피를 마시는 시간이 제일 좋아요",
+   "t": "En çok kitap okurken kahve içtiğim zamanı severim",
+   "l": "B1"
+  },
+  {
+   "s": "어제 시장에서 신선한 채소와 과일을 많이 샀어요",
+   "t": "Dün pazardan bir sürü taze sebze ve meyve aldım",
+   "l": "B1"
+  },
+  {
+   "s": "저는 이 일을 시작한 지 벌써 삼 년이 되었어요",
+   "t": "Bu işe başlayalı çoktan üç yıl oldu",
+   "l": "B1"
+  },
+  {
+   "s": "주말에는 날씨가 좋으면 가까운 산에 등산하러 가요",
+   "t": "Hafta sonları hava güzelse yakındaki bir dağa yürüyüşe giderim",
+   "l": "B1"
+  },
+  {
+   "s": "저는 한국어를 잘하고 싶어서 매일 단어를 외워요",
+   "t": "Korece'yi iyi konuşmak istediğim için her gün kelime ezberliyorum",
+   "l": "B1"
+  },
+  {
+   "s": "이 가방은 너무 비싸서 다른 가게에서 사기로 했어요",
+   "t": "Bu çanta çok pahalı olduğu için başka bir mağazadan almaya karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "저녁에는 보통 가족과 함께 집에서 요리해서 먹어요",
+   "t": "Akşamları genellikle ailemle evde yemek pişirip yeriz",
+   "l": "B1"
+  },
+  {
+   "s": "버스가 늦게 와서 오늘 회사에 조금 늦게 도착했어요",
+   "t": "Otobüs geç geldiği için bugün işe biraz geç vardım",
+   "l": "B1"
+  },
+  {
+   "s": "제 생각에는 건강을 위해 매일 조금씩 걷는 것이 중요해요",
+   "t": "Bence sağlık için her gün biraz yürümek önemlidir",
+   "l": "B1"
+  },
+  {
+   "s": "저는 여행을 가기 전에 항상 호텔과 기차표를 예약해요",
+   "t": "Seyahate çıkmadan önce her zaman otel ve tren bileti ayırtırım",
+   "l": "B1"
+  },
+  {
+   "s": "저는 다음 달에 새로운 직장으로 옮기기로 결정했어요",
+   "t": "Gelecek ay yeni bir işe geçmeye karar verdim",
+   "l": "B1"
+  },
+  {
+   "s": "요즘 스트레스를 너무 많이 받아서 잠을 잘 못 자요",
+   "t": "Bu aralar çok fazla stres yaşadığım için iyi uyuyamıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "한국어 실력을 높이려면 매일 꾸준히 연습해야 해요",
+   "t": "Korece seviyeni yükseltmek için her gün düzenli olarak pratik yapmalısın",
+   "l": "B1"
+  },
+  {
+   "s": "저는 이번 일이 좋은 경험이 될 거라고 생각해요",
+   "t": "Bu işin iyi bir deneyim olacağını düşünüyorum",
+   "l": "B1"
+  },
+  {
+   "s": "건강을 지키기 위해서 저는 매주 세 번 운동해요",
+   "t": "Sağlığımı korumak için her hafta üç kez spor yapıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "우리 사회에서는 환경 문제가 점점 더 중요해지고 있어요",
+   "t": "Toplumumuzda çevre sorunları giderek daha önemli hale geliyor",
+   "l": "B1"
+  },
+  {
+   "s": "시험이 끝나면 친구들과 함께 여행을 가고 싶어요",
+   "t": "Sınav bitince arkadaşlarımla birlikte seyahate gitmek istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "저는 어려운 일이 있어도 포기하지 않으려고 노력해요",
+   "t": "Zorluklar olsa bile pes etmemeye çalışıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "요즘 젊은 사람들은 결혼보다 직업을 더 중요하게 생각해요",
+   "t": "Bugünün gençleri kariyeri evlilikten daha önemli görüyor",
+   "l": "B1"
+  },
+  {
+   "s": "어제 회의에서 제 의견을 솔직하게 말해서 기분이 좋았어요",
+   "t": "Dünkü toplantıda fikrimi dürüstçe söylediğim için kendimi iyi hissettim",
+   "l": "B1"
+  },
+  {
+   "s": "저는 대학교를 졸업한 후에 유학을 가기로 계획했어요",
+   "t": "Üniversiteden mezun olduktan sonra yurt dışında okumayı planladım",
+   "l": "B1"
+  },
+  {
+   "s": "감기에 걸렸을 때는 약을 먹고 푹 쉬는 게 좋아요",
+   "t": "Soğuk algınlığına yakalandığında ilaç içip iyice dinlenmek iyidir",
+   "l": "B1"
+  },
+  {
+   "s": "저는 팀 프로젝트에서 의견이 다를 때 많이 힘들어요",
+   "t": "Takım projesinde fikirler farklı olduğunda çok zorlanıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "한국의 문화를 더 깊이 이해하기 위해서 책을 읽고 있어요",
+   "t": "Kore kültürünü daha derinlemesine anlamak için kitap okuyorum",
+   "l": "B1"
+  },
+  {
+   "s": "저는 일과 생활의 균형을 맞추는 것이 가장 중요하다고 믿어요",
+   "t": "İş ve yaşam dengesini sağlamanın en önemli şey olduğuna inanıyorum",
+   "l": "B1"
+  },
+  {
+   "s": "오랫동안 준비했던 시험에 합격해서 정말 기쁘고 자랑스러워요",
+   "t": "Uzun süre hazırlandığım sınavı geçtiğim için gerçekten mutlu ve gururluyum",
+   "l": "B1"
+  },
+  {
+   "s": "대중교통을 이용하면 환경에도 좋고 돈도 절약할 수 있어요",
+   "t": "Toplu taşıma kullanırsan hem çevreye iyi gelir hem de para tasarruf edebilirsin",
+   "l": "B1"
+  },
+  {
+   "s": "저는 새로운 사람들을 만나는 일이 가끔 부담스럽게 느껴져요",
+   "t": "Yeni insanlarla tanışmak bana bazen yük gibi geliyor",
+   "l": "B1"
+  },
+  {
+   "s": "앞으로 십 년 후에 저는 제 가게를 열고 싶어요",
+   "t": "On yıl sonra kendi dükkânımı açmak istiyorum",
+   "l": "B1"
+  },
+  {
+   "s": "비가 너무 많이 와서 우리는 주말 여행을 다음 달로 미루기로 했다",
+   "t": "Çok yağmur yağdığı için hafta sonu gezimizi gelecek aya ertelemeye karar verdik",
+   "l": "B2"
+  },
+  {
+   "s": "새로 이사한 집은 교통이 편리하지만 주변이 조금 시끄러운 편이다",
+   "t": "Yeni taşındığımız evin ulaşımı rahat ama çevresi biraz gürültülü",
+   "l": "B2"
+  },
+  {
+   "s": "저는 요리하는 것을 좋아해서 주말마다 새로운 요리법에 도전해 본다",
+   "t": "Yemek yapmayı sevdiğim için her hafta sonu yeni tarifler denerim",
+   "l": "B2"
+  },
+  {
+   "s": "가격을 깎아 달라고 부탁했지만 가게 주인은 끝내 허락하지 않았다",
+   "t": "Fiyatı düşürmesini rica ettim ama dükkân sahibi sonuna kadar kabul etmedi",
+   "l": "B2"
+  },
+  {
+   "s": "여행을 떠나기 전에 항공권과 숙소를 미리 예약해 두는 것이 좋다",
+   "t": "Seyahate çıkmadan önce uçak biletini ve konaklamayı önceden ayırtmak iyidir",
+   "l": "B2"
+  },
+  {
+   "s": "요즘 날씨가 갑자기 추워져서 두꺼운 외투를 꺼내 입을 수밖에 없었다",
+   "t": "Bu günlerde hava aniden soğuduğu için kalın paltoyu çıkarıp giymek zorunda kaldım",
+   "l": "B2"
+  },
+  {
+   "s": "저는 스트레스를 받을 때마다 가까운 공원에서 한 시간쯤 산책하곤 한다",
+   "t": "Stres olduğum her seferde yakındaki parkta bir saat kadar yürüyüş yaparım",
+   "l": "B2"
+  },
+  {
+   "s": "냉장고에 남아 있는 채소로 간단하게 저녁 식사를 준비할 계획이다",
+   "t": "Buzdolabında kalan sebzelerle basit bir akşam yemeği hazırlamayı planlıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "온라인 쇼핑은 편리하지만 직접 입어 보지 못해서 실패할 때도 많다",
+   "t": "Online alışveriş rahattır ama deneyemediğim için çoğu zaman başarısız oluyor",
+   "l": "B2"
+  },
+  {
+   "s": "공항에 도착하자마자 짐이 다른 도시로 잘못 보내졌다는 사실을 알게 되었다",
+   "t": "Havalimanına varır varmaz bagajımın yanlışlıkla başka bir şehre gönderildiğini öğrendim",
+   "l": "B2"
+  },
+  {
+   "s": "집값이 계속 오르고 있어서 젊은 사람들이 내 집을 마련하기가 어렵다",
+   "t": "Ev fiyatları sürekli yükseldiği için gençlerin kendi evlerini edinmesi zor",
+   "l": "B2"
+  },
+  {
+   "s": "친구와 약속을 잡으려고 했는데 서로 시간이 맞지 않아서 결국 취소했다",
+   "t": "Arkadaşımla buluşmak istedim ama zamanlarımız uyuşmadığı için sonunda iptal ettik",
+   "l": "B2"
+  },
+  {
+   "s": "이 식당은 음식 맛도 훌륭하지만 직원들이 친절해서 자주 오게 된다",
+   "t": "Bu restoranın yemekleri harika ama çalışanlar da nazik olduğu için sık sık geliyorum",
+   "l": "B2"
+  },
+  {
+   "s": "겨울 방학 동안 새로운 취미를 찾기 위해 요가 수업에 등록했다",
+   "t": "Kış tatili boyunca yeni bir hobi bulmak için yoga dersine kaydoldum",
+   "l": "B2"
+  },
+  {
+   "s": "빨래를 널어 놓고 외출했는데 갑자기 소나기가 쏟아져서 서둘러 돌아왔다",
+   "t": "Çamaşırları asıp dışarı çıktım ama birden sağanak bastırınca aceleyle geri döndüm",
+   "l": "B2"
+  },
+  {
+   "s": "저는 아침마다 커피를 마시면서 신문을 읽는 습관이 있어서 일찍 일어난다",
+   "t": "Her sabah kahve içerken gazete okuma alışkanlığım olduğu için erken kalkarım",
+   "l": "B2"
+  },
+  {
+   "s": "관광객이 너무 많은 곳보다는 조용하고 한적한 시골 마을을 여행하고 싶다",
+   "t": "Turistlerin çok olduğu yerlerden ziyade sessiz ve ıssız bir köy kasabasına seyahat etmek istiyorum",
+   "l": "B2"
+  },
+  {
+   "s": "세일 기간에 산 신발이 생각보다 불편해서 환불하러 매장에 다시 갔다",
+   "t": "İndirim döneminde aldığım ayakkabılar düşündüğümden rahatsız çıktığı için iade etmek üzere mağazaya tekrar gittim",
+   "l": "B2"
+  },
+  {
+   "s": "주말 내내 집에서 영화를 보며 쉬었더니 월요일에는 몸이 한결 가벼웠다",
+   "t": "Hafta sonu boyunca evde film izleyerek dinlendim, pazartesi günü kendimi çok daha hafif hissettim",
+   "l": "B2"
+  },
+  {
+   "s": "회사에서 새로운 프로젝트를 맡게 되어서 요즘 야근이 잦아졌어요",
+   "t": "Şirkette yeni bir projeyi üstlendiğim için son zamanlarda sık sık fazla mesai yapıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "협상을 시작하기 전에 상대방의 입장을 충분히 이해하는 것이 중요합니다",
+   "t": "Müzakerelere başlamadan önce karşı tarafın görüşünü yeterince anlamak önemlidir",
+   "l": "B2"
+  },
+  {
+   "s": "저는 시험 결과가 나올 때까지 계속 불안한 마음이 들었어요",
+   "t": "Sınav sonuçları çıkana kadar sürekli bir endişe hissettim",
+   "l": "B2"
+  },
+  {
+   "s": "의사 선생님은 건강을 유지하려면 규칙적으로 운동하라고 조언하셨습니다",
+   "t": "Doktor sağlığımı korumak için düzenli egzersiz yapmamı tavsiye etti",
+   "l": "B2"
+  },
+  {
+   "s": "많은 사람들이 환경 문제의 심각성을 아직도 제대로 인식하지 못하고 있어요",
+   "t": "Birçok insan çevre sorunlarının ciddiyetini hâlâ gerektiği gibi kavrayamıyor",
+   "l": "B2"
+  },
+  {
+   "s": "저는 외국에서 석사 학위를 따기 위해 장학금을 신청할 계획입니다",
+   "t": "Yurt dışında yüksek lisans derecesi almak için burs başvurusu yapmayı planlıyorum",
+   "l": "B2"
+  },
+  {
+   "s": "그는 자신의 실수를 인정하기를 꺼려서 끝까지 변명만 늘어놓았어요",
+   "t": "Hatasını kabul etmeye isteksiz olduğu için sonuna kadar sadece bahane üretti",
+   "l": "B2"
+  },
+  {
+   "s": "물가가 계속 오르면서 서민들의 생활이 점점 어려워지고 있습니다",
+   "t": "Fiyatlar artmaya devam ettikçe halkın yaşamı giderek zorlaşıyor",
+   "l": "B2"
+  },
+  {
+   "s": "이번 회의에서는 팀원들 사이의 의견 차이를 어떻게 좁힐지 논의했어요",
+   "t": "Bu toplantıda ekip üyeleri arasındaki görüş farklarının nasıl azaltılacağını tartıştık",
+   "l": "B2"
+  },
+  {
+   "s": "스트레스를 너무 많이 받으면 면역력이 떨어져서 쉽게 병에 걸릴 수 있어요",
+   "t": "Çok fazla stres yaşarsanız bağışıklığınız düşer ve kolayca hastalanabilirsiniz",
+   "l": "B2"
+  },
+  {
+   "s": "저는 이 정책이 장기적으로 사회에 긍정적인 영향을 줄 것이라고 생각해요",
+   "t": "Bence bu politika uzun vadede topluma olumlu bir etki yapacak",
+   "l": "B2"
+  },
+  {
+   "s": "면접에서 떨어진 후에도 포기하지 않고 다시 도전하기로 결심했습니다",
+   "t": "Mülakatta başarısız olduktan sonra bile pes etmeyip tekrar denemeye karar verdim",
+   "l": "B2"
+  },
+  {
+   "s": "요즘 젊은 세대는 결혼보다 자기 계발에 더 많은 관심을 가지고 있어요",
+   "t": "Bu günlerde genç nesil evlilikten çok kendini geliştirmeye ilgi duyuyor",
+   "l": "B2"
+  },
+  {
+   "s": "교수님께서는 논문을 쓸 때 반드시 출처를 정확하게 밝히라고 강조하셨어요",
+   "t": "Profesör makale yazarken kaynakları mutlaka doğru biçimde belirtmemizi vurguladı",
+   "l": "B2"
+  },
+  {
+   "s": "가족과 떨어져 혼자 살다 보니 외로움을 느끼는 순간이 많아졌어요",
+   "t": "Ailemden ayrı tek başıma yaşayınca yalnızlık hissettiğim anlar çoğaldı",
+   "l": "B2"
+  },
+  {
+   "s": "정부는 출산율을 높이기 위해 다양한 지원 제도를 마련하고 있습니다",
+   "t": "Hükümet doğum oranını artırmak için çeşitli destek sistemleri hazırlıyor",
+   "l": "B2"
+  },
+  {
+   "s": "그 회사는 직원들의 복지를 개선하겠다고 약속했지만 아직 달라진 게 없어요",
+   "t": "O şirket çalışanların refahını iyileştireceğine söz verdi ama henüz hiçbir şey değişmedi",
+   "l": "B2"
+  },
+  {
+   "s": "충분한 수면을 취하지 않으면 집중력이 떨어져서 일의 효율도 낮아집니다",
+   "t": "Yeterince uyumazsanız konsantrasyonunuz düşer ve iş verimliliğiniz de azalır",
+   "l": "B2"
+  },
+  {
+   "s": "저는 대학을 졸업하면 몇 년 동안 해외에서 일하면서 경험을 쌓고 싶어요",
+   "t": "Üniversiteden mezun olunca birkaç yıl yurt dışında çalışıp tecrübe kazanmak istiyorum",
+   "l": "B2"
+  },
+  {
+   "s": "장마철이 되면 집안의 습기를 제거하기 위해 제습기를 하루 종일 틀어 놓아야 한다",
+   "t": "Yağmur mevsimi gelince evdeki nemi gidermek için nem alma cihazını gün boyu açık tutmak gerekir",
+   "l": "C1"
+  },
+  {
+   "s": "그는 여행 일정을 꼼꼼하게 짰지만 예상치 못한 폭설 때문에 모든 계획이 틀어졌다",
+   "t": "Seyahat programını titizlikle hazırlamıştı ama beklenmedik yoğun kar yağışı yüzünden bütün planlar bozuldu",
+   "l": "C1"
+  },
+  {
+   "s": "요즘 물가가 너무 올라서 장을 볼 때마다 지출을 줄이려고 애쓰게 된다",
+   "t": "Son zamanlarda fiyatlar o kadar arttı ki her market alışverişinde harcamaları kısmaya çalışıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "주말에는 느긋하게 늦잠을 자고 나서 동네 카페에서 책을 읽는 것이 나의 낙이다",
+   "t": "Hafta sonları keyifle geç saate kadar uyuyup sonra mahalledeki kafede kitap okumak benim zevkim",
+   "l": "C1"
+  },
+  {
+   "s": "이 식당은 신선한 재료만을 고집하기 때문에 음식의 맛이 예전부터 한결같다",
+   "t": "Bu restoran yalnızca taze malzemede ısrar ettiği için yemeklerinin tadı eskiden beri hep aynı",
+   "l": "C1"
+  },
+  {
+   "s": "갑작스러운 한파로 수도관이 얼어붙는 바람에 이웃들이 모두 큰 불편을 겪었다",
+   "t": "Ani soğuk dalgası yüzünden su boruları donunca bütün komşular büyük sıkıntı çekti",
+   "l": "C1"
+  },
+  {
+   "s": "그녀는 해외 직구로 산 가구를 조립하느라 주말 내내 진땀을 뺐다",
+   "t": "Yurt dışından doğrudan sipariş ettiği mobilyayı monte etmekle uğraşırken bütün hafta sonu terledi",
+   "l": "C1"
+  },
+  {
+   "s": "비행기가 연착되는 바람에 우리는 공항에서 예정보다 세 시간이나 더 기다려야 했다",
+   "t": "Uçak rötar yaptığı için havalimanında planlanandan tam üç saat fazla beklemek zorunda kaldık",
+   "l": "C1"
+  },
+  {
+   "s": "집 안을 정리 정돈하다 보면 어느새 쓸모없는 물건이 산더미처럼 쌓여 있음을 깨닫게 된다",
+   "t": "Evi toparlarken, fark etmeden dağ gibi yığılmış işe yaramaz eşyalar olduğunu anlarsın",
+   "l": "C1"
+  },
+  {
+   "s": "전통 시장에서는 흥정을 잘하면 같은 물건을 훨씬 저렴한 가격에 살 수 있다",
+   "t": "Geleneksel pazarda iyi pazarlık yaparsan aynı ürünü çok daha ucuza alabilirsin",
+   "l": "C1"
+  },
+  {
+   "s": "소나기가 그치자마자 무지개가 떠올라 거리를 걷던 사람들이 모두 걸음을 멈추었다",
+   "t": "Sağanak diner dinmez gökkuşağı belirdi ve sokakta yürüyen herkes durdu",
+   "l": "C1"
+  },
+  {
+   "s": "요리 초보인 그는 레시피를 정확히 따라 했는데도 음식이 영 맛이 나지 않았다",
+   "t": "Yemek yapmakta acemi olan o, tarifi tam olarak uygulamasına rağmen yemek hiç lezzetli olmadı",
+   "l": "C1"
+  },
+  {
+   "s": "관광객이 몰리는 성수기를 피해서 여행하면 비용도 절약하고 한적한 분위기도 즐길 수 있다",
+   "t": "Turistlerin akın ettiği yoğun sezondan kaçınarak seyahat ederseniz hem tasarruf edebilir hem de sakin bir atmosferin tadını çıkarabilirsiniz",
+   "l": "C1"
+  },
+  {
+   "s": "그는 퇴근 후에 동네 공원을 한 바퀴 달리는 것을 일상의 활력소로 삼고 있다",
+   "t": "Mesaiden sonra mahalle parkında bir tur koşmayı günlük hayatının enerji kaynağı haline getirmiş",
+   "l": "C1"
+  },
+  {
+   "s": "가전제품을 새로 구입할 때는 에너지 효율 등급을 꼼꼼히 따져 보는 것이 현명하다",
+   "t": "Yeni bir ev aleti satın alırken enerji verimliliği sınıfına dikkatle bakmak akıllıca olur",
+   "l": "C1"
+  },
+  {
+   "s": "어머니는 김장철이 되면 온 가족이 모여 배추를 절이고 양념을 버무리는 전통을 지켜 왔다",
+   "t": "Annem kimchi mevsimi geldiğinde bütün ailenin toplanıp lahanayı tuzlayıp baharatı karıştırma geleneğini sürdürdü",
+   "l": "C1"
+  },
+  {
+   "s": "눈이 많이 내린 날에는 대중교통이 마비되어 출근길이 그야말로 전쟁터나 다름없다",
+   "t": "Yoğun kar yağan günlerde toplu taşıma felç olur ve işe gidiş yolu tam anlamıyla bir savaş alanına döner",
+   "l": "C1"
+  },
+  {
+   "s": "그들은 오랜 고민 끝에 도심의 아파트를 팔고 한적한 시골로 이사하기로 결심했다",
+   "t": "Uzun düşünmenin ardından şehir merkezindeki dairelerini satıp sakin bir kıra taşınmaya karar verdiler",
+   "l": "C1"
+  },
+  {
+   "s": "취미로 시작한 도자기 공예가 이제는 내 삶에서 없어서는 안 될 소중한 시간이 되었다",
+   "t": "Hobi olarak başladığım seramik sanatı artık hayatımda vazgeçilmez, değerli bir zaman dilimine dönüştü",
+   "l": "C1"
+  },
+  {
+   "s": "그는 지나치게 꼼꼼한 성격 때문에 작은 실수도 용납하지 못한다",
+   "t": "Aşırı titiz yapısı yüzünden küçük bir hatayı bile hoş göremez",
+   "l": "C1"
+  },
+  {
+   "s": "전례 없는 경제 위기가 사회 전반에 심각한 영향을 미치고 있다",
+   "t": "Eşi benzeri görülmemiş ekonomik kriz toplumun bütününü ciddi şekilde etkiliyor",
+   "l": "C1"
+  },
+  {
+   "s": "과도한 업무량은 직원들의 건강뿐 아니라 업무 효율까지 해칠 수 있다",
+   "t": "Aşırı iş yükü çalışanların sağlığına olduğu kadar iş verimliliğine de zarar verebilir",
+   "l": "C1"
+  },
+  {
+   "s": "그의 무책임한 발언은 팀원들 사이의 신뢰를 근본적으로 훼손했다",
+   "t": "Onun sorumsuz sözleri ekip üyeleri arasındaki güveni kökten zedeledi",
+   "l": "C1"
+  },
+  {
+   "s": "나는 내년에 대학원에 진학하여 사회학을 본격적으로 연구할 계획이다",
+   "t": "Önümüzdeki yıl yüksek lisansa başlayıp sosyolojiyi ciddi şekilde incelemeyi planlıyorum",
+   "l": "C1"
+  },
+  {
+   "s": "그녀는 오랫동안 억눌러 온 감정을 마침내 솔직하게 털어놓기로 결심했다",
+   "t": "Uzun süredir bastırdığı duygularını sonunda açıkça dile getirmeye karar verdi",
+   "l": "C1"
+  },
+  {
+   "s": "정부의 새로운 정책이 빈부 격차를 해소할 수 있을지는 의문이다",
+   "t": "Hükümetin yeni politikasının zengin ile yoksul arasındaki uçurumu giderip gideremeyeceği şüphelidir",
+   "l": "C1"
+  },
+  {
+   "s": "만성 스트레스를 방치하면 면역력이 떨어져 각종 질병에 걸리기 쉽다",
+   "t": "Kronik stres ihmal edilirse bağışıklık düşer ve çeşitli hastalıklara yakalanmak kolaylaşır",
+   "l": "C1"
+  },
+  {
+   "s": "그 교수는 학생들의 비판적 사고력을 기르는 데 가장 큰 가치를 둔다",
+   "t": "O profesör öğrencilerin eleştirel düşünme becerisini geliştirmeye en büyük değeri verir",
+   "l": "C1"
+  },
+  {
+   "s": "나는 그의 의견에 전적으로 동의하지는 않지만 일리가 있다고 생각한다",
+   "t": "Onun görüşüne tamamen katılmıyorum ama haklı bir yanı olduğunu düşünüyorum",
+   "l": "C1"
+  },
+  {
+   "s": "고령화 사회에 대비하기 위해서는 장기적이고 체계적인 복지 정책이 필요하다",
+   "t": "Yaşlanan topluma hazırlanmak için uzun vadeli ve sistemli bir refah politikası gereklidir",
+   "l": "C1"
+  },
+  {
+   "s": "그는 팀의 사기를 높이기 위해 모든 노력을 아끼지 않았다",
+   "t": "Takımın moralini yükseltmek için hiçbir çabadan kaçınmadı",
+   "l": "C1"
+  },
+  {
+   "s": "충분한 휴식 없이 무리하게 일하다가 결국 건강이 크게 악화되고 말았다",
+   "t": "Yeterince dinlenmeden zorlayarak çalışınca sağlığı sonunda ciddi şekilde bozuldu",
+   "l": "C1"
+  },
+  {
+   "s": "언론의 자유는 민주주의를 지탱하는 가장 중요한 기둥 가운데 하나이다",
+   "t": "Basın özgürlüğü demokrasiyi ayakta tutan en önemli sütunlardan biridir",
+   "l": "C1"
+  },
+  {
+   "s": "그녀는 예상치 못한 결과에 당황했지만 침착하게 상황을 수습하려고 노력했다",
+   "t": "Beklenmedik sonuç karşısında şaşırdı ama durumu sakince toparlamaya çalıştı",
+   "l": "C1"
+  },
+  {
+   "s": "이번 프로젝트를 성공적으로 마무리하려면 부서 간의 긴밀한 협력이 필수적이다",
+   "t": "Bu projeyi başarıyla tamamlamak için departmanlar arasında yakın işbirliği şarttır",
+   "l": "C1"
+  },
+  {
+   "s": "환경 오염 문제를 해결하기 위해서는 개인의 노력뿐 아니라 제도적 뒷받침도 중요하다",
+   "t": "Çevre kirliliği sorununu çözmek için bireysel çabaların yanı sıra kurumsal destek de önemlidir",
+   "l": "C1"
+  },
+  {
+   "s": "그는 비록 실패했지만 그 경험을 통해 자신의 한계를 뼈저리게 깨달았다",
+   "t": "Başarısız olmasına rağmen o deneyim sayesinde kendi sınırlarını iliklerine kadar anladı",
+   "l": "C1"
+  },
+  {
+   "s": "장기적인 안목으로 투자하지 않으면 눈앞의 이익에만 집착하게 되기 쉽다",
+   "t": "Uzun vadeli bir bakışla yatırım yapmazsanız yalnızca önünüzdeki kâra takılıp kalmak kolaydır",
+   "l": "C1"
+  }
+ ]
+}

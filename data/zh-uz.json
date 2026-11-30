@@ -1,0 +1,3855 @@
+{
+ "lang": "zh",
+ "ui": "uz",
+ "words": [
+  {
+   "w": "妈妈",
+   "t": "ona",
+   "e": "👩",
+   "l": "A1",
+   "p": "māma"
+  },
+  {
+   "w": "爸爸",
+   "t": "ota",
+   "e": "👨",
+   "l": "A1",
+   "p": "bàba"
+  },
+  {
+   "w": "哥哥",
+   "t": "aka",
+   "e": "👦",
+   "l": "A1",
+   "p": "gēge"
+  },
+  {
+   "w": "姐姐",
+   "t": "opa",
+   "e": "👧",
+   "l": "A1",
+   "p": "jiějie"
+  },
+  {
+   "w": "弟弟",
+   "t": "uka",
+   "e": "👦",
+   "l": "A1",
+   "p": "dìdi"
+  },
+  {
+   "w": "妹妹",
+   "t": "singil",
+   "e": "👧",
+   "l": "A1",
+   "p": "mèimei"
+  },
+  {
+   "w": "爷爷",
+   "t": "bobo",
+   "e": "👴",
+   "l": "A1",
+   "p": "yéye"
+  },
+  {
+   "w": "奶奶",
+   "t": "buvi",
+   "e": "👵",
+   "l": "A1",
+   "p": "nǎinai"
+  },
+  {
+   "w": "孩子",
+   "t": "bola",
+   "e": "🧒",
+   "l": "A1",
+   "p": "háizi"
+  },
+  {
+   "w": "朋友",
+   "t": "do'st",
+   "e": "🤝",
+   "l": "A1",
+   "p": "péngyou"
+  },
+  {
+   "w": "老师",
+   "t": "o'qituvchi",
+   "e": "🧑‍🏫",
+   "l": "A1",
+   "p": "lǎoshī"
+  },
+  {
+   "w": "医生",
+   "t": "shifokor",
+   "e": "🧑‍⚕️",
+   "l": "A1",
+   "p": "yīshēng"
+  },
+  {
+   "w": "家人",
+   "t": "oila a'zolari",
+   "e": "👪",
+   "l": "A1",
+   "p": "jiārén"
+  },
+  {
+   "w": "男人",
+   "t": "erkak",
+   "e": "👨",
+   "l": "A1",
+   "p": "nánrén"
+  },
+  {
+   "w": "女人",
+   "t": "ayol",
+   "e": "👩",
+   "l": "A1",
+   "p": "nǚrén"
+  },
+  {
+   "w": "头",
+   "t": "bosh",
+   "e": "",
+   "l": "A1",
+   "p": "tóu"
+  },
+  {
+   "w": "眼睛",
+   "t": "ko'z",
+   "e": "👁️",
+   "l": "A1",
+   "p": "yǎnjing"
+  },
+  {
+   "w": "耳朵",
+   "t": "quloq",
+   "e": "👂",
+   "l": "A1",
+   "p": "ěrduo"
+  },
+  {
+   "w": "鼻子",
+   "t": "burun",
+   "e": "👃",
+   "l": "A1",
+   "p": "bízi"
+  },
+  {
+   "w": "嘴",
+   "t": "og'iz",
+   "e": "👄",
+   "l": "A1",
+   "p": "zuǐ"
+  },
+  {
+   "w": "手",
+   "t": "qo'l",
+   "e": "✋",
+   "l": "A1",
+   "p": "shǒu"
+  },
+  {
+   "w": "脚",
+   "t": "oyoq",
+   "e": "🦶",
+   "l": "A1",
+   "p": "jiǎo"
+  },
+  {
+   "w": "身体",
+   "t": "tana",
+   "e": "🧍",
+   "l": "A1",
+   "p": "shēntǐ"
+  },
+  {
+   "w": "医院",
+   "t": "kasalxona",
+   "e": "🏥",
+   "l": "A1",
+   "p": "yīyuàn"
+  },
+  {
+   "w": "生病",
+   "t": "kasal bo'lmoq",
+   "e": "🤒",
+   "l": "A1",
+   "p": "shēngbìng"
+  },
+  {
+   "w": "发烧",
+   "t": "isitma",
+   "e": "🌡️",
+   "l": "A1",
+   "p": "fāshāo"
+  },
+  {
+   "w": "咳嗽",
+   "t": "yo'tal",
+   "e": "😷",
+   "l": "A1",
+   "p": "késou"
+  },
+  {
+   "w": "药",
+   "t": "dori",
+   "e": "💊",
+   "l": "A1",
+   "p": "yào"
+  },
+  {
+   "w": "疼",
+   "t": "og'riq",
+   "e": "🤕",
+   "l": "A1",
+   "p": "téng"
+  },
+  {
+   "w": "累",
+   "t": "charchagan",
+   "e": "😩",
+   "l": "A1",
+   "p": "lèi"
+  },
+  {
+   "w": "高兴",
+   "t": "xursand",
+   "e": "😊",
+   "l": "A1",
+   "p": "gāoxìng"
+  },
+  {
+   "w": "难过",
+   "t": "xafa",
+   "e": "😢",
+   "l": "A1",
+   "p": "nánguò"
+  },
+  {
+   "w": "生气",
+   "t": "jahldor",
+   "e": "😠",
+   "l": "A1",
+   "p": "shēngqì"
+  },
+  {
+   "w": "害怕",
+   "t": "qo'rqmoq",
+   "e": "😨",
+   "l": "A1",
+   "p": "hàipà"
+  },
+  {
+   "w": "喜欢",
+   "t": "yoqtirmoq",
+   "e": "👍",
+   "l": "A1",
+   "p": "xǐhuan"
+  },
+  {
+   "w": "爱",
+   "t": "sevmoq",
+   "e": "❤️",
+   "l": "A1",
+   "p": "ài"
+  },
+  {
+   "w": "好",
+   "t": "yaxshi",
+   "e": "👌",
+   "l": "A1",
+   "p": "hǎo"
+  },
+  {
+   "w": "聪明",
+   "t": "aqlli",
+   "e": "🧠",
+   "l": "A1",
+   "p": "cōngming"
+  },
+  {
+   "w": "漂亮",
+   "t": "chiroyli",
+   "e": "💃",
+   "l": "A1",
+   "p": "piàoliang"
+  },
+  {
+   "w": "帮助",
+   "t": "yordam bermoq",
+   "e": "🤲",
+   "l": "A1",
+   "p": "bāngzhù"
+  },
+  {
+   "w": "房子",
+   "t": "uy",
+   "e": "🏠",
+   "l": "A1",
+   "p": "fángzi"
+  },
+  {
+   "w": "门",
+   "t": "eshik",
+   "e": "🚪",
+   "l": "A1",
+   "p": "mén"
+  },
+  {
+   "w": "窗户",
+   "t": "deraza",
+   "e": "🪟",
+   "l": "A1",
+   "p": "chuānghu"
+  },
+  {
+   "w": "桌子",
+   "t": "stol",
+   "e": "",
+   "l": "A1",
+   "p": "zhuōzi"
+  },
+  {
+   "w": "椅子",
+   "t": "stul",
+   "e": "🪑",
+   "l": "A1",
+   "p": "yǐzi"
+  },
+  {
+   "w": "床",
+   "t": "karavot",
+   "e": "🛏️",
+   "l": "A1",
+   "p": "chuáng"
+  },
+  {
+   "w": "厨房",
+   "t": "oshxona",
+   "e": "🍳",
+   "l": "A1",
+   "p": "chúfáng"
+  },
+  {
+   "w": "面包",
+   "t": "non",
+   "e": "🍞",
+   "l": "A1",
+   "p": "miànbāo"
+  },
+  {
+   "w": "米饭",
+   "t": "guruch (pishirilgan)",
+   "e": "🍚",
+   "l": "A1",
+   "p": "mǐfàn"
+  },
+  {
+   "w": "面条",
+   "t": "lag'mon",
+   "e": "🍜",
+   "l": "A1",
+   "p": "miàntiáo"
+  },
+  {
+   "w": "鸡蛋",
+   "t": "tuxum",
+   "e": "🥚",
+   "l": "A1",
+   "p": "jīdàn"
+  },
+  {
+   "w": "苹果",
+   "t": "olma",
+   "e": "🍎",
+   "l": "A1",
+   "p": "píngguǒ"
+  },
+  {
+   "w": "水",
+   "t": "suv",
+   "e": "💧",
+   "l": "A1",
+   "p": "shuǐ"
+  },
+  {
+   "w": "茶",
+   "t": "choy",
+   "e": "🍵",
+   "l": "A1",
+   "p": "chá"
+  },
+  {
+   "w": "牛奶",
+   "t": "sut",
+   "e": "🥛",
+   "l": "A1",
+   "p": "niúnǎi"
+  },
+  {
+   "w": "衣服",
+   "t": "kiyim",
+   "e": "👕",
+   "l": "A1",
+   "p": "yīfu"
+  },
+  {
+   "w": "裤子",
+   "t": "shim",
+   "e": "👖",
+   "l": "A1",
+   "p": "kùzi"
+  },
+  {
+   "w": "鞋子",
+   "t": "poyabzal",
+   "e": "👟",
+   "l": "A1",
+   "p": "xiézi"
+  },
+  {
+   "w": "帽子",
+   "t": "shapka",
+   "e": "🧢",
+   "l": "A1",
+   "p": "màozi"
+  },
+  {
+   "w": "商店",
+   "t": "do'kon",
+   "e": "🏪",
+   "l": "A1",
+   "p": "shāngdiàn"
+  },
+  {
+   "w": "钱",
+   "t": "pul",
+   "e": "💰",
+   "l": "A1",
+   "p": "qián"
+  },
+  {
+   "w": "便宜",
+   "t": "arzon",
+   "e": "",
+   "l": "A1",
+   "p": "piányi"
+  },
+  {
+   "w": "贵",
+   "t": "qimmat",
+   "e": "",
+   "l": "A1",
+   "p": "guì"
+  },
+  {
+   "w": "城市",
+   "t": "shahar",
+   "e": "🏙️",
+   "l": "A1",
+   "p": "chéngshì"
+  },
+  {
+   "w": "学校",
+   "t": "maktab",
+   "e": "🏫",
+   "l": "A1",
+   "p": "xuéxiào"
+  },
+  {
+   "w": "公园",
+   "t": "bog'",
+   "e": "🌳",
+   "l": "A1",
+   "p": "gōngyuán"
+  },
+  {
+   "w": "汽车",
+   "t": "mashina",
+   "e": "🚗",
+   "l": "A1",
+   "p": "qìchē"
+  },
+  {
+   "w": "公共汽车",
+   "t": "avtobus",
+   "e": "🚌",
+   "l": "A1",
+   "p": "gōnggòng qìchē"
+  },
+  {
+   "w": "火车",
+   "t": "poyezd",
+   "e": "🚆",
+   "l": "A1",
+   "p": "huǒchē"
+  },
+  {
+   "w": "飞机",
+   "t": "samolyot",
+   "e": "✈️",
+   "l": "A1",
+   "p": "fēijī"
+  },
+  {
+   "w": "自行车",
+   "t": "velosiped",
+   "e": "🚲",
+   "l": "A1",
+   "p": "zìxíngchē"
+  },
+  {
+   "w": "地铁",
+   "t": "metro",
+   "e": "🚇",
+   "l": "A1",
+   "p": "dìtiě"
+  },
+  {
+   "w": "旅行",
+   "t": "sayohat",
+   "e": "🧳",
+   "l": "A1",
+   "p": "lǚxíng"
+  },
+  {
+   "w": "山",
+   "t": "tog'",
+   "e": "⛰️",
+   "l": "A1",
+   "p": "shān"
+  },
+  {
+   "w": "河",
+   "t": "daryo",
+   "e": "🏞️",
+   "l": "A1",
+   "p": "hé"
+  },
+  {
+   "w": "花",
+   "t": "gul",
+   "e": "🌸",
+   "l": "A1",
+   "p": "huā"
+  },
+  {
+   "w": "狗",
+   "t": "it",
+   "e": "🐶",
+   "l": "A1",
+   "p": "gǒu"
+  },
+  {
+   "w": "猫",
+   "t": "mushuk",
+   "e": "🐱",
+   "l": "A1",
+   "p": "māo"
+  },
+  {
+   "w": "下雨",
+   "t": "yomg'ir yog'moq",
+   "e": "🌧️",
+   "l": "A1",
+   "p": "xiàyǔ"
+  },
+  {
+   "w": "太阳",
+   "t": "quyosh",
+   "e": "☀️",
+   "l": "A1",
+   "p": "tàiyáng"
+  },
+  {
+   "w": "工作",
+   "t": "ish",
+   "e": "💼",
+   "l": "A1",
+   "p": "gōngzuò"
+  },
+  {
+   "w": "学习",
+   "t": "o'qish",
+   "e": "📚",
+   "l": "A1",
+   "p": "xuéxí"
+  },
+  {
+   "w": "学生",
+   "t": "talaba",
+   "e": "🧑‍🎓",
+   "l": "A1",
+   "p": "xuésheng"
+  },
+  {
+   "w": "电脑",
+   "t": "kompyuter",
+   "e": "💻",
+   "l": "A1",
+   "p": "diànnǎo"
+  },
+  {
+   "w": "手机",
+   "t": "telefon",
+   "e": "📱",
+   "l": "A1",
+   "p": "shǒujī"
+  },
+  {
+   "w": "时间",
+   "t": "vaqt",
+   "e": "⏰",
+   "l": "A1",
+   "p": "shíjiān"
+  },
+  {
+   "w": "今天",
+   "t": "bugun",
+   "e": "📅",
+   "l": "A1",
+   "p": "jīntiān"
+  },
+  {
+   "w": "明天",
+   "t": "ertaga",
+   "e": "",
+   "l": "A1",
+   "p": "míngtiān"
+  },
+  {
+   "w": "昨天",
+   "t": "kecha",
+   "e": "",
+   "l": "A1",
+   "p": "zuótiān"
+  },
+  {
+   "w": "现在",
+   "t": "hozir",
+   "e": "",
+   "l": "A1",
+   "p": "xiànzài"
+  },
+  {
+   "w": "每天",
+   "t": "har kuni",
+   "e": "",
+   "l": "A1",
+   "p": "měitiān"
+  },
+  {
+   "w": "买",
+   "t": "sotib olmoq",
+   "e": "🛒",
+   "l": "A1",
+   "p": "mǎi"
+  },
+  {
+   "w": "同事",
+   "t": "hamkasb",
+   "e": "👥",
+   "l": "A1",
+   "p": "tóngshì"
+  },
+  {
+   "w": "公司",
+   "t": "kompaniya",
+   "e": "🏢",
+   "l": "A1",
+   "p": "gōngsī"
+  },
+  {
+   "w": "音乐",
+   "t": "musiqa",
+   "e": "🎵",
+   "l": "A1",
+   "p": "yīnyuè"
+  },
+  {
+   "w": "唱歌",
+   "t": "qo'shiq aytmoq",
+   "e": "🎤",
+   "l": "A1",
+   "p": "chànggē"
+  },
+  {
+   "w": "跑步",
+   "t": "yugurmoq",
+   "e": "🏃",
+   "l": "A1",
+   "p": "pǎobù"
+  },
+  {
+   "w": "游泳",
+   "t": "suzmoq",
+   "e": "🏊",
+   "l": "A1",
+   "p": "yóuyǒng"
+  },
+  {
+   "w": "看书",
+   "t": "kitob o'qimoq",
+   "e": "📖",
+   "l": "A1",
+   "p": "kàn shū"
+  },
+  {
+   "w": "电影",
+   "t": "film",
+   "e": "🎬",
+   "l": "A1",
+   "p": "diànyǐng"
+  },
+  {
+   "w": "游戏",
+   "t": "o'yin",
+   "e": "🎮",
+   "l": "A1",
+   "p": "yóuxì"
+  },
+  {
+   "w": "想",
+   "t": "xohlamoq, o'ylamoq",
+   "e": "💭",
+   "l": "A1",
+   "p": "xiǎng"
+  },
+  {
+   "w": "去",
+   "t": "bormoq",
+   "e": "🚶",
+   "l": "A1",
+   "p": "qù"
+  },
+  {
+   "w": "来",
+   "t": "kelmoq",
+   "e": "",
+   "l": "A1",
+   "p": "lái"
+  },
+  {
+   "w": "说",
+   "t": "gapirmoq",
+   "e": "🗣️",
+   "l": "A1",
+   "p": "shuō"
+  },
+  {
+   "w": "写",
+   "t": "yozmoq",
+   "e": "✍️",
+   "l": "A1",
+   "p": "xiě"
+  },
+  {
+   "w": "忙",
+   "t": "band",
+   "e": "",
+   "l": "A1",
+   "p": "máng"
+  },
+  {
+   "w": "快",
+   "t": "tez",
+   "e": "",
+   "l": "A1",
+   "p": "kuài"
+  },
+  {
+   "w": "慢",
+   "t": "sekin",
+   "e": "🐢",
+   "l": "A1",
+   "p": "màn"
+  },
+  {
+   "w": "很",
+   "t": "juda",
+   "e": "",
+   "l": "A1",
+   "p": "hěn"
+  },
+  {
+   "w": "也",
+   "t": "ham, ham-da",
+   "e": "",
+   "l": "A1",
+   "p": "yě"
+  },
+  {
+   "w": "都",
+   "t": "hammasi",
+   "e": "",
+   "l": "A1",
+   "p": "dōu"
+  },
+  {
+   "w": "父母",
+   "t": "ota-ona",
+   "e": "👫",
+   "l": "A2",
+   "p": "fùmǔ"
+  },
+  {
+   "w": "丈夫",
+   "t": "er",
+   "e": "🤵",
+   "l": "A2",
+   "p": "zhàngfu"
+  },
+  {
+   "w": "妻子",
+   "t": "xotin",
+   "e": "👰",
+   "l": "A2",
+   "p": "qīzi"
+  },
+  {
+   "w": "邻居",
+   "t": "qo'shni",
+   "e": "🏘️",
+   "l": "A2",
+   "p": "línjū"
+  },
+  {
+   "w": "关系",
+   "t": "munosabat",
+   "e": "🤝",
+   "l": "A2",
+   "p": "guānxi"
+  },
+  {
+   "w": "嘴巴",
+   "t": "og'iz",
+   "e": "👄",
+   "l": "A2",
+   "p": "zuǐba"
+  },
+  {
+   "w": "肚子",
+   "t": "qorin",
+   "e": "",
+   "l": "A2",
+   "p": "dùzi"
+  },
+  {
+   "w": "健康",
+   "t": "sog'lik",
+   "e": "💪",
+   "l": "A2",
+   "p": "jiànkāng"
+  },
+  {
+   "w": "感冒",
+   "t": "shamollash",
+   "e": "🤧",
+   "l": "A2",
+   "p": "gǎnmào"
+  },
+  {
+   "w": "休息",
+   "t": "dam olmoq",
+   "e": "😴",
+   "l": "A2",
+   "p": "xiūxi"
+  },
+  {
+   "w": "担心",
+   "t": "xavotir olmoq",
+   "e": "😟",
+   "l": "A2",
+   "p": "dānxīn"
+  },
+  {
+   "w": "紧张",
+   "t": "hayajonli",
+   "e": "😰",
+   "l": "A2",
+   "p": "jǐnzhāng"
+  },
+  {
+   "w": "善良",
+   "t": "mehribon",
+   "e": "😇",
+   "l": "A2",
+   "p": "shànliáng"
+  },
+  {
+   "w": "努力",
+   "t": "mehnatkash",
+   "e": "🏋️",
+   "l": "A2",
+   "p": "nǔlì"
+  },
+  {
+   "w": "友好",
+   "t": "do'stona",
+   "e": "🤗",
+   "l": "A2",
+   "p": "yǒuhǎo"
+  },
+  {
+   "w": "关心",
+   "t": "g'amxo'rlik qilmoq",
+   "e": "💞",
+   "l": "A2",
+   "p": "guānxīn"
+  },
+  {
+   "w": "沙发",
+   "t": "divan",
+   "e": "🛋️",
+   "l": "A2",
+   "p": "shāfā"
+  },
+  {
+   "w": "冰箱",
+   "t": "muzlatgich",
+   "e": "🧊",
+   "l": "A2",
+   "p": "bīngxiāng"
+  },
+  {
+   "w": "咖啡",
+   "t": "kofe",
+   "e": "☕",
+   "l": "A2",
+   "p": "kāfēi"
+  },
+  {
+   "w": "饺子",
+   "t": "chuchvara",
+   "e": "🥟",
+   "l": "A2",
+   "p": "jiǎozi"
+  },
+  {
+   "w": "饿",
+   "t": "och",
+   "e": "",
+   "l": "A2",
+   "p": "è"
+  },
+  {
+   "w": "裙子",
+   "t": "yubka",
+   "e": "👗",
+   "l": "A2",
+   "p": "qúnzi"
+  },
+  {
+   "w": "外套",
+   "t": "palto",
+   "e": "🧥",
+   "l": "A2",
+   "p": "wàitào"
+  },
+  {
+   "w": "银行",
+   "t": "bank",
+   "e": "🏦",
+   "l": "A2",
+   "p": "yínháng"
+  },
+  {
+   "w": "出租车",
+   "t": "taksi",
+   "e": "🚕",
+   "l": "A2",
+   "p": "chūzūchē"
+  },
+  {
+   "w": "火车站",
+   "t": "vokzal",
+   "e": "🚉",
+   "l": "A2",
+   "p": "huǒchēzhàn"
+  },
+  {
+   "w": "机场",
+   "t": "aeroport",
+   "e": "🛫",
+   "l": "A2",
+   "p": "jīchǎng"
+  },
+  {
+   "w": "护照",
+   "t": "pasport",
+   "e": "🛂",
+   "l": "A2",
+   "p": "hùzhào"
+  },
+  {
+   "w": "行李",
+   "t": "yuk (bagaj)",
+   "e": "🧳",
+   "l": "A2",
+   "p": "xíngli"
+  },
+  {
+   "w": "酒店",
+   "t": "mehmonxona",
+   "e": "🏨",
+   "l": "A2",
+   "p": "jiǔdiàn"
+  },
+  {
+   "w": "森林",
+   "t": "o'rmon",
+   "e": "🌲",
+   "l": "A2",
+   "p": "sēnlín"
+  },
+  {
+   "w": "小狗",
+   "t": "kuchukcha",
+   "e": "🐶",
+   "l": "A2",
+   "p": "xiǎogǒu"
+  },
+  {
+   "w": "小鸟",
+   "t": "qush",
+   "e": "🐦",
+   "l": "A2",
+   "p": "xiǎoniǎo"
+  },
+  {
+   "w": "兔子",
+   "t": "quyon",
+   "e": "🐰",
+   "l": "A2",
+   "p": "tùzi"
+  },
+  {
+   "w": "下雪",
+   "t": "qor yog'moq",
+   "e": "❄️",
+   "l": "A2",
+   "p": "xiàxuě"
+  },
+  {
+   "w": "天气",
+   "t": "ob-havo",
+   "e": "🌤️",
+   "l": "A2",
+   "p": "tiānqì"
+  },
+  {
+   "w": "老板",
+   "t": "boshliq",
+   "e": "🧑‍💼",
+   "l": "A2",
+   "p": "lǎobǎn"
+  },
+  {
+   "w": "会议",
+   "t": "yig'ilish",
+   "e": "",
+   "l": "A2",
+   "p": "huìyì"
+  },
+  {
+   "w": "考试",
+   "t": "imtihon",
+   "e": "📝",
+   "l": "A2",
+   "p": "kǎoshì"
+  },
+  {
+   "w": "作业",
+   "t": "uy vazifasi",
+   "e": "📓",
+   "l": "A2",
+   "p": "zuòyè"
+  },
+  {
+   "w": "大学",
+   "t": "universitet",
+   "e": "🎓",
+   "l": "A2",
+   "p": "dàxué"
+  },
+  {
+   "w": "网络",
+   "t": "internet",
+   "e": "🌐",
+   "l": "A2",
+   "p": "wǎngluò"
+  },
+  {
+   "w": "邮件",
+   "t": "elektron xat",
+   "e": "📧",
+   "l": "A2",
+   "p": "yóujiàn"
+  },
+  {
+   "w": "照片",
+   "t": "surat",
+   "e": "📷",
+   "l": "A2",
+   "p": "zhàopiàn"
+  },
+  {
+   "w": "小时",
+   "t": "soat",
+   "e": "🕐",
+   "l": "A2",
+   "p": "xiǎoshí"
+  },
+  {
+   "w": "分钟",
+   "t": "daqiqa",
+   "e": "⏱️",
+   "l": "A2",
+   "p": "fēnzhōng"
+  },
+  {
+   "w": "花钱",
+   "t": "pul sarflash",
+   "e": "💸",
+   "l": "A2",
+   "p": "huāqián"
+  },
+  {
+   "w": "社会",
+   "t": "jamiyat",
+   "e": "",
+   "l": "A2",
+   "p": "shèhuì"
+  },
+  {
+   "w": "爱好",
+   "t": "hobbi",
+   "e": "🎨",
+   "l": "A2",
+   "p": "àihào"
+  },
+  {
+   "w": "跳舞",
+   "t": "raqs tushmoq",
+   "e": "💃",
+   "l": "A2",
+   "p": "tiàowǔ"
+  },
+  {
+   "w": "旅游",
+   "t": "sayohat qilmoq",
+   "e": "🧳",
+   "l": "A2",
+   "p": "lǚyóu"
+  },
+  {
+   "w": "打算",
+   "t": "rejalashtirmoq",
+   "e": "",
+   "l": "A2",
+   "p": "dǎsuàn"
+  },
+  {
+   "w": "需要",
+   "t": "kerak bo'lmoq",
+   "e": "",
+   "l": "A2",
+   "p": "xūyào"
+  },
+  {
+   "w": "重要",
+   "t": "muhim",
+   "e": "",
+   "l": "A2",
+   "p": "zhòngyào"
+  },
+  {
+   "w": "容易",
+   "t": "oson",
+   "e": "",
+   "l": "A2",
+   "p": "róngyì"
+  },
+  {
+   "w": "已经",
+   "t": "allaqachon",
+   "e": "",
+   "l": "A2",
+   "p": "yǐjīng"
+  },
+  {
+   "w": "马上",
+   "t": "hoziroq",
+   "e": "",
+   "l": "A2",
+   "p": "mǎshàng"
+  },
+  {
+   "w": "亲戚",
+   "t": "qarindosh",
+   "e": "",
+   "l": "B1",
+   "p": "qīnqi"
+  },
+  {
+   "w": "性格",
+   "t": "xarakter",
+   "e": "",
+   "l": "B1",
+   "p": "xìnggé"
+  },
+  {
+   "w": "脾气",
+   "t": "jahl, fe'l",
+   "e": "",
+   "l": "B1",
+   "p": "píqi"
+  },
+  {
+   "w": "感情",
+   "t": "his-tuyg'u",
+   "e": "",
+   "l": "B1",
+   "p": "gǎnqíng"
+  },
+  {
+   "w": "信任",
+   "t": "ishonch",
+   "e": "",
+   "l": "B1",
+   "p": "xìnrèn"
+  },
+  {
+   "w": "尊重",
+   "t": "hurmat qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zūnzhòng"
+  },
+  {
+   "w": "照顾",
+   "t": "qaramoq, g'amxo'rlik qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "zhàogu"
+  },
+  {
+   "w": "误会",
+   "t": "noto'g'ri tushunish",
+   "e": "",
+   "l": "B1",
+   "p": "wùhuì"
+  },
+  {
+   "w": "吵架",
+   "t": "janjallashmoq",
+   "e": "",
+   "l": "B1",
+   "p": "chǎojià"
+  },
+  {
+   "w": "道歉",
+   "t": "kechirim so'ramoq",
+   "e": "",
+   "l": "B1",
+   "p": "dàoqiàn"
+  },
+  {
+   "w": "原谅",
+   "t": "kechirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "yuánliàng"
+  },
+  {
+   "w": "害羞",
+   "t": "uyatchan",
+   "e": "",
+   "l": "B1",
+   "p": "hàixiū"
+  },
+  {
+   "w": "自信",
+   "t": "o'ziga ishongan",
+   "e": "",
+   "l": "B1",
+   "p": "zìxìn"
+  },
+  {
+   "w": "耐心",
+   "t": "sabr-toqat",
+   "e": "",
+   "l": "B1",
+   "p": "nàixīn"
+  },
+  {
+   "w": "诚实",
+   "t": "halol",
+   "e": "",
+   "l": "B1",
+   "p": "chéngshí"
+  },
+  {
+   "w": "勇敢",
+   "t": "jasur",
+   "e": "",
+   "l": "B1",
+   "p": "yǒnggǎn"
+  },
+  {
+   "w": "小气",
+   "t": "qizg'anchiq",
+   "e": "",
+   "l": "B1",
+   "p": "xiǎoqi"
+  },
+  {
+   "w": "嫉妒",
+   "t": "hasad qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "jídù"
+  },
+  {
+   "w": "失望",
+   "t": "hafsalasi pir bo'lmoq",
+   "e": "",
+   "l": "B1",
+   "p": "shīwàng"
+  },
+  {
+   "w": "孤独",
+   "t": "yolg'iz",
+   "e": "",
+   "l": "B1",
+   "p": "gūdú"
+  },
+  {
+   "w": "压力",
+   "t": "stress, bosim",
+   "e": "",
+   "l": "B1",
+   "p": "yālì"
+  },
+  {
+   "w": "心情",
+   "t": "kayfiyat",
+   "e": "",
+   "l": "B1",
+   "p": "xīnqíng"
+  },
+  {
+   "w": "症状",
+   "t": "alomat",
+   "e": "",
+   "l": "B1",
+   "p": "zhèngzhuàng"
+  },
+  {
+   "w": "过敏",
+   "t": "allergiya",
+   "e": "",
+   "l": "B1",
+   "p": "guòmǐn"
+  },
+  {
+   "w": "受伤",
+   "t": "jarohat olmoq",
+   "e": "",
+   "l": "B1",
+   "p": "shòushāng"
+  },
+  {
+   "w": "恢复",
+   "t": "tuzalmoq",
+   "e": "",
+   "l": "B1",
+   "p": "huīfù"
+  },
+  {
+   "w": "锻炼",
+   "t": "mashq qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "duànliàn"
+  },
+  {
+   "w": "睡眠",
+   "t": "uyqu",
+   "e": "",
+   "l": "B1",
+   "p": "shuìmián"
+  },
+  {
+   "w": "皮肤",
+   "t": "teri",
+   "e": "",
+   "l": "B1",
+   "p": "pífū"
+  },
+  {
+   "w": "肩膀",
+   "t": "yelka",
+   "e": "",
+   "l": "B1",
+   "p": "jiānbǎng"
+  },
+  {
+   "w": "身材",
+   "t": "qomat",
+   "e": "",
+   "l": "B1",
+   "p": "shēncái"
+  },
+  {
+   "w": "青少年",
+   "t": "o'smir",
+   "e": "",
+   "l": "B1",
+   "p": "qīngshàonián"
+  },
+  {
+   "w": "成年人",
+   "t": "kattalar",
+   "e": "",
+   "l": "B1",
+   "p": "chéngniánrén"
+  },
+  {
+   "w": "公寓",
+   "t": "kvartira",
+   "e": "",
+   "l": "B1",
+   "p": "gōngyù"
+  },
+  {
+   "w": "装修",
+   "t": "ta'mirlash",
+   "e": "",
+   "l": "B1",
+   "p": "zhuāngxiū"
+  },
+  {
+   "w": "家具",
+   "t": "mebel",
+   "e": "",
+   "l": "B1",
+   "p": "jiājù"
+  },
+  {
+   "w": "租房",
+   "t": "uy ijaraga olish",
+   "e": "",
+   "l": "B1",
+   "p": "zūfáng"
+  },
+  {
+   "w": "餐厅",
+   "t": "restoran",
+   "e": "",
+   "l": "B1",
+   "p": "cāntīng"
+  },
+  {
+   "w": "口味",
+   "t": "did, ta'm",
+   "e": "",
+   "l": "B1",
+   "p": "kǒuwèi"
+  },
+  {
+   "w": "新鲜",
+   "t": "yangi, toza",
+   "e": "",
+   "l": "B1",
+   "p": "xīnxiān"
+  },
+  {
+   "w": "饮料",
+   "t": "ichimlik",
+   "e": "",
+   "l": "B1",
+   "p": "yǐnliào"
+  },
+  {
+   "w": "外卖",
+   "t": "yetkazib berish ovqati",
+   "e": "",
+   "l": "B1",
+   "p": "wàimài"
+  },
+  {
+   "w": "减肥",
+   "t": "ozish",
+   "e": "",
+   "l": "B1",
+   "p": "jiǎnféi"
+  },
+  {
+   "w": "围巾",
+   "t": "sharf",
+   "e": "",
+   "l": "B1",
+   "p": "wéijīn"
+  },
+  {
+   "w": "合适",
+   "t": "mos, to'g'ri keladigan",
+   "e": "",
+   "l": "B1",
+   "p": "héshì"
+  },
+  {
+   "w": "试穿",
+   "t": "kiyib ko'rish",
+   "e": "",
+   "l": "B1",
+   "p": "shìchuān"
+  },
+  {
+   "w": "打折",
+   "t": "chegirma qilish",
+   "e": "",
+   "l": "B1",
+   "p": "dǎzhé"
+  },
+  {
+   "w": "价格",
+   "t": "narx",
+   "e": "",
+   "l": "B1",
+   "p": "jiàgé"
+  },
+  {
+   "w": "退货",
+   "t": "tovarni qaytarish",
+   "e": "",
+   "l": "B1",
+   "p": "tuìhuò"
+  },
+  {
+   "w": "商场",
+   "t": "savdo markazi",
+   "e": "",
+   "l": "B1",
+   "p": "shāngchǎng"
+  },
+  {
+   "w": "顾客",
+   "t": "mijoz",
+   "e": "",
+   "l": "B1",
+   "p": "gùkè"
+  },
+  {
+   "w": "市中心",
+   "t": "shahar markazi",
+   "e": "",
+   "l": "B1",
+   "p": "shìzhōngxīn"
+  },
+  {
+   "w": "路口",
+   "t": "chorraha",
+   "e": "",
+   "l": "B1",
+   "p": "lùkǒu"
+  },
+  {
+   "w": "污染",
+   "t": "ifloslanish",
+   "e": "",
+   "l": "B1",
+   "p": "wūrǎn"
+  },
+  {
+   "w": "堵车",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "B1",
+   "p": "dǔchē"
+  },
+  {
+   "w": "换乘",
+   "t": "almashib minish",
+   "e": "",
+   "l": "B1",
+   "p": "huànchéng"
+  },
+  {
+   "w": "高铁",
+   "t": "tezyurar poyezd",
+   "e": "",
+   "l": "B1",
+   "p": "gāotiě"
+  },
+  {
+   "w": "航班",
+   "t": "reys",
+   "e": "",
+   "l": "B1",
+   "p": "hángbān"
+  },
+  {
+   "w": "预订",
+   "t": "oldindan bron qilish",
+   "e": "",
+   "l": "B1",
+   "p": "yùdìng"
+  },
+  {
+   "w": "景点",
+   "t": "diqqatga sazovor joy",
+   "e": "",
+   "l": "B1",
+   "p": "jǐngdiǎn"
+  },
+  {
+   "w": "风景",
+   "t": "manzara",
+   "e": "",
+   "l": "B1",
+   "p": "fēngjǐng"
+  },
+  {
+   "w": "空气",
+   "t": "havo",
+   "e": "",
+   "l": "B1",
+   "p": "kōngqì"
+  },
+  {
+   "w": "保护",
+   "t": "himoya qilish",
+   "e": "",
+   "l": "B1",
+   "p": "bǎohù"
+  },
+  {
+   "w": "野生动物",
+   "t": "yovvoyi hayvonlar",
+   "e": "",
+   "l": "B1",
+   "p": "yěshēng dòngwù"
+  },
+  {
+   "w": "宠物",
+   "t": "uy hayvoni",
+   "e": "",
+   "l": "B1",
+   "p": "chǒngwù"
+  },
+  {
+   "w": "天气预报",
+   "t": "ob-havo prognozi",
+   "e": "",
+   "l": "B1",
+   "p": "tiānqì yùbào"
+  },
+  {
+   "w": "暴雨",
+   "t": "jala",
+   "e": "",
+   "l": "B1",
+   "p": "bàoyǔ"
+  },
+  {
+   "w": "气温",
+   "t": "havo harorati",
+   "e": "",
+   "l": "B1",
+   "p": "qìwēn"
+  },
+  {
+   "w": "经验",
+   "t": "tajriba",
+   "e": "",
+   "l": "B1",
+   "p": "jīngyàn"
+  },
+  {
+   "w": "决定",
+   "t": "qaror",
+   "e": "",
+   "l": "B1",
+   "p": "juédìng"
+  },
+  {
+   "w": "提高",
+   "t": "yaxshilamoq, oshirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "tígāo"
+  },
+  {
+   "w": "面试",
+   "t": "intervyu",
+   "e": "",
+   "l": "B1",
+   "p": "miànshì"
+  },
+  {
+   "w": "工资",
+   "t": "ish haqi",
+   "e": "",
+   "l": "B1",
+   "p": "gōngzī"
+  },
+  {
+   "w": "加班",
+   "t": "qo'shimcha ishlamoq",
+   "e": "",
+   "l": "B1",
+   "p": "jiābān"
+  },
+  {
+   "w": "申请",
+   "t": "ariza bermoq",
+   "e": "",
+   "l": "B1",
+   "p": "shēnqǐng"
+  },
+  {
+   "w": "专业",
+   "t": "mutaxassislik",
+   "e": "",
+   "l": "B1",
+   "p": "zhuānyè"
+  },
+  {
+   "w": "成绩",
+   "t": "natija, baho",
+   "e": "",
+   "l": "B1",
+   "p": "chéngjì"
+  },
+  {
+   "w": "复习",
+   "t": "takrorlamoq",
+   "e": "",
+   "l": "B1",
+   "p": "fùxí"
+  },
+  {
+   "w": "练习",
+   "t": "mashq qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "liànxí"
+  },
+  {
+   "w": "毕业",
+   "t": "bitirmoq",
+   "e": "",
+   "l": "B1",
+   "p": "bìyè"
+  },
+  {
+   "w": "奖学金",
+   "t": "stipendiya",
+   "e": "",
+   "l": "B1",
+   "p": "jiǎngxuéjīn"
+  },
+  {
+   "w": "软件",
+   "t": "dasturiy ta'minot",
+   "e": "",
+   "l": "B1",
+   "p": "ruǎnjiàn"
+  },
+  {
+   "w": "密码",
+   "t": "parol",
+   "e": "",
+   "l": "B1",
+   "p": "mìmǎ"
+  },
+  {
+   "w": "下载",
+   "t": "yuklab olmoq",
+   "e": "",
+   "l": "B1",
+   "p": "xiàzài"
+  },
+  {
+   "w": "充电",
+   "t": "zaryadlamoq",
+   "e": "",
+   "l": "B1",
+   "p": "chōngdiàn"
+  },
+  {
+   "w": "浪费",
+   "t": "isrof qilmoq",
+   "e": "",
+   "l": "B1",
+   "p": "làngfèi"
+  },
+  {
+   "w": "按时",
+   "t": "o'z vaqtida",
+   "e": "",
+   "l": "B1",
+   "p": "ànshí"
+  },
+  {
+   "w": "迟到",
+   "t": "kechikmoq",
+   "e": "",
+   "l": "B1",
+   "p": "chídào"
+  },
+  {
+   "w": "计划",
+   "t": "reja",
+   "e": "",
+   "l": "B1",
+   "p": "jìhuà"
+  },
+  {
+   "w": "节省",
+   "t": "tejamoq",
+   "e": "",
+   "l": "B1",
+   "p": "jiéshěng"
+  },
+  {
+   "w": "信用卡",
+   "t": "kredit karta",
+   "e": "",
+   "l": "B1",
+   "p": "xìnyòngkǎ"
+  },
+  {
+   "w": "环境",
+   "t": "atrof-muhit",
+   "e": "",
+   "l": "B1",
+   "p": "huánjìng"
+  },
+  {
+   "w": "交通",
+   "t": "transport, harakat",
+   "e": "",
+   "l": "B1",
+   "p": "jiāotōng"
+  },
+  {
+   "w": "志愿者",
+   "t": "ko'ngilli",
+   "e": "",
+   "l": "B1",
+   "p": "zhìyuànzhě"
+  },
+  {
+   "w": "摄影",
+   "t": "fotografiya",
+   "e": "",
+   "l": "B1",
+   "p": "shèyǐng"
+  },
+  {
+   "w": "相信",
+   "t": "ishonmoq",
+   "e": "",
+   "l": "B1",
+   "p": "xiāngxìn"
+  },
+  {
+   "w": "终于",
+   "t": "nihoyat",
+   "e": "",
+   "l": "B1",
+   "p": "zhōngyú"
+  },
+  {
+   "w": "夫妻",
+   "t": "er-xotin",
+   "e": "",
+   "l": "B2",
+   "p": "fūqī"
+  },
+  {
+   "w": "后代",
+   "t": "avlod",
+   "e": "",
+   "l": "B2",
+   "p": "hòudài"
+  },
+  {
+   "w": "监护人",
+   "t": "vasiy",
+   "e": "",
+   "l": "B2",
+   "p": "jiānhùrén"
+  },
+  {
+   "w": "肌肉",
+   "t": "mushak",
+   "e": "",
+   "l": "B2",
+   "p": "jīròu"
+  },
+  {
+   "w": "关节",
+   "t": "bo'g'im",
+   "e": "",
+   "l": "B2",
+   "p": "guānjié"
+  },
+  {
+   "w": "血管",
+   "t": "qon tomiri",
+   "e": "",
+   "l": "B2",
+   "p": "xuèguǎn"
+  },
+  {
+   "w": "免疫力",
+   "t": "immunitet",
+   "e": "",
+   "l": "B2",
+   "p": "miǎnyìlì"
+  },
+  {
+   "w": "康复",
+   "t": "sog'ayish",
+   "e": "",
+   "l": "B2",
+   "p": "kāngfù"
+  },
+  {
+   "w": "疲劳",
+   "t": "charchoq",
+   "e": "",
+   "l": "B2",
+   "p": "píláo"
+  },
+  {
+   "w": "失眠",
+   "t": "uyqusizlik",
+   "e": "",
+   "l": "B2",
+   "p": "shīmián"
+  },
+  {
+   "w": "焦虑",
+   "t": "tashvish",
+   "e": "",
+   "l": "B2",
+   "p": "jiāolǜ"
+  },
+  {
+   "w": "沮丧",
+   "t": "tushkunlik",
+   "e": "",
+   "l": "B2",
+   "p": "jǔsàng"
+  },
+  {
+   "w": "自豪",
+   "t": "faxrlanish",
+   "e": "",
+   "l": "B2",
+   "p": "zìháo"
+  },
+  {
+   "w": "惭愧",
+   "t": "uyalish",
+   "e": "",
+   "l": "B2",
+   "p": "cánkuì"
+  },
+  {
+   "w": "感激",
+   "t": "minnatdor",
+   "e": "",
+   "l": "B2",
+   "p": "gǎnjī"
+  },
+  {
+   "w": "愤怒",
+   "t": "g'azab",
+   "e": "",
+   "l": "B2",
+   "p": "fènnù"
+  },
+  {
+   "w": "固执",
+   "t": "o'jar",
+   "e": "",
+   "l": "B2",
+   "p": "gùzhí"
+  },
+  {
+   "w": "谦虚",
+   "t": "kamtar",
+   "e": "",
+   "l": "B2",
+   "p": "qiānxū"
+  },
+  {
+   "w": "自私",
+   "t": "xudbin",
+   "e": "",
+   "l": "B2",
+   "p": "zìsī"
+  },
+  {
+   "w": "慷慨",
+   "t": "saxiy",
+   "e": "",
+   "l": "B2",
+   "p": "kāngkǎi"
+  },
+  {
+   "w": "内向",
+   "t": "ichkarigir",
+   "e": "",
+   "l": "B2",
+   "p": "nèixiàng"
+  },
+  {
+   "w": "乐观",
+   "t": "optimistik",
+   "e": "",
+   "l": "B2",
+   "p": "lèguān"
+  },
+  {
+   "w": "矛盾",
+   "t": "ziddiyat",
+   "e": "",
+   "l": "B2",
+   "p": "máodùn"
+  },
+  {
+   "w": "和解",
+   "t": "yarashish",
+   "e": "",
+   "l": "B2",
+   "p": "héjiě"
+  },
+  {
+   "w": "依赖",
+   "t": "qaramlik",
+   "e": "",
+   "l": "B2",
+   "p": "yīlài"
+  },
+  {
+   "w": "支持",
+   "t": "qo'llab-quvvatlash",
+   "e": "",
+   "l": "B2",
+   "p": "zhīchí"
+  },
+  {
+   "w": "关怀",
+   "t": "g'amxo'rlik",
+   "e": "",
+   "l": "B2",
+   "p": "guānhuái"
+  },
+  {
+   "w": "租金",
+   "t": "ijara haqi",
+   "e": "",
+   "l": "B2",
+   "p": "zūjīn"
+  },
+  {
+   "w": "阳台",
+   "t": "balkon",
+   "e": "",
+   "l": "B2",
+   "p": "yángtái"
+  },
+  {
+   "w": "食材",
+   "t": "oziq-ovqat mahsulotlari",
+   "e": "",
+   "l": "B2",
+   "p": "shícái"
+  },
+  {
+   "w": "调料",
+   "t": "ziravor",
+   "e": "",
+   "l": "B2",
+   "p": "tiáoliào"
+  },
+  {
+   "w": "营养",
+   "t": "oziqlanish",
+   "e": "",
+   "l": "B2",
+   "p": "yíngyǎng"
+  },
+  {
+   "w": "合身",
+   "t": "qomatga mos",
+   "e": "",
+   "l": "B2",
+   "p": "héshēn"
+  },
+  {
+   "w": "时尚",
+   "t": "zamonaviy",
+   "e": "",
+   "l": "B2",
+   "p": "shíshàng"
+  },
+  {
+   "w": "折扣",
+   "t": "chegirma",
+   "e": "",
+   "l": "B2",
+   "p": "zhékòu"
+  },
+  {
+   "w": "讨价还价",
+   "t": "savdolashish",
+   "e": "",
+   "l": "B2",
+   "p": "tǎojià huánjià"
+  },
+  {
+   "w": "收据",
+   "t": "kvitansiya",
+   "e": "",
+   "l": "B2",
+   "p": "shōujù"
+  },
+  {
+   "w": "郊区",
+   "t": "shahar atrofi",
+   "e": "",
+   "l": "B2",
+   "p": "jiāoqū"
+  },
+  {
+   "w": "十字路口",
+   "t": "chorraha",
+   "e": "",
+   "l": "B2",
+   "p": "shízì lùkǒu"
+  },
+  {
+   "w": "导游",
+   "t": "gid",
+   "e": "",
+   "l": "B2",
+   "p": "dǎoyóu"
+  },
+  {
+   "w": "瀑布",
+   "t": "sharshara",
+   "e": "",
+   "l": "B2",
+   "p": "pùbù"
+  },
+  {
+   "w": "濒危",
+   "t": "yo'qolib borayotgan",
+   "e": "",
+   "l": "B2",
+   "p": "bīnwēi"
+  },
+  {
+   "w": "老鹰",
+   "t": "burgut",
+   "e": "",
+   "l": "B2",
+   "p": "lǎoyīng"
+  },
+  {
+   "w": "鲸鱼",
+   "t": "kit",
+   "e": "",
+   "l": "B2",
+   "p": "jīngyú"
+  },
+  {
+   "w": "暴风雨",
+   "t": "bo'ron",
+   "e": "",
+   "l": "B2",
+   "p": "bàofēngyǔ"
+  },
+  {
+   "w": "干旱",
+   "t": "qurg'oqchilik",
+   "e": "",
+   "l": "B2",
+   "p": "gānhàn"
+  },
+  {
+   "w": "谈判",
+   "t": "muzokara qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "tánpàn"
+  },
+  {
+   "w": "后果",
+   "t": "oqibat",
+   "e": "",
+   "l": "B2",
+   "p": "hòuguǒ"
+  },
+  {
+   "w": "勉强",
+   "t": "istamaygina",
+   "e": "",
+   "l": "B2",
+   "p": "miǎnqiǎng"
+  },
+  {
+   "w": "招聘",
+   "t": "ishga yollash",
+   "e": "",
+   "l": "B2",
+   "p": "zhāopìn"
+  },
+  {
+   "w": "薪水",
+   "t": "maosh",
+   "e": "",
+   "l": "B2",
+   "p": "xīnshui"
+  },
+  {
+   "w": "升职",
+   "t": "lavozimi ko'tarilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "shēngzhí"
+  },
+  {
+   "w": "辞职",
+   "t": "ishdan bo'shamoq",
+   "e": "",
+   "l": "B2",
+   "p": "cízhí"
+  },
+  {
+   "w": "论文",
+   "t": "ilmiy maqola",
+   "e": "",
+   "l": "B2",
+   "p": "lùnwén"
+  },
+  {
+   "w": "人工智能",
+   "t": "sun'iy intellekt",
+   "e": "",
+   "l": "B2",
+   "p": "réngōng zhìnéng"
+  },
+  {
+   "w": "期限",
+   "t": "muddat",
+   "e": "",
+   "l": "B2",
+   "p": "qīxiàn"
+  },
+  {
+   "w": "效率",
+   "t": "samaradorlik",
+   "e": "",
+   "l": "B2",
+   "p": "xiàolǜ"
+  },
+  {
+   "w": "预算",
+   "t": "byudjet",
+   "e": "",
+   "l": "B2",
+   "p": "yùsuàn"
+  },
+  {
+   "w": "投资",
+   "t": "investitsiya qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "tóuzī"
+  },
+  {
+   "w": "贷款",
+   "t": "kredit",
+   "e": "",
+   "l": "B2",
+   "p": "dàikuǎn"
+  },
+  {
+   "w": "通货膨胀",
+   "t": "inflyatsiya",
+   "e": "",
+   "l": "B2",
+   "p": "tōnghuò péngzhàng"
+  },
+  {
+   "w": "消费",
+   "t": "iste'mol qilmoq",
+   "e": "",
+   "l": "B2",
+   "p": "xiāofèi"
+  },
+  {
+   "w": "差距",
+   "t": "farq",
+   "e": "",
+   "l": "B2",
+   "p": "chājù"
+  },
+  {
+   "w": "徒步",
+   "t": "piyoda sayohat",
+   "e": "",
+   "l": "B2",
+   "p": "túbù"
+  },
+  {
+   "w": "珍惜",
+   "t": "qadrlamoq",
+   "e": "",
+   "l": "B2",
+   "p": "zhēnxī"
+  },
+  {
+   "w": "克服",
+   "t": "yengmoq",
+   "e": "",
+   "l": "B2",
+   "p": "kèfú"
+  },
+  {
+   "w": "坚持",
+   "t": "qat'iyat bilan davom etmoq",
+   "e": "",
+   "l": "B2",
+   "p": "jiānchí"
+  },
+  {
+   "w": "明显",
+   "t": "aniq",
+   "e": "",
+   "l": "B2",
+   "p": "míngxiǎn"
+  },
+  {
+   "w": "逐渐",
+   "t": "asta-sekin",
+   "e": "",
+   "l": "B2",
+   "p": "zhújiàn"
+  },
+  {
+   "w": "到底",
+   "t": "axir",
+   "e": "",
+   "l": "B2",
+   "p": "dàodǐ"
+  },
+  {
+   "w": "灵活",
+   "t": "moslashuvchan",
+   "e": "",
+   "l": "B2",
+   "p": "línghuó"
+  },
+  {
+   "w": "憔悴",
+   "t": "holdan toygan, ozg'in",
+   "e": "",
+   "l": "C1",
+   "p": "qiáocuì"
+  },
+  {
+   "w": "忧郁",
+   "t": "g'amgin, mahzun",
+   "e": "",
+   "l": "C1",
+   "p": "yōuyù"
+  },
+  {
+   "w": "倔强",
+   "t": "o'jar",
+   "e": "",
+   "l": "C1",
+   "p": "juéjiàng"
+  },
+  {
+   "w": "吝啬",
+   "t": "xasis",
+   "e": "",
+   "l": "C1",
+   "p": "lìnsè"
+  },
+  {
+   "w": "傲慢",
+   "t": "takabbur",
+   "e": "",
+   "l": "C1",
+   "p": "àomàn"
+  },
+  {
+   "w": "孤僻",
+   "t": "o'zini olib qochuvchi",
+   "e": "",
+   "l": "C1",
+   "p": "gūpì"
+  },
+  {
+   "w": "开朗",
+   "t": "ochiq ko'ngil",
+   "e": "",
+   "l": "C1",
+   "p": "kāilǎng"
+  },
+  {
+   "w": "体贴",
+   "t": "e'tiborli",
+   "e": "",
+   "l": "C1",
+   "p": "tǐtiē"
+  },
+  {
+   "w": "抚养",
+   "t": "tarbiyalab katta qilish",
+   "e": "",
+   "l": "C1",
+   "p": "fǔyǎng"
+  },
+  {
+   "w": "赡养",
+   "t": "qariyalarni boqish",
+   "e": "",
+   "l": "C1",
+   "p": "shànyǎng"
+  },
+  {
+   "w": "思念",
+   "t": "sog'inch",
+   "e": "",
+   "l": "C1",
+   "p": "sīniàn"
+  },
+  {
+   "w": "愧疚",
+   "t": "vijdon azobi",
+   "e": "",
+   "l": "C1",
+   "p": "kuìjiù"
+  },
+  {
+   "w": "疲惫",
+   "t": "horg'in",
+   "e": "",
+   "l": "C1",
+   "p": "píbèi"
+  },
+  {
+   "w": "脊椎",
+   "t": "umurtqa",
+   "e": "",
+   "l": "C1",
+   "p": "jǐzhuī"
+  },
+  {
+   "w": "心脏",
+   "t": "yurak",
+   "e": "",
+   "l": "C1",
+   "p": "xīnzàng"
+  },
+  {
+   "w": "皱纹",
+   "t": "ajin",
+   "e": "",
+   "l": "C1",
+   "p": "zhòuwén"
+  },
+  {
+   "w": "体魄",
+   "t": "jismoniy quvvat",
+   "e": "",
+   "l": "C1",
+   "p": "tǐpò"
+  },
+  {
+   "w": "姿态",
+   "t": "qomat, holat",
+   "e": "",
+   "l": "C1",
+   "p": "zītài"
+  },
+  {
+   "w": "默契",
+   "t": "o'zaro tushunish",
+   "e": "",
+   "l": "C1",
+   "p": "mòqì"
+  },
+  {
+   "w": "隔阂",
+   "t": "ko'ngil uzoqligi",
+   "e": "",
+   "l": "C1",
+   "p": "géhé"
+  },
+  {
+   "w": "信赖",
+   "t": "ishonch",
+   "e": "",
+   "l": "C1",
+   "p": "xìnlài"
+  },
+  {
+   "w": "背叛",
+   "t": "xiyonat qilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "bèipàn"
+  },
+  {
+   "w": "溺爱",
+   "t": "erkalatib buzmoq",
+   "e": "",
+   "l": "C1",
+   "p": "nì'ài"
+  },
+  {
+   "w": "沉稳",
+   "t": "vazmin",
+   "e": "",
+   "l": "C1",
+   "p": "chénwěn"
+  },
+  {
+   "w": "敏感",
+   "t": "sezgir",
+   "e": "",
+   "l": "C1",
+   "p": "mǐngǎn"
+  },
+  {
+   "w": "心疼",
+   "t": "qalbi og'rimoq",
+   "e": "",
+   "l": "C1",
+   "p": "xīnténg"
+  },
+  {
+   "w": "嘱咐",
+   "t": "tayinlamoq",
+   "e": "",
+   "l": "C1",
+   "p": "zhǔfù"
+  },
+  {
+   "w": "美食",
+   "t": "nafis taom",
+   "e": "",
+   "l": "C1",
+   "p": "měishí"
+  },
+  {
+   "w": "饮品",
+   "t": "ichimlik",
+   "e": "",
+   "l": "C1",
+   "p": "yǐnpǐn"
+  },
+  {
+   "w": "面料",
+   "t": "mato",
+   "e": "",
+   "l": "C1",
+   "p": "miànliào"
+  },
+  {
+   "w": "大衣",
+   "t": "palto",
+   "e": "",
+   "l": "C1",
+   "p": "dàyī"
+  },
+  {
+   "w": "挥霍",
+   "t": "isrofgarchilik qilish",
+   "e": "",
+   "l": "C1",
+   "p": "huīhuò"
+  },
+  {
+   "w": "繁华",
+   "t": "gavjum, farovon",
+   "e": "",
+   "l": "C1",
+   "p": "fánhuá"
+  },
+  {
+   "w": "拥堵",
+   "t": "tirbandlik",
+   "e": "",
+   "l": "C1",
+   "p": "yōngdǔ"
+  },
+  {
+   "w": "行程",
+   "t": "sayohat marshruti",
+   "e": "",
+   "l": "C1",
+   "p": "xíngchéng"
+  },
+  {
+   "w": "签证",
+   "t": "viza",
+   "e": "",
+   "l": "C1",
+   "p": "qiānzhèng"
+  },
+  {
+   "w": "名胜古迹",
+   "t": "tarixiy diqqatga sazovor joylar",
+   "e": "",
+   "l": "C1",
+   "p": "míngshèng gǔjì"
+  },
+  {
+   "w": "露营",
+   "t": "lagerda tunash",
+   "e": "",
+   "l": "C1",
+   "p": "lùyíng"
+  },
+  {
+   "w": "生态",
+   "t": "ekologiya",
+   "e": "",
+   "l": "C1",
+   "p": "shēngtài"
+  },
+  {
+   "w": "迁徙",
+   "t": "ko'chib o'tish",
+   "e": "",
+   "l": "C1",
+   "p": "qiānxǐ"
+  },
+  {
+   "w": "驯养",
+   "t": "qo'lga o'rgatish",
+   "e": "",
+   "l": "C1",
+   "p": "xùnyǎng"
+  },
+  {
+   "w": "台风",
+   "t": "to'fon",
+   "e": "",
+   "l": "C1",
+   "p": "táifēng"
+  },
+  {
+   "w": "气候",
+   "t": "iqlim",
+   "e": "",
+   "l": "C1",
+   "p": "qìhòu"
+  },
+  {
+   "w": "雾霾",
+   "t": "tutun-tumon",
+   "e": "",
+   "l": "C1",
+   "p": "wùmái"
+  },
+  {
+   "w": "严谨",
+   "t": "puxta, qat'iy",
+   "e": "",
+   "l": "C1",
+   "p": "yánjǐn"
+  },
+  {
+   "w": "前所未有",
+   "t": "misli ko'rilmagan",
+   "e": "",
+   "l": "C1",
+   "p": "qián suǒ wèi yǒu"
+  },
+  {
+   "w": "削弱",
+   "t": "zaiflashtirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "xuēruò"
+  },
+  {
+   "w": "绩效",
+   "t": "samaradorlik ko'rsatkichi",
+   "e": "",
+   "l": "C1",
+   "p": "jìxiào"
+  },
+  {
+   "w": "跳槽",
+   "t": "boshqa ishga o'tmoq",
+   "e": "",
+   "l": "C1",
+   "p": "tiàocáo"
+  },
+  {
+   "w": "晋升",
+   "t": "lavozimda ko'tarilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "jìnshēng"
+  },
+  {
+   "w": "优先",
+   "t": "ustuvor",
+   "e": "",
+   "l": "C1",
+   "p": "yōuxiān"
+  },
+  {
+   "w": "钻研",
+   "t": "chuqur o'rganmoq",
+   "e": "",
+   "l": "C1",
+   "p": "zuānyán"
+  },
+  {
+   "w": "领域",
+   "t": "soha",
+   "e": "",
+   "l": "C1",
+   "p": "lǐngyù"
+  },
+  {
+   "w": "算法",
+   "t": "algoritm",
+   "e": "",
+   "l": "C1",
+   "p": "suànfǎ"
+  },
+  {
+   "w": "隐私",
+   "t": "maxfiylik",
+   "e": "",
+   "l": "C1",
+   "p": "yǐnsī"
+  },
+  {
+   "w": "迭代",
+   "t": "iteratsiya, yangilanish",
+   "e": "",
+   "l": "C1",
+   "p": "diédài"
+  },
+  {
+   "w": "瞬间",
+   "t": "lahza",
+   "e": "",
+   "l": "C1",
+   "p": "shùnjiān"
+  },
+  {
+   "w": "拖延",
+   "t": "cho'zmoq, kechiktirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "tuōyán"
+  },
+  {
+   "w": "与此同时",
+   "t": "shu bilan bir vaqtda",
+   "e": "",
+   "l": "C1",
+   "p": "yǔ cǐ tóngshí"
+  },
+  {
+   "w": "赤字",
+   "t": "byudjet taqchilligi",
+   "e": "",
+   "l": "C1",
+   "p": "chìzì"
+  },
+  {
+   "w": "节俭",
+   "t": "tejamkor",
+   "e": "",
+   "l": "C1",
+   "p": "jiéjiǎn"
+  },
+  {
+   "w": "负担",
+   "t": "yuk, mas'uliyat",
+   "e": "",
+   "l": "C1",
+   "p": "fùdān"
+  },
+  {
+   "w": "福利",
+   "t": "imtiyozlar, farovonlik",
+   "e": "",
+   "l": "C1",
+   "p": "fúlì"
+  },
+  {
+   "w": "贫富差距",
+   "t": "boylik tafovuti",
+   "e": "",
+   "l": "C1",
+   "p": "pín fù chājù"
+  },
+  {
+   "w": "公民",
+   "t": "fuqaro",
+   "e": "",
+   "l": "C1",
+   "p": "gōngmín"
+  },
+  {
+   "w": "歧视",
+   "t": "kamsitish",
+   "e": "",
+   "l": "C1",
+   "p": "qíshì"
+  },
+  {
+   "w": "陶冶",
+   "t": "tarbiyalamoq, shakllantirmoq",
+   "e": "",
+   "l": "C1",
+   "p": "táoyě"
+  },
+  {
+   "w": "收藏",
+   "t": "kolleksiya qilmoq",
+   "e": "",
+   "l": "C1",
+   "p": "shōucáng"
+  },
+  {
+   "w": "书法",
+   "t": "xattotlik",
+   "e": "",
+   "l": "C1",
+   "p": "shūfǎ"
+  },
+  {
+   "w": "消遣",
+   "t": "ko'ngil ochar mashg'ulot",
+   "e": "",
+   "l": "C1",
+   "p": "xiāoqiǎn"
+  },
+  {
+   "w": "恰到好处",
+   "t": "aynan o'rinli, mos",
+   "e": "",
+   "l": "C1",
+   "p": "qià dào hǎo chù"
+  },
+  {
+   "w": "权衡",
+   "t": "tortmoq, baholamoq",
+   "e": "",
+   "l": "C1",
+   "p": "quánhéng"
+  },
+  {
+   "w": "迫切",
+   "t": "zudlik bilan, shoshilinch",
+   "e": "",
+   "l": "C1",
+   "p": "pòqiè"
+  },
+  {
+   "w": "显著",
+   "t": "sezilarli",
+   "e": "",
+   "l": "C1",
+   "p": "xiǎnzhù"
+  },
+  {
+   "w": "究竟",
+   "t": "aslida, nihoyat",
+   "e": "",
+   "l": "C1",
+   "p": "jiūjìng"
+  },
+  {
+   "w": "妥善",
+   "t": "to'g'ri, muvofiq",
+   "e": "",
+   "l": "C1",
+   "p": "tuǒshàn"
+  }
+ ],
+ "sentences": [
+  {
+   "s": "我 每天 吃 面包",
+   "t": "Men har kuni non yeyman",
+   "l": "A1"
+  },
+  {
+   "s": "我 家 有 四 个 人",
+   "t": "Mening oilamda to'rt kishi bor",
+   "l": "A1"
+  },
+  {
+   "s": "我 喝 一 杯 水",
+   "t": "Men bir stakan suv ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "今天 天气 很 好",
+   "t": "Bugun ob-havo juda yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "我 想 买 红色 的 苹果",
+   "t": "Men qizil olma sotib olmoqchiman",
+   "l": "A1"
+  },
+  {
+   "s": "我 妈妈 做 米饭",
+   "t": "Onam guruch pishiradi",
+   "l": "A1"
+  },
+  {
+   "s": "我们 坐 火车 去 北京",
+   "t": "Biz poyezdda Pekinga boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "我 喜欢 看 电影",
+   "t": "Men kino ko'rishni yaxshi ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "这 个 多少 钱",
+   "t": "Bu qancha turadi",
+   "l": "A1"
+  },
+  {
+   "s": "我 的 房间 很 小",
+   "t": "Mening xonam juda kichik",
+   "l": "A1"
+  },
+  {
+   "s": "他 在 家 看 书",
+   "t": "U uyda kitob o'qiydi",
+   "l": "A1"
+  },
+  {
+   "s": "今天 下 雨 了",
+   "t": "Bugun yomg'ir yog'di",
+   "l": "A1"
+  },
+  {
+   "s": "我 爸爸 喝 茶",
+   "t": "Dadam choy ichadi",
+   "l": "A1"
+  },
+  {
+   "s": "我 喜欢 吃 鸡蛋",
+   "t": "Men tuxum yeyishni yaxshi ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "我们 去 商店 买 牛奶",
+   "t": "Biz do'konga sut sotib olgani boramiz",
+   "l": "A1"
+  },
+  {
+   "s": "我 的 狗 是 白色 的",
+   "t": "Mening itim oq rangda",
+   "l": "A1"
+  },
+  {
+   "s": "周末 我 去 公园 玩",
+   "t": "Dam olish kunlari men bog'ga o'ynagani boraman",
+   "l": "A1"
+  },
+  {
+   "s": "我 想 吃 面条",
+   "t": "Men lag'mon yemoqchiman",
+   "l": "A1"
+  },
+  {
+   "s": "他 喜欢 听 音乐",
+   "t": "U musiqa tinglashni yaxshi ko'radi",
+   "l": "A1"
+  },
+  {
+   "s": "我 家 在 北京",
+   "t": "Mening uyim Pekinda",
+   "l": "A1"
+  },
+  {
+   "s": "我 每天 去 工作",
+   "t": "Men har kuni ishga boraman",
+   "l": "A1"
+  },
+  {
+   "s": "我 在 学校 学习",
+   "t": "Men maktabda o'qiyman",
+   "l": "A1"
+  },
+  {
+   "s": "我 的 老师 很 好",
+   "t": "Mening o'qituvchim juda yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "我 今天 很 高兴",
+   "t": "Men bugun juda xursandman",
+   "l": "A1"
+  },
+  {
+   "s": "他 今天 有点 累",
+   "t": "U bugun biroz charchagan",
+   "l": "A1"
+  },
+  {
+   "s": "我 喜欢 我 的 工作",
+   "t": "Men ishimni yaxshi ko'raman",
+   "l": "A1"
+  },
+  {
+   "s": "我 想 去 医院",
+   "t": "Men kasalxonaga bormoqchiman",
+   "l": "A1"
+  },
+  {
+   "s": "我 头 很 疼",
+   "t": "Boshim juda og'riyapti",
+   "l": "A1"
+  },
+  {
+   "s": "我 明天 去 学校",
+   "t": "Men ertaga maktabga boraman",
+   "l": "A1"
+  },
+  {
+   "s": "我们 星期六 不 工作",
+   "t": "Biz shanba kuni ishlamaymiz",
+   "l": "A1"
+  },
+  {
+   "s": "我 想 学 中文",
+   "t": "Men xitoy tilini o'rganmoqchiman",
+   "l": "A1"
+  },
+  {
+   "s": "这 本 书 很 好",
+   "t": "Bu kitob juda yaxshi",
+   "l": "A1"
+  },
+  {
+   "s": "我 的 朋友 很 多",
+   "t": "Mening do'stlarim ko'p",
+   "l": "A1"
+  },
+  {
+   "s": "我 妈妈 是 医生",
+   "t": "Mening onam shifokor",
+   "l": "A1"
+  },
+  {
+   "s": "我 爸爸 在 公司 工作",
+   "t": "Mening dadam kompaniyada ishlaydi",
+   "l": "A1"
+  },
+  {
+   "s": "他 不 喜欢 喝 酒",
+   "t": "U spirtli ichimlik ichishni yoqtirmaydi",
+   "l": "A1"
+  },
+  {
+   "s": "我 觉得 这 个 很 贵",
+   "t": "Menimcha, bu juda qimmat",
+   "l": "A1"
+  },
+  {
+   "s": "我 今天 不 想 工作",
+   "t": "Men bugun ishlagim kelmayapti",
+   "l": "A1"
+  },
+  {
+   "s": "我们 都 是 学生",
+   "t": "Biz hammamiz o'quvchimiz",
+   "l": "A1"
+  },
+  {
+   "s": "我 每天 喝 很 多 水",
+   "t": "Men har kuni ko'p suv ichaman",
+   "l": "A1"
+  },
+  {
+   "s": "我 昨天 去 超市 买 了 水果",
+   "t": "Men kecha supermarketga borib meva sotib oldim",
+   "l": "A2"
+  },
+  {
+   "s": "明天 我们 打算 去 公园 玩",
+   "t": "Ertaga biz bog'ga borib dam olmoqchimiz",
+   "l": "A2"
+  },
+  {
+   "s": "今天 天气 很 冷 还 下雪 了",
+   "t": "Bugun havo juda sovuq va qor ham yog'di",
+   "l": "A2"
+  },
+  {
+   "s": "我 妈妈 在 厨房 做 晚饭",
+   "t": "Onam oshxonada kechki ovqat tayyorlayapti",
+   "l": "A2"
+  },
+  {
+   "s": "上 周末 我 和 朋友 看 了 电影",
+   "t": "O'tgan dam olish kunlari do'stim bilan kino ko'rdim",
+   "l": "A2"
+  },
+  {
+   "s": "我 想 买 一 件 新 衣服",
+   "t": "Men yangi kiyim sotib olmoqchiman",
+   "l": "A2"
+  },
+  {
+   "s": "这 个 苹果 多少 钱 一 斤",
+   "t": "Bu olma bir jin necha pul turadi",
+   "l": "A2"
+  },
+  {
+   "s": "我们 明天 坐 火车 去 北京",
+   "t": "Ertaga biz poyezdda Pekinga boramiz",
+   "l": "A2"
+  },
+  {
+   "s": "他 昨天 晚上 十 点 才 睡觉",
+   "t": "U kecha kechqurun soat o'nda yangi uxladi",
+   "l": "A2"
+  },
+  {
+   "s": "我 早上 常常 喝 一 杯 牛奶",
+   "t": "Men ertalab ko'pincha bir stakan sut ichaman",
+   "l": "A2"
+  },
+  {
+   "s": "明天 可能 会 下雨 你 带 伞 吧",
+   "t": "Ertaga yomg'ir yog'ishi mumkin, soyabon olib ol",
+   "l": "A2"
+  },
+  {
+   "s": "我 的 房间 里 有 一 张 床",
+   "t": "Xonamda bitta karavot bor",
+   "l": "A2"
+  },
+  {
+   "s": "周末 我 喜欢 在 家 看 书",
+   "t": "Dam olish kunlari uyda kitob o'qishni yaxshi ko'raman",
+   "l": "A2"
+  },
+  {
+   "s": "我们 中午 在 学校 吃 了 米饭",
+   "t": "Biz tushda maktabda guruch yedik",
+   "l": "A2"
+  },
+  {
+   "s": "下 个 月 我 要 去 旅行",
+   "t": "Kelgusi oy sayohatga boraman",
+   "l": "A2"
+  },
+  {
+   "s": "这 件 衣服 太 贵 了 我 不 买",
+   "t": "Bu kiyim juda qimmat, men sotib olmayman",
+   "l": "A2"
+  },
+  {
+   "s": "他 今天 早上 骑 自行车 去 上班",
+   "t": "U bugun ertalab velosipedda ishga ketdi",
+   "l": "A2"
+  },
+  {
+   "s": "我 晚上 打算 和 家人 吃 饺子",
+   "t": "Kechqurun oilam bilan chuchvara yemoqchiman",
+   "l": "A2"
+  },
+  {
+   "s": "夏天 的 时候 这里 的 天气 很 热",
+   "t": "Yozda bu yerda havo juda issiq bo'ladi",
+   "l": "A2"
+  },
+  {
+   "s": "我 昨天 去 公司 上班 了",
+   "t": "Men kecha ishga bordim",
+   "l": "A2"
+  },
+  {
+   "s": "我 明天 要 参加 一个 会议",
+   "t": "Men ertaga bir yig'ilishda qatnashaman",
+   "l": "A2"
+  },
+  {
+   "s": "我 的 同事 今天 很 忙",
+   "t": "Mening hamkasbim bugun juda band",
+   "l": "A2"
+  },
+  {
+   "s": "我 上个月 开始 学 汉语",
+   "t": "Men o'tgan oy xitoy tilini o'rganishni boshladim",
+   "l": "A2"
+  },
+  {
+   "s": "我们 下 周 有 一个 考试",
+   "t": "Kelgusi hafta bizda imtihon bor",
+   "l": "A2"
+  },
+  {
+   "s": "他 每天 在 图书馆 学习 两 个 小时",
+   "t": "U har kuni kutubxonada ikki soat o'qiydi",
+   "l": "A2"
+  },
+  {
+   "s": "老师 昨天 给 我们 很多 作业",
+   "t": "O'qituvchi kecha bizga juda ko'p uy vazifasi berdi",
+   "l": "A2"
+  },
+  {
+   "s": "我 今天 头 很 疼",
+   "t": "Bugun boshim juda og'riyapti",
+   "l": "A2"
+  },
+  {
+   "s": "我 昨天 去 医院 看 医生 了",
+   "t": "Men kecha kasalxonaga shifokorga bordim",
+   "l": "A2"
+  },
+  {
+   "s": "医生 说 我 要 多 休息",
+   "t": "Shifokor menga ko'proq dam olishim kerakligini aytdi",
+   "l": "A2"
+  },
+  {
+   "s": "我 今天 觉得 很 开心",
+   "t": "Bugun o'zimni juda xursand his qilyapman",
+   "l": "A2"
+  },
+  {
+   "s": "她 听 到 这个 消息 很 难过",
+   "t": "U bu xabarni eshitib juda xafa bo'ldi",
+   "l": "A2"
+  },
+  {
+   "s": "我 觉得 这个 电影 很 有意思",
+   "t": "Menimcha, bu film juda qiziqarli",
+   "l": "A2"
+  },
+  {
+   "s": "我 不 同意 你 的 看法",
+   "t": "Men sizning fikringizga qo'shilmayman",
+   "l": "A2"
+  },
+  {
+   "s": "我 打算 明年 去 中国 旅游",
+   "t": "Men kelasi yil Xitoyga sayohatga borishni rejalashtiryapman",
+   "l": "A2"
+  },
+  {
+   "s": "我们 周末 打算 去 爬山",
+   "t": "Biz dam olish kunlari tog'ga chiqishni rejalashtiryapmiz",
+   "l": "A2"
+  },
+  {
+   "s": "明年 我 想 换 一 份 工作",
+   "t": "Kelasi yil men boshqa ishga o'tmoqchiman",
+   "l": "A2"
+  },
+  {
+   "s": "现在 很 多 人 骑 自行车 上班",
+   "t": "Hozir ko'p odamlar velosipedda ishga boradi",
+   "l": "A2"
+  },
+  {
+   "s": "这 座 城市 的 交通 很 方便",
+   "t": "Bu shaharning transporti juda qulay",
+   "l": "A2"
+  },
+  {
+   "s": "我 觉得 在 家 做饭 比 在 外面 吃 便宜",
+   "t": "Menimcha, uyda ovqat pishirish tashqarida ovqatlanishdan arzonroq",
+   "l": "B1"
+  },
+  {
+   "s": "明天 天气 不 好 我们 只好 取消 旅行",
+   "t": "Ertaga ob-havo yomon, shuning uchun sayohatni bekor qilishga majburmiz",
+   "l": "B1"
+  },
+  {
+   "s": "我 最近 对 做 蛋糕 越来越 感兴趣",
+   "t": "Men oxirgi paytlarda tort pishirishga tobora ko'proq qiziqyapman",
+   "l": "B1"
+  },
+  {
+   "s": "这 件 衣服 虽然 很 漂亮 但是 价格 太 贵",
+   "t": "Bu kiyim juda chiroyli bo'lsa-da, narxi juda qimmat",
+   "l": "B1"
+  },
+  {
+   "s": "周末 我 通常 和 朋友 一起 去 公园 散步",
+   "t": "Dam olish kunlari men odatda do'stlarim bilan parkda sayr qilaman",
+   "l": "B1"
+  },
+  {
+   "s": "我 决定 下个月 搬 到 离 公司 近 一点 的 地方",
+   "t": "Men kelgusi oy kompaniyaga yaqinroq joyga ko'chishga qaror qildim",
+   "l": "B1"
+  },
+  {
+   "s": "这家 餐厅 的 菜 味道 不错 而且 服务 也 很 好",
+   "t": "Bu restoranning taomlari mazali, bundan tashqari xizmati ham juda yaxshi",
+   "l": "B1"
+  },
+  {
+   "s": "下雨 的 时候 我 喜欢 待 在 家里 看 书",
+   "t": "Yomg'ir yog'ganda men uyda kitob o'qishni yaxshi ko'raman",
+   "l": "B1"
+  },
+  {
+   "s": "这次 旅行 给 我 留下 了 很 深 的 印象",
+   "t": "Bu sayohat menda juda chuqur taassurot qoldirdi",
+   "l": "B1"
+  },
+  {
+   "s": "为了 身体 健康 我 每天 早上 都 去 跑步",
+   "t": "Sog'lig'im uchun men har kuni ertalab yugurishga chiqaman",
+   "l": "B1"
+  },
+  {
+   "s": "我 打算 买 一台 新 冰箱 因为 旧 的 坏 了",
+   "t": "Men yangi muzlatgich sotib olmoqchiman, chunki eskisi buzilib qoldi",
+   "l": "B1"
+  },
+  {
+   "s": "今天 比 昨天 冷 多 了 你 最好 多 穿 点",
+   "t": "Bugun kechagidan ancha sovuqroq, ko'proq kiyinib olganing ma'qul",
+   "l": "B1"
+  },
+  {
+   "s": "我 在 网上 买 东西 比 去 商店 方便 得 多",
+   "t": "Internetdan xarid qilish do'konga borishdan ancha qulayroq",
+   "l": "B1"
+  },
+  {
+   "s": "我 的 爱好 是 听 音乐 和 做 手工",
+   "t": "Mening sevimli mashg'ulotlarim musiqa tinglash va qo'l mehnati bilan shug'ullanish",
+   "l": "B1"
+  },
+  {
+   "s": "如果 明天 不 下雨 我们 就 去 爬山",
+   "t": "Agar ertaga yomg'ir yog'masa, biz tog'ga chiqamiz",
+   "l": "B1"
+  },
+  {
+   "s": "我 妈妈 做 的 饺子 比 饭店 的 好吃 多 了",
+   "t": "Onamning pishirgan chuchvarasi restorandagidan ancha mazaliroq",
+   "l": "B1"
+  },
+  {
+   "s": "我 刚 搬 到 新家 还 需要 买 很多 东西",
+   "t": "Men yangi uyga endigina ko'chib o'tdim, hali ko'p narsa sotib olishim kerak",
+   "l": "B1"
+  },
+  {
+   "s": "坐 火车 去 北京 比 坐 飞机 舒服 一些",
+   "t": "Pekinga poyezdda borish samolyotda borishdan biroz qulayroq",
+   "l": "B1"
+  },
+  {
+   "s": "我 常常 在 周末 的 早上 去 市场 买 新鲜 的 菜",
+   "t": "Men ko'pincha dam olish kunlari ertalab bozorga yangi sabzavot sotib olgani boraman",
+   "l": "B1"
+  },
+  {
+   "s": "我 觉得 这个 工作 对 我 的 经验 很 有 帮助",
+   "t": "Menimcha, bu ish mening tajribam uchun juda foydali",
+   "l": "B1"
+  },
+  {
+   "s": "他 决定 下个月 辞职 去 国外 继续 学习",
+   "t": "U kelgusi oy ishdan ketib, chet elda o'qishni davom ettirishga qaror qildi",
+   "l": "B1"
+  },
+  {
+   "s": "最近 工作 压力 太 大 我 常常 睡不着",
+   "t": "So'nggi paytlarda ish stressi juda katta, men ko'pincha uxlay olmayman",
+   "l": "B1"
+  },
+  {
+   "s": "我 的 看法 和 你 的 不太 一样",
+   "t": "Mening fikrim seniki bilan unchalik bir xil emas",
+   "l": "B1"
+  },
+  {
+   "s": "明年 我 打算 参加 一个 汉语 考试 提高 水平",
+   "t": "Kelgusi yili men darajamni oshirish uchun xitoy tili imtihonida qatnashmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "现在 的 社会 竞争 越来越 激烈 年轻人 压力 很 大",
+   "t": "Hozirgi jamiyatda raqobat tobora kuchaymoqda, yoshlarning stressi juda katta",
+   "l": "B1"
+  },
+  {
+   "s": "听到 这个 好 消息 我 心里 特别 高兴",
+   "t": "Bu yaxshi xabarni eshitib, men juda xursand bo'ldim",
+   "l": "B1"
+  },
+  {
+   "s": "老师 建议 我们 多 看 书 多 练习 写作",
+   "t": "O'qituvchi bizga ko'proq kitob o'qishni va yozishni ko'proq mashq qilishni maslahat berdi",
+   "l": "B1"
+  },
+  {
+   "s": "如果 你 经常 熬夜 身体 迟早 会 出 问题",
+   "t": "Agar tez-tez kech yotsang, sog'lig'ing ertami-kechmi muammoga duch keladi",
+   "l": "B1"
+  },
+  {
+   "s": "我 对 这 份 新 工作 既 期待 又 紧张",
+   "t": "Men bu yangi ishdan ham umidvorman, ham hayajondaman",
+   "l": "B1"
+  },
+  {
+   "s": "很多 人 认为 学好 外语 对 找 工作 有 帮助",
+   "t": "Ko'p odamlar chet tilini yaxshi bilish ish topishga yordam beradi deb hisoblaydi",
+   "l": "B1"
+  },
+  {
+   "s": "这次 经历 让 我 学到 了 很 多 东西",
+   "t": "Bu tajriba menga juda ko'p narsani o'rgatdi",
+   "l": "B1"
+  },
+  {
+   "s": "医生 说 我 应该 多 休息 少 喝 咖啡",
+   "t": "Shifokor menga ko'proq dam olishim va kamroq qahva ichishim kerakligini aytdi",
+   "l": "B1"
+  },
+  {
+   "s": "虽然 这 次 考试 很 难 但是 我 不 想 放弃",
+   "t": "Bu imtihon juda qiyin bo'lsa ham, men voz kechmoqchi emasman",
+   "l": "B1"
+  },
+  {
+   "s": "我 认为 保护 环境 是 每 个 人 的 责任",
+   "t": "Menimcha, atrof-muhitni himoya qilish har bir kishining mas'uliyatidir",
+   "l": "B1"
+  },
+  {
+   "s": "她 为了 实现 自己 的 梦想 一直 在 努力 工作",
+   "t": "U o'z orzusini ro'yobga chiqarish uchun doimo qattiq ishlab kelmoqda",
+   "l": "B1"
+  },
+  {
+   "s": "这个 周末 我 想 和 朋友 一起 去 爬山 放松 一下",
+   "t": "Bu dam olish kunlari men do'stlarim bilan tog'ga chiqib, biroz dam olmoqchiman",
+   "l": "B1"
+  },
+  {
+   "s": "虽然 天气 很 冷 但是 我们 还是 决定 去 公园 散步",
+   "t": "Havo juda sovuq bo'lsa ham, biz baribir parkda sayr qilishga qaror qildik",
+   "l": "B2"
+  },
+  {
+   "s": "她 不 太 愿意 把 这么 贵 的 衣服 买 回家",
+   "t": "U bunchalik qimmat kiyimni uyga sotib olib ketishni unchalik xohlamadi",
+   "l": "B2"
+  },
+  {
+   "s": "如果 你 想 减肥 就 应该 少 吃 甜食 多 运动",
+   "t": "Agar ozmoqchi bo'lsang, shirinliklarni kamroq yeb, ko'proq sport qilishing kerak",
+   "l": "B2"
+  },
+  {
+   "s": "我们 在 市场 上 讨价还价 终于 以 合理 的 价格 买到 了 水果",
+   "t": "Biz bozorda savdolashib, nihoyat mevalarni maqbul narxda sotib oldik",
+   "l": "B2"
+  },
+  {
+   "s": "由于 暴雨 影响 我们 的 航班 被 推迟 了 三个 小时",
+   "t": "Kuchli yomg'ir tufayli reysimiz uch soatga kechiktirildi",
+   "l": "B2"
+  },
+  {
+   "s": "周末 我 通常 会 约 几个 朋友 一起 去 爬山",
+   "t": "Dam olish kunlari men odatda bir necha do'stim bilan tog'ga chiqaman",
+   "l": "B2"
+  },
+  {
+   "s": "这家 餐厅 的 服务 非常 周到 所以 客人 总是 很 多",
+   "t": "Bu restoranning xizmati juda a'lo, shuning uchun mehmonlar doim ko'p",
+   "l": "B2"
+  },
+  {
+   "s": "他 搬到 新 公寓 以后 发现 邻居 都 非常 友好",
+   "t": "U yangi kvartiraga ko'chib o'tgandan keyin qo'shnilarning hammasi juda samimiy ekanini bildi",
+   "l": "B2"
+  },
+  {
+   "s": "我 打算 下个月 和 家人 去 云南 旅游 放松 一下",
+   "t": "Men kelasi oy oilam bilan Yunnanga sayohatga borib, biroz dam olmoqchiman",
+   "l": "B2"
+  },
+  {
+   "s": "我 妈妈 做 的 红烧肉 味道 特别 好 大家 都 爱 吃",
+   "t": "Onam pishirgan hongshao go'shtining ta'mi juda yaxshi, hamma yaxshi ko'rib yeydi",
+   "l": "B2"
+  },
+  {
+   "s": "网上 购物 虽然 很 方便 但是 退货 有时候 比较 麻烦",
+   "t": "Onlayn xarid qilish qulay bo'lsa-da, ba'zan mahsulotni qaytarish ancha noqulay",
+   "l": "B2"
+  },
+  {
+   "s": "下雨 的 时候 我 喜欢 待 在 家里 看书 喝 热茶",
+   "t": "Yomg'ir yog'ganda men uyda kitob o'qib, issiq choy ichishni yaxshi ko'raman",
+   "l": "B2"
+  },
+  {
+   "s": "经过 一番 协商 房东 同意 把 房租 降低 一百 块",
+   "t": "Birmuncha muzokaradan keyin uy egasi ijara haqini yuz yuanga kamaytirishga rozi bo'ldi",
+   "l": "B2"
+  },
+  {
+   "s": "为了 保持 健康 他 每天 早上 都 坚持 跑步 半个 小时",
+   "t": "Sog'ligini saqlash uchun u har kuni ertalab yarim soat yugurishda qat'iyat ko'rsatadi",
+   "l": "B2"
+  },
+  {
+   "s": "这个 周末 商场 有 大 减价 我 想 去 买 几件 衬衫",
+   "t": "Bu dam olish kunlari savdo markazida katta chegirmalar bor, men bir nechta ko'ylak olmoqchiman",
+   "l": "B2"
+  },
+  {
+   "s": "我 的 手机 突然 没电 了 所以 我 没 办法 联系 你",
+   "t": "Telefonim to'satdan quvvatsiz qoldi, shuning uchun men siz bilan bog'lana olmadim",
+   "l": "B2"
+  },
+  {
+   "s": "这次 旅行 让 我 明白 了 家 才 是 最 舒服 的 地方",
+   "t": "Bu sayohat menga eng qulay joy uy ekanini tushuntirdi",
+   "l": "B2"
+  },
+  {
+   "s": "他们 一边 喝 咖啡 一边 讨论 下个月 的 旅行 计划",
+   "t": "Ular qahva ichib o'tirib, kelasi oydagi sayohat rejasini muhokama qilishdi",
+   "l": "B2"
+  },
+  {
+   "s": "夏天 的 傍晚 很多 人 喜欢 在 河边 散步 乘凉",
+   "t": "Yoz oqshomlarida ko'pchilik daryo bo'yida sayr qilib, salqinlashishni yaxshi ko'radi",
+   "l": "B2"
+  },
+  {
+   "s": "虽然 工作 压力 很 大 但 我 仍然 热爱 这份 职业",
+   "t": "Ish bosimi katta bo'lsa-da, men baribir bu kasbni sevaman",
+   "l": "B2"
+  },
+  {
+   "s": "如果 你 想 通过 考试 就 必须 提前 做好 充分 准备",
+   "t": "Agar imtihondan o'tmoqchi bo'lsangiz, oldindan yaxshilab tayyorgarlik ko'rishingiz kerak",
+   "l": "B2"
+  },
+  {
+   "s": "医生 建议 我 每天 坚持 锻炼 以便 改善 身体 状况",
+   "t": "Shifokor sog'lig'imni yaxshilash uchun har kuni mashq qilishni maslahat berdi",
+   "l": "B2"
+  },
+  {
+   "s": "听到 这个 坏消息 以后 她 感到 非常 失望 和 难过",
+   "t": "Bu yomon xabarni eshitgach, u juda hafsalasi pir bo'ldi va xafa bo'ldi",
+   "l": "B2"
+  },
+  {
+   "s": "我 认为 网络 既 方便 了 我们 的 生活 也 带来 了 许多 问题",
+   "t": "Menimcha, internet hayotimizni qulaylashtirdi, ammo ko'p muammolarni ham keltirdi",
+   "l": "B2"
+  },
+  {
+   "s": "明年 我 打算 辞职 然后 去 国外 继续 攻读 硕士 学位",
+   "t": "Kelasi yil ishdan ketib, xorijda magistratura darajasini olishni rejalashtiryapman",
+   "l": "B2"
+  },
+  {
+   "s": "随着 人口 老龄化 加剧 社会 保障 制度 面临 着 巨大 挑战",
+   "t": "Aholining qarishi kuchayishi bilan ijtimoiy ta'minot tizimi katta qiyinchiliklarga duch kelmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "经理 要求 我们 在 本周 五 之前 把 报告 交给 他",
+   "t": "Menejer bizdan hisobotni shu haftaning juma kunigacha unga topshirishni talab qildi",
+   "l": "B2"
+  },
+  {
+   "s": "他 不 愿意 接受 这个 建议 因为 他 担心 会 产生 不良 后果",
+   "t": "U bu taklifni qabul qilishni xohlamadi, chunki yomon oqibatlardan xavotirda edi",
+   "l": "B2"
+  },
+  {
+   "s": "经过 几 轮 艰难 的 谈判 双方 终于 达成 了 一致 意见",
+   "t": "Bir necha bosqichli qiyin muzokaralardan so'ng ikki tomon nihoyat kelishuvga erishdi",
+   "l": "B2"
+  },
+  {
+   "s": "长期 熬夜 不仅 会 影响 睡眠 质量 还 会 降低 工作 效率",
+   "t": "Uzoq vaqt uxlamay chiqish nafaqat uyqu sifatiga ta'sir qiladi, balki ish unumdorligini ham pasaytiradi",
+   "l": "B2"
+  },
+  {
+   "s": "大学 毕业 以后 许多 年轻人 选择 到 大城市 寻找 更 好 的 机会",
+   "t": "Universitetni tugatgach, ko'plab yoshlar yaxshiroq imkoniyat izlab katta shaharlarga borishni tanlaydi",
+   "l": "B2"
+  },
+  {
+   "s": "面对 突如其来 的 变化 我们 应该 保持 冷静 并 积极 寻找 解决 办法",
+   "t": "To'satdan yuz bergan o'zgarishlar oldida biz sovuqqonlikni saqlab, faol yechim izlashimiz kerak",
+   "l": "B2"
+  },
+  {
+   "s": "这家 公司 提供 的 福利 待遇 比 我 原来 的 公司 好 得 多",
+   "t": "Bu kompaniya taklif qilayotgan imtiyozlar mening avvalgi kompaniyamnikidan ancha yaxshi",
+   "l": "B2"
+  },
+  {
+   "s": "老师 鼓励 学生 独立 思考 而 不是 一味 地 死记硬背",
+   "t": "O'qituvchi o'quvchilarni yodlab olishga emas, mustaqil fikrlashga undaydi",
+   "l": "B2"
+  },
+  {
+   "s": "尽管 大家 意见 不同 我们 还是 应该 互相 尊重 彼此 的 观点",
+   "t": "Fikrlarimiz turlicha bo'lsa-da, biz baribir bir-birimizning qarashlarimizni hurmat qilishimiz kerak",
+   "l": "B2"
+  },
+  {
+   "s": "为了 缓解 紧张 情绪 她 每 晚 睡前 都 会 听 一会儿 轻音乐",
+   "t": "Asabiylikni yengillashtirish uchun u har kecha uxlashdan oldin biroz yengil musiqa tinglaydi",
+   "l": "B2"
+  },
+  {
+   "s": "政府 正在 采取 一系列 措施 来 减少 城市 空气 污染",
+   "t": "Hukumat shahar havosining ifloslanishini kamaytirish uchun bir qator choralar ko'rmoqda",
+   "l": "B2"
+  },
+  {
+   "s": "我 之所以 选择 这个 专业 是 因为 它 与 我 的 兴趣 密切 相关",
+   "t": "Men bu mutaxassislikni tanlaganimning sababi, u qiziqishlarim bilan chambarchas bog'liq",
+   "l": "B2"
+  },
+  {
+   "s": "只要 我们 齐心协力 就 一定 能 克服 眼前 的 所有 困难",
+   "t": "Hamjihat bo'lsak, hozirgi barcha qiyinchiliklarni albatta yengib o'tamiz",
+   "l": "B2"
+  },
+  {
+   "s": "尽管 天气 预报 说 会 下雨 我们 还是 决定 按 原计划 去 郊游",
+   "t": "Ob-havo prognozida yomg'ir yog'adi deyilgan bo'lsa-da, biz baribir rejadagidek sayohatga chiqishga qaror qildik",
+   "l": "C1"
+  },
+  {
+   "s": "这家 超市 的 蔬菜 不仅 新鲜 而且 价格 比 别处 便宜 得 多",
+   "t": "Bu supermarketdagi sabzavotlar nafaqat yangi, balki narxi ham boshqa joylardan ancha arzon",
+   "l": "C1"
+  },
+  {
+   "s": "周末 我 通常 会 花 一整个 下午 在 厨房 里 研究 新 菜谱",
+   "t": "Dam olish kunlari men odatda butun tushdan keyin oshxonada yangi retseptlarni o'rganaman",
+   "l": "C1"
+  },
+  {
+   "s": "为了 避开 旅游 旺季 的 人潮 他们 特意 选择 在 淡季 出行",
+   "t": "Turizm mavsumidagi olomondan qochish uchun ular ataylab mavsumdan tashqari paytda sayohat qilishni tanladilar",
+   "l": "C1"
+  },
+  {
+   "s": "房东 答应 在 下个月 之前 把 漏水 的 屋顶 彻底 修好",
+   "t": "Uy egasi keyingi oygacha oqayotgan tomni butunlay ta'mirlashga va'da berdi",
+   "l": "C1"
+  },
+  {
+   "s": "我 对 这个 城市 的 传统 小吃 一直 抱有 浓厚 的 兴趣",
+   "t": "Men bu shaharning an'anaviy yegulik taomlariga doim katta qiziqish bilan qarab kelaman",
+   "l": "C1"
+  },
+  {
+   "s": "由于 交通 堵塞 严重 我 不得不 提前 一个 小时 出门 才 能 准时 到达",
+   "t": "Tirbandlik juda kuchli bo'lgani uchun o'z vaqtida yetib borish uchun men bir soat oldin uydan chiqishga majbur bo'ldim",
+   "l": "C1"
+  },
+  {
+   "s": "这 件 外套 的 做工 十分 考究 可惜 价格 实在 超出 了 我 的 预算",
+   "t": "Bu paltoning tikilishi juda nafis, afsuski, narxi mening byudjetimdan ancha oshib ketdi",
+   "l": "C1"
+  },
+  {
+   "s": "这场 突如其来 的 暴风雪 严重 影响 了 整个 地区 的 交通 和 供电",
+   "t": "Kutilmagan bu qor bo'roni butun hududning transporti va elektr ta'minotiga jiddiy ta'sir ko'rsatdi",
+   "l": "C1"
+  },
+  {
+   "s": "退休 以后 爷爷 把 大部分 时间 都 用 在 照料 他 的 小 花园 上",
+   "t": "Nafaqaga chiqqandan keyin bobom vaqtining ko'p qismini kichik bog'iga qarashga sarflaydi",
+   "l": "C1"
+  },
+  {
+   "s": "如果 你 想 真正 了解 当地 文化 就 应该 尽量 避免 只 去 热门 景点",
+   "t": "Agar mahalliy madaniyatni chindan ham bilmoqchi bo'lsangiz, faqat mashhur joylarga borishdan imkon qadar qochishingiz kerak",
+   "l": "C1"
+  },
+  {
+   "s": "她 把 旧 沙发 重新 翻新 了 一遍 整个 客厅 顿时 焕然一新",
+   "t": "U eski divanni qaytadan yangiladi va butun mehmonxona birdaniga butunlay yangicha ko'rinish oldi",
+   "l": "C1"
+  },
+  {
+   "s": "这家 餐厅 的 招牌菜 需要 提前 预订 否则 很 可能 吃 不 到",
+   "t": "Bu restoranning asosiy taomi oldindan buyurtma qilishni talab qiladi, aks holda uni yeya olmaslik ehtimoli katta",
+   "l": "C1"
+  },
+  {
+   "s": "长时间 的 加班 让 他 几乎 没有 时间 去 享受 自己 的 业余 爱好",
+   "t": "Uzoq vaqt ortiqcha ishlash unga o'zining sevimli mashg'ulotidan zavqlanish uchun deyarli vaqt qoldirmadi",
+   "l": "C1"
+  },
+  {
+   "s": "这个 古镇 虽然 商业化 严重 但 清晨 的 街道 依然 保留 着 一份 宁静",
+   "t": "Bu qadimiy shaharcha juda tijoratlashgan bo'lsa-da, ertalabki ko'chalarida hamon sokinlik saqlanib qolgan",
+   "l": "C1"
+  },
+  {
+   "s": "我 打算 趁 假期 把 积压 已久 的 书 一口气 读完 再 好好 休息 几天",
+   "t": "Men ta'tilda uzoq vaqtdan beri yig'ilib qolgan kitoblarni bir nafasda o'qib tugatib, keyin bir necha kun yaxshilab dam olmoqchiman",
+   "l": "C1"
+  },
+  {
+   "s": "商场 正在 举行 周年庆 促销 活动 许多 商品 都 打 了 五折",
+   "t": "Savdo markazida yubiley aksiyasi o'tkazilmoqda va ko'plab mahsulotlarga ellik foiz chegirma qo'yilgan",
+   "l": "C1"
+  },
+  {
+   "s": "连续 几天 的 高温 天气 让 不少 人 的 作息 都 被 彻底 打乱 了",
+   "t": "Ketma-ket bir necha kunlik jazirama ob-havo ko'pchilikning kun tartibini butunlay buzib yubordi",
+   "l": "C1"
+  },
+  {
+   "s": "我们 的 邻居 总是 热心 地 帮助 别人 因此 在 整个 小区 里 备受 尊敬",
+   "t": "Qo'shnimiz doim boshqalarga jonkuyarlik bilan yordam beradi, shu sababli butun mahallada katta hurmatga ega",
+   "l": "C1"
+  },
+  {
+   "s": "他 对 工作 一向 一丝不苟 , 从不 敷衍了事",
+   "t": "U ishga doimo o'ta sinchkovlik bilan yondashadi va hech qachon bajarib qo'ya qolmaydi",
+   "l": "C1"
+  },
+  {
+   "s": "这 项 前所未有 的 改革 将 深刻 地 影响 整个 社会",
+   "t": "Bu misli ko'rilmagan islohot butun jamiyatga chuqur ta'sir qiladi",
+   "l": "C1"
+  },
+  {
+   "s": "长期 熬夜 会 严重 损害 身体 健康 , 甚至 削弱 免疫力",
+   "t": "Uzoq vaqt kech uxlash sog'liqqa jiddiy zarar yetkazadi, hatto immunitetni susaytiradi",
+   "l": "C1"
+  },
+  {
+   "s": "面对 巨大 的 压力 , 她 依然 保持 着 乐观 的 心态",
+   "t": "Katta bosimga qaramay, u hamon xushchaqchaq kayfiyatini saqlab qoldi",
+   "l": "C1"
+  },
+  {
+   "s": "我 认为 教育 公平 是 缩小 贫富 差距 的 关键",
+   "t": "Menimcha, ta'limdagi adolat boy va kambag'al o'rtasidagi tafovutni qisqartirishning kaliti",
+   "l": "C1"
+  },
+  {
+   "s": "他 打算 辞去 现在 的 工作 , 去 国外 攻读 博士 学位",
+   "t": "U hozirgi ishidan ketib, chet elda doktorlik darajasini olishni rejalashtirmoqda",
+   "l": "C1"
+  },
+  {
+   "s": "这家 公司 为了 降低 成本 , 不惜 牺牲 员工 的 福利",
+   "t": "Bu kompaniya xarajatlarni kamaytirish uchun xodimlarning imtiyozlarini qurbon qilishdan ham toymaydi",
+   "l": "C1"
+  },
+  {
+   "s": "过度 依赖 手机 会 削弱 人们 的 专注力 和 创造力",
+   "t": "Telefonga haddan tashqari bog'lanib qolish odamlarning diqqat va ijodkorlik qobiliyatini susaytiradi",
+   "l": "C1"
+  },
+  {
+   "s": "听到 这个 噩耗 , 她 悲痛欲绝 , 久久 说 不 出 话 来",
+   "t": "Bu qayg'uli xabarni eshitib, u qattiq g'amga botdi va uzoq vaqt gapira olmadi",
+   "l": "C1"
+  },
+  {
+   "s": "只有 不断 学习 新 知识 , 才 能 在 激烈 的 竞争 中 立于不败之地",
+   "t": "Faqat doimiy ravishda yangi bilim o'rganibgina keskin raqobatda yengilmas bo'lish mumkin",
+   "l": "C1"
+  },
+  {
+   "s": "政府 应当 加大 对 偏远 地区 医疗 资源 的 投入 力度",
+   "t": "Hukumat chekka hududlardagi tibbiy resurslarga ajratiladigan mablag'ni oshirishi kerak",
+   "l": "C1"
+  },
+  {
+   "s": "他 的 一番 话 无意中 刺痛 了 同事 的 自尊心",
+   "t": "Uning gaplari bexosdan hamkasbining o'zini hurmat tuyg'usiga tegdi",
+   "l": "C1"
+  },
+  {
+   "s": "这次 谈判 的 结果 将 直接 决定 公司 未来 的 发展 方向",
+   "t": "Bu muzokaralar natijasi kompaniyaning kelajakdagi rivojlanish yo'nalishini bevosita belgilaydi",
+   "l": "C1"
+  },
+  {
+   "s": "面对 日益 严峻 的 就业 形势 , 毕业生 必须 提高 自身 的 竞争力",
+   "t": "Kundan-kunga murakkablashayotgan ish bilan ta'minlanish vaziyatida bitiruvchilar o'z raqobatbardoshligini oshirishlari shart",
+   "l": "C1"
+  },
+  {
+   "s": "医生 叮嘱 他 务必 按时 服药 , 并 注意 饮食 清淡",
+   "t": "Shifokor unga dorini o'z vaqtida ichishni va yengil ovqatlanishga e'tibor berishni qat'iy tayinladi",
+   "l": "C1"
+  },
+  {
+   "s": "尽管 困难 重重 , 他们 仍然 坚持 把 这个 项目 做 下去",
+   "t": "Qiyinchiliklar ko'p bo'lsa ham, ular bu loyihani davom ettirishda qat'iy turishdi",
+   "l": "C1"
+  },
+  {
+   "s": "随着 人口 老龄化 加剧 , 养老 问题 已经 成为 全社会 关注 的 焦点",
+   "t": "Aholining qarishi kuchayishi bilan keksalar parvarishi muammosi butun jamiyat e'tiborining markaziga aylandi",
+   "l": "C1"
+  },
+  {
+   "s": "我 对 他 的 说法 持 保留 态度 , 因为 缺乏 确凿 的 证据",
+   "t": "Men uning fikriga nisbatan ehtiyotkor munosabatdaman, chunki aniq dalillar yetishmaydi",
+   "l": "C1"
+  },
+  {
+   "s": "这位 年轻 的 科学家 凭借 敏锐 的 洞察力 攻克 了 一道 难题",
+   "t": "Bu yosh olim o'tkir ziyraklik bilan bitta murakkab muammoni hal qildi",
+   "l": "C1"
+  }
+ ],
+ "bosliqsiz": true
+}
