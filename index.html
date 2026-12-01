@@ -402,7 +402,37 @@ const MATN = {
         reyting: "Рейтинги ҳафтаина", r_izoh: "Нишон додан ё пинҳон кардани ном: дар бот ⚙️ Танзимот → 🏆", orin_ball: "Шумо: ҷои {o} · {b} хол", r_bosh: "Бозӣ кунед ва ба рейтинг дароед — ғолиб 👑 ва 3 рӯз Premium мегирад!", r_bosh_liga: "Дар ин лига ҳоло касе бозӣ накардааст — аввалин шавед!", kun_qoldi: "{n} рӯз монд", soat_qoldi: "{n} соат монд", otgan_golib: "Ғолиби ҳафтаи гузашта", foydalanuvchi: "Корбар", haftada: "дар ҳафта", xato_sozlar: "Калимаҳое, ки хато кардед:", sozga_qosh: "Ба калимаҳои ман илова кардан", qoshildi: "✅ {n} калима илова шуд", soz_limit: "Ҳадди калимаҳо пур шуд — бо Premium беҳад ⭐", r_xato: "Рейтинг бор нашуд. Баъдтар кӯшиш кунед.", siz: "Шумо", siz_yoq: "Шумо ин ҳафта ҳоло бозӣ накардаед",
         tillar: { en: "🇬🇧 Англисӣ", ko: "🇰🇷 Кореягӣ", ru: "🇷🇺 Русӣ", de: "🇩🇪 Олмонӣ", tr: "🇹🇷 Туркӣ", ar: "🇸🇦 Арабӣ", zh: "🇨🇳 Чинӣ", uz: "🇺🇿 Ӯзбекӣ", fr: "🇫🇷 Фаронсавӣ", es: "🇪🇸 Испанӣ", it: "🇮🇹 Италиявӣ", ja: "🇯🇵 Японӣ" } },
 };
-const M = MATN[UI] || MATN.en;
+/* 🇺🇿 Kirill interfeysi (ui=uzc): o'zbekcha lotin matnlar va tarjimalar shu yerda kirillga o'giriladi */
+const KIRILL = UI === "uzc";
+const KH = { a: "а", b: "б", d: "д", e: "е", f: "ф", g: "г", h: "ҳ", i: "и", j: "ж", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п", q: "қ",
+  r: "р", s: "с", t: "т", u: "у", v: "в", x: "х", y: "й", z: "з", c: "ц", w: "в" };
+const KTUTUQ = "'ʻʼ‘’`", KUNLI = "aeiouаеиоуўэяёю";
+const KLOTIN = new Set(["Bilig", "Premium", "Telegram", "PDF", "IELTS", "AI", "OK"]);
+function kirSoz(s) {
+  if (!/[A-Za-z]/.test(s) || /[0-9]/.test(s) || KLOTIN.has(s.replace(/['ʻʼ‘’`]/g, ""))) return s;
+  const w = s.toLowerCase(); let r = "";
+  for (let i = 0; i < w.length; i++) {
+    const c = w[i], nx = w[i + 1] || "", u3 = w[i + 2] || "";
+    if ((c === "o" || c === "g") && nx && KTUTUQ.includes(nx)) { r += c === "o" ? "ў" : "ғ"; i++; continue; }
+    if (c === "s" && nx === "h") { r += "ш"; i++; continue; }
+    if (c === "c" && nx === "h") { r += "ч"; i++; continue; }
+    if (c === "y" && nx && "aoue".includes(nx)) {
+      if (nx === "o" && u3 && KTUTUQ.includes(u3)) { r += "йў"; i += 2; continue; }
+      r += { a: "я", o: "ё", u: "ю", e: "е" }[nx]; i++; continue;
+    }
+    if (c === "e") { r += (i === 0 || KUNLI.includes(r.slice(-1))) ? "э" : "е"; continue; }
+    if (KTUTUQ.includes(c)) { r += (i > 0 && i < w.length - 1) ? "ъ" : c; continue; }
+    r += KH[c] || c;
+  }
+  if (s.length > 1 && s === s.toUpperCase()) return r.toUpperCase();
+  return /[A-Z]/.test(s[0]) ? r[0].toUpperCase() + r.slice(1) : r;
+}
+const kir = (x) => !KIRILL || typeof x !== "string" ? x
+  : x.split(/(\{[^}]*\}|<[^>]+>)/).map((b, j) => j % 2 ? b : b.replace(/[A-Za-z0-9'ʻʼ‘’`]+/g, kirSoz)).join("");
+const kirObj = (o) => typeof o === "string" ? kir(o) : Array.isArray(o) ? o.map(kirObj)
+  : o && typeof o === "object" ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, kirObj(v)])) : o;
+const UI_D = KIRILL ? "uz" : UI;                 // so'zlar fayli: data/{til}-uz.json
+const M = KIRILL ? kirObj(MATN.uz) : (MATN[UI] || MATN.en);
 let D = null;                                   // so'zlar to'plami
 
 const saqla = (k, v) => { try { localStorage.setItem("bilig_" + k, JSON.stringify(v)); } catch (e) {} };
@@ -494,7 +524,7 @@ const TARTIB = ["A1", "A2", "B1", "B2", "C1"];
 const BOSHLANGICH = DARAJA === "A1" || DARAJA === "A2";     // rasm-emoji yordami faqat boshlang'ichlarga
 // Yozuv turi: o'qilish (transkripsiya) kerakmi? Xitoy/koreys/arab - har doim; ingliz (imlosi murakkab) yoki
 // boshqa alifbo (masalan rus tili o'zbekcha interfeysda) - boshlang'ich darajada.
-const YOZUV = (t) => ({ ru: "kir", kk: "kir", ky: "kir", tg: "kir", ko: "boshqa", zh: "boshqa", ar: "boshqa", ja: "boshqa" })[t] || "lot";
+const YOZUV = (t) => ({ ru: "kir", kk: "kir", ky: "kir", tg: "kir", uzc: "kir", ko: "boshqa", zh: "boshqa", ar: "boshqa", ja: "boshqa" })[t] || "lot";
 const BOSHQA_YOZUV = YOZUV(TIL) === "boshqa";
 const OQILISH_KERAK = BOSHQA_YOZUV || TIL === "en" || TIL === "fr" || YOZUV(TIL) !== YOZUV(UI);   // ingliz/fransuz: yozilishi va o'qilishi farq qiladi
 const oqilishi = (w, har_doim) => (w && w.p && OQILISH_KERAK && (har_doim || BOSHQA_YOZUV || BOSHLANGICH) && w.p.toLowerCase() !== String(w.w).toLowerCase()) ? w.p : "";
@@ -1026,7 +1056,13 @@ async function ishgaTushir() {
   $("#hAralash").onclick = () => { if (H) { H.harflar = aralash(H.harflar); halqaChiz(); titra(); } };
   $("#hYordam").onclick = halqaYordam;
   try {
-    D = await (await fetch(`data/${TIL}-${UI}.json`)).json();
+    D = await (await fetch(`data/${TIL}-${UI_D}.json`)).json();
+    if (KIRILL) {                                 // tarjimalar va o'qilishi - kirillda
+      for (const x of [...(D.words || []), ...(D.sentences || []), ...(D.levels || []).flatMap((l) => l.words || [])]) {
+        if (x.t) x.t = kir(x.t);
+        if (x.p) x.p = kir(x.p);
+      }
+    }
   } catch (e) {
     D = await (await fetch(`data/en-uz.json`)).json();
   }
