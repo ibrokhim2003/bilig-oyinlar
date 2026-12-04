@@ -180,6 +180,123 @@
   .natija .ball { font-size: 40px; font-weight: 900; color: var(--gold2); margin: 6px 0; }
   .natija .ulash-matn { font-family: monospace; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.15; margin: 10px 0; font-size: 16px; }
   .yangi-rekord { color: var(--green); font-weight: 800; }
+
+  /* --- ⚫⚪ Shashka --- */
+  .sh-rejim { display: grid; gap: 10px; }
+  .sh-rejim-tugma { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 18px; border: 1px solid rgba(255,255,255,.07);
+    background: linear-gradient(160deg, var(--navy3), var(--navy2)); color: var(--text); cursor: pointer; text-align: left; width: 100%; font: inherit; }
+  .sh-rejim-tugma:active { transform: scale(.98); }
+  .sh-rejim-tugma .b { font-size: 30px; }
+  .sh-rejim-tugma h3 { margin: 0; font-size: 16px; } .sh-rejim-tugma p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+  .sh-rejim-tugma.dost { border-color: rgba(226,178,70,.5); background: linear-gradient(135deg, #2A2A10 0%, #3B3214 40%, var(--navy3) 100%); }
+  .sh-rejim-tugma.dost p { color: var(--gold2); }
+  .sh-oyinchilar { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 14px; margin: 2px 0 8px; }
+  .sh-dona-kichik { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; }
+  .sh-dona-kichik.oq { background: #F4F1E8; border: 2px solid var(--gold); } .sh-dona-kichik.qora { background: #1b1b1b; border: 2px solid #777; }
+  .sh-holat { text-align: center; color: var(--muted); font-size: 14px; min-height: 22px; margin-bottom: 8px; font-weight: 600; }
+  .sh-holat.sizniki { color: var(--gold2); }
+  .sh-taxta-qobiq { width: var(--tx, 340px); margin: 0 auto; }
+  .sh-taxta { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; aspect-ratio: 1; border-radius: 10px; overflow: hidden;
+    border: 3px solid var(--gold); box-shadow: 0 0 24px rgba(226,178,70,.18); touch-action: manipulation; }
+  .sh-katak { position: relative; display: flex; align-items: center; justify-content: center; }
+  .sh-katak.oq { background: #CDBE93; } .sh-katak.qora { background: #22325C; cursor: pointer; }
+  .sh-katak.oxirgi { background: #3A4F86; }
+  .sh-katak.mumkin::after { content: ""; position: absolute; width: 30%; height: 30%; border-radius: 50%; background: var(--gold); opacity: .9;
+    animation: pop .25s; }
+  .sh-dona { width: 78%; height: 78%; border-radius: 50%; position: relative; transition: transform .12s; }
+  .sh-dona.oq { background: radial-gradient(circle at 35% 30%, #fff, #E9E2CC 60%, #CFC5A6); border: 2px solid #B58F31;
+    box-shadow: inset 0 -3px 0 rgba(0,0,0,.18), 0 2px 3px rgba(0,0,0,.45); }
+  .sh-dona.qora { background: radial-gradient(circle at 35% 30%, #555, #262626 60%, #111); border: 2px solid #6b6b6b;
+    box-shadow: inset 0 -3px 0 rgba(0,0,0,.4), 0 2px 3px rgba(0,0,0,.5); }
+  .sh-dona.damka::after { content: "👑"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: calc(var(--tx, 340px) / 8 * .38); }
+  .sh-dona.tanlangan { transform: scale(1.1); box-shadow: 0 0 0 3px var(--gold), 0 0 14px rgba(226,178,70,.8); }
+  .sh-dona.urishi-kerak { box-shadow: 0 0 0 2px rgba(226,178,70,.85); animation: urishPuls 1.2s infinite; }
+  @keyframes urishPuls { 50% { box-shadow: 0 0 0 4px rgba(226,178,70,.35); } }
+  .sh-past { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+  .sh-past .izoh { margin: 0; }
+
+  /* --- ✅ To'g'rimi? --- */
+  .tf-karta { background: var(--navy2); border: 2px solid var(--navy3); border-radius: 20px; padding: 22px 14px; text-align: center; margin: 10px 0 16px;
+    transition: border-color .15s, background .15s; }
+  .tf-karta.togri { border-color: var(--green); background: rgba(61,190,122,.14); }
+  .tf-karta.xato { border-color: var(--red); background: rgba(229,83,75,.12); }
+  .tf-karta .emoji { font-size: 46px; min-height: 8px; }
+  .tf-karta .soz { font-size: 32px; font-weight: 800; margin-top: 4px; overflow-wrap: anywhere; }
+  .tf-karta .teng { color: var(--muted); font-size: 22px; margin: 4px 0; }
+  .tf-karta .tarjima { font-size: 24px; font-weight: 700; color: var(--gold2); overflow-wrap: anywhere; }
+  .tf-karta .tuzatish { min-height: 20px; color: var(--green); font-size: 14px; margin-top: 6px; }
+  .tf-tugmalar { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tf-tugma { border: 0; border-radius: 18px; padding: 22px 0; font-size: 20px; font-weight: 800; cursor: pointer; }
+  .tf-tugma.yoq { background: rgba(229,83,75,.16); color: #FF8A82; border: 2px solid rgba(229,83,75,.45); }
+  .tf-tugma.ha { background: rgba(61,190,122,.16); color: #6FE3A2; border: 2px solid rgba(61,190,122,.45); }
+  .tf-tugma:active { transform: scale(.96); }
+
+  /* --- 🫧 So'z yomg'iri --- */
+  .ym-tepa { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .ym-jon { font-size: 18px; letter-spacing: 2px; }
+  .ym-savol { text-align: center; background: var(--navy2); border: 1px solid rgba(226,178,70,.35); border-radius: 16px; padding: 10px 12px; margin-bottom: 10px; }
+  .ym-savol .e { font-size: 30px; }
+  .ym-savol .t { font-size: 22px; font-weight: 800; color: var(--gold2); overflow-wrap: anywhere; }
+  .ym-maydon { position: relative; height: var(--ymH, 380px); border-radius: 18px; overflow: hidden; touch-action: none;
+    background: linear-gradient(180deg, rgba(31,44,82,.55), rgba(14,22,48,.2)); border: 1px solid rgba(255,255,255,.06); }
+  .ym-maydon::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(229,83,75,.55); }
+  .ym-pufak { position: absolute; top: 0; left: 0; padding: 11px 16px; border-radius: 22px; background: var(--navy3); border: 2px solid rgba(226,178,70,.4);
+    color: var(--text); font-size: 18px; font-weight: 700; white-space: nowrap; cursor: pointer; will-change: transform; max-width: 70%;
+    overflow: hidden; text-overflow: ellipsis; }
+  .ym-pufak.togri { background: var(--green); border-color: var(--green); color: #08140D; }
+  .ym-pufak.xato { background: var(--red); border-color: var(--red); }
+  .ym-pufak.yorildi { animation: yorildi .28s forwards; }
+  @keyframes yorildi { to { opacity: 0; scale: 1.35; } }
+
+  /* --- 🔠 Harflarni ter va 🎈 Sharni saqla --- */
+  .ter-savol { text-align: center; margin: 6px 0 14px; }
+  .ter-savol .e { font-size: 50px; min-height: 8px; }
+  .ter-savol .t { font-size: 24px; font-weight: 800; color: var(--gold2); overflow-wrap: anywhere; }
+  .ter-savol .o { color: var(--muted); font-size: 14px; min-height: 18px; margin-top: 2px; }
+  .uyalar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 10px 0 18px; }
+  .uya { width: var(--u, 40px); height: calc(var(--u, 40px) * 1.15); border-radius: 10px; border: 2px solid var(--gray); display: flex; align-items: center;
+    justify-content: center; font-size: calc(var(--u, 40px) * .55); font-weight: 800; }
+  .uya.tolgan { border-color: var(--gold); background: rgba(226,178,70,.12); animation: pop .15s; }
+  .uyalar.tayyor .uya { border-color: var(--green); background: rgba(61,190,122,.2); }
+  .uyalar.yutqazdi .uya { border-color: var(--red); color: #FF8A82; }
+  .ter-harflar { display: flex; flex-wrap: wrap; gap: 9px; justify-content: center; max-width: 340px; margin: 0 auto; }
+  .ter-harf { width: 56px; height: 56px; border-radius: 14px; border: 0; background: var(--navy3); color: var(--text); font-size: 24px; font-weight: 800; cursor: pointer;
+    box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+  .ter-harf:active { transform: translateY(2px); box-shadow: none; }
+  .ter-harf.ishlatildi { opacity: .14; pointer-events: none; box-shadow: none; }
+  .ter-harf.silkin, .uyalar.silkin { animation: silkin .35s; }
+  .ter-asbob { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+  .sharlar { text-align: center; font-size: 34px; height: 48px; letter-spacing: 2px; }
+  .sharlar span { display: inline-block; transition: transform .2s, opacity .2s; }
+  .sharlar span.yorildi { transform: scale(1.6); opacity: 0; }
+  .shar-klaviatura { display: grid; gap: 6px; margin-top: 6px; }
+  .shar-klaviatura .kalit { height: 46px; }
+  .kalit.bor { background: var(--green); } .kalit.yoq { background: #262E48; color: #59627F; }
+
+  /* --- 🕵️ Yo'qolgan so'z --- */
+  .yq-gap { background: var(--navy2); border-radius: 16px; padding: 18px 14px; text-align: center; font-size: 21px; font-weight: 700; line-height: 1.5; margin: 8px 0 8px; }
+  .yq-gap .bosh { display: inline-block; min-width: 70px; border-bottom: 3px solid var(--gold); color: var(--gold2); padding: 0 6px; }
+  .yq-gap .bosh.togri { color: var(--green); border-color: var(--green); } .yq-gap .bosh.xato { color: #FF8A82; border-color: var(--red); }
+  #yqVariant[dir="rtl"] .variant, .ym-pufak[dir="rtl"] { font-size: 21px; }
+  .yq-tarjima { text-align: center; color: var(--muted); font-size: 15px; margin-bottom: 16px; }
+
+  /* --- 🔎 So'z qidirish --- */
+  #qidir { padding-bottom: 12px; }
+  .qd-jadval { display: grid; gap: 3px; margin: 2px auto 12px; touch-action: none; user-select: none; width: max-content; position: relative; }
+  .qd-katak { width: var(--q, 38px); height: var(--q, 38px); display: flex; align-items: center; justify-content: center; border-radius: 9px;
+    font-size: calc(var(--q, 38px) * .52); font-weight: 800; background: var(--navy2); transition: background .12s, color .12s; }
+  .qd-katak.tanlov { background: var(--gold); color: #1A1A12; }
+  .qd-katak.r0 { background: #2E8B6A; } .qd-katak.r1 { background: #3D6FD1; } .qd-katak.r2 { background: #B5527E; }
+  .qd-katak.r3 { background: #C98A2E; } .qd-katak.r4 { background: #7A5BD0; } .qd-katak.r5 { background: #2A9BB0; }
+  .qd-katak.r0, .qd-katak.r1, .qd-katak.r2, .qd-katak.r3, .qd-katak.r4, .qd-katak.r5 { color: #fff; }
+  .qd-katak.topildi-anim { animation: pop .3s; }
+  .qd-royxat { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .qd-soz { background: var(--navy2); border-radius: 11px; padding: 8px 10px; font-size: 14px; display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .qd-soz .e { font-size: 18px; }
+  .qd-soz .m { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .qd-soz.topildi { background: rgba(61,190,122,.16); }
+  .qd-soz.topildi .m { color: var(--muted); }
+  .qd-soz b { color: var(--green); }
 </style>
 </head>
 <body>
@@ -209,9 +326,24 @@
       <div><h3 data-t="halqa"></h3><p data-t="halqa_i"></p></div>
       <span class="qolgan" id="q-halqa"></span>
     </div>
+    <div class="oyin asosiy" data-oyin="shashka">
+      <div class="belgi">⚫</div>
+      <div><h3 data-t="shashka"></h3><p data-t="shashka_i"></p></div>
+      <span class="qolgan">♾️</span>
+    </div>
+    <div class="oyin asosiy" data-oyin="qidir">
+      <div class="belgi">🔎</div>
+      <div><h3 data-t="qidir"></h3><p data-t="qidir_i"></p></div>
+      <span class="qolgan" id="q-qidir"></span>
+    </div>
     <div class="oyin" data-oyin="tez"><div class="belgi">⚡</div><h3 data-t="tez"></h3><p data-t="tez_i"></p><span class="qolgan" id="q-tez"></span></div>
     <div class="oyin" data-oyin="gap"><div class="belgi">🧱</div><h3 data-t="gap"></h3><p data-t="gap_i"></p><span class="qolgan" id="q-gap"></span></div>
     <div class="oyin" data-oyin="juft"><div class="belgi">🃏</div><h3 data-t="juft"></h3><p data-t="juft_i"></p><span class="qolgan" id="q-juft"></span></div>
+    <div class="oyin" data-oyin="tf"><div class="belgi">✅</div><h3 data-t="tf"></h3><p data-t="tf_i"></p><span class="qolgan" id="q-tf"></span></div>
+    <div class="oyin" data-oyin="yomgir"><div class="belgi">🫧</div><h3 data-t="yomgir"></h3><p data-t="yomgir_i"></p><span class="qolgan" id="q-yomgir"></span></div>
+    <div class="oyin" data-oyin="ter"><div class="belgi">🔠</div><h3 data-t="ter"></h3><p data-t="ter_i"></p><span class="qolgan" id="q-ter"></span></div>
+    <div class="oyin" data-oyin="shar"><div class="belgi">🎈</div><h3 data-t="shar"></h3><p data-t="shar_i"></p><span class="qolgan" id="q-shar"></span></div>
+    <div class="oyin" data-oyin="yoqol"><div class="belgi">🕵️</div><h3 data-t="yoqol"></h3><p data-t="yoqol_i"></p><span class="qolgan" id="q-yoqol"></span></div>
     <div class="oyin" style="opacity:.55"><div class="belgi">🎧</div><h3 data-t="tez_orada"></h3><p data-t="tez_orada_i"></p></div>
   </div>
   <div class="pastki"><b>Bilig</b> · @BiligAIbot</div>
@@ -264,6 +396,88 @@
   </div>
 </section>
 
+<!-- ===================== ✅ TO'G'RIMI? ===================== -->
+<section class="ekran" id="tf">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="tf"></h2><span class="hisob" id="tfBall">0</span></div>
+  <div class="vaqt-chiziq"><div id="tfVaqt"></div></div>
+  <div class="tf-karta" id="tfKarta">
+    <div class="emoji" id="tfEmoji"></div><div class="soz" id="tfSoz"></div><div class="oqilish" id="tfOqilish"></div>
+    <div class="teng">=</div><div class="tarjima" id="tfTarjima"></div><div class="tuzatish" id="tfTuzatish"></div>
+  </div>
+  <div class="tf-tugmalar"><button class="tf-tugma yoq" id="tfYoq"></button><button class="tf-tugma ha" id="tfHa"></button></div>
+  <div class="kombo" id="tfKombo"></div>
+</section>
+
+<!-- ===================== 🫧 SO'Z YOMG'IRI ===================== -->
+<section class="ekran" id="yomgir">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="yomgir"></h2><span class="hisob" id="ymBall">0</span></div>
+  <div class="ym-savol"><div class="e" id="ymEmoji"></div><div class="t" id="ymSavol"></div></div>
+  <div class="ym-tepa"><span class="izoh" style="margin:0" data-t="yomgir_vazifa"></span><span class="ym-jon" id="ymJon"></span></div>
+  <div class="ym-maydon" id="ymMaydon"></div>
+</section>
+
+<!-- ===================== 🔠 HARFLARNI TER ===================== -->
+<section class="ekran" id="ter">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="ter"></h2><span class="hisob" id="terRaqam"></span></div>
+  <div class="ter-savol"><div class="e" id="terEmoji"></div><div class="t" id="terTarjima"></div><div class="o" id="terOqilish"></div></div>
+  <div class="uyalar" id="terUyalar"></div>
+  <div class="ter-harflar" id="terHarflar"></div>
+  <div class="ter-asbob"><button class="h-asbob" id="terYordam">💡 <span data-t="yordam"></span></button></div>
+</section>
+
+<!-- ===================== 🎈 SHARNI SAQLA ===================== -->
+<section class="ekran" id="shar">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="shar"></h2><span class="hisob" id="sharRaqam"></span></div>
+  <div class="sharlar" id="sharlar"></div>
+  <div class="ter-savol" style="margin-top:2px"><div class="e" id="sharEmoji"></div><div class="t" id="sharTarjima"></div></div>
+  <div class="uyalar" id="sharUyalar"></div>
+  <div class="shar-klaviatura klaviatura" id="sharKlaviatura"></div>
+</section>
+
+<!-- ===================== 🕵️ YO'QOLGAN SO'Z ===================== -->
+<section class="ekran" id="yoqol">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="yoqol"></h2><span class="hisob" id="yqRaqam"></span></div>
+  <div class="izoh" data-t="yoqol_vazifa"></div>
+  <div class="yq-gap" id="yqGap"></div>
+  <div class="yq-tarjima" id="yqTarjima"></div>
+  <div class="variantlar" id="yqVariant"></div>
+  <button class="tugma" id="yqKeyingi" style="display:none"></button>
+</section>
+
+<!-- ===================== 🔎 SO'Z QIDIRISH ===================== -->
+<section class="ekran" id="qidir">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="qidir"></h2><span class="hisob" id="qdHisob"></span></div>
+  <div class="qd-jadval" id="qdJadval"></div>
+  <div class="qd-royxat" id="qdRoyxat"></div>
+</section>
+
+<!-- ===================== ⚫⚪ SHASHKA ===================== -->
+<section class="ekran" id="shashka">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="shashka"></h2></div>
+  <div class="sh-rejim" id="shRejim">
+    <button class="sh-rejim-tugma dost" data-sh="dost"><span class="b">👥</span><div><h3 data-t="sh_dost"></h3><p data-t="sh_dost_i"></p></div></button>
+    <button class="sh-rejim-tugma" data-sh="1"><span class="b">🙂</span><div><h3 data-t="sh_bot_oson"></h3><p data-t="sh_oson_i"></p></div></button>
+    <button class="sh-rejim-tugma" data-sh="2"><span class="b">🤖</span><div><h3 data-t="sh_bot_orta"></h3><p data-t="sh_orta_i"></p></div></button>
+    <button class="sh-rejim-tugma" data-sh="3"><span class="b">🧠</span><div><h3 data-t="sh_bot_qiyin"></h3><p data-t="sh_qiyin_i"></p></div></button>
+  </div>
+  <p class="izoh" id="shStat"></p>
+  <p class="izoh" data-t="sh_qoida"></p>
+</section>
+<section class="ekran" id="shDost">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="sh_dost"></h2></div>
+  <div style="text-align:center;font-size:64px;margin:20px 0 6px">⚫⚪</div>
+  <p class="izoh" id="shDostMatn" style="font-size:15px"></p>
+  <button class="tugma" id="shDostTugma" style="display:none" data-t="sh_yuborish"></button>
+  <p class="izoh" data-t="sh_kutish_izoh"></p>
+</section>
+<section class="ekran" id="shTaxta">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="shashka"></h2><span class="hisob" id="shSanoq"></span></div>
+  <div class="sh-oyinchilar"><span id="shRaqib"></span></div>
+  <div class="sh-holat" id="shHolat"></div>
+  <div class="sh-taxta-qobiq" id="shTaxtaQobiq"></div>
+  <div class="sh-past"><span id="shMen" style="font-weight:700;font-size:14px"></span><button class="h-asbob" id="shTaslim">🏳️ <span data-t="sh_taslim"></span></button></div>
+</section>
+
 <!-- ===================== 🏆 REYTING ===================== -->
 <section class="ekran" id="reyting">
   <div class="tepa"><button class="orqaga">←</button><h2 data-t="r_sarlavha"></h2><span class="hisob" id="rQoldi"></span></div>
@@ -310,13 +524,13 @@ async function serverga(yol, body) {
     return r.ok ? await r.json() : null;
   } catch (e) { return null; }
 }
-const BEPUL_LIMIT = { kunlik: 1, tez: 3, gap: 3, juft: 3, halqa: 3 };
+const BEPUL_LIMIT = { kunlik: 1, tez: 3, gap: 3, juft: 3, halqa: 3, qidir: 3, tf: 3, yomgir: 3, ter: 3, shar: 3, yoqol: 3 };
 
 const MATN = {
   uz: { nom: "Bilig o'yinlari", kunlik: "Kunlik so'z", kunlik_i: "Bugungi yashirin so'zni 6 urinishda toping — hammaga bitta so'z!",
         tez: "Tez tarjima", tez_i: "60 soniyada iloji boricha ko'p so'z", gap: "Gap tuz", gap_i: "So'zlardan to'g'ri gap yig'ing",
         juft: "Juftini top", juft_i: "So'z va tarjimasini toping", tez_orada: "Tez orada", tez_orada_i: "Yangi o'yinlar qo'shiladi",
-        tekshir: "Tekshirish", keyingi_gap: "Keyingi ➡️", gap_vazifa: "So'zlarni to'g'ri tartibda bosing", juft_vazifa: "Kartalarni ochib, so'zni tarjimasi bilan juftlang",
+        tekshir: "Tekshirish", shashka: "Shashka", shashka_i: "Do'stingiz yoki bot bilan o'ynang — hordiq uchun, cheksiz!", sh_dost: "Do'st bilan", sh_dost_i: "Taklif yuboring — do'stingiz bilan onlayn o'ynang", sh_bot_oson: "Bot bilan · Oson", sh_oson_i: "Endi o'rganayotganlar uchun", sh_bot_orta: "Bot bilan · O'rta", sh_orta_i: "Yaxshi o'ylaydi", sh_bot_qiyin: "Bot bilan · Qiyin", sh_qiyin_i: "Kuchli raqib — yuta olasizmi?", sh_oson: "Oson", sh_orta: "O'rta", sh_qiyin: "Qiyin", sh_qoida: "Rus shashkasi: urish majburiy, damka uzoqqa yuradi", sh_galaba: "g'alaba", sh_maglub: "mag'lubiyat", sh_navbat: "Sizning navbatingiz", sh_urish: "Urish majburiy — belgilangan donani tanlang", sh_bot_oylaydi: "🤖 Bot o'ylayapti…", sh_raqib_kutish: "⏳ Raqib yurishini kutyapmiz…", sh_yutdingiz: "G'alaba!", sh_yutqazdingiz: "Bu safar yutqazdingiz", sh_durang: "Durang", sh_raqib_taslim: "Raqib taslim bo'ldi", sh_siz_taslim: "Siz taslim bo'ldingiz", sh_taslim: "Taslim", sh_taslim_savol: "Rostdan ham taslim bo'lasizmi?", sh_yuborish: "📨 Do'stga taklif yuborish", sh_dost_izoh: "Taklifni do'stingizga yuboring. U havolani bosishi bilan o'yin boshlanadi — oq donalar sizniki, birinchi yurasiz.", sh_kutish_izoh: "Ilovani yopsangiz ham bo'ladi: do'stingiz qo'shilganda bot sizga xabar beradi.", sh_faqat_tg: "Do'st bilan o'yin faqat Telegram ichida ishlaydi.", sh_topilmadi: "Bu o'yin tugagan yoki boshqa o'yinchi qo'shilgan.", sh_ulash_matn: "⚫⚪ Keling, shashka o'ynaymiz! Havolani bosing — o'yin darhol boshlanadi 👇", tf: "To'g'rimi?", tf_i: "So'z va tarjima mosmi? 45 soniya", ha: "Ha", yoq: "Yo'q", yomgir: "So'z yomg'iri", yomgir_i: "Tushayotgan to'g'ri so'zni tuting", yomgir_vazifa: "Shu so'zni tuting 👇", ter: "Harflarni ter", ter_i: "So'zni harfma-harf yig'ing", yordam: "Yordam", shar: "Sharni saqla", shar_i: "Harflarni toping — shar yorilmasin", yoqol: "Yo'qolgan so'z", yoqol_i: "Gapdagi bo'sh joyni to'ldiring", yoqol_vazifa: "Bo'sh joyga mos so'zni tanlang", qidir: "So'z qidirish", qidir_i: "Jadvaldan yashirin so'zlarni toping — barmoq bilan chizing!", soz_n: "so'z", keyingi_gap: "Keyingi ➡️", gap_vazifa: "So'zlarni to'g'ri tartibda bosing", juft_vazifa: "Kartalarni ochib, so'zni tarjimasi bilan juftlang",
         qayta: "Yana o'ynash", menyu: "O'yinlar", ulash: "Natijani ulashish", ball: "ball", rekord: "Yangi rekord!", eng_yaxshi: "Eng yaxshi",
         topdingiz: "Topdingiz!", topilmadi: "Bugungi so'z", ertaga: "Yangi so'z ertaga", qisqa: "So'z 5 harfli bo'lishi kerak",
         limit: "Bugungi bepul o'yinlar tugadi", limit_i: "Ertaga yana o'ynaysiz yoki Premium bilan cheksiz o'ynang ⭐", qoldi: "qoldi",
@@ -329,7 +543,7 @@ const MATN = {
   en: { nom: "Bilig Games", kunlik: "Daily Word", kunlik_i: "Find today's hidden word in 6 tries — the same word for everyone!",
         tez: "Speed Translate", tez_i: "As many words as you can in 60 seconds", gap: "Build a Sentence", gap_i: "Put the words in the right order",
         juft: "Find the Pair", juft_i: "Match words with translations", tez_orada: "Coming soon", tez_orada_i: "New games are on the way",
-        tekshir: "Check", keyingi_gap: "Next ➡️", gap_vazifa: "Tap the words in the right order", juft_vazifa: "Flip cards and match each word with its translation",
+        tekshir: "Check", shashka: "Checkers", shashka_i: "Play with a friend or the bot — just for fun, unlimited!", sh_dost: "With a friend", sh_dost_i: "Send an invite and play online together", sh_bot_oson: "vs Bot · Easy", sh_oson_i: "For beginners", sh_bot_orta: "vs Bot · Medium", sh_orta_i: "Thinks carefully", sh_bot_qiyin: "vs Bot · Hard", sh_qiyin_i: "A strong opponent — can you win?", sh_oson: "Easy", sh_orta: "Medium", sh_qiyin: "Hard", sh_qoida: "Russian checkers: capturing is mandatory, kings move far", sh_galaba: "wins", sh_maglub: "losses", sh_navbat: "Your move", sh_urish: "You must capture — pick a highlighted piece", sh_bot_oylaydi: "🤖 Bot is thinking…", sh_raqib_kutish: "⏳ Waiting for your opponent…", sh_yutdingiz: "You won!", sh_yutqazdingiz: "You lost this time", sh_durang: "Draw", sh_raqib_taslim: "Your opponent resigned", sh_siz_taslim: "You resigned", sh_taslim: "Resign", sh_taslim_savol: "Do you really want to resign?", sh_yuborish: "📨 Invite a friend", sh_dost_izoh: "Send the invite to your friend. The game starts as soon as they tap the link — you play white and move first.", sh_kutish_izoh: "You can close the app: the bot will message you when your friend joins.", sh_faqat_tg: "Playing with a friend works only inside Telegram.", sh_topilmadi: "This game has ended or another player already joined.", sh_ulash_matn: "⚫⚪ Let's play checkers! Tap the link — the game starts right away 👇", tf: "True or False?", tf_i: "Does the word match? 45 seconds", ha: "Yes", yoq: "No", yomgir: "Word Rain", yomgir_i: "Catch the right falling word", yomgir_vazifa: "Catch this word 👇", ter: "Spell It", ter_i: "Build the word letter by letter", yordam: "Hint", shar: "Save the Balloons", shar_i: "Guess the letters before balloons pop", yoqol: "Missing Word", yoqol_i: "Fill the gap in the sentence", yoqol_vazifa: "Choose the word that fits the gap", qidir: "Word Search", qidir_i: "Find the hidden words in the grid — swipe across them!", soz_n: "words", keyingi_gap: "Next ➡️", gap_vazifa: "Tap the words in the right order", juft_vazifa: "Flip cards and match each word with its translation",
         qayta: "Play again", menyu: "Games", ulash: "Share result", ball: "points", rekord: "New record!", eng_yaxshi: "Best",
         topdingiz: "You got it!", topilmadi: "Today's word", ertaga: "New word tomorrow", qisqa: "The word must have 5 letters",
         limit: "Today's free games are used up", limit_i: "Come back tomorrow or play unlimited with Premium ⭐", qoldi: "left",
@@ -342,7 +556,7 @@ const MATN = {
   ru: { nom: "Игры Bilig", kunlik: "Слово дня", kunlik_i: "Найдите скрытое слово дня за 6 попыток — одно слово для всех!",
         tez: "Быстрый перевод", tez_i: "Как можно больше слов за 60 секунд", gap: "Собери фразу", gap_i: "Соберите правильное предложение",
         juft: "Найди пару", juft_i: "Соедините слово и перевод", tez_orada: "Скоро", tez_orada_i: "Новые игры уже в пути",
-        tekshir: "Проверить", keyingi_gap: "Далее ➡️", gap_vazifa: "Нажимайте слова в правильном порядке", juft_vazifa: "Открывайте карточки и соединяйте слово с переводом",
+        tekshir: "Проверить", shashka: "Шашки", shashka_i: "Играйте с другом или ботом — для отдыха, без ограничений!", sh_dost: "С другом", sh_dost_i: "Отправьте приглашение и играйте онлайн", sh_bot_oson: "С ботом · Легко", sh_oson_i: "Для начинающих", sh_bot_orta: "С ботом · Средне", sh_orta_i: "Хорошо думает", sh_bot_qiyin: "С ботом · Сложно", sh_qiyin_i: "Сильный соперник — сможете победить?", sh_oson: "Легко", sh_orta: "Средне", sh_qiyin: "Сложно", sh_qoida: "Русские шашки: бить обязательно, дамка ходит далеко", sh_galaba: "побед", sh_maglub: "поражений", sh_navbat: "Ваш ход", sh_urish: "Бить обязательно — выберите выделенную шашку", sh_bot_oylaydi: "🤖 Бот думает…", sh_raqib_kutish: "⏳ Ждём ход соперника…", sh_yutdingiz: "Победа!", sh_yutqazdingiz: "В этот раз поражение", sh_durang: "Ничья", sh_raqib_taslim: "Соперник сдался", sh_siz_taslim: "Вы сдались", sh_taslim: "Сдаться", sh_taslim_savol: "Вы действительно хотите сдаться?", sh_yuborish: "📨 Пригласить друга", sh_dost_izoh: "Отправьте приглашение другу. Игра начнётся, как только он нажмёт на ссылку — вы играете белыми и ходите первым.", sh_kutish_izoh: "Приложение можно закрыть: бот напишет вам, когда друг присоединится.", sh_faqat_tg: "Игра с другом работает только внутри Telegram.", sh_topilmadi: "Эта партия закончилась или к ней присоединился другой игрок.", sh_ulash_matn: "⚫⚪ Давай сыграем в шашки! Нажми на ссылку — игра начнётся сразу 👇", tf: "Верно или нет?", tf_i: "Совпадает ли перевод? 45 секунд", ha: "Да", yoq: "Нет", yomgir: "Дождь слов", yomgir_i: "Ловите нужное падающее слово", yomgir_vazifa: "Поймайте это слово 👇", ter: "Собери слово", ter_i: "Соберите слово по буквам", yordam: "Подсказка", shar: "Спаси шарики", shar_i: "Угадайте буквы, пока шарики целы", yoqol: "Пропущенное слово", yoqol_i: "Заполните пропуск в предложении", yoqol_vazifa: "Выберите слово для пропуска", qidir: "Поиск слов", qidir_i: "Найдите спрятанные слова в таблице — проведите пальцем!", soz_n: "слов", keyingi_gap: "Далее ➡️", gap_vazifa: "Нажимайте слова в правильном порядке", juft_vazifa: "Открывайте карточки и соединяйте слово с переводом",
         qayta: "Ещё раз", menyu: "Игры", ulash: "Поделиться", ball: "очков", rekord: "Новый рекорд!", eng_yaxshi: "Рекорд",
         topdingiz: "Угадали!", topilmadi: "Слово дня", ertaga: "Новое слово завтра", qisqa: "В слове должно быть 5 букв",
         limit: "Бесплатные игры на сегодня закончились", limit_i: "Возвращайтесь завтра или играйте без лимита с Премиум ⭐", qoldi: "осталось",
@@ -355,7 +569,7 @@ const MATN = {
   tr: { nom: "Bilig Oyunları", kunlik: "Günün Kelimesi", kunlik_i: "Bugünün gizli kelimesini 6 denemede bulun — herkes için aynı kelime!",
         tez: "Hızlı Çeviri", tez_i: "60 saniyede olabildiğince çok kelime", gap: "Cümle Kur", gap_i: "Kelimelerden doğru cümleyi kurun",
         juft: "Eşini Bul", juft_i: "Kelimeyi ve çevirisini eşleştirin", tez_orada: "Yakında", tez_orada_i: "Yeni oyunlar geliyor",
-        tekshir: "Kontrol et", keyingi_gap: "Sonraki ➡️", gap_vazifa: "Kelimelere doğru sırayla dokunun", juft_vazifa: "Kartları açın ve kelimeyi çevirisiyle eşleştirin",
+        tekshir: "Kontrol et", shashka: "Dama", shashka_i: "Arkadaşınızla veya botla oynayın — eğlence için, sınırsız!", sh_dost: "Arkadaşla", sh_dost_i: "Davet gönderin, birlikte çevrim içi oynayın", sh_bot_oson: "Bota karşı · Kolay", sh_oson_i: "Yeni başlayanlar için", sh_bot_orta: "Bota karşı · Orta", sh_orta_i: "İyi düşünür", sh_bot_qiyin: "Bota karşı · Zor", sh_qiyin_i: "Güçlü rakip — yenebilir misiniz?", sh_oson: "Kolay", sh_orta: "Orta", sh_qiyin: "Zor", sh_qoida: "Rus daması: taş almak zorunlu, dama uzağa gider", sh_galaba: "galibiyet", sh_maglub: "mağlubiyet", sh_navbat: "Sıra sizde", sh_urish: "Almak zorunlu — işaretli taşı seçin", sh_bot_oylaydi: "🤖 Bot düşünüyor…", sh_raqib_kutish: "⏳ Rakibin hamlesi bekleniyor…", sh_yutdingiz: "Kazandınız!", sh_yutqazdingiz: "Bu sefer kaybettiniz", sh_durang: "Berabere", sh_raqib_taslim: "Rakip pes etti", sh_siz_taslim: "Pes ettiniz", sh_taslim: "Pes et", sh_taslim_savol: "Gerçekten pes etmek istiyor musunuz?", sh_yuborish: "📨 Arkadaşını davet et", sh_dost_izoh: "Daveti arkadaşınıza gönderin. Bağlantıya dokunduğu anda oyun başlar — beyaz sizsiniz ve ilk siz oynarsınız.", sh_kutish_izoh: "Uygulamayı kapatabilirsiniz: arkadaşınız katıldığında bot size yazar.", sh_faqat_tg: "Arkadaşla oyun sadece Telegram içinde çalışır.", sh_topilmadi: "Bu oyun bitti ya da başka bir oyuncu katıldı.", sh_ulash_matn: "⚫⚪ Hadi dama oynayalım! Bağlantıya dokun — oyun hemen başlar 👇", tf: "Doğru mu?", tf_i: "Kelime ve çevirisi uyuyor mu? 45 saniye", ha: "Evet", yoq: "Hayır", yomgir: "Kelime Yağmuru", yomgir_i: "Düşen doğru kelimeyi yakalayın", yomgir_vazifa: "Bu kelimeyi yakalayın 👇", ter: "Harfleri Diz", ter_i: "Kelimeyi harf harf oluşturun", yordam: "İpucu", shar: "Balonları Kurtar", shar_i: "Balonlar patlamadan harfleri bulun", yoqol: "Eksik Kelime", yoqol_i: "Cümledeki boşluğu doldurun", yoqol_vazifa: "Boşluğa uyan kelimeyi seçin", qidir: "Kelime Avı", qidir_i: "Tablodaki gizli kelimeleri bulun — parmağınızla çizin!", soz_n: "kelime", keyingi_gap: "Sonraki ➡️", gap_vazifa: "Kelimelere doğru sırayla dokunun", juft_vazifa: "Kartları açın ve kelimeyi çevirisiyle eşleştirin",
         qayta: "Tekrar oyna", menyu: "Oyunlar", ulash: "Sonucu paylaş", ball: "puan", rekord: "Yeni rekor!", eng_yaxshi: "En iyi",
         topdingiz: "Buldunuz!", topilmadi: "Günün kelimesi", ertaga: "Yeni kelime yarın", qisqa: "Kelime 5 harfli olmalı",
         limit: "Bugünkü ücretsiz oyunlar bitti", limit_i: "Yarın tekrar gelin ya da Premium ile sınırsız oynayın ⭐", qoldi: "kaldı",
@@ -368,7 +582,7 @@ const MATN = {
   kk: { nom: "Bilig ойындары", kunlik: "Күн сөзі", kunlik_i: "Бүгінгі жасырын сөзді 6 әрекетте табыңыз — бәріне бір сөз!",
         tez: "Жылдам аударма", tez_i: "60 секундта мүмкіндігінше көп сөз", gap: "Сөйлем құра", gap_i: "Сөздерден дұрыс сөйлем құраңыз",
         juft: "Жұбын тап", juft_i: "Сөз бен аудармасын табыңыз", tez_orada: "Жақында", tez_orada_i: "Жаңа ойындар қосылады",
-        tekshir: "Тексеру", keyingi_gap: "Келесі ➡️", gap_vazifa: "Сөздерді дұрыс ретпен басыңыз", juft_vazifa: "Карталарды ашып, сөзді аудармасымен жұптаңыз",
+        tekshir: "Тексеру", shashka: "Дойбы", shashka_i: "Досыңызбен немесе ботпен ойнаңыз — демалыс үшін, шексіз!", sh_dost: "Доспен", sh_dost_i: "Шақыру жіберіп, онлайн бірге ойнаңыз", sh_bot_oson: "Ботпен · Оңай", sh_oson_i: "Жаңадан бастаушыларға", sh_bot_orta: "Ботпен · Орташа", sh_orta_i: "Жақсы ойлайды", sh_bot_qiyin: "Ботпен · Қиын", sh_qiyin_i: "Мықты қарсылас — жеңе аласыз ба?", sh_oson: "Оңай", sh_orta: "Орташа", sh_qiyin: "Қиын", sh_qoida: "Орыс дойбысы: ұру міндетті, дамка алысқа жүреді", sh_galaba: "жеңіс", sh_maglub: "жеңіліс", sh_navbat: "Сіздің жүрісіңіз", sh_urish: "Ұру міндетті — белгіленген тасты таңдаңыз", sh_bot_oylaydi: "🤖 Бот ойлануда…", sh_raqib_kutish: "⏳ Қарсыластың жүрісін күтудеміз…", sh_yutdingiz: "Жеңіс!", sh_yutqazdingiz: "Бұл жолы жеңілдіңіз", sh_durang: "Тең ойын", sh_raqib_taslim: "Қарсылас берілді", sh_siz_taslim: "Сіз берілдіңіз", sh_taslim: "Берілу", sh_taslim_savol: "Шынымен берілесіз бе?", sh_yuborish: "📨 Досты шақыру", sh_dost_izoh: "Шақыруды досыңызға жіберіңіз. Ол сілтемені басқанда ойын басталады — сіз ақпен ойнайсыз және бірінші жүресіз.", sh_kutish_izoh: "Қолданбаны жабуға болады: досыңыз қосылғанда бот сізге хабарлайды.", sh_faqat_tg: "Доспен ойын тек Telegram ішінде жұмыс істейді.", sh_topilmadi: "Бұл ойын аяқталған немесе басқа ойыншы қосылған.", sh_ulash_matn: "⚫⚪ Дойбы ойнайық! Сілтемені бас — ойын бірден басталады 👇", tf: "Дұрыс па?", tf_i: "Сөз бен аударма сәйкес пе? 45 секунд", ha: "Иә", yoq: "Жоқ", yomgir: "Сөз жаңбыры", yomgir_i: "Түсіп келе жатқан дұрыс сөзді ұстаңыз", yomgir_vazifa: "Осы сөзді ұстаңыз 👇", ter: "Әріптерді құра", ter_i: "Сөзді әріппен құраңыз", yordam: "Көмек", shar: "Шарларды сақта", shar_i: "Шарлар жарылмай тұрып әріптерді табыңыз", yoqol: "Жоғалған сөз", yoqol_i: "Сөйлемдегі бос орынды толтырыңыз", yoqol_vazifa: "Бос орынға сай сөзді таңдаңыз", qidir: "Сөз іздеу", qidir_i: "Кестедегі жасырын сөздерді табыңыз — саусақпен сызыңыз!", soz_n: "сөз", keyingi_gap: "Келесі ➡️", gap_vazifa: "Сөздерді дұрыс ретпен басыңыз", juft_vazifa: "Карталарды ашып, сөзді аудармасымен жұптаңыз",
         qayta: "Қайта ойнау", menyu: "Ойындар", ulash: "Нәтижемен бөлісу", ball: "ұпай", rekord: "Жаңа рекорд!", eng_yaxshi: "Ең жақсы",
         topdingiz: "Таптыңыз!", topilmadi: "Бүгінгі сөз", ertaga: "Жаңа сөз — ертең", qisqa: "Сөз 5 әріптен тұруы керек",
         limit: "Бүгінгі тегін ойындар бітті", limit_i: "Ертең қайта ойнаңыз немесе Premium арқылы шексіз ойнаңыз ⭐", qoldi: "қалды",
@@ -381,7 +595,7 @@ const MATN = {
   ky: { nom: "Bilig оюндары", kunlik: "Күндүн сөзү", kunlik_i: "Бүгүнкү жашыруун сөздү 6 аракетте табыңыз — баарына бир сөз!",
         tez: "Тез котормо", tez_i: "60 секундда мүмкүн болушунча көп сөз", gap: "Сүйлөм түз", gap_i: "Сөздөрдөн туура сүйлөм түзүңүз",
         juft: "Жубун тап", juft_i: "Сөз менен котормосун табыңыз", tez_orada: "Жакында", tez_orada_i: "Жаңы оюндар кошулат",
-        tekshir: "Текшерүү", keyingi_gap: "Кийинки ➡️", gap_vazifa: "Сөздөрдү туура тартипте басыңыз", juft_vazifa: "Карталарды ачып, сөздү котормосу менен жуптаңыз",
+        tekshir: "Текшерүү", shashka: "Шашки", shashka_i: "Досуңуз же бот менен ойноңуз — эс алуу үчүн, чексиз!", sh_dost: "Дос менен", sh_dost_i: "Чакыруу жөнөтүп, онлайн бирге ойноңуз", sh_bot_oson: "Бот менен · Жеңил", sh_oson_i: "Жаңы баштагандар үчүн", sh_bot_orta: "Бот менен · Орто", sh_orta_i: "Жакшы ойлонот", sh_bot_qiyin: "Бот менен · Кыйын", sh_qiyin_i: "Күчтүү каршылаш — жеңе аласызбы?", sh_oson: "Жеңил", sh_orta: "Орто", sh_qiyin: "Кыйын", sh_qoida: "Орус шашкасы: уруу милдеттүү, дамка алыска жүрөт", sh_galaba: "жеңиш", sh_maglub: "жеңилүү", sh_navbat: "Сиздин кезегиңиз", sh_urish: "Уруу милдеттүү — белгиленген ташты тандаңыз", sh_bot_oylaydi: "🤖 Бот ойлонуп жатат…", sh_raqib_kutish: "⏳ Каршылаштын жүрүшүн күтүп жатабыз…", sh_yutdingiz: "Жеңиш!", sh_yutqazdingiz: "Бул жолу утулдуңуз", sh_durang: "Тең", sh_raqib_taslim: "Каршылаш багынды", sh_siz_taslim: "Сиз багындыңыз", sh_taslim: "Багынуу", sh_taslim_savol: "Чын эле багынасызбы?", sh_yuborish: "📨 Досту чакыруу", sh_dost_izoh: "Чакырууну досуңузга жөнөтүңүз. Ал шилтемени басаар замат оюн башталат — сиз ак менен ойноп, биринчи жүрөсүз.", sh_kutish_izoh: "Колдонмону жапсаңыз болот: досуңуз кошулганда бот сизге жазат.", sh_faqat_tg: "Дос менен оюн Telegram ичинде гана иштейт.", sh_topilmadi: "Бул оюн бүттү же башка оюнчу кошулду.", sh_ulash_matn: "⚫⚪ Шашки ойнойлу! Шилтемени бас — оюн дароо башталат 👇", tf: "Туурабы?", tf_i: "Сөз менен котормо дал келеби? 45 секунд", ha: "Ооба", yoq: "Жок", yomgir: "Сөз жаабыры", yomgir_i: "Түшүп келаткан туура сөздү кармаңыз", yomgir_vazifa: "Бул сөздү кармаңыз 👇", ter: "Тамгаларды тиз", ter_i: "Сөздү тамгама-тамга түзүңүз", yordam: "Жардам", shar: "Шарларды сакта", shar_i: "Шарлар жарылганга чейин тамгаларды табыңыз", yoqol: "Жоголгон сөз", yoqol_i: "Сүйлөмдөгү бош орунду толтуруңуз", yoqol_vazifa: "Бош орунга туура келген сөздү тандаңыз", qidir: "Сөз издөө", qidir_i: "Таблицадан жашыруун сөздөрдү табыңыз — манжа менен сызыңыз!", soz_n: "сөз", keyingi_gap: "Кийинки ➡️", gap_vazifa: "Сөздөрдү туура тартипте басыңыз", juft_vazifa: "Карталарды ачып, сөздү котормосу менен жуптаңыз",
         qayta: "Кайра ойноо", menyu: "Оюндар", ulash: "Жыйынтык менен бөлүшүү", ball: "упай", rekord: "Жаңы рекорд!", eng_yaxshi: "Эң жакшы",
         topdingiz: "Таптыңыз!", topilmadi: "Бүгүнкү сөз", ertaga: "Жаңы сөз — эртең", qisqa: "Сөз 5 тамгадан турушу керек",
         limit: "Бүгүнкү акысыз оюндар бүттү", limit_i: "Эртең кайра ойноңуз же Premium менен чексиз ойноңуз ⭐", qoldi: "калды",
@@ -394,7 +608,7 @@ const MATN = {
   tg: { nom: "Бозиҳои Bilig", kunlik: "Калимаи рӯз", kunlik_i: "Калимаи пинҳонии имрӯзро дар 6 кӯшиш ёбед — барои ҳама як калима!",
         tez: "Тарҷумаи тез", tez_i: "Дар 60 сония ҳарчи бештар калима", gap: "Ҷумла соз", gap_i: "Аз калимаҳо ҷумлаи дуруст созед",
         juft: "Ҷуфтро ёб", juft_i: "Калима ва тарҷумаашро ёбед", tez_orada: "Ба зудӣ", tez_orada_i: "Бозиҳои нав илова мешаванд",
-        tekshir: "Санҷидан", keyingi_gap: "Баъдӣ ➡️", gap_vazifa: "Калимаҳоро бо тартиби дуруст пахш кунед", juft_vazifa: "Кортҳоро кушоед ва калимаро бо тарҷумааш ҷуфт кунед",
+        tekshir: "Санҷидан", shashka: "Шашка", shashka_i: "Бо дӯст ё бот бозӣ кунед — барои истироҳат, беҳад!", sh_dost: "Бо дӯст", sh_dost_i: "Даъват фиристед ва онлайн якҷоя бозӣ кунед", sh_bot_oson: "Бо бот · Осон", sh_oson_i: "Барои навомӯзон", sh_bot_orta: "Бо бот · Миёна", sh_orta_i: "Хуб фикр мекунад", sh_bot_qiyin: "Бо бот · Душвор", sh_qiyin_i: "Рақиби қавӣ — ғолиб мешавед?", sh_oson: "Осон", sh_orta: "Миёна", sh_qiyin: "Душвор", sh_qoida: "Шашкаи русӣ: задан ҳатмист, дамка дур меравад", sh_galaba: "ғалаба", sh_maglub: "шикаст", sh_navbat: "Навбати шумо", sh_urish: "Задан ҳатмист — донаи қайдшударо интихоб кунед", sh_bot_oylaydi: "🤖 Бот фикр мекунад…", sh_raqib_kutish: "⏳ Интизори гашти рақиб…", sh_yutdingiz: "Ғалаба!", sh_yutqazdingiz: "Ин дафъа бохтед", sh_durang: "Мусовӣ", sh_raqib_taslim: "Рақиб таслим шуд", sh_siz_taslim: "Шумо таслим шудед", sh_taslim: "Таслим", sh_taslim_savol: "Воқеан таслим мешавед?", sh_yuborish: "📨 Дӯстро даъват кунед", sh_dost_izoh: "Даъватро ба дӯстатон фиристед. Ҳамин ки ӯ истинодро пахш кунад, бозӣ оғоз мешавад — шумо бо сафед бозӣ мекунед ва аввал мегардед.", sh_kutish_izoh: "Барномаро пӯшидан мумкин: вақте дӯстатон ҳамроҳ шавад, бот ба шумо хабар медиҳад.", sh_faqat_tg: "Бозӣ бо дӯст танҳо дар дохили Telegram кор мекунад.", sh_topilmadi: "Ин бозӣ ба охир расидааст ё бозигари дигар ҳамроҳ шудааст.", sh_ulash_matn: "⚫⚪ Биё шашка бозӣ кунем! Истинодро пахш кун — бозӣ фавран оғоз мешавад 👇", tf: "Дуруст аст?", tf_i: "Калима ва тарҷума мувофиқ аст? 45 сония", ha: "Ҳа", yoq: "Не", yomgir: "Борони калимаҳо", yomgir_i: "Калимаи дурусти фуромадаистодаро доред", yomgir_vazifa: "Ин калимаро доред 👇", ter: "Ҳарфҳоро ҷамъ кун", ter_i: "Калимаро ҳарф ба ҳарф созед", yordam: "Кумак", shar: "Пуфакҳоро наҷот деҳ", shar_i: "То пуфакҳо натаркиданд, ҳарфҳоро ёбед", yoqol: "Калимаи гумшуда", yoqol_i: "Ҷои холии ҷумларо пур кунед", yoqol_vazifa: "Калимаи мувофиқро барои ҷои холӣ интихоб кунед", qidir: "Ҷустуҷӯи калима", qidir_i: "Калимаҳои пинҳонро дар ҷадвал ёбед — бо ангушт кашед!", soz_n: "калима", keyingi_gap: "Баъдӣ ➡️", gap_vazifa: "Калимаҳоро бо тартиби дуруст пахш кунед", juft_vazifa: "Кортҳоро кушоед ва калимаро бо тарҷумааш ҷуфт кунед",
         qayta: "Боз бозӣ", menyu: "Бозиҳо", ulash: "Мубодилаи натиҷа", ball: "хол", rekord: "Рекорди нав!", eng_yaxshi: "Беҳтарин",
         topdingiz: "Ёфтед!", topilmadi: "Калимаи имрӯз", ertaga: "Калимаи нав — фардо", qisqa: "Калима бояд 5 ҳарф дошта бошад",
         limit: "Бозиҳои ройгони имрӯз тамом шуданд", limit_i: "Фардо боз бозӣ кунед ё бо Premium беҳад бозӣ кунед ⭐", qoldi: "монд",
@@ -543,22 +757,28 @@ function gaplar() { return darajadagi(D.sentences, 5); }
 
 /* ---------- 🧠 AQLLI NAVBAT (telefonda saqlanadi, har til uchun alohida) ----------
    Avval vaqti kelgan (ayniqsa xato qilingan) so'zlar, keyin hali ko'rilmaganlar, oxirida yaqinda to'g'ri topilganlar.
-   To'g'ri javob - so'z keyinroq qaytadi (1, 3, 6, 12, 25 o'yindan keyin); xato - 2 o'yindan keyin yana chiqadi. */
+   Tartib: xato qilingan (vaqti kelgan) so'zlar -> hali ko'rilmagan YANGI so'zlar -> to'g'ri topilgan, vaqti kelganlar -> qolganlari.
+   To'g'ri javob - so'z keyinroq qaytadi (4, 10, 25, 60, 150 o'yindan keyin); xato - 3 o'yindan keyin yana chiqadi.
+   Shunda yangi so'zlar tez-tez almashadi, o'rganilgan so'z esa vaqti-vaqti bilan takrorlanadi. */
 const XOT_KALIT = "xotira_" + TIL;
 const XOT = ol(XOT_KALIT, { o: 0, s: {} });          // o - o'ynalgan o'yinlar soni, s - har bir so'z/gap holati {b: quti, k: keyingi o'yin}
-const ORALIQ = [1, 3, 6, 12, 25];
+const ORALIQ = [3, 4, 10, 25, 60, 150];
 function oyinSana() { XOT.o++; saqla(XOT_KALIT, XOT); }
 function tartibla(royxat, kalit) {
-  const vaqti = [], yangi = [], keyin = [];
-  royxat.forEach((x) => { const h = XOT.s[kalit(x)]; (!h ? yangi : h.k <= XOT.o ? vaqti : keyin).push(x); });
+  const xato = [], yangi = [], vaqti = [], keyin = [];
+  royxat.forEach((x) => {
+    const h = XOT.s[kalit(x)];
+    if (!h) yangi.push(x);
+    else if (h.k > XOT.o) keyin.push(x);
+    else (h.b === 0 ? xato : vaqti).push(x);
+  });
   const q = (x) => XOT.s[kalit(x)];
-  return aralash(vaqti).sort((a, b) => q(a).b - q(b).b)                 // eng qiyinlari (quti 0) birinchi
-    .concat(aralash(yangi), keyin.sort((a, b) => q(a).k - q(b).k));
+  return aralash(xato).concat(aralash(yangi), aralash(vaqti).sort((a, b) => q(a).b - q(b).b), keyin.sort((a, b) => q(a).k - q(b).k));
 }
 function natijaYoz(kalit, togri) {
   const h = XOT.s[kalit] || { b: 0, k: 0 };
   if (togri) { h.b = Math.min(h.b + 1, ORALIQ.length - 1); h.k = XOT.o + ORALIQ[h.b]; }
-  else { h.b = 0; h.k = XOT.o + 2; }
+  else { h.b = 0; h.k = XOT.o + ORALIQ[0]; }
   XOT.s[kalit] = h; saqla(XOT_KALIT, XOT);
 }
 const sKalit = (w) => "w:" + w.w, gKalit = (g) => "s:" + g.s;
@@ -577,7 +797,7 @@ function sarfla(oyin) {
   saqla("limit", h);
 }
 function limitlarniYangila() {
-  ["kunlik", "tez", "gap", "juft", "halqa"].forEach((o) => {
+  Object.keys(BEPUL_LIMIT).forEach((o) => {
     const n = qolgani(o);
     $("#q-" + o).textContent = n === Infinity ? "⭐" : n > 0 ? `${n} ${M.qoldi}` : "🔒";
   });
@@ -703,7 +923,8 @@ function boshlash(oyin) {
     return;
   }
   titra();
-  ({ kunlik: kunlikBoshla, tez: tezBoshla, gap: gapBoshla, juft: juftBoshla, halqa: halqaBoshla })[oyin]();
+  ({ kunlik: kunlikBoshla, tez: tezBoshla, gap: gapBoshla, juft: juftBoshla, halqa: halqaBoshla,
+     qidir: qdBoshla, tf: tfBoshla, yomgir: ymBoshla, ter: terBoshla, shar: sharBoshla, yoqol: yqBoshla, shashka: shBoshla })[oyin]();
 }
 
 /* ============================ 🧩 KUNLIK SO'Z ============================ */
@@ -1017,7 +1238,7 @@ function halqaHarfOstida(x, y) {
   return e && e.classList.contains("h-harf") ? +e.dataset.i : null;
 }
 function halqaFaolBolsa() { if (H && $("#halqa").classList.contains("faol")) halqaOlcham(); }
-window.addEventListener("resize", () => halqaFaolBolsa());
+window.addEventListener("resize", () => { if (SHK && $("#shTaxta").classList.contains("faol")) shTaxtaOlcham(); halqaFaolBolsa(); if (YM && !YM.tugadi && $("#yomgir").classList.contains("faol")) ymOlcham(); });
 function halqaBoshqaruv() {
   const q = $("#hQobiq");
   const joy = (ev) => { const r = q.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
@@ -1088,6 +1309,909 @@ function halqaYakun() {
   natijaYubor("halqa", { yechildi: true, bonus: H.bonus.size });
 }
 
+/* ============================ 🧰 YANGI O'YINLAR UCHUN UMUMIY ============================ */
+// Harfli o'yinlar (Harflarni ter, Sharni saqla, So'z qidirish) faqat alifbosi bor tillarda: so'zdan artikl olib tashlanadi
+// ("die Mutter" -> "MUTTER"), faqat harflardan iborat va klaviaturada bor harflardan tuzilgan so'zlar olinadi.
+const ARTIKL = { de: ["der", "die", "das"], es: ["el", "la", "los", "las"], fr: ["le", "la", "les", "un", "une"], it: ["il", "lo", "la", "i", "gli", "le"] };
+function yalangSoz(w) {
+  let s = String(w.w).trim();
+  const q = s.split(/\s+/);
+  if (q.length === 2 && (ARTIKL[TIL] || []).includes(q[0].toLowerCase())) s = q[1];
+  return s.replace(/^l['’]/i, "");
+}
+let ALIFBO = null;
+function alifbo() {
+  if (!ALIFBO) ALIFBO = new Set([...(D.alphabet || "").replace(/\|/g, "")]);
+  return ALIFBO;
+}
+function harfSozlar(min, max) {
+  const ol_ = (royxat) => {
+    const korildi = new Set(), natija = [];
+    for (const w of royxat) {
+      const h = KATTA(yalangSoz(w)), harflar = [...h];
+      if (harflar.length < min || harflar.length > max || korildi.has(h)) continue;
+      if (!harflar.every((c) => alifbo().has(c))) continue;
+      korildi.add(h); natija.push(Object.assign({}, w, { h }));
+    }
+    return natija;
+  };
+  let n = ol_(tartibla(sozlar(), sKalit));
+  if (n.length < 8) n = n.concat(ol_(tartibla(D.words, sKalit)).filter((x) => !n.some((y) => y.h === x.h)));
+  return n;
+}
+const HARFLI = () => !!(D && D.alphabet) && harfSozlar(3, 8).length >= 6;
+const emojiKerak = (w) => (BOSHLANGICH && w.e) ? w.e : "";
+const korin = (g) => D.bosliqsiz ? g.replace(/ /g, "") : g;
+function silkit(el) { el.classList.remove("silkin"); void el.offsetWidth; el.classList.add("silkin"); }
+function rekordQator(kalit, qiymat, kichigiYaxshi) {
+  const eng = ol(kalit, null), rekord = eng === null || (kichigiYaxshi ? qiymat < eng : qiymat > eng);
+  if (rekord) saqla(kalit, qiymat);
+  return { rekord, html: rekord ? `<p class="yangi-rekord">🏆 ${M.rekord}</p>` : `<p class="izoh">${M.eng_yaxshi}: ${eng}</p>` };
+}
+
+/* ============================ ✅ TO'G'RIMI? (45 soniya) ============================ */
+let TF = null;
+function tfBoshla() {
+  sarfla("tf"); oyinSana();
+  TF = { qoldi: 45, togri: 0, javob: 0, kombo: 0, navbat: tartibla(sozlar(), sKalit), i: 0, xatolar: [], band: false, korildi: new Set() };
+  $("#tfBall").textContent = "0"; $("#tfKombo").textContent = "";
+  $("#tfHa").textContent = "✓ " + M.ha; $("#tfYoq").textContent = "✗ " + M.yoq;
+  $("#tfVaqt").style.transition = "none"; $("#tfVaqt").style.width = "100%";
+  if (D.rtl) $("#tfSoz").classList.add("rtl");
+  ekran("tf"); tfSavol();
+  requestAnimationFrame(() => { $("#tfVaqt").style.transition = "width 1s linear"; });
+  clearInterval(TF.taymer);
+  TF.taymer = setInterval(() => {
+    TF.qoldi--; $("#tfVaqt").style.width = (TF.qoldi / 45 * 100) + "%";
+    if (TF.qoldi <= 0) { clearInterval(TF.taymer); tfYakun(); }
+  }, 1000);
+  $("#tfHa").onclick = () => tfJavob(true);
+  $("#tfYoq").onclick = () => tfJavob(false);
+}
+function tfSavol() {
+  while (TF.i < TF.navbat.length && TF.korildi.has(TF.navbat[TF.i].w)) TF.i++;
+  if (TF.i >= TF.navbat.length) { TF.navbat = tartibla(sozlar(), sKalit); TF.i = 0; TF.korildi.clear(); }
+  const s = TF.navbat[TF.i++];
+  TF.korildi.add(s.w);
+  const rost = Math.random() < 0.5;
+  let t = s.t;
+  if (!rost) { const b = aralash(sozlar().filter((x) => x.t !== s.t && x.w !== s.w))[0]; if (b) t = b.t; }
+  TF.s = s; TF.rost = t === s.t;
+  $("#tfKarta").className = "tf-karta";
+  $("#tfEmoji").textContent = "";                    // rasm javobni oshkor qiladi - bu o'yinda faqat so'zning o'zi
+  $("#tfSoz").textContent = s.w;
+  $("#tfOqilish").textContent = oqilishi(s) ? `[ ${oqilishi(s)} ]` : "";
+  $("#tfTarjima").textContent = t;
+  $("#tfTuzatish").textContent = "";
+  TF.band = false;
+}
+function tfJavob(ha) {
+  if (!TF || TF.band || TF.qoldi <= 0) return;
+  TF.band = true;
+  const ok = ha === TF.rost, s = TF.s;
+  TF.javob++;
+  natijaYoz(sKalit(s), ok);
+  if (ok) { TF.togri++; TF.kombo++; } else {
+    TF.kombo = 0;
+    if (!TF.xatolar.some((x) => x[0] === s.w)) TF.xatolar.push([s.w, s.t]);
+    if (!TF.rost) $("#tfTuzatish").textContent = `✅ ${s.w} = ${s.t}`;
+  }
+  $("#tfKarta").classList.add(ok ? "togri" : "xato");
+  $("#tfBall").textContent = TF.togri;
+  $("#tfKombo").textContent = TF.kombo >= 3 ? `🔥 ${TF.kombo} ${M.kombo}` : "";
+  titra(ok ? "ok" : "xato");
+  setTimeout(() => { if (TF && TF.qoldi > 0) tfSavol(); }, ok ? 280 : 1100);
+}
+function tfYakun() {
+  seriyaniBelgila();
+  const r = rekordQator("tf_rekord", TF.togri);
+  natijaKorsat({ belgi: "✅", sarlavha: TF.togri ? baho(TF.togri, TF.javob).sarlavha : M.natija_past, ball: `${TF.togri} ${M.ball}`,
+    qoshimcha: `<p class="izoh">✅ ${TF.togri}/${TF.javob}</p>` + r.html + xatoSozlarBloki(TF.xatolar),
+    ulash: `✅ ${M.tf}: ${TF.togri}/${TF.javob}${r.rekord ? " 🏆" : ""}`, oyin: "tf" });
+  xatoSozlarTugmasi(TF.xatolar);
+  natijaYubor("tf", { togri: TF.togri });
+}
+
+/* ============================ 🫧 SO'Z YOMG'IRI (3 ta jon, tezlik oshib boradi) ============================ */
+let YM = null;
+function ymBoshla() {
+  sarfla("yomgir"); oyinSana();
+  YM = { jon: 3, togri: 0, davr: 0, navbat: tartibla(sozlar(), sKalit), i: 0, pufaklar: [], tugadi: false, oxirgi: 0, xatolar: [], korildi: new Set() };
+  $("#ymBall").textContent = "0";
+  ekran("yomgir");
+  ymOlcham();
+  ymJonlar();
+  ymDavr();
+  YM.oxirgi = performance.now();
+  YM.raf = requestAnimationFrame(ymKadr);
+}
+function ymOlcham() {
+  const m = $("#ymMaydon"), tepa = m.getBoundingClientRect().top + window.scrollY;
+  m.style.setProperty("--ymH", Math.max(260, Math.min(520, ekranBalandligi() - tepa - 20)) + "px");
+}
+function ymJonlar() { $("#ymJon").textContent = "❤️".repeat(YM.jon) + "🤍".repeat(3 - YM.jon); }
+function ymSoz() {
+  while (YM.i < YM.navbat.length && YM.korildi.has(YM.navbat[YM.i].w)) YM.i++;
+  if (YM.i >= YM.navbat.length) { YM.navbat = tartibla(sozlar(), sKalit); YM.i = 0; YM.korildi.clear(); }
+  const s = YM.navbat[YM.i++]; YM.korildi.add(s.w); return s;
+}
+function ymDavr() {
+  const m = $("#ymMaydon");
+  YM.pufaklar.forEach((p) => p.el.remove());
+  YM.pufaklar = [];
+  YM.davr++;
+  const s = ymSoz();
+  YM.s = s;
+  $("#ymEmoji").textContent = emojiKerak(s);
+  $("#ymSavol").textContent = s.t;
+  const boshqalar = aralash(sozlar().filter((x) => x.w !== s.w && x.t !== s.t)).slice(0, 2);
+  const W = m.clientWidth, H = m.clientHeight;
+  // tezlik: pufak butun maydonni ~6.5 soniyada bosib o'tadi, har to'g'ri javobda 5% tezlashadi (eng tezi ~2.4 s)
+  const vaqt = Math.max(2.4, 6.5 * Math.pow(0.95, YM.togri));
+  const v = (H + 60) / vaqt;
+  const tartib = aralash([s, ...boshqalar]);
+  const ustun = aralash([0, 1, 2]);
+  tartib.forEach((w, k) => {
+    const el = document.createElement("div");
+    el.className = "ym-pufak"; el.textContent = w.w;
+    if (D.rtl) el.dir = "rtl";
+    m.appendChild(el);
+    const ken = Math.min(el.offsetWidth, W * 0.7);
+    const bolak = W / 3, x = Math.max(4, Math.min(W - ken - 4, ustun[k] * bolak + (bolak - ken) / 2 + (Math.random() - 0.5) * 20));
+    const p = { el, w, x, y: -50 - k * 70 - Math.random() * 30, v, togri: w === s };
+    el.style.transform = `translate(${p.x}px, ${p.y}px)`;
+    el.onpointerdown = (e) => { e.preventDefault(); ymBos(p); };
+    YM.pufaklar.push(p);
+  });
+}
+function ymKadr(t) {
+  if (!YM || YM.tugadi) return;
+  const dt = Math.min(0.05, (t - YM.oxirgi) / 1000); YM.oxirgi = t;
+  if (!document.hidden && !YM.toxtash) {
+    const H = $("#ymMaydon").clientHeight;
+    for (const p of YM.pufaklar) {
+      if (p.olik) continue;
+      p.y += p.v * dt;
+      p.el.style.transform = `translate(${p.x}px, ${p.y}px)`;
+      if (p.y > H - 8) {
+        p.olik = true;
+        if (p.togri) { ymXato(p, true); break; }
+        p.el.remove();
+      }
+    }
+  }
+  YM.raf = requestAnimationFrame(ymKadr);
+}
+function ymBos(p) {
+  if (!YM || YM.tugadi || YM.toxtash || p.olik) return;
+  if (p.togri) {
+    p.olik = true; YM.togri++; $("#ymBall").textContent = YM.togri;
+    natijaYoz(sKalit(YM.s), true);
+    p.el.classList.add("togri", "yorildi"); titra("ok");
+    YM.toxtash = true;
+    setTimeout(() => { if (YM && !YM.tugadi) { YM.toxtash = false; ymDavr(); } }, 320);
+  } else {
+    p.olik = true; p.el.classList.add("xato", "yorildi");
+    ymXato(p, false);
+  }
+}
+function ymXato(p, tushdi) {
+  YM.jon--; ymJonlar(); titra("xato");
+  natijaYoz(sKalit(YM.s), false);
+  if (!YM.xatolar.some((x) => x[0] === YM.s.w)) YM.xatolar.push([YM.s.w, YM.s.t]);
+  const togrisi = YM.pufaklar.find((q) => q.togri);
+  if (YM.jon <= 0) {
+    YM.toxtash = true;
+    if (togrisi) togrisi.el.classList.add("togri");
+    setTimeout(ymYakun, 900);
+    return;
+  }
+  if (tushdi) {
+    YM.toxtash = true;
+    setTimeout(() => { if (YM && !YM.tugadi) { YM.toxtash = false; ymDavr(); } }, 500);
+  }
+}
+function ymToxtat() { if (YM) { YM.tugadi = true; cancelAnimationFrame(YM.raf); } }
+function ymYakun() {
+  if (!YM || YM.tugadi) return;
+  ymToxtat();
+  seriyaniBelgila();
+  const r = rekordQator("ym_rekord", YM.togri);
+  natijaKorsat({ belgi: "🫧", sarlavha: YM.togri >= 15 ? M.natija_zor : YM.togri >= 6 ? M.oyin_tugadi : YM.togri ? M.natija_orta : M.natija_past,
+    ball: `${YM.togri} ${M.ball}`, qoshimcha: r.html + xatoSozlarBloki(YM.xatolar),
+    ulash: `🫧 ${M.yomgir}: ${YM.togri} ${M.ball}${r.rekord ? " 🏆" : ""}`, oyin: "yomgir" });
+  xatoSozlarTugmasi(YM.xatolar);
+  natijaYubor("yomgir", { togri: YM.togri });
+}
+
+/* ============================ 🔠 HARFLARNI TER (6 ta so'z) ============================ */
+let TR = null;
+function terBoshla() {
+  sarfla("ter"); oyinSana();
+  TR = { navbat: harfSozlar(3, 8).slice(0, 6), i: -1, togri: 0, xatolar: [] };
+  ekran("ter"); terKeyingi();
+}
+function terKeyingi() {
+  TR.i++;
+  if (TR.i >= TR.navbat.length) return terYakun();
+  const w = TR.navbat[TR.i], harflar = [...w.h];
+  Object.assign(TR, { w, harflar, joy: 0, xato: 0, band: false });
+  $("#terRaqam").textContent = `${TR.i + 1}/${TR.navbat.length}`;
+  $("#terEmoji").textContent = w.e || "";
+  $("#terTarjima").textContent = w.t;
+  $("#terOqilish").textContent = "";
+  const u = Math.max(28, Math.min(44, Math.floor((Math.min(window.innerWidth, 480) - 40) / harflar.length) - 6));
+  $("#terUyalar").className = "uyalar"; $("#terUyalar").style.setProperty("--u", u + "px");
+  $("#terUyalar").innerHTML = harflar.map(() => `<div class="uya"></div>`).join("");
+  // so'z harflari + 2 ta chalg'ituvchi harf (so'zda yo'q), aralashtirilgan
+  const alf = [...alifbo()].filter((c) => !harflar.includes(c));
+  const ortiqcha = aralash(alf).slice(0, harflar.length <= 4 ? 2 : 3);
+  $("#terHarflar").innerHTML = aralash(harflar.concat(ortiqcha)).map((c) => `<button class="ter-harf" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  $("#terHarflar").onclick = (e) => { const b = e.target.closest(".ter-harf"); if (b && !b.classList.contains("ishlatildi")) terBos(b); };
+  $("#terYordam").onclick = terYordam;
+}
+function terBos(b) {
+  if (TR.band) return;
+  const kerak = TR.harflar[TR.joy];
+  if (b.dataset.c === kerak) { b.classList.add("ishlatildi"); terToldir(kerak); Ovoz.eff("harf", TR.joy); }
+  else { TR.xato++; silkit(b); titra("xato"); }
+}
+function terToldir(c) {
+  const uya = $("#terUyalar").children[TR.joy];
+  uya.textContent = c; uya.classList.add("tolgan");
+  TR.joy++;
+  if (TR.joy >= TR.harflar.length) {
+    TR.band = true;
+    const ok = TR.xato <= 1;
+    if (ok) TR.togri++; else TR.xatolar.push([TR.w.w, TR.w.t]);
+    natijaYoz(sKalit(TR.w), ok);
+    $("#terUyalar").classList.add("tayyor"); titra("ok");
+    $("#terOqilish").textContent = `${TR.w.w}${oqilishi(TR.w, true) ? " · [" + oqilishi(TR.w, true) + "]" : ""}`;
+    setTimeout(terKeyingi, 1100);
+  }
+}
+function terYordam() {
+  if (!TR || TR.band) return;
+  const kerak = TR.harflar[TR.joy];
+  const b = [...$("#terHarflar").children].find((x) => !x.classList.contains("ishlatildi") && x.dataset.c === kerak);
+  if (!b) return;
+  TR.xato += 2; titra();
+  b.classList.add("ishlatildi"); terToldir(kerak);
+}
+function terYakun() {
+  seriyaniBelgila();
+  natijaKorsat({ ...baho(TR.togri, TR.navbat.length), ball: `${TR.togri}/${TR.navbat.length}`, qoshimcha: xatoSozlarBloki(TR.xatolar),
+    ulash: `🔠 ${M.ter}: ${TR.togri}/${TR.navbat.length} ${"⭐".repeat(Math.ceil(TR.togri / 2))}`, oyin: "ter" });
+  xatoSozlarTugmasi(TR.xatolar);
+  natijaYubor("ter", { togri: TR.togri });
+}
+
+/* ============================ 🎈 SHARNI SAQLA (5 ta so'z, har biriga 6 ta shar) ============================ */
+let SH = null;
+const SHAR_SONI = 6;
+function sharBoshla() {
+  sarfla("shar"); oyinSana();
+  SH = { navbat: harfSozlar(4, 8).slice(0, 5), i: -1, togri: 0, xatolar: [] };
+  if (SH.navbat.length < 5) SH.navbat = harfSozlar(3, 8).slice(0, 5);
+  const qatorlar = D.alphabet.split("|");
+  $("#sharKlaviatura").innerHTML = qatorlar.map((q) => `<div class="kqator">` +
+    [...q].map((h) => `<button class="kalit" data-k="${esc(h)}">${esc(h)}</button>`).join("") + `</div>`).join("");
+  $("#sharKlaviatura").onclick = (e) => { const k = e.target.closest(".kalit"); if (k) sharBos(k); };
+  ekran("shar"); sharKeyingi();
+}
+function sharKeyingi() {
+  SH.i++;
+  if (SH.i >= SH.navbat.length) return sharYakun();
+  const w = SH.navbat[SH.i];
+  Object.assign(SH, { w, harflar: [...w.h], ochildi: new Set(), xato: 0, band: false });
+  $("#sharRaqam").textContent = `${SH.i + 1}/${SH.navbat.length}`;
+  $("#sharEmoji").textContent = w.e || "";
+  $("#sharTarjima").textContent = w.t;
+  $("#sharlar").innerHTML = "<span>🎈</span>".repeat(SHAR_SONI);
+  const u = Math.max(26, Math.min(42, Math.floor((Math.min(window.innerWidth, 480) - 40) / SH.harflar.length) - 6));
+  $("#sharUyalar").className = "uyalar"; $("#sharUyalar").style.setProperty("--u", u + "px");
+  $("#sharUyalar").innerHTML = SH.harflar.map(() => `<div class="uya"></div>`).join("");
+  $("#sharKlaviatura").querySelectorAll(".kalit").forEach((k) => k.classList.remove("bor", "yoq"));
+}
+function sharBos(k) {
+  if (!SH || SH.band || k.classList.contains("bor") || k.classList.contains("yoq")) return;
+  const c = k.dataset.k;
+  if (SH.harflar.includes(c)) {
+    k.classList.add("bor"); SH.ochildi.add(c); Ovoz.eff("harf", SH.ochildi.size);
+    SH.harflar.forEach((h, i) => { if (h === c) { const u = $("#sharUyalar").children[i]; u.textContent = h; u.classList.add("tolgan"); } });
+    if (SH.harflar.every((h) => SH.ochildi.has(h))) sharTugadi(true);
+  } else {
+    k.classList.add("yoq"); SH.xato++; titra("xato");
+    const sh = $("#sharlar").children[SHAR_SONI - SH.xato];
+    if (sh) sh.classList.add("yorildi");
+    if (SH.xato >= SHAR_SONI) sharTugadi(false);
+  }
+}
+function sharTugadi(yutdi) {
+  SH.band = true;
+  natijaYoz(sKalit(SH.w), yutdi);
+  if (yutdi) { SH.togri++; $("#sharUyalar").classList.add("tayyor"); titra("ok"); }
+  else {
+    SH.xatolar.push([SH.w.w, SH.w.t]);
+    SH.harflar.forEach((h, i) => { $("#sharUyalar").children[i].textContent = h; });
+    $("#sharUyalar").classList.add("yutqazdi");
+  }
+  setTimeout(sharKeyingi, yutdi ? 1100 : 1800);
+}
+function sharYakun() {
+  seriyaniBelgila();
+  natijaKorsat({ ...baho(SH.togri, SH.navbat.length), ball: `${SH.togri}/${SH.navbat.length}`, qoshimcha: xatoSozlarBloki(SH.xatolar),
+    ulash: `🎈 ${M.shar}: ${SH.togri}/${SH.navbat.length} ${"🎈".repeat(SH.togri)}`, oyin: "shar" });
+  xatoSozlarTugmasi(SH.xatolar);
+  natijaYubor("shar", { togri: SH.togri });
+}
+
+/* ============================ 🕵️ YO'QOLGAN SO'Z (8 ta gap) ============================ */
+let YQ = null;
+const YQ_SONI = 8;
+const ozak = (tok) => tok.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+function yqTayyorla(g) {
+  const tok = g.s.split(" ");
+  const nomzod = tok.map((t, i) => ({ i, o: ozak(t) })).filter((x) => [...x.o].length >= (D.bosliqsiz ? 1 : 2) && /\p{L}/u.test(x.o));
+  if (!nomzod.length) return null;
+  // eng uzun (ma'noli) 2 ta so'zdan biri tushirib qoldiriladi - "the", "a" kabi yordamchi so'zlar emas
+  const tanlov = aralash(aralash(nomzod).sort((x, y) => [...y.o].length - [...x.o].length).slice(0, 2))[0];
+  const javob = tanlov.o, kichik = javob.toLocaleLowerCase();
+  // chalg'ituvchilar: boshqa gaplardagi so'zlar (o'xshash uzunlikdagi), takrorsiz
+  const pul = new Map();
+  for (const x of gaplar().concat(D.sentences)) {
+    if (x === g) continue;
+    for (const t of x.s.split(" ")) {
+      const o = ozak(t), k = o.toLocaleLowerCase();
+      if ([...o].length < (D.bosliqsiz ? 1 : 2) || !/\p{L}/u.test(o) || k === kichik || g.s.toLocaleLowerCase().split(" ").map(ozak).includes(k)) continue;
+      if (!pul.has(k)) pul.set(k, o);
+    }
+  }
+  const uz = [...javob].length;
+  const variantlar = aralash([...pul.values()]).sort((a, b) => Math.abs([...a].length - uz) - Math.abs([...b].length - uz)).slice(0, 8);
+  const ikki = aralash(variantlar).slice(0, 2);
+  if (ikki.length < 2) return null;
+  // javobni katta-kichik harfi gapdagidek ko'rsatamiz; chalg'ituvchilar ham shunday (gap boshida bo'lsa - bosh harf)
+  const boshdami = tanlov.i === 0;
+  const kichikBosh = (x) => x.charAt(0) !== x.charAt(0).toLocaleUpperCase();
+  const shakl = (s) => {
+    if (boshdami) return s.charAt(0).toLocaleUpperCase() + s.slice(1);
+    // gap o'rtasida: javob kichik harf bilan boshlansa, variantlar ham (gap boshidan olingan "После" -> "после"); nemischa otlar o'zgarmaydi
+    if (TIL !== "de" && kichikBosh(javob) && !kichikBosh(s)) return s.charAt(0).toLocaleLowerCase() + s.slice(1);
+    return s;
+  };
+  return { g, tok, i: tanlov.i, javob, variantlar: aralash([javob, ...ikki.map(shakl)]) };
+}
+function yqBoshla() {
+  sarfla("yoqol"); oyinSana();
+  const savollar = [];
+  for (const g of tartibla(gaplar(), gKalit)) { const s = yqTayyorla(g); if (s) savollar.push(s); if (savollar.length >= YQ_SONI) break; }
+  YQ = { savollar, i: -1, togri: 0, xatolar: [] };
+  if (D.rtl) { $("#yqGap").dir = "rtl"; $("#yqVariant").dir = "rtl"; }
+  $("#yqKeyingi").textContent = M.keyingi_gap;
+  ekran("yoqol"); yqKeyingi();
+}
+function yqGapHtml(q, holat) {
+  return q.tok.map((t, i) => {
+    if (i !== q.i) return esc(t);
+    const old = t.slice(0, t.indexOf(q.javob)), keyin = t.slice(t.indexOf(q.javob) + q.javob.length);
+    return esc(old) + `<span class="bosh ${holat || ""}">${holat ? esc(q.javob) : "&nbsp;?&nbsp;"}</span>` + esc(keyin);
+  }).join(D.bosliqsiz ? "" : " ");
+}
+function yqKeyingi() {
+  YQ.i++;
+  $("#yqKeyingi").style.display = "none";
+  if (YQ.i >= YQ.savollar.length) return yqYakun();
+  const q = YQ.savollar[YQ.i];
+  YQ.band = false;
+  $("#yqRaqam").textContent = `${YQ.i + 1}/${YQ.savollar.length}`;
+  $("#yqGap").innerHTML = yqGapHtml(q);
+  $("#yqTarjima").textContent = "💬 " + q.g.t;
+  $("#yqVariant").innerHTML = q.variantlar.map((v) => `<button class="variant" data-v="${esc(v)}">${esc(v)}</button>`).join("");
+  $("#yqVariant").onclick = (e) => { const b = e.target.closest(".variant"); if (b) yqJavob(b); };
+}
+function yqJavob(b) {
+  if (YQ.band) return;
+  YQ.band = true;
+  const q = YQ.savollar[YQ.i], ok = b.dataset.v === q.javob;
+  natijaYoz(gKalit(q.g), ok);
+  b.classList.add(ok ? "togri" : "xato");
+  if (!ok) [...$("#yqVariant").children].forEach((x) => { if (x.dataset.v === q.javob) x.classList.add("togri"); });
+  $("#yqGap").innerHTML = yqGapHtml(q, ok ? "togri" : "xato");
+  titra(ok ? "ok" : "xato");
+  if (ok) { YQ.togri++; setTimeout(yqKeyingi, 900); }
+  else {
+    YQ.xatolar.push([korin(q.g.s), q.g.t]);
+    $("#yqKeyingi").style.display = "block";
+    $("#yqKeyingi").onclick = () => { $("#yqKeyingi").onclick = null; titra(); yqKeyingi(); };
+  }
+}
+function yqYakun() {
+  seriyaniBelgila();
+  natijaKorsat({ ...baho(YQ.togri, YQ.savollar.length), ball: `${YQ.togri}/${YQ.savollar.length}`,
+    ulash: `🕵️ ${M.yoqol}: ${YQ.togri}/${YQ.savollar.length} ${"⭐".repeat(Math.ceil(YQ.togri / 2))}`, oyin: "yoqol" });
+  natijaYubor("yoqol", { togri: YQ.togri });
+}
+
+/* ============================ 🔎 SO'Z QIDIRISH ============================ */
+let QD = null;
+function qdYonalishlar() {
+  const h = [[0, 1], [1, 0]];                                    // A1-A2: chapdan o'ngga va tepadan pastga
+  if (BOSHLANGICH) return h;
+  const d = h.concat([[1, 1], [-1, 1]]);                         // B1+: diagonal ham
+  return DARAJA === "C1" || DARAJA === "C2" ? d.concat([[0, -1], [-1, 0]]) : d;   // C1: teskari ham
+}
+function qdYasash(N, sozlar_) {
+  const jadval = Array.from({ length: N }, () => Array(N).fill(null)), joylandi = [];
+  const yon = qdYonalishlar();
+  for (const w of sozlar_) {
+    const h = [...w.h];
+    if (h.length > N) continue;
+    let qoyildi = false;
+    for (let urinish = 0; urinish < 300 && !qoyildi; urinish++) {
+      const [dr, dc] = yon[Math.floor(Math.random() * yon.length)];
+      const r0 = Math.floor(Math.random() * N), c0 = Math.floor(Math.random() * N);
+      const r1 = r0 + dr * (h.length - 1), c1 = c0 + dc * (h.length - 1);
+      if (r1 < 0 || r1 >= N || c1 < 0 || c1 >= N) continue;
+      let mos = true;
+      for (let k = 0; k < h.length; k++) { const x = jadval[r0 + dr * k][c0 + dc * k]; if (x !== null && x !== h[k]) { mos = false; break; } }
+      if (!mos) continue;
+      const kataklar = [];
+      for (let k = 0; k < h.length; k++) { jadval[r0 + dr * k][c0 + dc * k] = h[k]; kataklar.push((r0 + dr * k) * N + c0 + dc * k); }
+      joylandi.push(Object.assign({}, w, { kataklar, harflar: h }));
+      qoyildi = true;
+    }
+    if (joylandi.length >= 6) break;
+  }
+  // bo'sh kataklar: alifbo harflari (so'zlardagi harflar biroz ko'proq - topish oson bo'lmasin)
+  const alf = [...alifbo()], sozHarf = joylandi.flatMap((w) => w.harflar);
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (jadval[r][c] === null)
+    jadval[r][c] = Math.random() < 0.3 && sozHarf.length ? sozHarf[Math.floor(Math.random() * sozHarf.length)] : alf[Math.floor(Math.random() * alf.length)];
+  return { jadval, joylandi };
+}
+function qdBoshla() {
+  sarfla("qidir"); oyinSana();
+  const N = BOSHLANGICH ? 7 : 8;
+  let y = null;
+  for (let i = 0; i < 6; i++) { y = qdYasash(N, harfSozlar(3, N)); if (y.joylandi.length >= 5) break; }
+  QD = { N, ...y, topildi: new Set(), boshi: Date.now(), tanlov: [] };
+  const en = Math.min(window.innerWidth, 480) - 32;
+  const q = Math.max(30, Math.min(46, Math.floor((en - (N - 1) * 3) / N)));
+  const j = $("#qdJadval");
+  j.style.setProperty("--q", q + "px");
+  j.style.gridTemplateColumns = `repeat(${N}, ${q}px)`;
+  j.innerHTML = QD.jadval.flat().map((h, i) => `<div class="qd-katak" data-i="${i}">${esc(h)}</div>`).join("");
+  qdRoyxat();
+  clearInterval(QD.taymer);
+  QD.taymer = setInterval(() => { const s = Math.floor((Date.now() - QD.boshi) / 1000); $("#qdHisob").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }, 500);
+  $("#qdHisob").textContent = "0:00";
+  ekran("qidir");
+}
+function qdRoyxat() {
+  $("#qdRoyxat").innerHTML = QD.joylandi.map((w, k) => {
+    const t = QD.topildi.has(k);
+    return `<div class="qd-soz ${t ? "topildi" : ""}"><span class="e">${w.e || "🔹"}</span><span class="m">${t ? `<b>${esc(w.h)}</b> · ` : ""}${esc(w.t)}</span></div>`;
+  }).join("");
+}
+function qdKatakOstida(x, y) {
+  const e = document.elementFromPoint(x, y);
+  return e && e.classList.contains("qd-katak") ? +e.dataset.i : null;
+}
+function qdChiziq(a, b) {                                         // a dan b gacha to'g'ri chiziq (8 yo'nalish), b ga eng yaqin
+  const N = QD.N, r0 = Math.floor(a / N), c0 = a % N, r1 = Math.floor(b / N), c1 = b % N;
+  let dr = r1 - r0, dc = c1 - c0;
+  if (!dr && !dc) return [a];
+  const burchak = Math.atan2(dr, dc), qadam = Math.round(burchak / (Math.PI / 4));
+  const yo = [[0, 1], [1, 1], [1, 0], [1, -1], [0, -1], [-1, -1], [-1, 0], [-1, 1]][((qadam % 8) + 8) % 8];
+  const uz = Math.max(Math.abs(dr), Math.abs(dc));
+  const natija = [];
+  for (let k = 0; k <= uz; k++) {
+    const r = r0 + yo[0] * k, c = c0 + yo[1] * k;
+    if (r < 0 || r >= N || c < 0 || c >= N) break;
+    natija.push(r * N + c);
+  }
+  return natija;
+}
+function qdBelgila(royxat) {
+  const set = new Set(royxat);
+  $("#qdJadval").querySelectorAll(".qd-katak").forEach((e) => e.classList.toggle("tanlov", set.has(+e.dataset.i)));
+}
+function qdTekshir(royxat) {
+  if (royxat.length < 2) return;
+  const sozi = royxat.map((i) => QD.jadval.flat()[i]).join("");
+  const k = QD.joylandi.findIndex((w, k) => !QD.topildi.has(k) && (w.h === sozi || [...w.h].reverse().join("") === sozi));
+  if (k >= 0) {
+    QD.topildi.add(k);
+    const w = QD.joylandi[k];
+    natijaYoz(sKalit(w), true);
+    royxat.forEach((i) => { const e = $("#qdJadval").children[i]; e.className = `qd-katak r${k % 6} topildi-anim`; });
+    titra("ok"); qdRoyxat();
+    if (QD.topildi.size === QD.joylandi.length) setTimeout(qdYakun, 700);
+  } else if (royxat.length >= 3) { titra("xato"); }
+}
+function qdBoshqaruv() {
+  const j = $("#qdJadval");
+  j.addEventListener("pointerdown", (ev) => {
+    if (!QD) return;
+    const i = qdKatakOstida(ev.clientX, ev.clientY); if (i === null) return;
+    ev.preventDefault(); QD.bosh = i; QD.tanlov = [i]; QD.surish = true; qdBelgila(QD.tanlov); titra();
+  });
+  window.addEventListener("pointermove", (ev) => {
+    if (!QD || !QD.surish) return;
+    const i = qdKatakOstida(ev.clientX, ev.clientY); if (i === null) return;
+    const yangi = qdChiziq(QD.bosh, i);
+    if (yangi.join() !== QD.tanlov.join()) { QD.tanlov = yangi; qdBelgila(yangi); Ovoz.eff("harf", Math.min(yangi.length - 1, 10)); }
+  });
+  const tugat = () => { if (!QD || !QD.surish) return; QD.surish = false; const t = QD.tanlov; QD.tanlov = []; qdBelgila([]); qdTekshir(t); };
+  window.addEventListener("pointerup", tugat);
+  window.addEventListener("pointercancel", tugat);
+}
+function qdYakun() {
+  clearInterval(QD.taymer);
+  seriyaniBelgila();
+  const s = Math.floor((Date.now() - QD.boshi) / 1000);
+  const r = rekordQator("qd_rekord_" + QD.N, s, true);
+  const royxat = QD.joylandi.map((w) => `<div class="izoh" style="text-align:left">✅ <b style="color:var(--text)">${esc(w.w)}</b> — ${esc(w.t)}${oqilishi(w, true) ? ` <i>(${esc(oqilishi(w, true))})</i>` : ""}</div>`).join("");
+  natijaKorsat({ belgi: "🔎", sarlavha: M.natija_zor, ball: `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`,
+    qoshimcha: r.html + royxat, ulash: `🔎 ${M.qidir}: ${QD.joylandi.length} ${M.soz_n} · ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}${r.rekord ? " 🏆" : ""}`, oyin: "qidir" });
+  natijaYubor("qidir", { togri: QD.joylandi.length });
+}
+
+/* ============================ ⚫⚪ SHASHKA (rus qoidasi) ============================
+   Taxta: 64 katak (r*8+c), faqat qora kataklar ((r+c) toq) ishlatiladi.
+   1 = oq dona, 2 = oq damka, -1 = qora dona, -2 = qora damka. Oq pastda (5-7 qatorlar), birinchi yuradi.
+   Qoidalar: urish majburiy (eng ko'pini tanlash shart emas), oddiy dona orqaga ham uradi, damka uzoqqa yuradi va uradi,
+   urish davomida oxirgi qatorga yetgan dona damkaga aylanib urishni damka sifatida davom ettiradi,
+   urilgan donalar yurish oxirida olinadi va bir donani ikki marta urib bo'lmaydi ("turkcha urish" qoidasi).
+   Yutqazish: donasi qolmasa yoki yurishga joyi bo'lmasa. Durang: 15 juft yurish davomida faqat damkalar yursa va urish bo'lmasa. */
+const SH_YON = [[-1, -1], [-1, 1], [1, -1], [1, 1]];
+const shIchida = (r, c) => r >= 0 && r < 8 && c >= 0 && c < 8;
+function shBoshlangich() {
+  const b = new Array(64).fill(0);
+  for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) if ((r + c) % 2 === 1) { if (r < 3) b[r * 8 + c] = -1; else if (r > 4) b[r * 8 + c] = 1; }
+  return b;
+}
+const shRang = (v) => v > 0 ? 1 : v < 0 ? -1 : 0;
+const shOxirgiQator = (tomon, r) => tomon === 1 ? r === 0 : r === 7;
+// Bitta donaning barcha urish ketma-ketliklari (rekursiv). b - joriy taxta (dona boshlang'ich joyidan olib qo'yilgan)
+function shUrishlar(b, pos, dona, urilgan, yol, natija) {
+  const tomon = shRang(dona), damka = Math.abs(dona) === 2, r0 = Math.floor(pos / 8), c0 = pos % 8;
+  let davom = false;
+  for (const [dr, dc] of SH_YON) {
+    if (!damka) {
+      const r1 = r0 + dr, c1 = c0 + dc, r2 = r0 + 2 * dr, c2 = c0 + 2 * dc;
+      if (!shIchida(r2, c2)) continue;
+      const o = r1 * 8 + c1, q = r2 * 8 + c2;
+      if (shRang(b[o]) === -tomon && !urilgan.includes(o) && b[q] === 0) {
+        davom = true;
+        const yangi = shOxirgiQator(tomon, r2) ? 2 * tomon : dona;
+        shUrishlar(b, q, yangi, urilgan.concat(o), yol.concat(q), natija);
+      }
+    } else {
+      let r = r0 + dr, c = c0 + dc;
+      while (shIchida(r, c) && b[r * 8 + c] === 0) { r += dr; c += dc; }
+      if (!shIchida(r, c)) continue;
+      const o = r * 8 + c;
+      if (shRang(b[o]) !== -tomon || urilgan.includes(o)) continue;
+      const qonish = [];
+      let rr = r + dr, cc = c + dc;
+      while (shIchida(rr, cc) && b[rr * 8 + cc] === 0) { qonish.push(rr * 8 + cc); rr += dr; cc += dc; }
+      if (!qonish.length) continue;
+      davom = true;
+      // Rus qoidasi: urishni davom ettirish mumkin bo'lgan katakka qo'nish shart (bunday katak bo'lsa)
+      const davomli = qonish.filter((q) => shUrishBormi(b, q, dona, urilgan.concat(o)));
+      for (const q of (davomli.length ? davomli : qonish)) shUrishlar(b, q, dona, urilgan.concat(o), yol.concat(q), natija);
+    }
+  }
+  if (!davom && yol.length) natija.push({ p: yol, u: urilgan, d: dona });
+}
+function shUrishBormi(b, pos, dona, urilgan) {
+  const t = []; shUrishlar(b, pos, dona, urilgan, [], t); return t.length > 0;
+}
+// Tomonning barcha qonuniy yurishlari: [{f, p:[...], u:[urilganlar], d: oxirgi holatdagi dona}]
+function shYurishlar(b, tomon) {
+  const urish = [], oddiy = [];
+  for (let i = 0; i < 64; i++) {
+    if (shRang(b[i]) !== tomon) continue;
+    const dona = b[i];
+    b[i] = 0;                                                    // yurayotgan dona o'z joyini bo'shatadi
+    const t = []; shUrishlar(b, i, dona, [], [], t);
+    b[i] = dona;
+    t.forEach((m) => urish.push({ f: i, p: m.p, u: m.u, d: m.d }));
+    if (urish.length) continue;
+    const r0 = Math.floor(i / 8), c0 = i % 8, damka = Math.abs(dona) === 2;
+    for (const [dr, dc] of SH_YON) {
+      if (!damka && dr !== -tomon) continue;                    // oddiy dona faqat oldinga yuradi
+      let r = r0 + dr, c = c0 + dc;
+      while (shIchida(r, c) && b[r * 8 + c] === 0) {
+        oddiy.push({ f: i, p: [r * 8 + c], u: [], d: shOxirgiQator(tomon, r) && !damka ? 2 * tomon : dona });
+        if (!damka) break;
+        r += dr; c += dc;
+      }
+    }
+  }
+  return urish.length ? urish : oddiy;
+}
+function shQoy(b, m) {                                           // yangi taxta qaytaradi
+  const n = b.slice();
+  n[m.f] = 0; m.u.forEach((i) => { n[i] = 0; }); n[m.p[m.p.length - 1]] = m.d;
+  return n;
+}
+// Serverdan kelgan {f, p} yurishni qonuniy yurishlar ichidan topadi (u va d ni tiklaydi). Topilmasa - null.
+function shTop(b, tomon, y) {
+  return shYurishlar(b, tomon).find((m) => m.f === y.f && m.p.length === y.p.length && m.p.every((x, i) => x === y.p[i])) || null;
+}
+
+/* ---------- 🤖 Bot raqib: alfa-beta qidiruv, vaqt chegarasi bilan ---------- */
+function shBaho(b) {                                             // qora (bot) nuqtai nazaridan
+  let s = 0;
+  for (let i = 0; i < 64; i++) {
+    const v = b[i]; if (!v) continue;
+    const r = Math.floor(i / 8), c = i % 8, markaz = (c >= 2 && c <= 5 && r >= 2 && r <= 5) ? 6 : 0;
+    const qiymat = Math.abs(v) === 2 ? 300 : 100 + (v < 0 ? r : 7 - r) * 4 + markaz + ((v < 0 && r === 0) || (v > 0 && r === 7) ? 8 : 0);
+    s += v < 0 ? qiymat : -qiymat;
+  }
+  return s;
+}
+function shQidir(b, tomon, chuqurlik, alfa, beta, tugash) {
+  if (performance.now() > tugash) throw new Error("vaqt");
+  const yurish = shYurishlar(b, tomon);
+  if (!yurish.length) return -100000 - chuqurlik;               // yurishi yo'q - yutqazdi
+  if (chuqurlik <= 0 && !yurish[0].u.length) return shBaho(b) * (tomon === -1 ? 1 : -1);
+  let eng = -Infinity;
+  for (const m of yurish) {
+    const v = -shQidir(shQoy(b, m), -tomon, chuqurlik - (m.u.length ? 0.5 : 1), -beta, -alfa, tugash);
+    if (v > eng) eng = v;
+    if (v > alfa) alfa = v;
+    if (alfa >= beta) break;
+  }
+  return eng;
+}
+function shBotYurishi(b, daraja) {
+  const yurish = shYurishlar(b, -1);
+  if (yurish.length <= 1) return yurish[0] || null;
+  if (daraja === 1 && Math.random() < 0.45) return yurish[Math.floor(Math.random() * yurish.length)];   // oson: tez-tez adashadi
+  const maks = daraja === 1 ? 1 : daraja === 2 ? 3 : 12, vaqt = daraja === 3 ? 900 : 400;
+  const tugash = performance.now() + vaqt;
+  let eng = yurish[0];
+  for (let ch = 1; ch <= maks; ch++) {                          // chuqurlashib boruvchi qidiruv: vaqt tugasa - oxirgi tayyor javob
+    try {
+      let engV = -Infinity, engM = null;
+      for (const m of aralash(yurish)) {
+        const v = -shQidir(shQoy(b, m), 1, ch - 1, -Infinity, Infinity, tugash);
+        if (v > engV) { engV = v; engM = m; }
+      }
+      eng = engM;
+    } catch (e) { break; }
+  }
+  return eng;
+}
+
+/* ---------- 🎮 O'yin holati va ekran ---------- */
+let SHK = null;
+function shBoshla() {
+  ekran("shashka");
+  const s = ol("sh_stat", { g: 0, m: 0, d: 0 });
+  $("#shStat").textContent = `🤖 ${M.sh_galaba}: ${s.g} · ${M.sh_maglub}: ${s.m}`;
+  $("#shRejim").onclick = (e) => {
+    const b = e.target.closest("[data-sh]"); if (!b) return;
+    titra();
+    if (b.dataset.sh === "dost") shDostOch(); else shOyin({ rejim: "bot", daraja: +b.dataset.sh });
+  };
+}
+function shOyin(o) {
+  if (o.rejim !== "dost") oyinlarniToxtat();                  // do'st rejimida server kuzatuvi (taymer) davom etadi
+  SHK = Object.assign({ b: shBoshlangich(), navbat: 1, men: 1, tanlov: null, yol: [], oxirgi: null, damkaYurish: 0, tugadi: false, v: 0 }, o);
+  ekran("shTaxta");
+  shOyinchilar();
+  shChiz();
+  shTaxtaOlcham();
+}
+function shOyinchilar() {
+  const raqib = SHK.rejim === "bot" ? `🤖 ${[M.sh_oson, M.sh_orta, M.sh_qiyin][SHK.daraja - 1]}` : `👤 ${esc(SHK.raqibNomi || "…")}`;
+  $("#shMen").innerHTML = `<span class="sh-dona-kichik ${SHK.men === 1 ? "oq" : "qora"}"></span> ${M.siz}`;
+  $("#shRaqib").innerHTML = `${raqib} <span class="sh-dona-kichik ${SHK.men === 1 ? "qora" : "oq"}"></span>`;
+}
+function shTaxtaOlcham() {
+  const en = Math.min(window.innerWidth, 480) - 32, bal = ekranBalandligi() - 190;
+  $("#shTaxtaQobiq").style.setProperty("--tx", Math.max(260, Math.min(en, bal, 440)) + "px");
+}
+const shKorinish = (i) => SHK.men === 1 ? i : 63 - i;          // qora o'ynayotgan o'z donalarini pastda ko'radi
+function shChiz() {
+  const yurish = !SHK.tugadi && SHK.navbat === SHK.men ? shYurishlar(SHK.b, SHK.men) : [];
+  SHK.yurishlar = yurish;
+  const urishMajburiy = yurish.length && yurish[0].u.length;
+  const tanlanadi = new Set(yurish.map((m) => m.f));
+  const qadam = SHK.yol.length;
+  const keyingi = new Set(SHK.tanlov !== null ? yurish.filter((m) => m.f === SHK.tanlov && SHK.yol.every((x, i) => m.p[i] === x) && m.p.length > qadam).map((m) => m.p[qadam]) : []);
+  const oxirgi = SHK.oxirgi ? new Set([SHK.oxirgi.f, ...SHK.oxirgi.p]) : new Set();
+  let html = "";
+  for (let k = 0; k < 64; k++) {
+    const i = shKorinish(k), r = Math.floor(i / 8), c = i % 8, qora = (r + c) % 2 === 1;
+    let v = SHK.b[i];
+    if (SHK.tanlov !== null && qadam) { if (i === SHK.tanlov) v = 0; if (i === SHK.yol[qadam - 1]) v = SHK.b[SHK.tanlov]; }
+    const cls = ["sh-katak", qora ? "qora" : "oq"];
+    if (oxirgi.has(i)) cls.push("oxirgi");
+    if (keyingi.has(i)) cls.push("mumkin");
+    let dona = "";
+    if (v) {
+      const dcls = ["sh-dona", v > 0 ? "oq" : "qora"];
+      if (Math.abs(v) === 2) dcls.push("damka");
+      const joyi = qadam ? SHK.yol[qadam - 1] : SHK.tanlov;
+      if (joyi === i && SHK.tanlov !== null) dcls.push("tanlangan");
+      else if (urishMajburiy && tanlanadi.has(i) && SHK.tanlov === null) dcls.push("urishi-kerak");
+      dona = `<div class="${dcls.join(" ")}"></div>`;
+    }
+    html += `<div class="${cls.join(" ")}" data-i="${i}">${dona}</div>`;
+  }
+  $("#shTaxtaQobiq").innerHTML = `<div class="sh-taxta">${html}</div>`;
+  const navbat = SHK.tugadi ? "" : SHK.navbat === SHK.men ? (urishMajburiy ? M.sh_urish : M.sh_navbat) : (SHK.rejim === "bot" ? M.sh_bot_oylaydi : M.sh_raqib_kutish);
+  $("#shHolat").textContent = navbat;
+  $("#shHolat").classList.toggle("sizniki", !SHK.tugadi && SHK.navbat === SHK.men);
+  const sanoq = (t) => SHK.b.filter((v) => shRang(v) === t).length;
+  $("#shSanoq").textContent = `⚪ ${sanoq(1)} · ⚫ ${sanoq(-1)}`;
+}
+function shBos(i) {
+  if (!SHK || SHK.tugadi || SHK.navbat !== SHK.men || SHK.yuborilmoqda) return;
+  const yurish = SHK.yurishlar || [];
+  const qadam = SHK.yol.length;
+  if (SHK.tanlov !== null) {
+    const mos = yurish.filter((m) => m.f === SHK.tanlov && SHK.yol.every((x, k) => m.p[k] === x) && m.p[qadam] === i);
+    if (mos.length) {
+      SHK.yol.push(i);
+      const tugadi = mos.find((m) => m.p.length === SHK.yol.length);
+      if (tugadi && mos.length === 1) return shQil(tugadi, true);
+      if (tugadi && mos.every((m) => m.p.length === SHK.yol.length)) return shQil(tugadi, true);
+      Ovoz.eff("harf", SHK.yol.length); shChiz(); return;
+    }
+    if (qadam) return;                                           // urish o'rtasida - boshqa donaga o'tib bo'lmaydi
+  }
+  if (yurish.some((m) => m.f === i)) { SHK.tanlov = i; SHK.yol = []; titra(); shChiz(); }
+  else if (SHK.b[i] && shRang(SHK.b[i]) === SHK.men) { SHK.tanlov = null; SHK.yol = []; silkit($("#shHolat")); titra("xato"); shChiz(); }
+}
+function shQil(m, menmi, tinch) {
+  const avval = SHK.b;
+  SHK.b = shQoy(SHK.b, m);
+  SHK.oxirgi = m; SHK.tanlov = null; SHK.yol = [];
+  const damkaYurdi = Math.abs(avval[m.f]) === 2 && !m.u.length;
+  SHK.damkaYurish = damkaYurdi ? SHK.damkaYurish + 1 : 0;
+  if (!tinch) {
+    Ovoz.eff(m.u.length ? "bonus" : "tap");
+    try { tg && tg.HapticFeedback && tg.HapticFeedback.impactOccurred(m.u.length ? "medium" : "light"); } catch (e) {}
+  }
+  SHK.navbat = -SHK.navbat;
+  const natija = shNatija();
+  if (!tinch) shChiz();
+  if (SHK.rejim === "dost") {
+    SHK.v++;                                                     // mahalliy qo'llangan yurishlar soni (o'zimiznikini ham)
+    if (menmi) shYubor(m, natija, SHK.v - 1);
+  }
+  if (natija) return shYakun(natija);
+  if (SHK.rejim === "bot" && SHK.navbat === -1) setTimeout(shBotNavbati, 450);
+}
+function shNatija() {
+  if (SHK.damkaYurish >= 30) return "durang";
+  if (!shYurishlar(SHK.b, SHK.navbat).length) return SHK.navbat === 1 ? "qora" : "oq";
+  return null;
+}
+function shBotNavbati() {
+  if (!SHK || SHK.tugadi || SHK.rejim !== "bot" || SHK.navbat !== -1) return;
+  const m = shBotYurishi(SHK.b, SHK.daraja);
+  if (m) shQil(m, false);
+}
+function shYakun(natija, sabab) {
+  SHK.tugadi = true; clearInterval(SHK.taymer);
+  shChiz();
+  const menRang = SHK.men === 1 ? "oq" : "qora";
+  const yutdi = natija === menRang, durang = natija === "durang";
+  if (SHK.rejim === "bot") {
+    const s = ol("sh_stat", { g: 0, m: 0, d: 0 });
+    if (durang) s.d++; else if (yutdi) s.g++; else s.m++;
+    saqla("sh_stat", s);
+  }
+  seriyaniBelgila();
+  const raqib = SHK.rejim === "bot" ? `🤖 ${[M.sh_oson, M.sh_orta, M.sh_qiyin][SHK.daraja - 1]}` : SHK.raqibNomi || "";
+  setTimeout(() => {
+    natijaKorsat({ belgi: durang ? "🤝" : yutdi ? "🏆" : "♟️", sarlavha: durang ? M.sh_durang : yutdi ? M.sh_yutdingiz : M.sh_yutqazdingiz,
+      qoshimcha: sabab === "taslim" ? `<p class="izoh">${yutdi ? M.sh_raqib_taslim : M.sh_siz_taslim}</p>` : "",
+      ulash: `⚫⚪ ${M.shashka}: ${durang ? "🤝" : yutdi ? "🏆" : "♟️"} vs ${raqib}`, oyin: SHK.rejim === "bot" ? "shashka_bot" : "" });
+    if ($("#qaytaTugma")) $("#qaytaTugma").onclick = () => shOyin({ rejim: "bot", daraja: SHK.daraja });
+  }, 600);
+}
+function shTaslim() {
+  if (!SHK || SHK.tugadi || !SHK.b) return;
+  const bajar = (ha) => {
+    if (!ha || !SHK || SHK.tugadi) return;
+    if (SHK.rejim === "dost") serverga("/shashka/taslim", { id: SHK.xona });
+    shYakun(SHK.men === 1 ? "qora" : "oq", "taslim");
+  };
+  if (tg && tg.showConfirm) { try { tg.showConfirm(M.sh_taslim_savol, bajar); return; } catch (e) {} }
+  bajar(window.confirm(M.sh_taslim_savol));
+}
+
+/* ---------- 👥 Do'st bilan (server orqali) ---------- */
+async function shDostOch() {
+  ekran("shDost");
+  $("#shDostMatn").textContent = "⏳";
+  $("#shDostTugma").style.display = "none";
+  if (!INIT) { $("#shDostMatn").textContent = M.sh_faqat_tg; return; }
+  const x = await serverga("/shashka/yangi", {});
+  if (!x || !x.id) { $("#shDostMatn").textContent = M.r_xato; return; }
+  SHK = { xona: x.id, rejim: "dost" };
+  $("#shDostMatn").textContent = M.sh_dost_izoh;
+  $("#shDostTugma").style.display = "block";
+  $("#shDostTugma").onclick = () => {
+    titra();
+    const havola = `https://t.me/BiligAIbot?start=sh_${x.id}`;
+    const url = "https://t.me/share/url?url=" + encodeURIComponent(havola) + "&text=" + encodeURIComponent(M.sh_ulash_matn);
+    tg ? tg.openTelegramLink(url) : window.open(url);
+  };
+  shKuzat(x.id, true);
+}
+function shKuzat(xid, kutish) {                                // har 1.5 s xona holatini so'raydi (faqat ilova ochiq paytda)
+  clearInterval(SHK.taymer);
+  const yangila = async () => {
+    if (document.hidden || !SHK || SHK.xona !== xid) return;
+    const h = await serverga("/shashka/xona?id=" + xid);
+    if (!h || !SHK || SHK.xona !== xid) return;
+    shHolatniQoy(h);
+  };
+  SHK.taymer = setInterval(yangila, 1500);
+  yangila();
+}
+function shHolatniQoy(h) {
+  if (h.holat === "eskirgan" || (h.holat === "tugadi" && h.sabab === "bekor")) { clearInterval(SHK.taymer); return; }
+  if (!h.rang) return;
+  const raqibNomi = h.rang === "oq" ? (h.qora && h.qora.nom) : h.oq.nom;
+  // Taxta hali yo'q yoki serverdagi yurishlar biznikidan kam (yurishimiz qabul qilinmagan) - boshidan qayta quramiz
+  if (!SHK.b || h.yurishlar.length < SHK.v) {
+    if (h.holat === "kutish") return;
+    const taymer = SHK.taymer, birinchi = !SHK.b;
+    shOyin({ rejim: "dost", xona: h.id, men: h.rang === "oq" ? 1 : -1, raqibNomi, taymer });
+    SHK.taymer = taymer;
+    for (const y of h.yurishlar) { const m = shTop(SHK.b, SHK.navbat, y); if (!m) break; shQil(m, false, true); if (SHK.tugadi) break; }
+    shChiz();
+    if (birinchi && !h.yurishlar.length) Ovoz.eff("yutuq");
+  }
+  // Raqibning yangi yurishlari
+  while (SHK.v < h.yurishlar.length && !SHK.tugadi) {
+    const m = shTop(SHK.b, SHK.navbat, h.yurishlar[SHK.v]);
+    if (!m) { console.warn("shashka: noto'g'ri yurish", h.yurishlar[SHK.v]); SHK.v++; continue; }
+    shQil(m, false);
+  }
+  if (h.holat === "tugadi" && !SHK.tugadi) shYakun(h.golib, h.sabab);
+}
+async function shYubor(m, natija, v) {
+  SHK.yuborilmoqda = true;
+  const javob = await serverga("/shashka/yur", { id: SHK.xona, yurish: { f: m.f, p: m.p }, v, natija: natija || undefined, sabab: natija ? "oxir" : undefined });
+  SHK.yuborilmoqda = false;
+  if (!javob || javob.xato) {                                   // qabul qilinmadi - serverdagi holat bilan qayta tenglashamiz
+    const h = await serverga("/shashka/xona?id=" + SHK.xona);
+    if (h && !h.xato) { SHK.b = null; shHolatniQoy(h); }
+  }
+}
+async function shTaklifniOch(xid) {                             // do'st taklif havolasidan kirdi: ?sh=XONA
+  SHK = { xona: xid, rejim: "dost" };
+  ekran("shDost");
+  $("#shDostMatn").textContent = "⏳"; $("#shDostTugma").style.display = "none";
+  let h = await serverga("/shashka/qoshil", { id: xid });
+  if (!h || h.xato) h = await serverga("/shashka/xona?id=" + xid);
+  if (!h || h.xato || !h.rang) { $("#shDostMatn").textContent = M.sh_topilmadi; return; }
+  if (h.holat === "kutish") { $("#shDostMatn").textContent = M.sh_dost_izoh; $("#shDostTugma").style.display = "block"; }
+  shKuzat(xid);
+  shHolatniQoy(h);
+}
+function shBoshqaruv() {
+  $("#shTaxtaQobiq").addEventListener("click", (e) => { const k = e.target.closest(".sh-katak"); if (k) shBos(+k.dataset.i); });
+  $("#shTaslim").onclick = shTaslim;
+}
+
+/* ---------- o'yinni to'xtatish (orqaga qaytganda) ---------- */
+function oyinlarniToxtat() {
+  [T, J, TF, QD, SHK].forEach((o) => o && clearInterval(o.taymer));
+  ymToxtat();
+}
+
 /* ============================ ISHGA TUSHIRISH ============================ */
 async function ishgaTushir() {
   if (tg) {
@@ -1095,14 +2219,16 @@ async function ishgaTushir() {
     try { tg.disableVerticalSwipes && tg.disableVerticalSwipes(); } catch (e) {}   // surganda ilova yopilib/kichrayib ketmasin
     tg.onEvent("viewportChanged", (e) => { if (!e || e.isStateStable) halqaFaolBolsa(); });
     try { tg.setHeaderColor("#0E1630"); tg.setBackgroundColor("#0E1630"); } catch (e) {}
-    tg.BackButton.onClick(() => { [T, J].forEach((o) => o && clearInterval(o.taymer)); limitlarniYangila(); ekran("bosh"); });
+    tg.BackButton.onClick(() => { oyinlarniToxtat(); limitlarniYangila(); ekran("bosh"); });
   }
   document.querySelectorAll("[data-t]").forEach((el) => { if (M[el.dataset.t]) el.textContent = M[el.dataset.t]; });
   $("#tilBelgi").textContent = `${(M.tillar && M.tillar[TIL]) || TIL} · ${DARAJA}`;
   $("#seriya").textContent = "🔥 " + (ol("seriya", { n: 0 }).n || 0);
-  document.querySelectorAll(".orqaga").forEach((b) => b.onclick = () => { [T, J].forEach((o) => o && clearInterval(o.taymer)); limitlarniYangila(); ekran("bosh"); });
+  document.querySelectorAll(".orqaga").forEach((b) => b.onclick = () => { oyinlarniToxtat(); limitlarniYangila(); ekran("bosh"); });
   document.querySelectorAll("[data-oyin]").forEach((k) => k.onclick = () => boshlash(k.dataset.oyin));
   halqaBoshqaruv();
+  qdBoshqaruv();
+  shBoshqaruv();
   const tugmaKorinish = () => {
     $("#ovozTugma").textContent = Ovoz.holat.ovoz ? "🔊" : "🔇"; $("#ovozTugma").classList.toggle("ochiq", !Ovoz.holat.ovoz);
     $("#musiqaTugma").classList.toggle("ochiq", !Ovoz.holat.musiqa);
@@ -1128,6 +2254,7 @@ async function ishgaTushir() {
   limitlarniYangila();
   if (!(D.daily && D.daily.length)) document.querySelector('[data-oyin="kunlik"]').style.display = "none";
   if (!(D.levels && D.levels.length)) document.querySelector('[data-oyin="halqa"]').style.display = "none";
+  if (!HARFLI()) ["qidir", "ter", "shar"].forEach((o) => { document.querySelector(`[data-oyin="${o}"]`).style.display = "none"; });
   if (D.rtl) $("#tezSoz").classList.add("rtl");
   $("#reytingKarta").onclick = () => { titra(); reytingOch(); };
   MEN = await serverga("/men");
@@ -1135,6 +2262,7 @@ async function ishgaTushir() {
     if (MEN.sozlar && MEN.sozlar.length) MENING = MEN.sozlar.map(([w, t]) => ({ w, t, e: "", l: DARAJA, mine: true }));
     reytingKartasi();
   }
+  if (P.get("sh")) shTaklifniOch(P.get("sh"));                // ⚫⚪ do'stning shashka taklifi orqali ochildi
   if (MENING.length) { $("#siznikiHub").textContent = M.sizniki_hub.replace("{n}", MENING.length); $("#siznikiHub").style.display = "block"; }
 }
 ishgaTushir();
