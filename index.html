@@ -190,10 +190,13 @@
   .sh-rejim-tugma h3 { margin: 0; font-size: 16px; } .sh-rejim-tugma p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
   .sh-rejim-tugma.dost { border-color: rgba(226,178,70,.5); background: linear-gradient(135deg, #2A2A10 0%, #3B3214 40%, var(--navy3) 100%); }
   .sh-rejim-tugma.dost p { color: var(--gold2); }
-  .sh-oyinchilar { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 14px; margin: 2px 0 8px; }
+  .sh-oyinchilar { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 14px; margin: 2px 0 8px;
+    height: 20px; white-space: nowrap; overflow: hidden; }
+  #shTaxta { overscroll-behavior: none; touch-action: manipulation; }
   .sh-dona-kichik { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; }
   .sh-dona-kichik.oq { background: #F4F1E8; border: 2px solid var(--gold); } .sh-dona-kichik.qora { background: #1b1b1b; border: 2px solid #777; }
-  .sh-holat { text-align: center; color: var(--muted); font-size: 14px; min-height: 22px; margin-bottom: 8px; font-weight: 600; }
+  .sh-holat { text-align: center; color: var(--muted); font-size: 14px; height: 22px; line-height: 22px; margin-bottom: 8px; font-weight: 600;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }                    /* doim bir qator - taxta joyidan siljimaydi */
   .sh-holat.sizniki { color: var(--gold2); }
   .sh-taxta-qobiq { width: var(--tx, 340px); margin: 0 auto; }
   .sh-taxta { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; aspect-ratio: 1; border-radius: 10px; overflow: hidden;
@@ -201,17 +204,28 @@
   .sh-katak { position: relative; display: flex; align-items: center; justify-content: center; }
   .sh-katak.oq { background: #CDBE93; } .sh-katak.qora { background: #22325C; cursor: pointer; }
   .sh-katak.oxirgi { background: #3A4F86; }
-  .sh-katak.mumkin::after { content: ""; position: absolute; width: 30%; height: 30%; border-radius: 50%; background: var(--gold); opacity: .9;
-    animation: pop .25s; }
-  .sh-dona { width: 78%; height: 78%; border-radius: 50%; position: relative; transition: transform .12s; }
+  .sh-katak.mumkin::after { content: ""; position: absolute; width: 30%; height: 30%; border-radius: 50%; background: var(--gold); opacity: .9; }
+  .sh-dona { width: 78%; height: 78%; border-radius: 50%; position: relative; }
   .sh-dona.oq { background: radial-gradient(circle at 35% 30%, #fff, #E9E2CC 60%, #CFC5A6); border: 2px solid #B58F31;
     box-shadow: inset 0 -3px 0 rgba(0,0,0,.18), 0 2px 3px rgba(0,0,0,.45); }
   .sh-dona.qora { background: radial-gradient(circle at 35% 30%, #555, #262626 60%, #111); border: 2px solid #6b6b6b;
     box-shadow: inset 0 -3px 0 rgba(0,0,0,.4), 0 2px 3px rgba(0,0,0,.5); }
   .sh-dona.damka::after { content: "👑"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: calc(var(--tx, 340px) / 8 * .38); }
-  .sh-dona.tanlangan { transform: scale(1.1); box-shadow: 0 0 0 3px var(--gold), 0 0 14px rgba(226,178,70,.8); }
-  .sh-dona.urishi-kerak { box-shadow: 0 0 0 2px rgba(226,178,70,.85); animation: urishPuls 1.2s infinite; }
-  @keyframes urishPuls { 50% { box-shadow: 0 0 0 4px rgba(226,178,70,.35); } }
+  .sh-dona.tanlangan { box-shadow: 0 0 0 3px var(--gold), 0 0 12px rgba(226,178,70,.75); }      /* harakatsiz: o'lcham o'zgarmaydi */
+  .sh-dona.urishi-kerak { box-shadow: 0 0 0 2.5px rgba(226,178,70,.9); }                          /* miltillamaydi */
+  .sh-reyting-karta { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 16px; margin-bottom: 12px;
+    background: rgba(226,178,70,.1); border: 1px solid rgba(226,178,70,.35); }
+  .sh-reyting-karta b { color: var(--gold2); font-size: 22px; }
+  .sh-reyting-karta small { color: var(--muted); }
+  .sh-rejim-tugma.onlayn { border-color: rgba(61,190,122,.55); background: linear-gradient(135deg, #0F2A22 0%, #133A2D 45%, var(--navy3) 100%); }
+  .sh-rejim-tugma.onlayn p { color: #6FE3A2; }
+  .sh-qidiruv { text-align: center; padding-top: 30px; }
+  .sh-qidiruv .halqa-anim { width: 110px; height: 110px; margin: 10px auto 22px; border-radius: 50%; border: 4px solid rgba(226,178,70,.2);
+    border-top-color: var(--gold); animation: aylan 1s linear infinite; display: flex; align-items: center; justify-content: center; }
+  .sh-qidiruv .halqa-anim span { font-size: 44px; animation: aylan 1s linear infinite reverse; }
+  @keyframes aylan { to { transform: rotate(360deg); } }
+  .sh-qidiruv h3 { margin: 0 0 6px; font-size: 19px; }
+  .sh-onlayn-son { color: #6FE3A2; font-weight: 700; margin-top: 10px; }
   .sh-past { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
   .sh-past .izoh { margin: 0; }
 
@@ -454,7 +468,9 @@
 <!-- ===================== ⚫⚪ SHASHKA ===================== -->
 <section class="ekran" id="shashka">
   <div class="tepa"><button class="orqaga">←</button><h2 data-t="shashka"></h2></div>
+  <div class="sh-reyting-karta"><span><small data-t="sh_reyting"></small><br><b id="shMeningReyting">—</b></span><span style="text-align:right"><small id="shMeningStat"></small></span></div>
   <div class="sh-rejim" id="shRejim">
+    <button class="sh-rejim-tugma onlayn" data-sh="onlayn"><span class="b">🌐</span><div><h3 data-t="sh_onlayn"></h3><p id="shOnlaynSoni"></p></div></button>
     <button class="sh-rejim-tugma dost" data-sh="dost"><span class="b">👥</span><div><h3 data-t="sh_dost"></h3><p data-t="sh_dost_i"></p></div></button>
     <button class="sh-rejim-tugma" data-sh="1"><span class="b">🙂</span><div><h3 data-t="sh_bot_oson"></h3><p data-t="sh_oson_i"></p></div></button>
     <button class="sh-rejim-tugma" data-sh="2"><span class="b">🤖</span><div><h3 data-t="sh_bot_orta"></h3><p data-t="sh_orta_i"></p></div></button>
@@ -462,6 +478,17 @@
   </div>
   <p class="izoh" id="shStat"></p>
   <p class="izoh" data-t="sh_qoida"></p>
+</section>
+<section class="ekran" id="shOnlayn">
+  <div class="tepa"><button class="orqaga">←</button><h2 data-t="sh_onlayn"></h2></div>
+  <div class="sh-qidiruv">
+    <div class="halqa-anim"><span>♟️</span></div>
+    <h3 data-t="sh_qidir"></h3>
+    <p class="izoh" id="shOraliq"></p>
+    <p class="sh-onlayn-son" id="shQidirOnlayn"></p>
+    <button class="tugma ikkinchi" id="shBotTaklif" style="display:none"></button>
+    <button class="tugma ikkinchi" id="shBekor" data-t="sh_bekor"></button>
+  </div>
 </section>
 <section class="ekran" id="shDost">
   <div class="tepa"><button class="orqaga">←</button><h2 data-t="sh_dost"></h2></div>
@@ -530,7 +557,7 @@ const MATN = {
   uz: { nom: "Bilig o'yinlari", kunlik: "Kunlik so'z", kunlik_i: "Bugungi yashirin so'zni 6 urinishda toping — hammaga bitta so'z!",
         tez: "Tez tarjima", tez_i: "60 soniyada iloji boricha ko'p so'z", gap: "Gap tuz", gap_i: "So'zlardan to'g'ri gap yig'ing",
         juft: "Juftini top", juft_i: "So'z va tarjimasini toping", tez_orada: "Tez orada", tez_orada_i: "Yangi o'yinlar qo'shiladi",
-        tekshir: "Tekshirish", shashka: "Shashka", shashka_i: "Do'stingiz yoki bot bilan o'ynang — hordiq uchun, cheksiz!", sh_dost: "Do'st bilan", sh_dost_i: "Taklif yuboring — do'stingiz bilan onlayn o'ynang", sh_bot_oson: "Bot bilan · Oson", sh_oson_i: "Endi o'rganayotganlar uchun", sh_bot_orta: "Bot bilan · O'rta", sh_orta_i: "Yaxshi o'ylaydi", sh_bot_qiyin: "Bot bilan · Qiyin", sh_qiyin_i: "Kuchli raqib — yuta olasizmi?", sh_oson: "Oson", sh_orta: "O'rta", sh_qiyin: "Qiyin", sh_qoida: "Rus shashkasi: urish majburiy, damka uzoqqa yuradi", sh_galaba: "g'alaba", sh_maglub: "mag'lubiyat", sh_navbat: "Sizning navbatingiz", sh_urish: "Urish majburiy — belgilangan donani tanlang", sh_bot_oylaydi: "🤖 Bot o'ylayapti…", sh_raqib_kutish: "⏳ Raqib yurishini kutyapmiz…", sh_yutdingiz: "G'alaba!", sh_yutqazdingiz: "Bu safar yutqazdingiz", sh_durang: "Durang", sh_raqib_taslim: "Raqib taslim bo'ldi", sh_siz_taslim: "Siz taslim bo'ldingiz", sh_taslim: "Taslim", sh_taslim_savol: "Rostdan ham taslim bo'lasizmi?", sh_yuborish: "📨 Do'stga taklif yuborish", sh_dost_izoh: "Taklifni do'stingizga yuboring. U havolani bosishi bilan o'yin boshlanadi — oq donalar sizniki, birinchi yurasiz.", sh_kutish_izoh: "Ilovani yopsangiz ham bo'ladi: do'stingiz qo'shilganda bot sizga xabar beradi.", sh_faqat_tg: "Do'st bilan o'yin faqat Telegram ichida ishlaydi.", sh_topilmadi: "Bu o'yin tugagan yoki boshqa o'yinchi qo'shilgan.", sh_ulash_matn: "⚫⚪ Keling, shashka o'ynaymiz! Havolani bosing — o'yin darhol boshlanadi 👇", tf: "To'g'rimi?", tf_i: "So'z va tarjima mosmi? 45 soniya", ha: "Ha", yoq: "Yo'q", yomgir: "So'z yomg'iri", yomgir_i: "Tushayotgan to'g'ri so'zni tuting", yomgir_vazifa: "Shu so'zni tuting 👇", ter: "Harflarni ter", ter_i: "So'zni harfma-harf yig'ing", yordam: "Yordam", shar: "Sharni saqla", shar_i: "Harflarni toping — shar yorilmasin", yoqol: "Yo'qolgan so'z", yoqol_i: "Gapdagi bo'sh joyni to'ldiring", yoqol_vazifa: "Bo'sh joyga mos so'zni tanlang", qidir: "So'z qidirish", qidir_i: "Jadvaldan yashirin so'zlarni toping — barmoq bilan chizing!", soz_n: "so'z", keyingi_gap: "Keyingi ➡️", gap_vazifa: "So'zlarni to'g'ri tartibda bosing", juft_vazifa: "Kartalarni ochib, so'zni tarjimasi bilan juftlang",
+        tekshir: "Tekshirish", sh_onlayn: "Onlayn o'yin", sh_reyting: "♟️ Shashka reytingingiz", sh_qidir: "Raqib qidirilmoqda…", sh_oraliq: "Reyting oralig'i: {a}–{b}", sh_oraliq_hamma: "Istalgan reytingdagi raqib qidirilmoqda", sh_bekor: "Bekor qilish", sh_bot_taklif: "🤖 Hozircha bot bilan o'ynab turish", sh_onlayn_soni: "🟢 {n} o'yinchi onlaynda", sh_reyting_ozg: "♟️ Reyting: {a} → {b} ({d})", sh_vaqt_tugadi: "Vaqt tugadi", sh_stat: "{g} g'alaba · {m} mag'lubiyat", sh_raqib_vaqt: "Raqibning vaqti tugadi", sh_siz_vaqt: "Vaqtingiz tugadi", shashka: "Shashka", shashka_i: "Do'stingiz yoki bot bilan o'ynang — hordiq uchun, cheksiz!", sh_dost: "Do'st bilan", sh_dost_i: "Taklif yuboring — do'stingiz bilan onlayn o'ynang", sh_bot_oson: "Bot bilan · Oson", sh_oson_i: "Endi o'rganayotganlar uchun", sh_bot_orta: "Bot bilan · O'rta", sh_orta_i: "Yaxshi o'ylaydi", sh_bot_qiyin: "Bot bilan · Qiyin", sh_qiyin_i: "Kuchli raqib — yuta olasizmi?", sh_oson: "Oson", sh_orta: "O'rta", sh_qiyin: "Qiyin", sh_qoida: "Rus shashkasi: urish majburiy, damka uzoqqa yuradi", sh_galaba: "g'alaba", sh_maglub: "mag'lubiyat", sh_navbat: "Sizning navbatingiz", sh_urish: "Urish majburiy — belgilangan donani tanlang", sh_bot_oylaydi: "🤖 Bot o'ylayapti…", sh_raqib_kutish: "⏳ Raqib yurishini kutyapmiz…", sh_yutdingiz: "G'alaba!", sh_yutqazdingiz: "Bu safar yutqazdingiz", sh_durang: "Durang", sh_raqib_taslim: "Raqib taslim bo'ldi", sh_siz_taslim: "Siz taslim bo'ldingiz", sh_taslim: "Taslim", sh_taslim_savol: "Rostdan ham taslim bo'lasizmi?", sh_yuborish: "📨 Do'stga taklif yuborish", sh_dost_izoh: "Taklifni do'stingizga yuboring. U havolani bosishi bilan o'yin boshlanadi — oq donalar sizniki, birinchi yurasiz.", sh_kutish_izoh: "Ilovani yopsangiz ham bo'ladi: do'stingiz qo'shilganda bot sizga xabar beradi.", sh_faqat_tg: "Do'st bilan o'yin faqat Telegram ichida ishlaydi.", sh_topilmadi: "Bu o'yin tugagan yoki boshqa o'yinchi qo'shilgan.", sh_ulash_matn: "⚫⚪ Keling, shashka o'ynaymiz! Havolani bosing — o'yin darhol boshlanadi 👇", tf: "To'g'rimi?", tf_i: "So'z va tarjima mosmi? 45 soniya", ha: "Ha", yoq: "Yo'q", yomgir: "So'z yomg'iri", yomgir_i: "Tushayotgan to'g'ri so'zni tuting", yomgir_vazifa: "Shu so'zni tuting 👇", ter: "Harflarni ter", ter_i: "So'zni harfma-harf yig'ing", yordam: "Yordam", shar: "Sharni saqla", shar_i: "Harflarni toping — shar yorilmasin", yoqol: "Yo'qolgan so'z", yoqol_i: "Gapdagi bo'sh joyni to'ldiring", yoqol_vazifa: "Bo'sh joyga mos so'zni tanlang", qidir: "So'z qidirish", qidir_i: "Jadvaldan yashirin so'zlarni toping — barmoq bilan chizing!", soz_n: "so'z", keyingi_gap: "Keyingi ➡️", gap_vazifa: "So'zlarni to'g'ri tartibda bosing", juft_vazifa: "Kartalarni ochib, so'zni tarjimasi bilan juftlang",
         qayta: "Yana o'ynash", menyu: "O'yinlar", ulash: "Natijani ulashish", ball: "ball", rekord: "Yangi rekord!", eng_yaxshi: "Eng yaxshi",
         topdingiz: "Topdingiz!", topilmadi: "Bugungi so'z", ertaga: "Yangi so'z ertaga", qisqa: "So'z 5 harfli bo'lishi kerak",
         limit: "Bugungi bepul o'yinlar tugadi", limit_i: "Ertaga yana o'ynaysiz yoki Premium bilan cheksiz o'ynang ⭐", qoldi: "qoldi",
@@ -543,7 +570,7 @@ const MATN = {
   en: { nom: "Bilig Games", kunlik: "Daily Word", kunlik_i: "Find today's hidden word in 6 tries — the same word for everyone!",
         tez: "Speed Translate", tez_i: "As many words as you can in 60 seconds", gap: "Build a Sentence", gap_i: "Put the words in the right order",
         juft: "Find the Pair", juft_i: "Match words with translations", tez_orada: "Coming soon", tez_orada_i: "New games are on the way",
-        tekshir: "Check", shashka: "Checkers", shashka_i: "Play with a friend or the bot — just for fun, unlimited!", sh_dost: "With a friend", sh_dost_i: "Send an invite and play online together", sh_bot_oson: "vs Bot · Easy", sh_oson_i: "For beginners", sh_bot_orta: "vs Bot · Medium", sh_orta_i: "Thinks carefully", sh_bot_qiyin: "vs Bot · Hard", sh_qiyin_i: "A strong opponent — can you win?", sh_oson: "Easy", sh_orta: "Medium", sh_qiyin: "Hard", sh_qoida: "Russian checkers: capturing is mandatory, kings move far", sh_galaba: "wins", sh_maglub: "losses", sh_navbat: "Your move", sh_urish: "You must capture — pick a highlighted piece", sh_bot_oylaydi: "🤖 Bot is thinking…", sh_raqib_kutish: "⏳ Waiting for your opponent…", sh_yutdingiz: "You won!", sh_yutqazdingiz: "You lost this time", sh_durang: "Draw", sh_raqib_taslim: "Your opponent resigned", sh_siz_taslim: "You resigned", sh_taslim: "Resign", sh_taslim_savol: "Do you really want to resign?", sh_yuborish: "📨 Invite a friend", sh_dost_izoh: "Send the invite to your friend. The game starts as soon as they tap the link — you play white and move first.", sh_kutish_izoh: "You can close the app: the bot will message you when your friend joins.", sh_faqat_tg: "Playing with a friend works only inside Telegram.", sh_topilmadi: "This game has ended or another player already joined.", sh_ulash_matn: "⚫⚪ Let's play checkers! Tap the link — the game starts right away 👇", tf: "True or False?", tf_i: "Does the word match? 45 seconds", ha: "Yes", yoq: "No", yomgir: "Word Rain", yomgir_i: "Catch the right falling word", yomgir_vazifa: "Catch this word 👇", ter: "Spell It", ter_i: "Build the word letter by letter", yordam: "Hint", shar: "Save the Balloons", shar_i: "Guess the letters before balloons pop", yoqol: "Missing Word", yoqol_i: "Fill the gap in the sentence", yoqol_vazifa: "Choose the word that fits the gap", qidir: "Word Search", qidir_i: "Find the hidden words in the grid — swipe across them!", soz_n: "words", keyingi_gap: "Next ➡️", gap_vazifa: "Tap the words in the right order", juft_vazifa: "Flip cards and match each word with its translation",
+        tekshir: "Check", sh_onlayn: "Play online", sh_reyting: "♟️ Your checkers rating", sh_qidir: "Looking for an opponent…", sh_oraliq: "Rating range: {a}–{b}", sh_oraliq_hamma: "Looking for an opponent of any rating", sh_bekor: "Cancel", sh_bot_taklif: "🤖 Play the bot meanwhile", sh_onlayn_soni: "🟢 {n} players online", sh_reyting_ozg: "♟️ Rating: {a} → {b} ({d})", sh_vaqt_tugadi: "Time is up", sh_stat: "{g} wins · {m} losses", sh_raqib_vaqt: "Your opponent ran out of time", sh_siz_vaqt: "You ran out of time", shashka: "Checkers", shashka_i: "Play with a friend or the bot — just for fun, unlimited!", sh_dost: "With a friend", sh_dost_i: "Send an invite and play online together", sh_bot_oson: "vs Bot · Easy", sh_oson_i: "For beginners", sh_bot_orta: "vs Bot · Medium", sh_orta_i: "Thinks carefully", sh_bot_qiyin: "vs Bot · Hard", sh_qiyin_i: "A strong opponent — can you win?", sh_oson: "Easy", sh_orta: "Medium", sh_qiyin: "Hard", sh_qoida: "Russian checkers: capturing is mandatory, kings move far", sh_galaba: "wins", sh_maglub: "losses", sh_navbat: "Your move", sh_urish: "You must capture — pick a highlighted piece", sh_bot_oylaydi: "🤖 Bot is thinking…", sh_raqib_kutish: "⏳ Waiting for your opponent…", sh_yutdingiz: "You won!", sh_yutqazdingiz: "You lost this time", sh_durang: "Draw", sh_raqib_taslim: "Your opponent resigned", sh_siz_taslim: "You resigned", sh_taslim: "Resign", sh_taslim_savol: "Do you really want to resign?", sh_yuborish: "📨 Invite a friend", sh_dost_izoh: "Send the invite to your friend. The game starts as soon as they tap the link — you play white and move first.", sh_kutish_izoh: "You can close the app: the bot will message you when your friend joins.", sh_faqat_tg: "Playing with a friend works only inside Telegram.", sh_topilmadi: "This game has ended or another player already joined.", sh_ulash_matn: "⚫⚪ Let's play checkers! Tap the link — the game starts right away 👇", tf: "True or False?", tf_i: "Does the word match? 45 seconds", ha: "Yes", yoq: "No", yomgir: "Word Rain", yomgir_i: "Catch the right falling word", yomgir_vazifa: "Catch this word 👇", ter: "Spell It", ter_i: "Build the word letter by letter", yordam: "Hint", shar: "Save the Balloons", shar_i: "Guess the letters before balloons pop", yoqol: "Missing Word", yoqol_i: "Fill the gap in the sentence", yoqol_vazifa: "Choose the word that fits the gap", qidir: "Word Search", qidir_i: "Find the hidden words in the grid — swipe across them!", soz_n: "words", keyingi_gap: "Next ➡️", gap_vazifa: "Tap the words in the right order", juft_vazifa: "Flip cards and match each word with its translation",
         qayta: "Play again", menyu: "Games", ulash: "Share result", ball: "points", rekord: "New record!", eng_yaxshi: "Best",
         topdingiz: "You got it!", topilmadi: "Today's word", ertaga: "New word tomorrow", qisqa: "The word must have 5 letters",
         limit: "Today's free games are used up", limit_i: "Come back tomorrow or play unlimited with Premium ⭐", qoldi: "left",
@@ -556,7 +583,7 @@ const MATN = {
   ru: { nom: "Игры Bilig", kunlik: "Слово дня", kunlik_i: "Найдите скрытое слово дня за 6 попыток — одно слово для всех!",
         tez: "Быстрый перевод", tez_i: "Как можно больше слов за 60 секунд", gap: "Собери фразу", gap_i: "Соберите правильное предложение",
         juft: "Найди пару", juft_i: "Соедините слово и перевод", tez_orada: "Скоро", tez_orada_i: "Новые игры уже в пути",
-        tekshir: "Проверить", shashka: "Шашки", shashka_i: "Играйте с другом или ботом — для отдыха, без ограничений!", sh_dost: "С другом", sh_dost_i: "Отправьте приглашение и играйте онлайн", sh_bot_oson: "С ботом · Легко", sh_oson_i: "Для начинающих", sh_bot_orta: "С ботом · Средне", sh_orta_i: "Хорошо думает", sh_bot_qiyin: "С ботом · Сложно", sh_qiyin_i: "Сильный соперник — сможете победить?", sh_oson: "Легко", sh_orta: "Средне", sh_qiyin: "Сложно", sh_qoida: "Русские шашки: бить обязательно, дамка ходит далеко", sh_galaba: "побед", sh_maglub: "поражений", sh_navbat: "Ваш ход", sh_urish: "Бить обязательно — выберите выделенную шашку", sh_bot_oylaydi: "🤖 Бот думает…", sh_raqib_kutish: "⏳ Ждём ход соперника…", sh_yutdingiz: "Победа!", sh_yutqazdingiz: "В этот раз поражение", sh_durang: "Ничья", sh_raqib_taslim: "Соперник сдался", sh_siz_taslim: "Вы сдались", sh_taslim: "Сдаться", sh_taslim_savol: "Вы действительно хотите сдаться?", sh_yuborish: "📨 Пригласить друга", sh_dost_izoh: "Отправьте приглашение другу. Игра начнётся, как только он нажмёт на ссылку — вы играете белыми и ходите первым.", sh_kutish_izoh: "Приложение можно закрыть: бот напишет вам, когда друг присоединится.", sh_faqat_tg: "Игра с другом работает только внутри Telegram.", sh_topilmadi: "Эта партия закончилась или к ней присоединился другой игрок.", sh_ulash_matn: "⚫⚪ Давай сыграем в шашки! Нажми на ссылку — игра начнётся сразу 👇", tf: "Верно или нет?", tf_i: "Совпадает ли перевод? 45 секунд", ha: "Да", yoq: "Нет", yomgir: "Дождь слов", yomgir_i: "Ловите нужное падающее слово", yomgir_vazifa: "Поймайте это слово 👇", ter: "Собери слово", ter_i: "Соберите слово по буквам", yordam: "Подсказка", shar: "Спаси шарики", shar_i: "Угадайте буквы, пока шарики целы", yoqol: "Пропущенное слово", yoqol_i: "Заполните пропуск в предложении", yoqol_vazifa: "Выберите слово для пропуска", qidir: "Поиск слов", qidir_i: "Найдите спрятанные слова в таблице — проведите пальцем!", soz_n: "слов", keyingi_gap: "Далее ➡️", gap_vazifa: "Нажимайте слова в правильном порядке", juft_vazifa: "Открывайте карточки и соединяйте слово с переводом",
+        tekshir: "Проверить", sh_onlayn: "Игра онлайн", sh_reyting: "♟️ Ваш рейтинг в шашках", sh_qidir: "Ищем соперника…", sh_oraliq: "Диапазон рейтинга: {a}–{b}", sh_oraliq_hamma: "Ищем соперника любого рейтинга", sh_bekor: "Отмена", sh_bot_taklif: "🤖 Пока сыграть с ботом", sh_onlayn_soni: "🟢 {n} игроков онлайн", sh_reyting_ozg: "♟️ Рейтинг: {a} → {b} ({d})", sh_vaqt_tugadi: "Время вышло", sh_stat: "{g} побед · {m} поражений", sh_raqib_vaqt: "У соперника закончилось время", sh_siz_vaqt: "У вас закончилось время", shashka: "Шашки", shashka_i: "Играйте с другом или ботом — для отдыха, без ограничений!", sh_dost: "С другом", sh_dost_i: "Отправьте приглашение и играйте онлайн", sh_bot_oson: "С ботом · Легко", sh_oson_i: "Для начинающих", sh_bot_orta: "С ботом · Средне", sh_orta_i: "Хорошо думает", sh_bot_qiyin: "С ботом · Сложно", sh_qiyin_i: "Сильный соперник — сможете победить?", sh_oson: "Легко", sh_orta: "Средне", sh_qiyin: "Сложно", sh_qoida: "Русские шашки: бить обязательно, дамка ходит далеко", sh_galaba: "побед", sh_maglub: "поражений", sh_navbat: "Ваш ход", sh_urish: "Бить обязательно — выберите выделенную шашку", sh_bot_oylaydi: "🤖 Бот думает…", sh_raqib_kutish: "⏳ Ждём ход соперника…", sh_yutdingiz: "Победа!", sh_yutqazdingiz: "В этот раз поражение", sh_durang: "Ничья", sh_raqib_taslim: "Соперник сдался", sh_siz_taslim: "Вы сдались", sh_taslim: "Сдаться", sh_taslim_savol: "Вы действительно хотите сдаться?", sh_yuborish: "📨 Пригласить друга", sh_dost_izoh: "Отправьте приглашение другу. Игра начнётся, как только он нажмёт на ссылку — вы играете белыми и ходите первым.", sh_kutish_izoh: "Приложение можно закрыть: бот напишет вам, когда друг присоединится.", sh_faqat_tg: "Игра с другом работает только внутри Telegram.", sh_topilmadi: "Эта партия закончилась или к ней присоединился другой игрок.", sh_ulash_matn: "⚫⚪ Давай сыграем в шашки! Нажми на ссылку — игра начнётся сразу 👇", tf: "Верно или нет?", tf_i: "Совпадает ли перевод? 45 секунд", ha: "Да", yoq: "Нет", yomgir: "Дождь слов", yomgir_i: "Ловите нужное падающее слово", yomgir_vazifa: "Поймайте это слово 👇", ter: "Собери слово", ter_i: "Соберите слово по буквам", yordam: "Подсказка", shar: "Спаси шарики", shar_i: "Угадайте буквы, пока шарики целы", yoqol: "Пропущенное слово", yoqol_i: "Заполните пропуск в предложении", yoqol_vazifa: "Выберите слово для пропуска", qidir: "Поиск слов", qidir_i: "Найдите спрятанные слова в таблице — проведите пальцем!", soz_n: "слов", keyingi_gap: "Далее ➡️", gap_vazifa: "Нажимайте слова в правильном порядке", juft_vazifa: "Открывайте карточки и соединяйте слово с переводом",
         qayta: "Ещё раз", menyu: "Игры", ulash: "Поделиться", ball: "очков", rekord: "Новый рекорд!", eng_yaxshi: "Рекорд",
         topdingiz: "Угадали!", topilmadi: "Слово дня", ertaga: "Новое слово завтра", qisqa: "В слове должно быть 5 букв",
         limit: "Бесплатные игры на сегодня закончились", limit_i: "Возвращайтесь завтра или играйте без лимита с Премиум ⭐", qoldi: "осталось",
@@ -569,7 +596,7 @@ const MATN = {
   tr: { nom: "Bilig Oyunları", kunlik: "Günün Kelimesi", kunlik_i: "Bugünün gizli kelimesini 6 denemede bulun — herkes için aynı kelime!",
         tez: "Hızlı Çeviri", tez_i: "60 saniyede olabildiğince çok kelime", gap: "Cümle Kur", gap_i: "Kelimelerden doğru cümleyi kurun",
         juft: "Eşini Bul", juft_i: "Kelimeyi ve çevirisini eşleştirin", tez_orada: "Yakında", tez_orada_i: "Yeni oyunlar geliyor",
-        tekshir: "Kontrol et", shashka: "Dama", shashka_i: "Arkadaşınızla veya botla oynayın — eğlence için, sınırsız!", sh_dost: "Arkadaşla", sh_dost_i: "Davet gönderin, birlikte çevrim içi oynayın", sh_bot_oson: "Bota karşı · Kolay", sh_oson_i: "Yeni başlayanlar için", sh_bot_orta: "Bota karşı · Orta", sh_orta_i: "İyi düşünür", sh_bot_qiyin: "Bota karşı · Zor", sh_qiyin_i: "Güçlü rakip — yenebilir misiniz?", sh_oson: "Kolay", sh_orta: "Orta", sh_qiyin: "Zor", sh_qoida: "Rus daması: taş almak zorunlu, dama uzağa gider", sh_galaba: "galibiyet", sh_maglub: "mağlubiyet", sh_navbat: "Sıra sizde", sh_urish: "Almak zorunlu — işaretli taşı seçin", sh_bot_oylaydi: "🤖 Bot düşünüyor…", sh_raqib_kutish: "⏳ Rakibin hamlesi bekleniyor…", sh_yutdingiz: "Kazandınız!", sh_yutqazdingiz: "Bu sefer kaybettiniz", sh_durang: "Berabere", sh_raqib_taslim: "Rakip pes etti", sh_siz_taslim: "Pes ettiniz", sh_taslim: "Pes et", sh_taslim_savol: "Gerçekten pes etmek istiyor musunuz?", sh_yuborish: "📨 Arkadaşını davet et", sh_dost_izoh: "Daveti arkadaşınıza gönderin. Bağlantıya dokunduğu anda oyun başlar — beyaz sizsiniz ve ilk siz oynarsınız.", sh_kutish_izoh: "Uygulamayı kapatabilirsiniz: arkadaşınız katıldığında bot size yazar.", sh_faqat_tg: "Arkadaşla oyun sadece Telegram içinde çalışır.", sh_topilmadi: "Bu oyun bitti ya da başka bir oyuncu katıldı.", sh_ulash_matn: "⚫⚪ Hadi dama oynayalım! Bağlantıya dokun — oyun hemen başlar 👇", tf: "Doğru mu?", tf_i: "Kelime ve çevirisi uyuyor mu? 45 saniye", ha: "Evet", yoq: "Hayır", yomgir: "Kelime Yağmuru", yomgir_i: "Düşen doğru kelimeyi yakalayın", yomgir_vazifa: "Bu kelimeyi yakalayın 👇", ter: "Harfleri Diz", ter_i: "Kelimeyi harf harf oluşturun", yordam: "İpucu", shar: "Balonları Kurtar", shar_i: "Balonlar patlamadan harfleri bulun", yoqol: "Eksik Kelime", yoqol_i: "Cümledeki boşluğu doldurun", yoqol_vazifa: "Boşluğa uyan kelimeyi seçin", qidir: "Kelime Avı", qidir_i: "Tablodaki gizli kelimeleri bulun — parmağınızla çizin!", soz_n: "kelime", keyingi_gap: "Sonraki ➡️", gap_vazifa: "Kelimelere doğru sırayla dokunun", juft_vazifa: "Kartları açın ve kelimeyi çevirisiyle eşleştirin",
+        tekshir: "Kontrol et", sh_onlayn: "Çevrim içi oyna", sh_reyting: "♟️ Dama puanınız", sh_qidir: "Rakip aranıyor…", sh_oraliq: "Puan aralığı: {a}–{b}", sh_oraliq_hamma: "Her puandan rakip aranıyor", sh_bekor: "İptal", sh_bot_taklif: "🤖 Bu arada botla oyna", sh_onlayn_soni: "🟢 {n} oyuncu çevrim içi", sh_reyting_ozg: "♟️ Puan: {a} → {b} ({d})", sh_vaqt_tugadi: "Süre doldu", sh_stat: "{g} galibiyet · {m} mağlubiyet", sh_raqib_vaqt: "Rakibin süresi doldu", sh_siz_vaqt: "Süreniz doldu", shashka: "Dama", shashka_i: "Arkadaşınızla veya botla oynayın — eğlence için, sınırsız!", sh_dost: "Arkadaşla", sh_dost_i: "Davet gönderin, birlikte çevrim içi oynayın", sh_bot_oson: "Bota karşı · Kolay", sh_oson_i: "Yeni başlayanlar için", sh_bot_orta: "Bota karşı · Orta", sh_orta_i: "İyi düşünür", sh_bot_qiyin: "Bota karşı · Zor", sh_qiyin_i: "Güçlü rakip — yenebilir misiniz?", sh_oson: "Kolay", sh_orta: "Orta", sh_qiyin: "Zor", sh_qoida: "Rus daması: taş almak zorunlu, dama uzağa gider", sh_galaba: "galibiyet", sh_maglub: "mağlubiyet", sh_navbat: "Sıra sizde", sh_urish: "Almak zorunlu — işaretli taşı seçin", sh_bot_oylaydi: "🤖 Bot düşünüyor…", sh_raqib_kutish: "⏳ Rakibin hamlesi bekleniyor…", sh_yutdingiz: "Kazandınız!", sh_yutqazdingiz: "Bu sefer kaybettiniz", sh_durang: "Berabere", sh_raqib_taslim: "Rakip pes etti", sh_siz_taslim: "Pes ettiniz", sh_taslim: "Pes et", sh_taslim_savol: "Gerçekten pes etmek istiyor musunuz?", sh_yuborish: "📨 Arkadaşını davet et", sh_dost_izoh: "Daveti arkadaşınıza gönderin. Bağlantıya dokunduğu anda oyun başlar — beyaz sizsiniz ve ilk siz oynarsınız.", sh_kutish_izoh: "Uygulamayı kapatabilirsiniz: arkadaşınız katıldığında bot size yazar.", sh_faqat_tg: "Arkadaşla oyun sadece Telegram içinde çalışır.", sh_topilmadi: "Bu oyun bitti ya da başka bir oyuncu katıldı.", sh_ulash_matn: "⚫⚪ Hadi dama oynayalım! Bağlantıya dokun — oyun hemen başlar 👇", tf: "Doğru mu?", tf_i: "Kelime ve çevirisi uyuyor mu? 45 saniye", ha: "Evet", yoq: "Hayır", yomgir: "Kelime Yağmuru", yomgir_i: "Düşen doğru kelimeyi yakalayın", yomgir_vazifa: "Bu kelimeyi yakalayın 👇", ter: "Harfleri Diz", ter_i: "Kelimeyi harf harf oluşturun", yordam: "İpucu", shar: "Balonları Kurtar", shar_i: "Balonlar patlamadan harfleri bulun", yoqol: "Eksik Kelime", yoqol_i: "Cümledeki boşluğu doldurun", yoqol_vazifa: "Boşluğa uyan kelimeyi seçin", qidir: "Kelime Avı", qidir_i: "Tablodaki gizli kelimeleri bulun — parmağınızla çizin!", soz_n: "kelime", keyingi_gap: "Sonraki ➡️", gap_vazifa: "Kelimelere doğru sırayla dokunun", juft_vazifa: "Kartları açın ve kelimeyi çevirisiyle eşleştirin",
         qayta: "Tekrar oyna", menyu: "Oyunlar", ulash: "Sonucu paylaş", ball: "puan", rekord: "Yeni rekor!", eng_yaxshi: "En iyi",
         topdingiz: "Buldunuz!", topilmadi: "Günün kelimesi", ertaga: "Yeni kelime yarın", qisqa: "Kelime 5 harfli olmalı",
         limit: "Bugünkü ücretsiz oyunlar bitti", limit_i: "Yarın tekrar gelin ya da Premium ile sınırsız oynayın ⭐", qoldi: "kaldı",
@@ -582,7 +609,7 @@ const MATN = {
   kk: { nom: "Bilig ойындары", kunlik: "Күн сөзі", kunlik_i: "Бүгінгі жасырын сөзді 6 әрекетте табыңыз — бәріне бір сөз!",
         tez: "Жылдам аударма", tez_i: "60 секундта мүмкіндігінше көп сөз", gap: "Сөйлем құра", gap_i: "Сөздерден дұрыс сөйлем құраңыз",
         juft: "Жұбын тап", juft_i: "Сөз бен аудармасын табыңыз", tez_orada: "Жақында", tez_orada_i: "Жаңа ойындар қосылады",
-        tekshir: "Тексеру", shashka: "Дойбы", shashka_i: "Досыңызбен немесе ботпен ойнаңыз — демалыс үшін, шексіз!", sh_dost: "Доспен", sh_dost_i: "Шақыру жіберіп, онлайн бірге ойнаңыз", sh_bot_oson: "Ботпен · Оңай", sh_oson_i: "Жаңадан бастаушыларға", sh_bot_orta: "Ботпен · Орташа", sh_orta_i: "Жақсы ойлайды", sh_bot_qiyin: "Ботпен · Қиын", sh_qiyin_i: "Мықты қарсылас — жеңе аласыз ба?", sh_oson: "Оңай", sh_orta: "Орташа", sh_qiyin: "Қиын", sh_qoida: "Орыс дойбысы: ұру міндетті, дамка алысқа жүреді", sh_galaba: "жеңіс", sh_maglub: "жеңіліс", sh_navbat: "Сіздің жүрісіңіз", sh_urish: "Ұру міндетті — белгіленген тасты таңдаңыз", sh_bot_oylaydi: "🤖 Бот ойлануда…", sh_raqib_kutish: "⏳ Қарсыластың жүрісін күтудеміз…", sh_yutdingiz: "Жеңіс!", sh_yutqazdingiz: "Бұл жолы жеңілдіңіз", sh_durang: "Тең ойын", sh_raqib_taslim: "Қарсылас берілді", sh_siz_taslim: "Сіз берілдіңіз", sh_taslim: "Берілу", sh_taslim_savol: "Шынымен берілесіз бе?", sh_yuborish: "📨 Досты шақыру", sh_dost_izoh: "Шақыруды досыңызға жіберіңіз. Ол сілтемені басқанда ойын басталады — сіз ақпен ойнайсыз және бірінші жүресіз.", sh_kutish_izoh: "Қолданбаны жабуға болады: досыңыз қосылғанда бот сізге хабарлайды.", sh_faqat_tg: "Доспен ойын тек Telegram ішінде жұмыс істейді.", sh_topilmadi: "Бұл ойын аяқталған немесе басқа ойыншы қосылған.", sh_ulash_matn: "⚫⚪ Дойбы ойнайық! Сілтемені бас — ойын бірден басталады 👇", tf: "Дұрыс па?", tf_i: "Сөз бен аударма сәйкес пе? 45 секунд", ha: "Иә", yoq: "Жоқ", yomgir: "Сөз жаңбыры", yomgir_i: "Түсіп келе жатқан дұрыс сөзді ұстаңыз", yomgir_vazifa: "Осы сөзді ұстаңыз 👇", ter: "Әріптерді құра", ter_i: "Сөзді әріппен құраңыз", yordam: "Көмек", shar: "Шарларды сақта", shar_i: "Шарлар жарылмай тұрып әріптерді табыңыз", yoqol: "Жоғалған сөз", yoqol_i: "Сөйлемдегі бос орынды толтырыңыз", yoqol_vazifa: "Бос орынға сай сөзді таңдаңыз", qidir: "Сөз іздеу", qidir_i: "Кестедегі жасырын сөздерді табыңыз — саусақпен сызыңыз!", soz_n: "сөз", keyingi_gap: "Келесі ➡️", gap_vazifa: "Сөздерді дұрыс ретпен басыңыз", juft_vazifa: "Карталарды ашып, сөзді аудармасымен жұптаңыз",
+        tekshir: "Тексеру", sh_onlayn: "Онлайн ойын", sh_reyting: "♟️ Дойбы рейтингіңіз", sh_qidir: "Қарсылас ізделуде…", sh_oraliq: "Рейтинг аралығы: {a}–{b}", sh_oraliq_hamma: "Кез келген рейтингтегі қарсылас ізделуде", sh_bekor: "Болдырмау", sh_bot_taklif: "🤖 Әзірге ботпен ойнау", sh_onlayn_soni: "🟢 {n} ойыншы онлайн", sh_reyting_ozg: "♟️ Рейтинг: {a} → {b} ({d})", sh_vaqt_tugadi: "Уақыт бітті", sh_stat: "{g} жеңіс · {m} жеңіліс", sh_raqib_vaqt: "Қарсыластың уақыты бітті", sh_siz_vaqt: "Сіздің уақытыңыз бітті", shashka: "Дойбы", shashka_i: "Досыңызбен немесе ботпен ойнаңыз — демалыс үшін, шексіз!", sh_dost: "Доспен", sh_dost_i: "Шақыру жіберіп, онлайн бірге ойнаңыз", sh_bot_oson: "Ботпен · Оңай", sh_oson_i: "Жаңадан бастаушыларға", sh_bot_orta: "Ботпен · Орташа", sh_orta_i: "Жақсы ойлайды", sh_bot_qiyin: "Ботпен · Қиын", sh_qiyin_i: "Мықты қарсылас — жеңе аласыз ба?", sh_oson: "Оңай", sh_orta: "Орташа", sh_qiyin: "Қиын", sh_qoida: "Орыс дойбысы: ұру міндетті, дамка алысқа жүреді", sh_galaba: "жеңіс", sh_maglub: "жеңіліс", sh_navbat: "Сіздің жүрісіңіз", sh_urish: "Ұру міндетті — белгіленген тасты таңдаңыз", sh_bot_oylaydi: "🤖 Бот ойлануда…", sh_raqib_kutish: "⏳ Қарсыластың жүрісін күтудеміз…", sh_yutdingiz: "Жеңіс!", sh_yutqazdingiz: "Бұл жолы жеңілдіңіз", sh_durang: "Тең ойын", sh_raqib_taslim: "Қарсылас берілді", sh_siz_taslim: "Сіз берілдіңіз", sh_taslim: "Берілу", sh_taslim_savol: "Шынымен берілесіз бе?", sh_yuborish: "📨 Досты шақыру", sh_dost_izoh: "Шақыруды досыңызға жіберіңіз. Ол сілтемені басқанда ойын басталады — сіз ақпен ойнайсыз және бірінші жүресіз.", sh_kutish_izoh: "Қолданбаны жабуға болады: досыңыз қосылғанда бот сізге хабарлайды.", sh_faqat_tg: "Доспен ойын тек Telegram ішінде жұмыс істейді.", sh_topilmadi: "Бұл ойын аяқталған немесе басқа ойыншы қосылған.", sh_ulash_matn: "⚫⚪ Дойбы ойнайық! Сілтемені бас — ойын бірден басталады 👇", tf: "Дұрыс па?", tf_i: "Сөз бен аударма сәйкес пе? 45 секунд", ha: "Иә", yoq: "Жоқ", yomgir: "Сөз жаңбыры", yomgir_i: "Түсіп келе жатқан дұрыс сөзді ұстаңыз", yomgir_vazifa: "Осы сөзді ұстаңыз 👇", ter: "Әріптерді құра", ter_i: "Сөзді әріппен құраңыз", yordam: "Көмек", shar: "Шарларды сақта", shar_i: "Шарлар жарылмай тұрып әріптерді табыңыз", yoqol: "Жоғалған сөз", yoqol_i: "Сөйлемдегі бос орынды толтырыңыз", yoqol_vazifa: "Бос орынға сай сөзді таңдаңыз", qidir: "Сөз іздеу", qidir_i: "Кестедегі жасырын сөздерді табыңыз — саусақпен сызыңыз!", soz_n: "сөз", keyingi_gap: "Келесі ➡️", gap_vazifa: "Сөздерді дұрыс ретпен басыңыз", juft_vazifa: "Карталарды ашып, сөзді аудармасымен жұптаңыз",
         qayta: "Қайта ойнау", menyu: "Ойындар", ulash: "Нәтижемен бөлісу", ball: "ұпай", rekord: "Жаңа рекорд!", eng_yaxshi: "Ең жақсы",
         topdingiz: "Таптыңыз!", topilmadi: "Бүгінгі сөз", ertaga: "Жаңа сөз — ертең", qisqa: "Сөз 5 әріптен тұруы керек",
         limit: "Бүгінгі тегін ойындар бітті", limit_i: "Ертең қайта ойнаңыз немесе Premium арқылы шексіз ойнаңыз ⭐", qoldi: "қалды",
@@ -595,7 +622,7 @@ const MATN = {
   ky: { nom: "Bilig оюндары", kunlik: "Күндүн сөзү", kunlik_i: "Бүгүнкү жашыруун сөздү 6 аракетте табыңыз — баарына бир сөз!",
         tez: "Тез котормо", tez_i: "60 секундда мүмкүн болушунча көп сөз", gap: "Сүйлөм түз", gap_i: "Сөздөрдөн туура сүйлөм түзүңүз",
         juft: "Жубун тап", juft_i: "Сөз менен котормосун табыңыз", tez_orada: "Жакында", tez_orada_i: "Жаңы оюндар кошулат",
-        tekshir: "Текшерүү", shashka: "Шашки", shashka_i: "Досуңуз же бот менен ойноңуз — эс алуу үчүн, чексиз!", sh_dost: "Дос менен", sh_dost_i: "Чакыруу жөнөтүп, онлайн бирге ойноңуз", sh_bot_oson: "Бот менен · Жеңил", sh_oson_i: "Жаңы баштагандар үчүн", sh_bot_orta: "Бот менен · Орто", sh_orta_i: "Жакшы ойлонот", sh_bot_qiyin: "Бот менен · Кыйын", sh_qiyin_i: "Күчтүү каршылаш — жеңе аласызбы?", sh_oson: "Жеңил", sh_orta: "Орто", sh_qiyin: "Кыйын", sh_qoida: "Орус шашкасы: уруу милдеттүү, дамка алыска жүрөт", sh_galaba: "жеңиш", sh_maglub: "жеңилүү", sh_navbat: "Сиздин кезегиңиз", sh_urish: "Уруу милдеттүү — белгиленген ташты тандаңыз", sh_bot_oylaydi: "🤖 Бот ойлонуп жатат…", sh_raqib_kutish: "⏳ Каршылаштын жүрүшүн күтүп жатабыз…", sh_yutdingiz: "Жеңиш!", sh_yutqazdingiz: "Бул жолу утулдуңуз", sh_durang: "Тең", sh_raqib_taslim: "Каршылаш багынды", sh_siz_taslim: "Сиз багындыңыз", sh_taslim: "Багынуу", sh_taslim_savol: "Чын эле багынасызбы?", sh_yuborish: "📨 Досту чакыруу", sh_dost_izoh: "Чакырууну досуңузга жөнөтүңүз. Ал шилтемени басаар замат оюн башталат — сиз ак менен ойноп, биринчи жүрөсүз.", sh_kutish_izoh: "Колдонмону жапсаңыз болот: досуңуз кошулганда бот сизге жазат.", sh_faqat_tg: "Дос менен оюн Telegram ичинде гана иштейт.", sh_topilmadi: "Бул оюн бүттү же башка оюнчу кошулду.", sh_ulash_matn: "⚫⚪ Шашки ойнойлу! Шилтемени бас — оюн дароо башталат 👇", tf: "Туурабы?", tf_i: "Сөз менен котормо дал келеби? 45 секунд", ha: "Ооба", yoq: "Жок", yomgir: "Сөз жаабыры", yomgir_i: "Түшүп келаткан туура сөздү кармаңыз", yomgir_vazifa: "Бул сөздү кармаңыз 👇", ter: "Тамгаларды тиз", ter_i: "Сөздү тамгама-тамга түзүңүз", yordam: "Жардам", shar: "Шарларды сакта", shar_i: "Шарлар жарылганга чейин тамгаларды табыңыз", yoqol: "Жоголгон сөз", yoqol_i: "Сүйлөмдөгү бош орунду толтуруңуз", yoqol_vazifa: "Бош орунга туура келген сөздү тандаңыз", qidir: "Сөз издөө", qidir_i: "Таблицадан жашыруун сөздөрдү табыңыз — манжа менен сызыңыз!", soz_n: "сөз", keyingi_gap: "Кийинки ➡️", gap_vazifa: "Сөздөрдү туура тартипте басыңыз", juft_vazifa: "Карталарды ачып, сөздү котормосу менен жуптаңыз",
+        tekshir: "Текшерүү", sh_onlayn: "Онлайн оюн", sh_reyting: "♟️ Шашки рейтингиңиз", sh_qidir: "Каршылаш изделүүдө…", sh_oraliq: "Рейтинг аралыгы: {a}–{b}", sh_oraliq_hamma: "Каалаган рейтингдеги каршылаш изделүүдө", sh_bekor: "Жокко чыгаруу", sh_bot_taklif: "🤖 Азырынча бот менен ойноо", sh_onlayn_soni: "🟢 {n} оюнчу онлайн", sh_reyting_ozg: "♟️ Рейтинг: {a} → {b} ({d})", sh_vaqt_tugadi: "Убакыт бүттү", sh_stat: "{g} жеңиш · {m} жеңилүү", sh_raqib_vaqt: "Каршылаштын убактысы бүттү", sh_siz_vaqt: "Убактыңыз бүттү", shashka: "Шашки", shashka_i: "Досуңуз же бот менен ойноңуз — эс алуу үчүн, чексиз!", sh_dost: "Дос менен", sh_dost_i: "Чакыруу жөнөтүп, онлайн бирге ойноңуз", sh_bot_oson: "Бот менен · Жеңил", sh_oson_i: "Жаңы баштагандар үчүн", sh_bot_orta: "Бот менен · Орто", sh_orta_i: "Жакшы ойлонот", sh_bot_qiyin: "Бот менен · Кыйын", sh_qiyin_i: "Күчтүү каршылаш — жеңе аласызбы?", sh_oson: "Жеңил", sh_orta: "Орто", sh_qiyin: "Кыйын", sh_qoida: "Орус шашкасы: уруу милдеттүү, дамка алыска жүрөт", sh_galaba: "жеңиш", sh_maglub: "жеңилүү", sh_navbat: "Сиздин кезегиңиз", sh_urish: "Уруу милдеттүү — белгиленген ташты тандаңыз", sh_bot_oylaydi: "🤖 Бот ойлонуп жатат…", sh_raqib_kutish: "⏳ Каршылаштын жүрүшүн күтүп жатабыз…", sh_yutdingiz: "Жеңиш!", sh_yutqazdingiz: "Бул жолу утулдуңуз", sh_durang: "Тең", sh_raqib_taslim: "Каршылаш багынды", sh_siz_taslim: "Сиз багындыңыз", sh_taslim: "Багынуу", sh_taslim_savol: "Чын эле багынасызбы?", sh_yuborish: "📨 Досту чакыруу", sh_dost_izoh: "Чакырууну досуңузга жөнөтүңүз. Ал шилтемени басаар замат оюн башталат — сиз ак менен ойноп, биринчи жүрөсүз.", sh_kutish_izoh: "Колдонмону жапсаңыз болот: досуңуз кошулганда бот сизге жазат.", sh_faqat_tg: "Дос менен оюн Telegram ичинде гана иштейт.", sh_topilmadi: "Бул оюн бүттү же башка оюнчу кошулду.", sh_ulash_matn: "⚫⚪ Шашки ойнойлу! Шилтемени бас — оюн дароо башталат 👇", tf: "Туурабы?", tf_i: "Сөз менен котормо дал келеби? 45 секунд", ha: "Ооба", yoq: "Жок", yomgir: "Сөз жаабыры", yomgir_i: "Түшүп келаткан туура сөздү кармаңыз", yomgir_vazifa: "Бул сөздү кармаңыз 👇", ter: "Тамгаларды тиз", ter_i: "Сөздү тамгама-тамга түзүңүз", yordam: "Жардам", shar: "Шарларды сакта", shar_i: "Шарлар жарылганга чейин тамгаларды табыңыз", yoqol: "Жоголгон сөз", yoqol_i: "Сүйлөмдөгү бош орунду толтуруңуз", yoqol_vazifa: "Бош орунга туура келген сөздү тандаңыз", qidir: "Сөз издөө", qidir_i: "Таблицадан жашыруун сөздөрдү табыңыз — манжа менен сызыңыз!", soz_n: "сөз", keyingi_gap: "Кийинки ➡️", gap_vazifa: "Сөздөрдү туура тартипте басыңыз", juft_vazifa: "Карталарды ачып, сөздү котормосу менен жуптаңыз",
         qayta: "Кайра ойноо", menyu: "Оюндар", ulash: "Жыйынтык менен бөлүшүү", ball: "упай", rekord: "Жаңы рекорд!", eng_yaxshi: "Эң жакшы",
         topdingiz: "Таптыңыз!", topilmadi: "Бүгүнкү сөз", ertaga: "Жаңы сөз — эртең", qisqa: "Сөз 5 тамгадан турушу керек",
         limit: "Бүгүнкү акысыз оюндар бүттү", limit_i: "Эртең кайра ойноңуз же Premium менен чексиз ойноңуз ⭐", qoldi: "калды",
@@ -608,7 +635,7 @@ const MATN = {
   tg: { nom: "Бозиҳои Bilig", kunlik: "Калимаи рӯз", kunlik_i: "Калимаи пинҳонии имрӯзро дар 6 кӯшиш ёбед — барои ҳама як калима!",
         tez: "Тарҷумаи тез", tez_i: "Дар 60 сония ҳарчи бештар калима", gap: "Ҷумла соз", gap_i: "Аз калимаҳо ҷумлаи дуруст созед",
         juft: "Ҷуфтро ёб", juft_i: "Калима ва тарҷумаашро ёбед", tez_orada: "Ба зудӣ", tez_orada_i: "Бозиҳои нав илова мешаванд",
-        tekshir: "Санҷидан", shashka: "Шашка", shashka_i: "Бо дӯст ё бот бозӣ кунед — барои истироҳат, беҳад!", sh_dost: "Бо дӯст", sh_dost_i: "Даъват фиристед ва онлайн якҷоя бозӣ кунед", sh_bot_oson: "Бо бот · Осон", sh_oson_i: "Барои навомӯзон", sh_bot_orta: "Бо бот · Миёна", sh_orta_i: "Хуб фикр мекунад", sh_bot_qiyin: "Бо бот · Душвор", sh_qiyin_i: "Рақиби қавӣ — ғолиб мешавед?", sh_oson: "Осон", sh_orta: "Миёна", sh_qiyin: "Душвор", sh_qoida: "Шашкаи русӣ: задан ҳатмист, дамка дур меравад", sh_galaba: "ғалаба", sh_maglub: "шикаст", sh_navbat: "Навбати шумо", sh_urish: "Задан ҳатмист — донаи қайдшударо интихоб кунед", sh_bot_oylaydi: "🤖 Бот фикр мекунад…", sh_raqib_kutish: "⏳ Интизори гашти рақиб…", sh_yutdingiz: "Ғалаба!", sh_yutqazdingiz: "Ин дафъа бохтед", sh_durang: "Мусовӣ", sh_raqib_taslim: "Рақиб таслим шуд", sh_siz_taslim: "Шумо таслим шудед", sh_taslim: "Таслим", sh_taslim_savol: "Воқеан таслим мешавед?", sh_yuborish: "📨 Дӯстро даъват кунед", sh_dost_izoh: "Даъватро ба дӯстатон фиристед. Ҳамин ки ӯ истинодро пахш кунад, бозӣ оғоз мешавад — шумо бо сафед бозӣ мекунед ва аввал мегардед.", sh_kutish_izoh: "Барномаро пӯшидан мумкин: вақте дӯстатон ҳамроҳ шавад, бот ба шумо хабар медиҳад.", sh_faqat_tg: "Бозӣ бо дӯст танҳо дар дохили Telegram кор мекунад.", sh_topilmadi: "Ин бозӣ ба охир расидааст ё бозигари дигар ҳамроҳ шудааст.", sh_ulash_matn: "⚫⚪ Биё шашка бозӣ кунем! Истинодро пахш кун — бозӣ фавран оғоз мешавад 👇", tf: "Дуруст аст?", tf_i: "Калима ва тарҷума мувофиқ аст? 45 сония", ha: "Ҳа", yoq: "Не", yomgir: "Борони калимаҳо", yomgir_i: "Калимаи дурусти фуромадаистодаро доред", yomgir_vazifa: "Ин калимаро доред 👇", ter: "Ҳарфҳоро ҷамъ кун", ter_i: "Калимаро ҳарф ба ҳарф созед", yordam: "Кумак", shar: "Пуфакҳоро наҷот деҳ", shar_i: "То пуфакҳо натаркиданд, ҳарфҳоро ёбед", yoqol: "Калимаи гумшуда", yoqol_i: "Ҷои холии ҷумларо пур кунед", yoqol_vazifa: "Калимаи мувофиқро барои ҷои холӣ интихоб кунед", qidir: "Ҷустуҷӯи калима", qidir_i: "Калимаҳои пинҳонро дар ҷадвал ёбед — бо ангушт кашед!", soz_n: "калима", keyingi_gap: "Баъдӣ ➡️", gap_vazifa: "Калимаҳоро бо тартиби дуруст пахш кунед", juft_vazifa: "Кортҳоро кушоед ва калимаро бо тарҷумааш ҷуфт кунед",
+        tekshir: "Санҷидан", sh_onlayn: "Бозии онлайн", sh_reyting: "♟️ Рейтинги шашкаи шумо", sh_qidir: "Рақиб ҷустуҷӯ мешавад…", sh_oraliq: "Фосилаи рейтинг: {a}–{b}", sh_oraliq_hamma: "Рақиби ҳар рейтинг ҷустуҷӯ мешавад", sh_bekor: "Бекор кардан", sh_bot_taklif: "🤖 Ҳоло бо бот бозӣ кардан", sh_onlayn_soni: "🟢 {n} бозигар онлайн", sh_reyting_ozg: "♟️ Рейтинг: {a} → {b} ({d})", sh_vaqt_tugadi: "Вақт тамом шуд", sh_stat: "{g} ғалаба · {m} шикаст", sh_raqib_vaqt: "Вақти рақиб тамом шуд", sh_siz_vaqt: "Вақти шумо тамом шуд", shashka: "Шашка", shashka_i: "Бо дӯст ё бот бозӣ кунед — барои истироҳат, беҳад!", sh_dost: "Бо дӯст", sh_dost_i: "Даъват фиристед ва онлайн якҷоя бозӣ кунед", sh_bot_oson: "Бо бот · Осон", sh_oson_i: "Барои навомӯзон", sh_bot_orta: "Бо бот · Миёна", sh_orta_i: "Хуб фикр мекунад", sh_bot_qiyin: "Бо бот · Душвор", sh_qiyin_i: "Рақиби қавӣ — ғолиб мешавед?", sh_oson: "Осон", sh_orta: "Миёна", sh_qiyin: "Душвор", sh_qoida: "Шашкаи русӣ: задан ҳатмист, дамка дур меравад", sh_galaba: "ғалаба", sh_maglub: "шикаст", sh_navbat: "Навбати шумо", sh_urish: "Задан ҳатмист — донаи қайдшударо интихоб кунед", sh_bot_oylaydi: "🤖 Бот фикр мекунад…", sh_raqib_kutish: "⏳ Интизори гашти рақиб…", sh_yutdingiz: "Ғалаба!", sh_yutqazdingiz: "Ин дафъа бохтед", sh_durang: "Мусовӣ", sh_raqib_taslim: "Рақиб таслим шуд", sh_siz_taslim: "Шумо таслим шудед", sh_taslim: "Таслим", sh_taslim_savol: "Воқеан таслим мешавед?", sh_yuborish: "📨 Дӯстро даъват кунед", sh_dost_izoh: "Даъватро ба дӯстатон фиристед. Ҳамин ки ӯ истинодро пахш кунад, бозӣ оғоз мешавад — шумо бо сафед бозӣ мекунед ва аввал мегардед.", sh_kutish_izoh: "Барномаро пӯшидан мумкин: вақте дӯстатон ҳамроҳ шавад, бот ба шумо хабар медиҳад.", sh_faqat_tg: "Бозӣ бо дӯст танҳо дар дохили Telegram кор мекунад.", sh_topilmadi: "Ин бозӣ ба охир расидааст ё бозигари дигар ҳамроҳ шудааст.", sh_ulash_matn: "⚫⚪ Биё шашка бозӣ кунем! Истинодро пахш кун — бозӣ фавран оғоз мешавад 👇", tf: "Дуруст аст?", tf_i: "Калима ва тарҷума мувофиқ аст? 45 сония", ha: "Ҳа", yoq: "Не", yomgir: "Борони калимаҳо", yomgir_i: "Калимаи дурусти фуромадаистодаро доред", yomgir_vazifa: "Ин калимаро доред 👇", ter: "Ҳарфҳоро ҷамъ кун", ter_i: "Калимаро ҳарф ба ҳарф созед", yordam: "Кумак", shar: "Пуфакҳоро наҷот деҳ", shar_i: "То пуфакҳо натаркиданд, ҳарфҳоро ёбед", yoqol: "Калимаи гумшуда", yoqol_i: "Ҷои холии ҷумларо пур кунед", yoqol_vazifa: "Калимаи мувофиқро барои ҷои холӣ интихоб кунед", qidir: "Ҷустуҷӯи калима", qidir_i: "Калимаҳои пинҳонро дар ҷадвал ёбед — бо ангушт кашед!", soz_n: "калима", keyingi_gap: "Баъдӣ ➡️", gap_vazifa: "Калимаҳоро бо тартиби дуруст пахш кунед", juft_vazifa: "Кортҳоро кушоед ва калимаро бо тарҷумааш ҷуфт кунед",
         qayta: "Боз бозӣ", menyu: "Бозиҳо", ulash: "Мубодилаи натиҷа", ball: "хол", rekord: "Рекорди нав!", eng_yaxshi: "Беҳтарин",
         topdingiz: "Ёфтед!", topilmadi: "Калимаи имрӯз", ertaga: "Калимаи нав — фардо", qisqa: "Калима бояд 5 ҳарф дошта бошад",
         limit: "Бозиҳои ройгони имрӯз тамом шуданд", limit_i: "Фардо боз бозӣ кунед ё бо Premium беҳад бозӣ кунед ⭐", qoldi: "монд",
@@ -1989,15 +2016,75 @@ function shBotYurishi(b, daraja) {
 
 /* ---------- 🎮 O'yin holati va ekran ---------- */
 let SHK = null;
+const SH_BOT_R = { 1: 400, 2: 700, 3: 1000 };                   // serverdagi botlar reytingi bilan bir xil
+let SH_R = null;                                                // {r, oyinlar, g, m, d} - mening shashka reytingim
+let SH_PULS = null;                                             // har 10 s: reyting va onlayn soni
+const shEkrandami = () => ["shashka", "shOnlayn", "shDost", "shTaxta"].includes((document.querySelector(".ekran.faol") || {}).id);
+async function shUmumiy() {
+  if (!INIT) return;
+  const u = await serverga("/shashka/umumiy");
+  if (!u || u.xato) return;
+  SH_R = u.men;
+  $("#shMeningReyting").textContent = SH_R.r;
+  $("#shMeningStat").textContent = M.sh_stat.replace("{g}", SH_R.g).replace("{m}", SH_R.m);
+  $("#shOnlaynSoni").textContent = M.sh_onlayn_soni.replace("{n}", Math.max(1, u.onlayn));
+  if ($("#shQidirOnlayn")) $("#shQidirOnlayn").textContent = M.sh_onlayn_soni.replace("{n}", Math.max(1, u.onlayn));
+}
+function shPulsBoshla() {
+  clearInterval(SH_PULS);
+  SH_PULS = setInterval(() => { if (shEkrandami() && !document.hidden) shUmumiy(); else if (!shEkrandami()) clearInterval(SH_PULS); }, 10000);
+}
 function shBoshla() {
   ekran("shashka");
-  const s = ol("sh_stat", { g: 0, m: 0, d: 0 });
-  $("#shStat").textContent = `🤖 ${M.sh_galaba}: ${s.g} · ${M.sh_maglub}: ${s.m}`;
+  $("#shStat").textContent = "";                              // g'alaba/mag'lubiyat endi tepadagi reyting kartasida
+  $("#shOnlaynSoni").textContent = INIT ? "…" : M.sh_faqat_tg;
+  shUmumiy(); shPulsBoshla();
   $("#shRejim").onclick = (e) => {
     const b = e.target.closest("[data-sh]"); if (!b) return;
     titra();
-    if (b.dataset.sh === "dost") shDostOch(); else shOyin({ rejim: "bot", daraja: +b.dataset.sh });
+    if (b.dataset.sh === "dost") shDostOch();
+    else if (b.dataset.sh === "onlayn") shOnlaynOch();
+    else shOyin({ rejim: "bot", daraja: +b.dataset.sh });
   };
+}
+
+/* ---------- 🌐 Onlayn: reyting bo'yicha raqib qidirish ---------- */
+let SHQ = null;                                                 // {taymer, boshi}
+function shQidiruvToxtat(serverga_ham) {
+  if (!SHQ) return;
+  clearInterval(SHQ.taymer); SHQ = null;
+  if (serverga_ham) serverga("/shashka/navbat_chiq", {});
+}
+function shOnlaynOch() {
+  ekran("shOnlayn");
+  shPulsBoshla();
+  $("#shBotTaklif").style.display = "none";
+  if (!INIT) { $("#shOraliq").textContent = M.sh_faqat_tg; return; }
+  shQidiruvToxtat(false);
+  SHQ = { boshi: Date.now() };
+  $("#shOraliq").textContent = "…";
+  $("#shBekor").onclick = () => { titra(); shQidiruvToxtat(true); shBoshla(); };
+  $("#shBotTaklif").textContent = M.sh_bot_taklif;
+  $("#shBotTaklif").onclick = () => { titra(); shQidiruvToxtat(true); shOyin({ rejim: "bot", daraja: 2 }); };
+  const sora = async () => {
+    if (!SHQ || document.hidden) return;
+    const n = await serverga("/shashka/navbat", {});
+    if (!SHQ || !n || n.xato) return;
+    if (n.xona) {
+      shQidiruvToxtat(false);
+      Ovoz.eff("yutuq"); try { tg && tg.HapticFeedback && tg.HapticFeedback.notificationOccurred("success"); } catch (e) {}
+      SHK = { xona: n.xona, rejim: "dost", onlayn: true };
+      const h = await serverga("/shashka/xona?id=" + n.xona);
+      shKuzat(n.xona);
+      if (h && !h.xato) shHolatniQoy(h);
+      return;
+    }
+    $("#shOraliq").textContent = n.dan === null ? M.sh_oraliq_hamma : M.sh_oraliq.replace("{a}", n.dan).replace("{b}", n.gacha);
+    $("#shQidirOnlayn").textContent = M.sh_onlayn_soni.replace("{n}", Math.max(1, n.onlayn));
+    if (n.kutdi >= 30) $("#shBotTaklif").style.display = "block";
+  };
+  SHQ.taymer = setInterval(sora, 1500);
+  sora();
 }
 function shOyin(o) {
   if (o.rejim !== "dost") oyinlarniToxtat();                  // do'st rejimida server kuzatuvi (taymer) davom etadi
@@ -2005,16 +2092,23 @@ function shOyin(o) {
   ekran("shTaxta");
   shOyinchilar();
   shChiz();
-  shTaxtaOlcham();
+  shTaxtaOlcham(true);
 }
 function shOyinchilar() {
-  const raqib = SHK.rejim === "bot" ? `🤖 ${[M.sh_oson, M.sh_orta, M.sh_qiyin][SHK.daraja - 1]}` : `👤 ${esc(SHK.raqibNomi || "…")}`;
-  $("#shMen").innerHTML = `<span class="sh-dona-kichik ${SHK.men === 1 ? "oq" : "qora"}"></span> ${M.siz}`;
+  const qavs = (r) => (r || r === 0) ? ` <span style="color:var(--muted);font-weight:600">(${r})</span>` : "";
+  const raqib = SHK.rejim === "bot" ? `🤖 ${[M.sh_oson, M.sh_orta, M.sh_qiyin][SHK.daraja - 1]}${qavs(SH_BOT_R[SHK.daraja])}`
+    : `${SHK.onlayn ? "🌐" : "👤"} ${esc(SHK.raqibNomi || "…")}${qavs(SHK.raqibR)}`;
+  const menR = SHK.rejim === "bot" ? (SH_R && SH_R.r) : SHK.menR;
+  $("#shMen").innerHTML = `<span class="sh-dona-kichik ${SHK.men === 1 ? "oq" : "qora"}"></span> ${M.siz}${qavs(menR)}`;
   $("#shRaqib").innerHTML = `${raqib} <span class="sh-dona-kichik ${SHK.men === 1 ? "qora" : "oq"}"></span>`;
 }
-function shTaxtaOlcham() {
-  const en = Math.min(window.innerWidth, 480) - 32, bal = ekranBalandligi() - 190;
-  $("#shTaxtaQobiq").style.setProperty("--tx", Math.max(260, Math.min(en, bal, 440)) + "px");
+let SH_KENGLIK = 0;
+function shTaxtaOlcham(majburiy) {
+  const w = Math.min(window.innerWidth, 480);
+  if (!majburiy && w === SH_KENGLIK) return;                    // balandlik sakrashlari (klaviatura, Telegram paneli) - e'tiborsiz
+  SH_KENGLIK = w;
+  const bal = Math.round((tg && tg.viewportStableHeight) || window.innerHeight || 640) - 190;
+  $("#shTaxtaQobiq").style.setProperty("--tx", Math.max(260, Math.min(w - 32, bal, 440)) + "px");
 }
 const shKorinish = (i) => SHK.men === 1 ? i : 63 - i;          // qora o'ynayotgan o'z donalarini pastda ko'radi
 function shChiz() {
@@ -2045,11 +2139,21 @@ function shChiz() {
     html += `<div class="${cls.join(" ")}" data-i="${i}">${dona}</div>`;
   }
   $("#shTaxtaQobiq").innerHTML = `<div class="sh-taxta">${html}</div>`;
-  const navbat = SHK.tugadi ? "" : SHK.navbat === SHK.men ? (urishMajburiy ? M.sh_urish : M.sh_navbat) : (SHK.rejim === "bot" ? M.sh_bot_oylaydi : M.sh_raqib_kutish);
-  $("#shHolat").textContent = navbat;
-  $("#shHolat").classList.toggle("sizniki", !SHK.tugadi && SHK.navbat === SHK.men);
+  shHolatYoz();
   const sanoq = (t) => SHK.b.filter((v) => shRang(v) === t).length;
   $("#shSanoq").textContent = `⚪ ${sanoq(1)} · ⚫ ${sanoq(-1)}`;
+}
+// Faqat holat yozuvi (navbat va onlayn vaqt) - taxtani qayta chizmaydi, shuning uchun bosishlar yo'qolmaydi
+function shHolatYoz() {
+  const urishMajburiy = SHK.yurishlar && SHK.yurishlar.length && SHK.yurishlar[0].u.length;
+  const navbat = SHK.tugadi ? "" : SHK.navbat === SHK.men ? (urishMajburiy ? M.sh_urish : M.sh_navbat) : (SHK.rejim === "bot" ? M.sh_bot_oylaydi : M.sh_raqib_kutish);
+  let vaqt = "";
+  if (SHK.onlayn && !SHK.tugadi && SHK.qolgan !== undefined) {
+    const q = Math.max(0, SHK.qolgan - Math.floor((Date.now() - SHK.qolganVaqt) / 1000));
+    vaqt = ` · ⏱ ${Math.floor(q / 60)}:${String(q % 60).padStart(2, "0")}`;
+  }
+  $("#shHolat").textContent = navbat + vaqt;
+  $("#shHolat").classList.toggle("sizniki", !SHK.tugadi && SHK.navbat === SHK.men);
 }
 function shBos(i) {
   if (!SHK || SHK.tugadi || SHK.navbat !== SHK.men || SHK.yuborilmoqda) return;
@@ -2113,16 +2217,39 @@ function shYakun(natija, sabab) {
   const raqib = SHK.rejim === "bot" ? `🤖 ${[M.sh_oson, M.sh_orta, M.sh_qiyin][SHK.daraja - 1]}` : SHK.raqibNomi || "";
   setTimeout(() => {
     natijaKorsat({ belgi: durang ? "🤝" : yutdi ? "🏆" : "♟️", sarlavha: durang ? M.sh_durang : yutdi ? M.sh_yutdingiz : M.sh_yutqazdingiz,
-      qoshimcha: sabab === "taslim" ? `<p class="izoh">${yutdi ? M.sh_raqib_taslim : M.sh_siz_taslim}</p>` : "",
-      ulash: `⚫⚪ ${M.shashka}: ${durang ? "🤝" : yutdi ? "🏆" : "♟️"} vs ${raqib}`, oyin: SHK.rejim === "bot" ? "shashka_bot" : "" });
-    if ($("#qaytaTugma")) $("#qaytaTugma").onclick = () => shOyin({ rejim: "bot", daraja: SHK.daraja });
+      qoshimcha: sabab === "taslim" ? `<p class="izoh">${yutdi ? M.sh_raqib_taslim : M.sh_siz_taslim}</p>`
+        : sabab === "vaqt" ? `<p class="izoh">⏱ ${yutdi ? M.sh_raqib_vaqt : M.sh_siz_vaqt}</p>` : "",
+      ulash: `⚫⚪ ${M.shashka}: ${durang ? "🤝" : yutdi ? "🏆" : "♟️"} vs ${raqib}`,
+      oyin: SHK.rejim === "bot" ? "shashka_bot" : SHK.onlayn ? "shashka_onlayn" : "" });
+    const bot = SHK.rejim === "bot", daraja = SHK.daraja;
+    if ($("#qaytaTugma")) $("#qaytaTugma").onclick = () => bot ? shOyin({ rejim: "bot", daraja }) : shOnlaynOch();
+    if (bot && INIT) {                                           // bot bilan o'yin ham shashka reytingiga yoziladi
+      serverga("/shashka/bot", { daraja, natija: durang ? "d" : yutdi ? "g" : "m" }).then((r) => {
+        if (!r || r.xato) return;
+        if (SH_R) SH_R.r = r.yangi;
+        shReytingQatori(r.eski, r.yangi);
+      });
+    } else if (SHK.rejim === "dost" && SHK.reytingKutish) shReytingOzgarishi(SHK.reytingKutish);
   }, 600);
+}
+function shReytingQatori(eski, yangi) {
+  const el = $("#ballQosh"); if (!el) return;
+  const d = yangi - eski;
+  el.textContent = M.sh_reyting_ozg.replace("{a}", eski).replace("{b}", yangi).replace("{d}", (d >= 0 ? "+" : "") + d);
+  el.style.display = "block";
+}
+function shReytingOzgarishi(h) {                                 // do'st/onlayn: server hisoblagan reyting o'zgarishi
+  const men = h.rang === "oq" ? h.oq : h.qora;
+  if (!men || men.d === undefined) return;
+  if (!$("#ballQosh")) { SHK.reytingKutish = h; return; }        // natija oynasi hali chiqmagan - chiqqanda ko'rsatiladi
+  shReytingQatori(men.r, men.r + men.d);
+  if (SH_R) SH_R.r = men.r + men.d;
 }
 function shTaslim() {
   if (!SHK || SHK.tugadi || !SHK.b) return;
   const bajar = (ha) => {
     if (!ha || !SHK || SHK.tugadi) return;
-    if (SHK.rejim === "dost") serverga("/shashka/taslim", { id: SHK.xona });
+    if (SHK.rejim === "dost") serverga("/shashka/taslim", { id: SHK.xona }).then((h) => { if (h && !h.xato) setTimeout(() => shReytingOzgarishi(h), 700); });
     shYakun(SHK.men === 1 ? "qora" : "oq", "taslim");
   };
   if (tg && tg.showConfirm) { try { tg.showConfirm(M.sh_taslim_savol, bajar); return; } catch (e) {} }
@@ -2163,11 +2290,14 @@ function shHolatniQoy(h) {
   if (h.holat === "eskirgan" || (h.holat === "tugadi" && h.sabab === "bekor")) { clearInterval(SHK.taymer); return; }
   if (!h.rang) return;
   const raqibNomi = h.rang === "oq" ? (h.qora && h.qora.nom) : h.oq.nom;
+  const raqibR = h.rang === "oq" ? (h.qora && h.qora.r) : h.oq.r, menR = h.rang === "oq" ? h.oq.r : (h.qora && h.qora.r);
+  if (h.tur === "online") SHK.onlayn = true;
+  if (h.qolgan !== null && h.qolgan !== undefined) { SHK.qolgan = h.qolgan; SHK.qolganVaqt = Date.now(); }
   // Taxta hali yo'q yoki serverdagi yurishlar biznikidan kam (yurishimiz qabul qilinmagan) - boshidan qayta quramiz
   if (!SHK.b || h.yurishlar.length < SHK.v) {
     if (h.holat === "kutish") return;
     const taymer = SHK.taymer, birinchi = !SHK.b;
-    shOyin({ rejim: "dost", xona: h.id, men: h.rang === "oq" ? 1 : -1, raqibNomi, taymer });
+    shOyin({ rejim: "dost", xona: h.id, men: h.rang === "oq" ? 1 : -1, raqibNomi, raqibR, menR, onlayn: h.tur === "online", taymer });
     SHK.taymer = taymer;
     for (const y of h.yurishlar) { const m = shTop(SHK.b, SHK.navbat, y); if (!m) break; shQil(m, false, true); if (SHK.tugadi) break; }
     shChiz();
@@ -2180,11 +2310,14 @@ function shHolatniQoy(h) {
     shQil(m, false);
   }
   if (h.holat === "tugadi" && !SHK.tugadi) shYakun(h.golib, h.sabab);
+  if (h.holat === "tugadi" && h.oq && h.oq.d !== undefined) shReytingOzgarishi(h);
+  else if (SHK.onlayn && !SHK.tugadi && SHK.b) shHolatYoz();    // onlayn: faqat qolgan vaqt yozuvi yangilanadi
 }
 async function shYubor(m, natija, v) {
   SHK.yuborilmoqda = true;
   const javob = await serverga("/shashka/yur", { id: SHK.xona, yurish: { f: m.f, p: m.p }, v, natija: natija || undefined, sabab: natija ? "oxir" : undefined });
   SHK.yuborilmoqda = false;
+  if (javob && javob.holat === "tugadi") setTimeout(() => shReytingOzgarishi(javob), 700);
   if (!javob || javob.xato) {                                   // qabul qilinmadi - serverdagi holat bilan qayta tenglashamiz
     const h = await serverga("/shashka/xona?id=" + SHK.xona);
     if (h && !h.xato) { SHK.b = null; shHolatniQoy(h); }
@@ -2209,6 +2342,7 @@ function shBoshqaruv() {
 /* ---------- o'yinni to'xtatish (orqaga qaytganda) ---------- */
 function oyinlarniToxtat() {
   [T, J, TF, QD, SHK].forEach((o) => o && clearInterval(o.taymer));
+  shQidiruvToxtat(true);
   ymToxtat();
 }
 
