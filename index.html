@@ -197,7 +197,7 @@
   .sh-dona-kichik.oq { background: #F4F1E8; border: 2px solid var(--gold); } .sh-dona-kichik.qora { background: #1b1b1b; border: 2px solid #777; }
   .sh-holat { text-align: center; color: var(--muted); font-size: 14px; height: 22px; line-height: 22px; margin-bottom: 8px; font-weight: 600;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }                    /* doim bir qator - taxta joyidan siljimaydi */
-  .sh-holat.sizniki { color: var(--gold2); }
+  .sh-holat.navbatim { color: var(--gold2); }                   /* "sizniki" nomi so'z nishoni bilan to'qnashib taxtani surardi */
   .sh-taxta-qobiq { width: var(--tx, 340px); margin: 0 auto; }
   .sh-taxta { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; aspect-ratio: 1; border-radius: 10px; overflow: hidden;
     border: 3px solid var(--gold); box-shadow: 0 0 24px rgba(226,178,70,.18); touch-action: none; contain: layout paint; }
@@ -2191,7 +2191,7 @@ function shHolatYoz() {
     vaqt = ` · ⏱ ${Math.floor(q / 60)}:${String(q % 60).padStart(2, "0")}`;
   }
   $("#shHolat").textContent = navbat + vaqt;
-  $("#shHolat").classList.toggle("sizniki", !SHK.tugadi && SHK.navbat === SHK.men);
+  $("#shHolat").classList.toggle("navbatim", !SHK.tugadi && SHK.navbat === SHK.men);
 }
 function shBos(i) {
   if (!SHK || SHK.tugadi || SHK.navbat !== SHK.men || SHK.yuborilmoqda) return;
